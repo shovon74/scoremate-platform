@@ -959,6 +959,42 @@
 
     </section><!-- /#readingTestSection -->
 
+    <!-- Reading Score Overlay (inside readingTestSection would be ideal, but mirrors lt-score-overlay pattern) -->
+    <div class="rs-score-overlay" id="readingScoreOverlay">
+      <div class="rs-score-card">
+        <h2 class="rs-score-title">🎉 Test Complete!</h2>
+
+        <!-- Ring score -->
+        <div class="rs-score-ring">
+          <div class="rs-score-inner">
+            <span class="rs-score-num">0</span>
+            <span class="rs-score-denom">/ 40</span>
+          </div>
+        </div>
+
+        <!-- Band + % chips -->
+        <div class="rs-band-row">
+          <div class="rs-band-chip">
+            <span class="val rs-band-val">0.0</span>
+            <span class="lbl">Band Score</span>
+          </div>
+          <div class="rs-band-chip">
+            <span class="val rs-pct-val">0%</span>
+            <span class="lbl">Score %</span>
+          </div>
+          <div class="rs-band-chip">
+            <span class="val rs-time-val">0m 0s</span>
+            <span class="lbl">Time Taken</span>
+          </div>
+        </div>
+
+        <div class="rs-score-actions">
+          <button class="rs-btn-exit" onclick="exitReadingTest()">Exit</button>
+          <button class="rs-btn-review" onclick="reviewReadingAnswers()">Review Answers</button>
+        </div>
+      </div>
+    </div>
+
     <!-- ══════════════════════════════════════════════════
          LISTENING TEST — Full-screen section (outside .container)
          Activated by showSection('listening_test', slug)

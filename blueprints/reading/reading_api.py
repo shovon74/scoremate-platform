@@ -5,6 +5,46 @@ from models.reading import ReadingTest, ReadingAttempt
 
 reading_api_bp = Blueprint('reading_api', __name__)
 
+BAND_MAP = [
+    (0, 0), (1, 0), (2, 0), (3, 1.0), (4, 1.5), (5, 2.0), (6, 2.5), (7, 3.0),
+    (8, 3.5), (9, 4.0), (10, 4.0), (11, 4.5), (12, 4.5), (13, 5.0), (14, 5.0),
+    (15, 5.0), (16, 5.5), (17, 5.5), (18, 6.0), (19, 6.0), (20, 6.0), (21, 6.0),
+    (22, 6.5), (23, 6.5), (24, 6.5), (25, 6.5), (26, 7.0), (27, 7.0), (28, 7.0),
+    (29, 7.5), (30, 7.5), (31, 7.5), (32, 8.0), (33, 8.0), (34, 8.0), (35, 8.5),
+    (36, 8.5), (37, 9.0), (38, 9.0), (39, 9.0), (40, 9.0)
+]
+
+def raw_to_band(score):
+    if score >= 40: return 9.0
+    return BAND_MAP[score][1]
+
+def _check_answer(q_type, user_answer, correct_answer, acceptable_answers):
+    """
+    Type-aware answer checking — mirrors listening_api._check_answer().
+    - mcq_choose_2 / mcq_choose_3: answers are comma-joined letters e.g. 'A,C'
+    - all others: case-insensitive string match; acceptable_answers also checked
+    """
+    if q_type in ('mcq_choose_2', 'mcq_choose_3'):
+        if isinstance(user_answer, list):
+            user_set = set(a.strip().upper() for a in user_answer)
+        else:
+            user_set = set(a.strip().upper() for a in str(user_answer).split(',')) if user_answer else set()
+        if isinstance(correct_answer, list):
+            correct_set = set(a.strip().upper() for a in correct_answer)
+        else:
+            correct_set = set(a.strip().upper() for a in str(correct_answer).replace('/', ',').split(','))
+        return user_set == correct_set
+
+    # All text / select / radio types — case-insensitive exact match
+    u = str(user_answer).strip().lower() if user_answer else ''
+    if not u:
+        return False
+    c = str(correct_answer).strip().lower()
+    if u == c:
+        return True
+    if acceptable_answers and isinstance(acceptable_answers, list):
+        return any(u == str(a).strip().lower() for a in acceptable_answers)
+    return False
 
 def strip_answers(test_json):
     """
@@ -17,6 +57,8 @@ def strip_answers(test_json):
             for question in group.get('questions', []):
                 question.pop('answer', None)
                 question.pop('acceptable_answers', None)
+                question.pop('explanation', None)
+                question.pop('answer_location', None)
     return safe
 
 
@@ -93,10 +135,8 @@ def get_test(slug):
 def submit_test(slug):
     """
     POST /api/reading/tests/<slug>/submit
-    Submit answers {q_number: answer}. Returns: score, band_score, correct_answers, time_taken.
+    Submit answers {q_number: answer}. Returns: score, band_score, results, time_taken.
     Auth: Required
-
-    TODO: Implement real answer validation and band score calculation in later steps.
     """
     test = ReadingTest.query.filter_by(slug=slug, is_published=True).first()
 
@@ -110,27 +150,38 @@ def submit_test(slug):
     answers = data.get('answers', {})
     time_taken = data.get('time_taken', 0)
 
-    # --- Mock scoring (to be replaced with real validation in Step 9) ---
     score = 0
-    total = test.total_questions
-    correct_answers = {}
+    results = []
 
-    # Extract correct answers from test_json for validation
     for part in test.test_json.get('parts', []):
         for group in part.get('question_groups', []):
+            q_type = group.get('type', '')
             for question in group.get('questions', []):
-                q_num = str(question['number'])
-                correct = question.get('answer', '')
-                correct_answers[q_num] = correct
+                q_num       = str(question['number'])
+                correct     = question.get('answer', '')
+                acceptable  = question.get('acceptable_answers', [])
+                explanation = question.get('explanation', '')
+                answer_loc  = question.get('answer_location', '')
 
-                # Simple exact match for now
-                user_answer = answers.get(q_num, '').strip()
-                if user_answer and user_answer.lower() == correct.lower():
+                user_val   = answers.get(q_num, '')
+                if isinstance(user_val, str):
+                    user_val = user_val.strip()
+
+                is_correct = _check_answer(q_type, user_val, correct, acceptable)
+                if is_correct:
                     score += 1
 
-    band_score = round(score / max(total, 1) * 9, 1)  # Rough placeholder
+                results.append({
+                    'number':          int(q_num),
+                    'user_answer':     user_val,
+                    'correct_answer':  correct,
+                    'is_correct':      is_correct,
+                    'explanation':     explanation,
+                    'answer_location': answer_loc,
+                })
 
-    # Save the attempt
+    band_score = raw_to_band(score)
+
     from models import db
     attempt = ReadingAttempt(
         user_id=current_user.id,
@@ -146,10 +197,10 @@ def submit_test(slug):
     return jsonify({
         'success': True,
         'score': score,
-        'total': total,
+        'total': test.total_questions,
         'band_score': band_score,
         'time_taken': time_taken,
-        'correct_answers': correct_answers,
+        'results': results,
     })
 
 

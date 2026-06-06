@@ -1119,6 +1119,7 @@ function openAddQuestionModal(groupId) {
   document.getElementById('saveQuestionBtn').textContent    = 'Add Question';
   document.getElementById('qNumber').value                  = _nextQNumber();
   document.getElementById('qExplanation').value             = '';
+  document.getElementById('qAnswerLocation').value          = '';
   _setQuestionImagePreview(null);
 
   _configureQuestionModal(group, null);
@@ -1136,7 +1137,8 @@ function openEditQuestionModal(groupId, qId) {
   document.getElementById('questionModalTitle').textContent = 'Edit Question';
   document.getElementById('saveQuestionBtn').textContent    = 'Save Changes';
   document.getElementById('qNumber').value                  = q.number;
-  document.getElementById('qExplanation').value             = q.explanation;
+  document.getElementById('qExplanation').value             = q.explanation    || '';
+  document.getElementById('qAnswerLocation').value          = q.answer_location || '';
   _setQuestionImagePreview(q.image_url || null);
 
   _configureQuestionModal(group, q);
@@ -1148,7 +1150,8 @@ function saveQuestion() {
   if (!group) return;
 
   const number      = parseInt(document.getElementById('qNumber').value);
-  const explanation = document.getElementById('qExplanation').value.trim();
+  const explanation    = document.getElementById('qExplanation').value.trim();
+  const answer_location = document.getElementById('qAnswerLocation').value.trim();
 
   if (!number || number < 1) { showToast('Question number must be ≥ 1.', 'error'); return; }
 
@@ -1191,9 +1194,9 @@ function saveQuestion() {
 
   if (B._editingQId) {
     const q = group.questions.find(x => x.id === B._editingQId);
-    if (q) { q.number = number; q.text = text; q.answer = answer; q.options = options; q.image_url = image_url; q.explanation = explanation; }
+    if (q) { q.number = number; q.text = text; q.answer = answer; q.options = options; q.image_url = image_url; q.explanation = explanation; q.answer_location = answer_location; }
   } else {
-    group.questions.push({ id: uid(), number, text, answer, options, image_url, explanation });
+    group.questions.push({ id: uid(), number, text, answer, options, image_url, explanation, answer_location });
   }
 
   closeModal('questionModal');

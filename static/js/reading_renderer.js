@@ -15,6 +15,11 @@ const ReadingTest = {
   timerInterval: null,
   answers:       {},     // { q_number: user_answer }
   startTime:     null,
+  // Review-mode state
+  submitted:     false,
+  _results:      null,   // array from submit API
+  _resultsMap:   null,   // { q_number: result_object }
+  _band:         null,
 };
 
 /* ────────────────────────────────────────────────────────────
@@ -28,6 +33,7 @@ window.initReadingTest = async function (slug) {
   Object.assign(ReadingTest, {
     testData: null, currentPart: 0, answers: {},
     timeRemaining: 60 * 60, startTime: Date.now(),
+    submitted: false, _results: null, _resultsMap: null, _band: null,
   });
   clearInterval(ReadingTest.timerInterval);
 
@@ -797,6 +803,8 @@ window.submitReadingTest = async function () {
 };
 
 async function _submitTest () {
+  if (ReadingTest.submitted) return;
+  ReadingTest.submitted = true;
   clearInterval(ReadingTest.timerInterval);
   const timeTaken = Math.round((Date.now() - ReadingTest.startTime) / 1000);
 
@@ -808,19 +816,71 @@ async function _submitTest () {
     });
     const data = await res.json();
     if (data.success) {
-      _showModal(
-        `✅ Test submitted!<br>Score: <strong>${data.score}/${data.total}</strong> &nbsp;|&nbsp; Band: <strong>${data.band_score}</strong>`,
-        () => window.showSection('landing'),
-        null,
-        { okLabel: 'Back to Dashboard', showCancel: false }
-      );
+      // Store results for review mode
+      ReadingTest._results  = data.results || [];
+      ReadingTest._band     = data.band_score;
+      const rMap = {};
+      (data.results || []).forEach(r => { rMap[r.number] = r; });
+      ReadingTest._resultsMap = rMap;
+
+      _showScoreOverlay(data);
     } else {
+      ReadingTest.submitted = false;
       _showModal(`Submission failed: ${data.error || 'Unknown error'}`, null, null, { showCancel: false });
     }
   } catch (err) {
+    ReadingTest.submitted = false;
     _showModal('Network error during submission. Please try again.', null, null, { showCancel: false });
   }
 }
+
+function _showScoreOverlay (result) {
+  const overlay = document.getElementById('readingScoreOverlay');
+  if (!overlay) return;
+  const { score, total, band_score, time_taken } = result;
+  const pct = Math.round((score / (total || 1)) * 100);
+
+  overlay.querySelector('.rs-score-num').textContent   = score;
+  overlay.querySelector('.rs-score-denom').textContent = `/ ${total}`;
+  overlay.querySelector('.rs-band-val').textContent    = (band_score || 0).toFixed(1);
+  overlay.querySelector('.rs-pct-val').textContent     = `${pct}%`;
+  const t = time_taken || 0;
+  overlay.querySelector('.rs-time-val').textContent    = `${Math.floor(t / 60)}m ${t % 60}s`;
+
+  // Animate the score ring
+  const ring = overlay.querySelector('.rs-score-ring');
+  if (ring) ring.style.setProperty('--pct', `${pct}%`);
+
+  overlay.classList.add('open');
+}
+
+window.reviewReadingAnswers = function () {
+  document.getElementById('readingScoreOverlay')?.classList.remove('open');
+  _enterReadingReviewMode();
+};
+
+window.exitReadingTest = function () {
+  clearInterval(ReadingTest.timerInterval);
+  // Hide score overlay if open
+  document.getElementById('readingScoreOverlay')?.classList.remove('open');
+  // Reset full state
+  Object.assign(ReadingTest, {
+    testData: null, currentPart: 0, answers: {}, submitted: false,
+    _results: null, _resultsMap: null, _band: null,
+    timeRemaining: 60 * 60, startTime: null,
+  });
+  // Remove review wrapper if present
+  document.getElementById('rs-review-wrap')?.remove();
+  // Restore original test shell elements visibility
+  ['readingTestContainer','reading-header','reading-bottom-nav'].forEach(id => {
+    const el = document.getElementById(id) || document.querySelector('.' + id);
+    if (el) el.style.display = '';
+  });
+  // Hide the section and navigate
+  const section = document.getElementById('readingTestSection');
+  if (section) section.classList.remove('reading-active');
+  if (window.showSection) window.showSection('reading_hub');
+};
 
 /* ────────────────────────────────────────────────────────────
    Skimming Mode Toggle
@@ -965,4 +1025,371 @@ function _showModal (message, onOk, onCancel, opts = {}) {
 
   // Focus the primary button
   requestAnimationFrame(() => overlay.querySelector('#modalOkBtn')?.focus());
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PHASE 4 — Post-Submit Split-Panel Review Mode
+   Mirrors listening_renderer.js _enterReviewMode() exactly.
+   Left = passage (with answer highlights), Right = questions decorated.
+   ═══════════════════════════════════════════════════════════ */
+
+function _enterReadingReviewMode () {
+  if (!ReadingTest._results) return;
+  const section = document.getElementById('readingTestSection');
+  if (!section) return;
+
+  const resultMap    = ReadingTest._resultsMap || {};
+  const parts        = ReadingTest.testData?.data?.parts || [];
+  const totalCorrect = ReadingTest._results.filter(r => r.is_correct).length;
+  const totalWrong   = ReadingTest._results.filter(r => !r.is_correct).length;
+
+  // ── Build bottom nav HTML ─────────────────────────────────
+  const partNavItems = parts.map(part => {
+    const qs = (part.question_groups || []).flatMap(g => g.questions || []);
+    const bubbles = qs.map(q => {
+      const r   = resultMap[q.number];
+      const cls = r ? (r.is_correct ? 'correct' : 'wrong') : 'pending';
+      return `<span class="rs-rnav-bubble ${cls}">${q.number}</span>`;
+    }).join('');
+    return `<button class="rs-rnav-part-btn" data-part="${part.part_number}">
+      <span class="rs-rnav-part-label">Part ${part.part_number}: ${qs.length} questions</span>
+      <span class="rs-rnav-bubbles">${bubbles}</span>
+    </button>`;
+  }).join('');
+
+  // ── Replace entire section content with review layout ─────
+  section.innerHTML = `
+    <div class="rs-review-wrap" id="rs-review-wrap">
+
+      <!-- Top header -->
+      <div class="rs-review-topbar" id="rs-review-topbar">
+        <div class="rs-review-topbar-left">
+          <span class="rs-review-band-chip">Band: <strong>${(ReadingTest._band || 0).toFixed ? (ReadingTest._band || 0).toFixed(1) : ReadingTest._band || 0}</strong></span>
+          <span class="rs-stat-correct">✓ ${totalCorrect} correct</span>
+          <span class="rs-stat-wrong">✗ ${totalWrong} wrong</span>
+        </div>
+        <button class="rs-exit-btn rs-exit-btn-top" onclick="exitReadingTest()">✕ Exit</button>
+      </div>
+
+      <!-- Split panel -->
+      <div class="rs-review-layout" id="rs-review-layout">
+        <!-- Left: passage -->
+        <div class="rs-review-left" id="rs-review-left">
+          <div class="rs-review-left-header">
+            <span>📄 Passage</span>
+          </div>
+          <div class="rs-review-passage-body" id="rs-review-passage-body"></div>
+        </div>
+
+        <!-- Resize handle -->
+        <div class="rs-review-divider" id="rs-review-divider"></div>
+
+        <!-- Right: question review list -->
+        <div class="rs-review-right" id="rs-review-right">
+          <div class="rs-review-right-header">
+            <span id="rs-review-part-label">Answer Review</span>
+          </div>
+          <div class="rs-review-right-body" id="rs-review-right-body"></div>
+        </div>
+      </div>
+
+      <!-- Bottom part navigation -->
+      <div class="rs-review-nav" id="rs-review-nav">
+        ${partNavItems}
+      </div>
+
+    </div>`;
+
+  // ── Pre-render all parts ──────────────────────────────────
+  _renderAllPartsForReadingReview(resultMap);
+
+  // ── Activate first part ───────────────────────────────────
+  if (parts.length > 0) _switchReadingReviewPart(parts[0].part_number);
+
+  // ── Part nav click handlers ───────────────────────────────
+  document.querySelectorAll('.rs-rnav-part-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      _switchReadingReviewPart(parseInt(btn.dataset.part, 10));
+    });
+  });
+
+  // ── Resize handle ─────────────────────────────────────────
+  _initReadingReviewResize();
+}
+
+/* Switch both panels to show only the given part number */
+function _switchReadingReviewPart (partNum) {
+  const label = document.getElementById('rs-review-part-label');
+  if (label) label.textContent = `Part ${partNum} — Answer Review`;
+
+  document.querySelectorAll('.rs-passage-block').forEach(b => {
+    b.style.display = parseInt(b.dataset.part, 10) === partNum ? '' : 'none';
+  });
+  document.querySelectorAll('.rs-review-part-section').forEach(s => {
+    s.style.display = parseInt(s.dataset.part, 10) === partNum ? '' : 'none';
+  });
+
+  // Reset scroll to top
+  const pb = document.getElementById('rs-review-passage-body');
+  if (pb) pb.scrollTop = 0;
+  const rb = document.getElementById('rs-review-right-body');
+  if (rb) rb.scrollTop = 0;
+
+  // Update active button
+  document.querySelectorAll('.rs-rnav-part-btn').forEach(btn => {
+    btn.classList.toggle('active', parseInt(btn.dataset.part, 10) === partNum);
+  });
+}
+
+/* Pre-render all parts (passage + questions) into the review DOM */
+function _renderAllPartsForReadingReview (resultMap) {
+  const passageBody = document.getElementById('rs-review-passage-body');
+  const rightBody   = document.getElementById('rs-review-right-body');
+  if (!passageBody || !rightBody) return;
+
+  const parts = ReadingTest.testData?.data?.parts || [];
+
+  parts.forEach(part => {
+    // ── Passage block ──────────────────────────────────────
+    const passageBlock = document.createElement('div');
+    passageBlock.className    = 'rs-passage-block';
+    passageBlock.dataset.part = part.part_number;
+    passageBlock.style.display = 'none';
+
+    if (part.passage) {
+      const hdr = document.createElement('div');
+      hdr.className   = 'rs-passage-part-header';
+      hdr.textContent = `Part ${part.part_number} — ${part.passage.title || 'Passage'}`;
+      passageBlock.appendChild(hdr);
+
+      // Build passage HTML, then highlight answer locations
+      const tmpDiv = document.createElement('div');
+      tmpDiv.className = 'rs-passage-content';
+      (part.passage.sections || []).forEach(sec => {
+        if (sec.heading) {
+          const hEl = document.createElement('h3');
+          hEl.className   = 'rs-passage-section-heading';
+          hEl.textContent = sec.heading;
+          tmpDiv.appendChild(hEl);
+        }
+        (sec.paragraphs || []).forEach(p => {
+          const pEl = document.createElement('p');
+          pEl.className = 'rs-passage-paragraph';
+          pEl.textContent = p;
+          tmpDiv.appendChild(pEl);
+        });
+      });
+
+      // Apply answer-location highlights (text-search based)
+      tmpDiv.innerHTML = _highlightAnswerLocations(tmpDiv.innerHTML, resultMap, part);
+      passageBlock.appendChild(tmpDiv);
+    }
+    passageBody.appendChild(passageBlock);
+
+    // ── Question review section for this part ──────────────
+    const partSection = document.createElement('div');
+    partSection.className    = 'rs-review-part-section';
+    partSection.dataset.part = part.part_number;
+    partSection.style.display = 'none';
+
+    (part.question_groups || []).forEach(group => {
+      const completionTypes = ['sentence_completion', 'note_completion', 'summary_completion', 'table_completion'];
+      const groupWrap = document.createElement('div');
+      groupWrap.className = 'rs-review-group';
+
+      if (completionTypes.includes(group.type) && group.context_html) {
+        // Render context with inline answer markers
+        const ctxDiv = document.createElement('div');
+        ctxDiv.className = 'rs-review-context';
+
+        if (group.instructions) {
+          const instrEl = document.createElement('div');
+          instrEl.className   = 'rs-review-instructions';
+          instrEl.textContent = group.instructions;
+          groupWrap.appendChild(instrEl);
+        }
+        if (group.constraint) {
+          const conEl = document.createElement('div');
+          conEl.className   = 'rs-review-constraint';
+          conEl.textContent = group.constraint;
+          groupWrap.appendChild(conEl);
+        }
+
+        ctxDiv.innerHTML = group.context_html.replace(/\[\[(\d+)\]\]/g, (_, n) => {
+          const r = resultMap[parseInt(n)];
+          if (!r) return `<span class="rs-review-blank-empty">[Q${n}]</span>`;
+          const ok = r.is_correct;
+          return `<span class="rs-review-blank ${ok ? 'correct' : 'wrong'}">`
+               + `<span class="rs-review-qbubble ${ok ? 'correct' : 'wrong'}">${n}</span>`
+               + (ok ? '' : '<span class="rs-wrong-x">✕</span>')
+               + `<span class="rs-review-blank-answer">${_esc(String(r.user_answer || ''))}</span>`
+               + `</span>`
+               + `<span class="rs-review-correct-inline">Answer: <em>${_esc(String(r.correct_answer || ''))}</em></span>`;
+        });
+        groupWrap.appendChild(ctxDiv);
+
+        // Explanation rows
+        (group.questions || []).forEach(q => {
+          const r = resultMap[q.number];
+          if (r && r.explanation) {
+            const explainWrap = document.createElement('div');
+            explainWrap.className = 'rs-review-explain-row';
+            explainWrap.innerHTML = `
+              <span class="rs-review-qbubble ${r.is_correct ? 'correct' : 'wrong'}">${q.number}</span>
+              <button class="rs-explain-btn" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'Explain less ◂':'Explain more ▸'">Explain more ▸</button>
+              <div class="rs-explain-body">${_esc(r.explanation)}</div>`;
+            groupWrap.appendChild(explainWrap);
+          }
+        });
+
+      } else {
+        // Non-completion types: render each question as a review card
+        if (group.instructions) {
+          const instrEl = document.createElement('div');
+          instrEl.className   = 'rs-review-instructions';
+          instrEl.textContent = group.instructions;
+          groupWrap.appendChild(instrEl);
+        }
+
+        (group.questions || []).forEach(q => {
+          const r = resultMap[q.number];
+          const cardDiv = document.createElement('div');
+          cardDiv.className = 'rs-review-q-card';
+          cardDiv.id = `rs-review-card-${q.number}`;
+
+          const isCorrect = r ? r.is_correct : false;
+
+          // Number bubble
+          const numBubble = document.createElement('span');
+          numBubble.className = `rs-review-q-num ${isCorrect ? 'correct' : 'wrong'}`;
+          numBubble.textContent = q.number;
+
+          // Marker ✓ / ✕
+          const marker = document.createElement('span');
+          marker.className = `rs-review-marker ${isCorrect ? 'correct' : 'wrong'}`;
+          marker.textContent = isCorrect ? '✓' : '✕';
+
+          // Question stem
+          const stemSpan = document.createElement('span');
+          stemSpan.className = 'rs-review-q-stem';
+          stemSpan.textContent = q.text || '';
+
+          // Correct answer label
+          const cAns = r ? (Array.isArray(r.correct_answer) ? r.correct_answer.join('/') : String(r.correct_answer || '')) : '';
+          const userAns = r ? String(r.user_answer || '') : '';
+          const ansLabel = document.createElement('span');
+          ansLabel.className = 'rs-review-correct-inline';
+          ansLabel.innerHTML = `Answer: <em>${_esc(cAns)}</em>`;
+          if (userAns && !isCorrect) {
+            ansLabel.innerHTML += ` <span class="rs-review-your-ans">(You: ${_esc(userAns)})</span>`;
+          }
+
+          cardDiv.appendChild(numBubble);
+          cardDiv.appendChild(marker);
+          cardDiv.appendChild(stemSpan);
+          cardDiv.appendChild(ansLabel);
+
+          // Explanation
+          if (r && r.explanation) {
+            const btn = document.createElement('button');
+            btn.className   = 'rs-explain-btn';
+            btn.textContent = 'Explain more ▸';
+            btn.addEventListener('click', () => {
+              const body = cardDiv.querySelector('.rs-explain-body');
+              if (body) {
+                body.classList.toggle('open');
+                btn.textContent = body.classList.contains('open') ? 'Explain less ◂' : 'Explain more ▸';
+              }
+            });
+            const body = document.createElement('div');
+            body.className   = 'rs-explain-body';
+            body.textContent = r.explanation;
+            cardDiv.appendChild(btn);
+            cardDiv.appendChild(body);
+          }
+
+          groupWrap.appendChild(cardDiv);
+        });
+      }
+
+      partSection.appendChild(groupWrap);
+    });
+
+    rightBody.appendChild(partSection);
+  });
+}
+
+/**
+ * Highlight answer_location phrases inside passage HTML.
+ * Wraps matching text with <mark class="rs-loc-highlight"> + badge.
+ */
+function _highlightAnswerLocations (passageHtml, resultMap, part) {
+  const highlights = [];
+  (part.question_groups || []).forEach(group => {
+    (group.questions || []).forEach(q => {
+      const r   = resultMap[q.number];
+      const loc = (r && r.answer_location) ? r.answer_location.trim() : '';
+      if (loc) highlights.push({ phrase: loc, qNum: q.number, isCorrect: r.is_correct });
+    });
+  });
+
+  // Longest phrase first to avoid nested replacements
+  highlights.sort((a, b) => b.phrase.length - a.phrase.length);
+
+  highlights.forEach(({ phrase, qNum, isCorrect }) => {
+    // Escape regex special chars in phrase
+    const escaped = phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re  = new RegExp(escaped, 'gi');
+    const cls = isCorrect ? 'correct' : 'wrong';
+    passageHtml = passageHtml.replace(re, match =>
+      `<mark class="rs-loc-highlight ${cls}" onclick="scrollToReadingReviewCard(${qNum})" title="Q${qNum}">`
+      + match
+      + ` <span class="rs-loc-badge">${qNum}</span></mark>`
+    );
+  });
+
+  return passageHtml;
+}
+
+/** Called from passage highlight onclick */
+window.scrollToReadingReviewCard = function (qNum) {
+  const card = document.getElementById(`rs-review-card-${qNum}`);
+  if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+};
+
+/** Draggable resize between left/right review panes */
+function _initReadingReviewResize () {
+  const layout    = document.getElementById('rs-review-layout');
+  const divider   = document.getElementById('rs-review-divider');
+  const leftPane  = document.getElementById('rs-review-left');
+  const rightPane = document.getElementById('rs-review-right');
+  if (!divider || !layout || !leftPane || !rightPane) return;
+
+  let startX, startLeftW;
+
+  divider.addEventListener('mousedown', e => {
+    startX     = e.clientX;
+    startLeftW = leftPane.getBoundingClientRect().width;
+    divider.classList.add('dragging');
+    document.body.style.cursor     = 'col-resize';
+    document.body.style.userSelect = 'none';
+
+    const onMove = ev => {
+      const dx       = ev.clientX - startX;
+      const totalW   = layout.getBoundingClientRect().width;
+      const newLeft  = Math.min(Math.max(startLeftW + dx, 220), totalW - 8 - 300);
+      const newRight = totalW - 8 - newLeft;
+      layout.style.gridTemplateColumns = `${newLeft}px 8px ${newRight}px`;
+    };
+    const onUp = () => {
+      divider.classList.remove('dragging');
+      document.body.style.cursor     = '';
+      document.body.style.userSelect = '';
+      window.removeEventListener('mousemove', onMove);
+      window.removeEventListener('mouseup',   onUp);
+    };
+    window.addEventListener('mousemove', onMove);
+    window.addEventListener('mouseup',   onUp);
+    e.preventDefault();
+  });
 }
