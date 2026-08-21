@@ -1,0 +1,46 @@
+[
+  {
+    "trigger": "complete the notes below.\n\nchoose\u00a0one word only\u00a0from the pas",
+    "type": "sentence_completion"
+  },
+  {
+    "trigger": "reading passage has six paragraphs, a\u2013f.\nwhich paragraph con",
+    "type": "matching_information"
+  },
+  {
+    "trigger": "complete the sentences below.\nchoose\u00a0one word only\u00a0from the",
+    "type": "sentence_completion"
+  },
+  {
+    "trigger": "which paragraph contains the following information ?\nwrite t",
+    "type": "matching_information"
+  },
+  {
+    "trigger": "look at the following statements and the list of people belo",
+    "type": "matching_information"
+  },
+  {
+    "trigger": "complete the notes below.\n\nchoose\u00a0one word and/or number onl",
+    "type": "sentence_completion"
+  },
+  {
+    "trigger": "reading passage has seven paragraphs,\u00a0a\u2013g.\nwhich section con",
+    "type": "matching_information"
+  },
+  {
+    "trigger": "complete the summary below.\nchoose\u00a0one word only\u00a0from the pa",
+    "type": "sentence_completion"
+  },
+  {
+    "trigger": "complete each sentence with the correct ending,\u00a0a-g, below.",
+    "type": "matching_sentence_endings"
+  },
+  {
+    "trigger": "complete the notes below.\n\nchoose\u00a0one word and/or a number\u00a0f",
+    "type": "note_completion"
+  },
+  {
+    "trigger": "reading passage has six paragraphs,\nwhich paragraph contains",
+    "type": "summary_completion"
+  }
+]

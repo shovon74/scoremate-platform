@@ -6,7 +6,7 @@
 
 ## What This Project Is
 
-**ScoreMate** — a web-based IELTS preparation platform. Students practice Writing (Task 1 + Task 2), Speaking, and Reading. AI (Google Gemini 2.5 Flash) evaluates writing and speaking. Reading uses a custom quiz engine with an admin builder and student renderer.
+**ScoreMate** — a web-based IELTS preparation platform. Students practice Writing (Task 1 + Task 2), Speaking, Reading, and Listening. AI (Google Gemini 2.5 Flash) evaluates writing and speaking. Reading and Listening each use a custom quiz engine with a dedicated admin builder and student renderer.
 
 ---
 
@@ -20,7 +20,7 @@
 | AI | Google Gemini 2.5 Flash (`google-genai`) |
 | Frontend | Vanilla HTML5 / CSS3 / JS ES6+ — **no framework, no bundler** |
 | Styling | Custom CSS custom properties, light/dark mode |
-| Icons | Lucide Icons |
+| Icons | Tabler Icons (`ti ti-*` classes via CDN) |
 | Deploy | `Procfile` + `requirements.txt` (Heroku-compatible) |
 
 ---
@@ -40,50 +40,82 @@ ScoreMate/
 │   ├── writing/task1.py            # /api/writing/task1/check
 │   ├── writing/task2.py            # /api/writing/task2/check
 │   ├── speaking/speaking.py        # /api/speaking/evaluate|generate
-│   └── reading/
-│       ├── reading_admin.py        # /admin/reading/* — CRUD + image upload
-│       └── reading_api.py          # /api/reading/* — student-facing endpoints
+│   ├── reading/
+│   │   ├── reading_admin.py        # /admin/reading/* — CRUD + image upload
+│   │   └── reading_api.py          # /api/reading/* — student-facing endpoints
+│   └── listening/
+│       ├── listening_admin.py      # /admin/listening/* — CRUD + audio/image upload
+│       └── listening_api.py        # /api/listening/* — student-facing endpoints
 │
 ├── models/
 │   ├── __init__.py                 # db = SQLAlchemy()
 │   ├── user.py                     # User, EvaluationResult models
-│   └── reading.py                  # ReadingTest, ReadingAttempt models
+│   ├── reading.py                  # ReadingTest, ReadingAttempt models
+│   └── listening.py                # ListeningTest, ListeningAttempt models
 │
 ├── services/
 │   └── gemini_service.py           # Singleton GeminiService — all Gemini API calls
 │
 ├── utils/
-│   └── decorators.py               # @admin_required, @superadmin_required
+│   └── decorators.py               # @role_required decorator
 │
 ├── static/
 │   ├── css/
 │   │   ├── style.css               # Global CSS vars, SPA section layout
 │   │   ├── auth.css                # Login / register pages
-│   │   ├── dashboard.css           # Student dashboard + reading history table
+│   │   ├── dashboard.css           # Student dashboard
 │   │   ├── admin.css               # Admin panel base styles
+│   │   ├── navbar.css              # Top navbar styles
+│   │   ├── sidebar.css             # Unified sidebar styles (admin + student)
 │   │   ├── reading.css             # Student reading test player
-│   │   └── reading_builder.css     # Admin quiz builder UI
+│   │   ├── reading_builder.css     # Admin reading quiz builder UI
+│   │   ├── listening.css           # Student listening test player
+│   │   └── listening_builder.css   # Admin listening quiz builder UI
 │   ├── js/
-│   │   ├── main.js                 # SPA section toggle, reading hub loader
-│   │   ├── reading_builder.js      # Admin quiz builder — all state + UI logic
-│   │   └── reading_renderer.js     # Student test renderer — handles all question types
+│   │   ├── main.js                 # SPA section toggle, reading/listening hub loaders
+│   │   ├── reading_builder.js      # Admin reading quiz builder — all state + UI logic
+│   │   ├── reading_renderer.js     # Student reading test renderer
+│   │   ├── listening_builder.js    # Admin listening quiz builder — all state + UI logic
+│   │   └── listening_renderer.js   # Student listening test renderer
+│   ├── audio/
+│   │   └── listening_uploads/      # Part audio files from admin upload
 │   └── images/
-│       └── reading_uploads/        # Question images from admin upload
+│       ├── reading_uploads/        # Question images from reading admin upload
+│       └── listening/              # Diagram images for map_labelling questions
 │
 ├── templates/
-│   ├── index.html                  # Main SPA (writing/speaking/calculators/reading hub)
-│   ├── dashboard.html              # Student dashboard (history + reading results)
+│   ├── index.html                  # Main SPA (writing/speaking/calculators/reading/listening hubs)
+│   ├── dashboard.html              # Student dashboard (writing/reading/listening history)
+│   ├── navbar.html                 # Top navigation bar (shared partial)
+│   ├── sidebar.html                # Unified sidebar nav (admin + student, shared partial)
 │   ├── auth/login.html
 │   ├── auth/register.html
 │   ├── admin/
-│   │   ├── dashboard.html          # Admin overview
 │   │   ├── users.html              # User management table
 │   │   ├── reading_tests.html      # Reading test list with publish toggle
-│   │   └── reading_builder.html    # 3-tab quiz builder wizard
+│   │   ├── reading_builder.html    # 3-tab reading quiz builder wizard
+│   │   ├── listening_tests.html    # Listening test list with publish toggle
+│   │   └── listening_builder.html  # Listening quiz builder wizard
 │   └── errors/403.html
+│
+├── scripts/
+│   ├── manage_roles.py             # CLI: promote users to admin/superadmin
+│   └── engnovate_scraper/          # Automated Reading test ingestion pipeline
+│       ├── 0_list_tests.py         # Discovers test URLs → output/test_list.json
+│       ├── 1_scrape.py             # Playwright scraper → output/scraped/<slug>.json
+│       ├── 2_upload.py             # Uploads scraped JSONs to /admin/reading/save
+│       ├── dom_map.py              # DOM parsing helpers used by 1_scrape.py
+│       ├── test_submit.py          # Validation / testing helper
+│       └── output/
+│           ├── test_list.json      # 28 Cambridge IELTS 14-20 Academic test URLs
+│           ├── scraped/            # Per-test JSON files after scraping
+│           ├── images/             # Downloaded passage/question images
+│           ├── upload_log.json     # Record of which tests were uploaded successfully
+│           └── user_rules.json     # Remembered instruction→type mapping rules
 │
 ├── CLAUDE.md                       # Claude Code auto-loads this
 ├── GEMINI.md                       # This file — for Gemini/Antigravity agents
+├── LLM_CONTEXT.md                  # High-level project summary for LLMs
 └── ScoreMate_CSS_Design_Guide.md   # Reading module CSS spec (pixel-exact values)
 ```
 
@@ -152,7 +184,8 @@ python scripts/manage_roles.py
 ### Admin Reading (`/admin/reading/`)
 | Method | Route | Description |
 |--------|-------|-------------|
-| GET | `/admin/reading/` | Reading test list page |
+| GET | `/admin/reading/` | Reading test list (JSON) |
+| GET | `/admin/reading/list` | Reading test list (HTML page) |
 | GET | `/admin/reading/create` | New test builder UI |
 | POST | `/admin/reading/save` | Create test (JSON body) |
 | GET | `/admin/reading/<test_id>/edit` | Edit test builder UI |
@@ -160,6 +193,28 @@ python scripts/manage_roles.py
 | POST | `/admin/reading/<test_id>/publish` | Toggle publish status |
 | DELETE | `/admin/reading/<test_id>` | Delete test |
 | POST | `/admin/reading/upload-image` | Upload question image → returns `{"url": "..."}` |
+
+### Listening APIs (`/api/listening/`)
+| Method | Route | Description |
+|--------|-------|-------------|
+| GET | `/api/listening/tests` | List published tests (query: `?category=academic\|general`, `?page`, `?per_page`) |
+| GET | `/api/listening/tests/<slug>` | Get test JSON — answers/explanations stripped |
+| POST | `/api/listening/tests/<slug>/submit` | Submit answers → score, band, results, optional transcripts |
+| GET | `/api/listening/attempts` | Current user's attempt history |
+
+### Admin Listening (`/admin/listening/`)
+| Method | Route | Description |
+|--------|-------|-------------|
+| GET | `/admin/listening/` | Listening test list (JSON) |
+| GET | `/admin/listening/list` | Listening test list (HTML page) |
+| GET | `/admin/listening/create` | New test builder UI |
+| POST | `/admin/listening/save` | Create test (JSON body) |
+| GET | `/admin/listening/<test_id>/edit` | Edit test builder UI |
+| PUT | `/admin/listening/<test_id>` | Update test |
+| POST | `/admin/listening/<test_id>/publish` | Toggle publish status |
+| DELETE | `/admin/listening/<test_id>` | Delete test |
+| POST | `/admin/listening/upload-audio` | Upload part audio file (.mp3/.wav/.ogg/.m4a) |
+| POST | `/admin/listening/upload-image` | Upload diagram image for map_labelling questions |
 
 ---
 
@@ -173,6 +228,10 @@ python scripts/manage_roles.py
 - **`ReadingTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `total_questions` (default 40), `time_limit` (minutes, default 60), `test_json` (JSON), `is_published` (bool)
 - **`ReadingAttempt`**: `id` (UUID), `user_id` (FK→users), `test_id` (FK→reading_test), `answers_json` ({q_number: answer}), `score` (int), `band_score` (float), `time_taken` (seconds), `completed_at`
 
+### `models/listening.py`
+- **`ListeningTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `total_questions` (default 40), `time_limit` (minutes, default 30), `has_transcript` (bool — enables "Locate Answer" feature), `test_json` (JSON), `is_published` (bool), `created_at`
+- **`ListeningAttempt`**: `id` (UUID), `user_id` (FK→users), `test_id` (FK→listening_test), `answers_json` ({q_number: answer}), `score` (int), `band_score` (float), `time_taken` (seconds), `completed_at`
+
 ---
 
 ## Frontend Architecture
@@ -185,8 +244,10 @@ python scripts/manage_roles.py
 showSection('sectionId', pushState=true, param=null)
 
 // Special param usage:
-showSection('reading_test', true, slug)  // loads test by slug
-showSection('reading_hub', true)         // loads reading test list
+showSection('reading_test', true, slug)    // loads reading test by slug
+showSection('reading_hub', true)           // loads reading test list
+showSection('listening_test', true, slug)  // loads listening test by slug
+showSection('listening_hub', true)         // loads listening test list
 ```
 
 ### CSS Variable System & Brand Colors
@@ -457,61 +518,76 @@ See `ScoreMate_CSS_Design_Guide.md` for the full reference. Critical values:
 
 ---
 
-## Student Dashboard — Reading History
+## Student Dashboard — Reading & Listening History
 
-`app.py` dashboard route queries last 10 `ReadingAttempt` for current user and passes:
+`app.py` dashboard route queries last 10 attempts for each module and passes both to the template:
+
 ```python
 reading_data = [{
-    'test_title': ...,
-    'test_slug': ...,
-    'score': ...,
-    'total': ...,
-    'band_score': ...,
-    'time_taken': ...,
+    'test_title': ..., 'test_slug': ..., 'score': ...,
+    'total': ..., 'band_score': ..., 'time_taken': ..., 'completed_at': ...,
+}]
+
+listening_data = [{
+    'test_title': ..., 'test_slug': ..., 'score': ...,
+    'total': ..., 'band_score': ..., 'time_str': 'M:SS',  # pre-formatted
     'completed_at': ...,
 }]
 ```
 
-`templates/dashboard.html` renders a table: test name | score chip | band chip | date | Retake link.
-Retake link calls `showSection('reading_test', true, slug)`.
+`templates/dashboard.html` renders both as tables: test name | score chip | band chip | date | Retake link.
+- Reading retake: `showSection('reading_test', true, slug)`
+- Listening retake: `showSection('listening_test', true, slug)`
 
 ---
 
-## Current Feature Status (as of 2026-06-01)
+## Current Feature Status (as of 2026-08-13)
 
 | Feature | Status |
 |---------|--------|
 | Writing Task 1 + Task 2 (Gemini eval) | ✅ Complete |
 | Speaking eval + sample generation | ✅ Complete |
 | Auth (login/register/roles) | ✅ Complete |
+| Unified sidebar + navbar components | ✅ Complete |
 | Student + Admin dashboards | ✅ Complete |
 | Reading test player (all 9 types) | ✅ Complete |
 | Reading hub (browse + filter) | ✅ Complete |
-| Admin reading builder — Matching Headings | ✅ Complete |
-| Admin reading builder — Matching Information | ✅ Complete |
-| Admin reading builder — TFNG / YNNG (unified) | ✅ Complete |
-| Admin reading builder — MCQ (dynamic A–H options) | ✅ Complete |
-| Admin reading builder — Sentence/Note/Summary/Table Completion | ✅ Complete |
-| Admin reading builder — Short Answer | ✅ Complete |
+| Admin reading builder — all question types | ✅ Complete |
 | Admin reading builder — Image upload per question | ✅ Complete |
 | Student dashboard reading history | ✅ Complete |
+| **Listening module — full stack** | ✅ Complete |
+| Listening test player (all 5 question types) | ✅ Complete |
+| Listening hub (browse + filter) | ✅ Complete |
+| Admin listening builder — all question types | ✅ Complete |
+| Admin listening builder — Audio upload per part | ✅ Complete |
+| Admin listening builder — Diagram image upload (map_labelling) | ✅ Complete |
+| Listening transcript / "Locate Answer" feature | ✅ Complete |
+| Student dashboard listening history | ✅ Complete |
+| **Engnovate scraper pipeline** | 🔄 In Progress |
+| Scraper — test list discovery (28 tests Cambridge 14–20) | ✅ Complete |
+| Scraper — Playwright scraping (1_scrape.py) | 🔄 2/28 scraped |
+| Scraper — upload to DB (2_upload.py) | 🔄 1/28 uploaded |
 
 ---
 
 ## Known Gotchas — Read Before Making Changes
 
-1. **`scoremate.db` not in git** — run `python app.py` once before any reading features work (tables auto-created)
-2. **Image uploads** go to `static/images/reading_uploads/` — this directory is created automatically by `reading_admin.py` on first upload
+1. **`scoremate.db` not in git** — run `python app.py` once before any features work (tables auto-created including listening tables)
+2. **Reading image uploads** → `static/images/reading_uploads/` | **Listening diagram uploads** → `static/images/listening/` | **Audio uploads** → `static/audio/listening_uploads/` — all created automatically on first upload
 3. **`test_json` is a JSON column** in SQLite — Flask-SQLAlchemy handles serialization; treat it as a Python dict in backend code
-4. **Band score mapping** lives in `reading_api.py` `submit_test()` — raw score 0–40 → band 0–9
+4. **Band score mapping** lives in both `reading_api.py` and `listening_api.py` — same IELTS raw→band table (0–40 → 0–9)
 5. **`allow_reuse` on matching groups** — when `false`, renderer greys out already-selected options in the pool
 6. **TFNG vs YNNG** — stored as separate types in DB; share one builder modal entry; `saveGroupConfig()` resolves via radio
 7. **MCQ `options` array always per-question** (not group level) — each question has its own `[{letter, text}]` list
 8. **`[[N]]` markers** in `context_html` must be sequential integers matching the question `number` fields in that group
 9. **`B._openingMHType` stash** — used to track whether the MH/MI modal was opened for headings (Roman numerals) or information (letters); checked by `addHeadingRowBtn` click handler
 10. **`completionTypes` array** (`['sentence_completion','note_completion','summary_completion','table_completion']`) is used as a single source of truth in 3 places in `reading_builder.js` — if adding new completion types, update all 3
-11. **Admin blueprint prefix** — reading admin is at `/admin/reading/*` (registered in `app.py` with `url_prefix='/admin/reading'`)
+11. **Admin blueprint prefix** — reading admin at `/admin/reading/*`, listening admin at `/admin/listening/*`
 12. **No framework** — all DOM manipulation is raw JS (`document.getElementById`, `createElement`, etc.). Do not introduce React, Vue, jQuery, or any dependency
+13. **Icons are Tabler Icons** (NOT Lucide) — use `<i class="ti ti-icon-name"></i>` syntax. Do not use Lucide class names.
+14. **Sidebar is a shared partial** — `templates/sidebar.html` is `{% include %}`-ed into both admin and student pages. Active state is driven by `active_page` template variable passed from the route.
+15. **Listening `has_transcript`** — when `True`, the submit API returns `transcripts: {part_number: "text with {{answer}}[[N]] markup"}`. The `{{...}}[[N]]` syntax highlights answer locations: text between `{{` and `}}` is the highlighted span, `[[N]]` is the question number.
+16. **Scraper pipeline** (`scripts/engnovate_scraper/`) uses Playwright (headless=False) to avoid bot detection on engnovate.com. Remembered question-type mappings are stored in `output/user_rules.json` across sessions.
 
 ---
 
@@ -524,6 +600,81 @@ python -c "from app import create_app; create_app(); print('OK')"
 # Full server
 python app.py
 # → http://localhost:5001
-# → /admin/reading/create to test builder
-# → /api/reading/tests to test API
+# → /admin/reading/create      — reading builder
+# → /admin/reading/list        — reading test list
+# → /admin/listening/create    — listening builder
+# → /admin/listening/list      — listening test list
+# → /api/reading/tests         — reading API
+# → /api/listening/tests       — listening API
 ```
+
+## Listening Module
+
+### How It Works End-to-End
+
+```
+Admin creates listening test in builder
+  → listening_builder.js assembles test_json (4 fixed parts)
+  → POST /admin/listening/save → stored in ListeningTest.test_json
+
+Student opens listening hub
+  → GET /api/listening/tests → list of published tests
+  → click test → GET /api/listening/tests/<slug> → test_json (answers stripped)
+  → listening_renderer.js renders audio player + questions
+
+Student submits answers
+  → POST /api/listening/tests/<slug>/submit → {score, band_score, results, transcripts}
+  → ListeningAttempt saved to DB
+
+Student dashboard
+  → app.py dashboard route queries ListeningAttempt for current user
+  → passes listening_data to dashboard.html
+```
+
+### Listening `test_json` Schema
+
+```json
+{
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/part1.mp3",
+      "transcript": "Full transcript text with {{answer text}}[[1]] markup...",
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "form_completion",
+          "instructions": "Complete the form below.",
+          "constraint": "ONE WORD AND/OR A NUMBER",
+          "context_html": "Name: [[1]] Age: [[2]]",
+          "questions": [
+            { "number": 1, "answer": "Smith", "acceptable_answers": [], "explanation": "", "answer_location": "" }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Listening Question Types
+
+| Type | Description | Key fields |
+|------|-------------|------------|
+| `form_completion` | Fill-in-the-blank form | `context_html` with `[[N]]` markers |
+| `note_completion` | Fill-in-the-blank notes | `context_html` with `[[N]]` markers |
+| `sentence_completion` | Complete sentences | `context_html` with `[[N]]` markers |
+| `mcq_multiple` | Multiple-choice, multi-select | `options: [{letter, text}]`; `answer` is a list e.g. `["B","C"]` |
+| `map_labelling` | Label a diagram/map | `diagram_url` (image); per-question `answer` is the label text |
+
+All question types may have: `acceptable_answers` (list of alternate correct strings), `explanation` (string), `answer_location` (string — fallback if no transcript markup).
+
+### Transcript `{{...}}[[N]]` Markup
+- Admin wraps the answer span in `{{` `}}` and appends `[[N]]` with the question number
+- Example: `"The name is {{Smith}}[[1]] and she is {{25}}[[2]] years old."`
+- `listening_api.py` parses this at submit time to extract `answer_location` text per question
+- Frontend renderer strips markup for display; highlights span after submission if `has_transcript=True`
+
+### Answer Checking Logic (`listening_api.py`)
+- `mcq_multiple`: compares sorted sets of uppercase letter selections
+- All other types: case-insensitive string comparison; also checks `acceptable_answers` list

@@ -129,21 +129,25 @@ function _switchPart (partIndex) {
 /* ────────────────────────────────────────────────────────────
    Passage Renderer
 ──────────────────────────────────────────────────────────── */
+function _stripPassageMarkup(text) {
+  return String(text || '').replace(/\{\{(.*?)\}\}\[\[(\d+)\]\]/gs, '$1');
+}
+
 function _renderPassage (passage) {
   if (!passage) { _setPassage(''); return; }
 
   let html = '';
   if (passage.title) {
-    html += `<h2 class="passage-title">${_esc(passage.title)}</h2>`;
+    html += `<h2 class="passage-title">${_esc(_stripPassageMarkup(passage.title))}</h2>`;
   }
 
   (passage.sections || []).forEach(section => {
     if (section.label || section.heading) {
-      html += `<div class="passage-section-label">${section.label ? _esc(section.label) + '. ' : ''}${_esc(section.heading || '')}</div>`;
+      html += `<div class="passage-section-label">${section.label ? _esc(_stripPassageMarkup(section.label)) + '. ' : ''}${_esc(_stripPassageMarkup(section.heading || ''))}</div>`;
     }
     html += '<div class="passage-text">';
     (section.paragraphs || []).forEach(p => {
-      html += `<p>${p}</p>`;
+      html += `<p>${_stripPassageMarkup(p)}</p>`;
     });
     html += '</div>';
   });
@@ -171,7 +175,7 @@ function _renderQuestionGroups (groups) {
         <div class="question-section-header">
           <h2 class="question-section-title">Questions ${_esc(qRange)}</h2>
         </div>
-        ${instructions ? `<div class="question-section-instruction">${_esc(instructions)}</div>` : ''}
+        ${instructions ? `<div class="question-section-instruction">${_esc(_decodeHtml(instructions))}</div>` : ''}
         ${constraint ? `<div class="constraint-text">${_esc(constraint)}</div>` : ''}
         <div class="question-group-body" data-group-id="${_esc(group.group_id || '')}">
           ${renderQuestionGroup(group)}
@@ -649,8 +653,17 @@ function _renderNoteCompletion (group) {
   return `<div class="completion-context-box">${ctx}</div>`;
 }
 
-/** sentence_completion — each question is a standalone sentence; [[N]] is inline */
+/** sentence_completion — two modes:
+ *  1. context_html present  → render as a note/summary block (same as note_completion)
+ *  2. context_html absent   → render each question as a standalone sentence with inline blank
+ */
 function _renderSentenceCompletion (group) {
+  if (group.context_html && group.context_html.trim()) {
+    // Shared-block mode: the note body contains all [[N]] markers
+    const ctx = _replaceBlankMarkers(group.context_html);
+    return `<div class="completion-context-box">${ctx}</div>`;
+  }
+  // Individual-sentence mode (Variant C — sentence stems + answer select)
   let html = '';
   (group.questions || []).forEach(q => {
     const sentence = _replaceBlankMarkers(q.text || '');
@@ -966,6 +979,13 @@ function _esc (str) {
   return d.innerHTML;
 }
 
+/** Decode HTML entities in a string (e.g. &amp;nbsp; → space, &amp;amp; → &amp;) */
+function _decodeHtml (str) {
+  const d = document.createElement('div');
+  d.innerHTML = String(str ?? '');
+  return d.textContent;
+}
+
 /* ────────────────────────────────────────────────────────────
    Custom Modal (replaces window.confirm / window.alert)
    Renders inside #readingTestSection so it is never blocked.
@@ -1159,7 +1179,7 @@ function _renderAllPartsForReadingReview (resultMap) {
     if (part.passage) {
       const hdr = document.createElement('div');
       hdr.className   = 'rs-passage-part-header';
-      hdr.textContent = `Part ${part.part_number} — ${part.passage.title || 'Passage'}`;
+      hdr.textContent = `Part ${part.part_number} — ${part.passage.title ? _stripPassageMarkup(part.passage.title) : 'Passage'}`;
       passageBlock.appendChild(hdr);
 
       // Build passage HTML, then highlight answer locations
@@ -1169,19 +1189,19 @@ function _renderAllPartsForReadingReview (resultMap) {
         if (sec.heading) {
           const hEl = document.createElement('h3');
           hEl.className   = 'rs-passage-section-heading';
-          hEl.textContent = sec.heading;
+          hEl.innerHTML   = _parsePassageMarkup(sec.heading, resultMap);
           tmpDiv.appendChild(hEl);
         }
         (sec.paragraphs || []).forEach(p => {
           const pEl = document.createElement('p');
           pEl.className = 'rs-passage-paragraph';
-          pEl.textContent = p;
+          pEl.innerHTML = _parsePassageMarkup(p, resultMap);
           tmpDiv.appendChild(pEl);
         });
       });
 
-      // Apply answer-location highlights (text-search based)
-      tmpDiv.innerHTML = _highlightAnswerLocations(tmpDiv.innerHTML, resultMap, part);
+      // Apply answer-location highlights (text-search based) recursively on the DOM
+      _highlightAnswerLocations(tmpDiv, resultMap, part);
       passageBlock.appendChild(tmpDiv);
     }
     passageBody.appendChild(passageBlock);
@@ -1205,7 +1225,7 @@ function _renderAllPartsForReadingReview (resultMap) {
         if (group.instructions) {
           const instrEl = document.createElement('div');
           instrEl.className   = 'rs-review-instructions';
-          instrEl.textContent = group.instructions;
+          instrEl.textContent = _decodeHtml(group.instructions);
           groupWrap.appendChild(instrEl);
         }
         if (group.constraint) {
@@ -1247,7 +1267,7 @@ function _renderAllPartsForReadingReview (resultMap) {
         if (group.instructions) {
           const instrEl = document.createElement('div');
           instrEl.className   = 'rs-review-instructions';
-          instrEl.textContent = group.instructions;
+          instrEl.textContent = _decodeHtml(group.instructions);
           groupWrap.appendChild(instrEl);
         }
 
@@ -1319,11 +1339,67 @@ function _renderAllPartsForReadingReview (resultMap) {
   });
 }
 
+function _parsePassageMarkup(text, resultMap) {
+  return String(text || '').replace(/\{\{(.*?)\}\}\[\[(\d+)\]\]/gs, (match, phrase, qNum) => {
+    const qn = parseInt(qNum, 10);
+    const r = resultMap[qn];
+    const cls = r?.is_correct ? 'correct' : 'wrong';
+    return `<mark class="rs-loc-highlight ${cls}" onclick="scrollToReadingReviewCard(${qn})" title="Q${qn}">`
+         + _esc(phrase)
+         + ` <span class="rs-loc-badge">${qn}</span></mark>`;
+  });
+}
+
+function _highlightDOMTextNode(node, phrase, qNum, isCorrect) {
+  if (node.nodeType === Node.TEXT_NODE) {
+    const text = node.nodeValue;
+    const index = text.toLowerCase().indexOf(phrase.toLowerCase());
+    if (index !== -1) {
+      const parent = node.parentNode;
+      if (parent && parent.tagName === 'MARK' && parent.classList.contains('rs-loc-highlight')) {
+        return;
+      }
+      
+      const before = text.substring(0, index);
+      const matchText = text.substring(index, index + phrase.length);
+      const after = text.substring(index + phrase.length);
+      
+      const beforeNode = document.createTextNode(before);
+      const afterNode = document.createTextNode(after);
+      
+      const mark = document.createElement('mark');
+      mark.className = `rs-loc-highlight ${isCorrect ? 'correct' : 'wrong'}`;
+      mark.setAttribute('onclick', `scrollToReadingReviewCard(${qNum})`);
+      mark.setAttribute('title', `Q${qNum}`);
+      mark.textContent = matchText;
+      
+      const badge = document.createElement('span');
+      badge.className = 'rs-loc-badge';
+      badge.textContent = qNum;
+      mark.appendChild(badge);
+      
+      parent.insertBefore(beforeNode, node);
+      parent.insertBefore(mark, node);
+      parent.insertBefore(afterNode, node);
+      parent.removeChild(node);
+      
+      _highlightDOMTextNode(afterNode, phrase, qNum, isCorrect);
+    }
+  } else if (node.nodeType === Node.ELEMENT_NODE) {
+    if (node.tagName === 'MARK' && node.classList.contains('rs-loc-highlight')) {
+      return;
+    }
+    const children = Array.from(node.childNodes);
+    for (const child of children) {
+      _highlightDOMTextNode(child, phrase, qNum, isCorrect);
+    }
+  }
+}
+
 /**
- * Highlight answer_location phrases inside passage HTML.
- * Wraps matching text with <mark class="rs-loc-highlight"> + badge.
+ * Highlight answer_location phrases inside passage DOM container element recursively.
  */
-function _highlightAnswerLocations (passageHtml, resultMap, part) {
+function _highlightAnswerLocations (containerElement, resultMap, part) {
   const highlights = [];
   (part.question_groups || []).forEach(group => {
     (group.questions || []).forEach(q => {
@@ -1337,18 +1413,8 @@ function _highlightAnswerLocations (passageHtml, resultMap, part) {
   highlights.sort((a, b) => b.phrase.length - a.phrase.length);
 
   highlights.forEach(({ phrase, qNum, isCorrect }) => {
-    // Escape regex special chars in phrase
-    const escaped = phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re  = new RegExp(escaped, 'gi');
-    const cls = isCorrect ? 'correct' : 'wrong';
-    passageHtml = passageHtml.replace(re, match =>
-      `<mark class="rs-loc-highlight ${cls}" onclick="scrollToReadingReviewCard(${qNum})" title="Q${qNum}">`
-      + match
-      + ` <span class="rs-loc-badge">${qNum}</span></mark>`
-    );
+    _highlightDOMTextNode(containerElement, phrase, qNum, isCorrect);
   });
-
-  return passageHtml;
 }
 
 /** Called from passage highlight onclick */

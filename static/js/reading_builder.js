@@ -69,20 +69,23 @@ const B = {
   category:     'academic',
   is_published: false,
 
-  // [{id, title, content, order}]
-  passages: [],
+  // Fixed 3 parts
+  parts: [
+    { part_number: 1, title: 'Passage 1', content: '' },
+    { part_number: 2, title: 'Passage 2', content: '' },
+    { part_number: 3, title: 'Passage 3', content: '' },
+  ],
 
-  // [{id, passage_id, type, instructions, option_pool:[{text}], allow_reuse, constraint, context_html,
-  //   questions:[{id,number,text,answer,options,explanation}]}]
+  // Groups are linked to part_number (1, 2, 3)
   groups: [],
 
-  // UI-only
+  // UI-only state
   _activeTab:        'basic',
-  _activePassageId:  null,   // which passage is selected in Questions tab
-  _editingPassageId: null,   // null = adding new passage
+  _activePartNumber: 1,
   _editingGroupId:   null,   // null = adding new group
   _addingToGroupId:  null,   // group we're adding a question to
   _editingQId:       null,   // question being edited (null = new)
+  _openingMHType:    null,   // stash: 'matching_headings' | 'matching_information'
 
   // Snapshots for "Discard" on basic tab
   _basicSnapshot:    null,
@@ -100,42 +103,51 @@ function loadFromTestData(test) {
   B.category     = test.category     || 'academic';
   B.is_published = test.is_published || false;
 
+  B.parts = [
+    { part_number: 1, title: 'Passage 1', content: '' },
+    { part_number: 2, title: 'Passage 2', content: '' },
+    { part_number: 3, title: 'Passage 3', content: '' },
+  ];
+
   const data = test.test_json || {};
 
-  (data.parts || []).forEach((part, partIdx) => {
-    const passageId = uid();
+  (data.parts || []).forEach((part, idx) => {
+    const partIdx = (part.part_number || (idx + 1)) - 1;
+    if (partIdx < 0 || partIdx > 2) return;
+
+    B.parts[partIdx].title = part.passage?.title || `Passage ${partIdx + 1}`;
 
     // Flatten all paragraphs back to plain text
     const paragraphs = [];
     (part.passage?.sections || []).forEach(sec => {
       (sec.paragraphs || []).forEach(p => paragraphs.push(p));
     });
-
-    B.passages.push({
-      id:      passageId,
-      title:   part.passage?.title || `Part ${partIdx + 1}`,
-      content: paragraphs.join('\n\n'),
-      order:   partIdx + 1,
-    });
+    B.parts[partIdx].content = paragraphs.join('\n\n');
 
     (part.question_groups || []).forEach(group => {
       B.groups.push({
         id:           group.group_id || uid(),
-        passage_id:   passageId,
+        part_number:  part.part_number || (idx + 1),
         type:         group.type || 'matching_headings',
         instructions: group.instructions || '',
-        option_pool:  (group.option_pool || []).map(o => ({ text: o.text || '' })),
+        option_pool:  (group.option_pool || []).map(o => {
+          if (group.type === 'matching_information') {
+            return { letter: o.letter || '', text: o.text || '' };
+          }
+          return { text: o.text || '' };
+        }),
         allow_reuse:  group.allow_reuse  || false,
         constraint:   group.constraint   || '',
         context_html: group.context_html || '',
         questions:    (group.questions || []).map(q => ({
-          id:          uid(),
-          number:      q.number,
-          text:        q.text    || '',
-          answer:      q.answer  || '',
-          options:     q.options    || null,
-          image_url:   q.image_url  || null,
-          explanation: q.explanation || '',
+          id:              uid(),
+          number:          q.number,
+          text:            q.text            || '',
+          answer:          q.answer          || '',
+          options:         q.options         || null,
+          image_url:       q.image_url       || null,
+          explanation:     q.explanation     || '',
+          answer_location: q.answer_location  || '',
         })),
       });
     });
@@ -146,61 +158,59 @@ function loadFromTestData(test) {
    Build test_json from state (for save)
 ───────────────────────────────────────────────────────── */
 function buildTestJson() {
-  const parts = B.passages
-    .slice()
-    .sort((a, b) => a.order - b.order)
-    .map((passage, idx) => {
-      const paragraphs = passage.content
-        .split(/\n\n+/)
-        .map(p => p.trim())
-        .filter(Boolean);
+  const parts = B.parts.map(part => {
+    const paragraphs = part.content
+      .split(/\n\n+/)
+      .map(p => p.trim())
+      .filter(Boolean);
 
-      const passageGroups = B.groups
-        .filter(g => g.passage_id === passage.id);
+    const partGroups = B.groups
+      .filter(g => g.part_number === part.part_number);
 
-      const question_groups = passageGroups.map(group => {
-        const qs = group.questions.slice().sort((a, b) => a.number - b.number);
-        const nums = qs.map(q => q.number);
-        const qRange = nums.length
-          ? `${Math.min(...nums)}-${Math.max(...nums)}`
-          : '';
+    const question_groups = partGroups.map(group => {
+      const qs = group.questions.slice().sort((a, b) => a.number - b.number);
+      const nums = qs.map(q => q.number);
+      const qRange = nums.length
+        ? `${Math.min(...nums)}-${Math.max(...nums)}`
+        : '';
 
-        const groupJson = {
-          group_id:       group.id,
-          type:           group.type,
-          question_range: qRange,
-          instructions:   group.instructions,
-          questions: qs.map(q => {
-            const qObj = {
-              number:      q.number,
-              text:        q.text,
-              answer:      q.answer,
-              explanation: q.explanation,
-            };
-            if (q.options)    qObj.options   = q.options;
-            if (q.image_url)  qObj.image_url = q.image_url;
-            return qObj;
-          }),
-        };
-        if (group.type === 'matching_headings') {
-          groupJson.option_pool_label = 'List of Headings';
-          groupJson.option_pool  = group.option_pool;
-          groupJson.allow_reuse  = group.allow_reuse;
-        } else if (group.type === 'matching_information') {
-          groupJson.option_pool  = group.option_pool;
-          groupJson.allow_reuse  = group.allow_reuse;
-        }
-        if (group.constraint)   groupJson.constraint   = group.constraint;
-        if (group.context_html) groupJson.context_html = group.context_html;
-        return groupJson;
-      });
-
-      return {
-        part_number:     idx + 1,
-        passage:         { title: passage.title, sections: [{ paragraphs }] },
-        question_groups,
+      const groupJson = {
+        group_id:       group.id,
+        type:           group.type,
+        question_range: qRange,
+        instructions:   group.instructions,
+        questions: qs.map(q => {
+          const qObj = {
+            number:          q.number,
+            text:            q.text,
+            answer:          q.answer,
+            explanation:     q.explanation,
+            answer_location: q.answer_location || '',
+          };
+          if (q.options)    qObj.options   = q.options;
+          if (q.image_url)  qObj.image_url = q.image_url;
+          return qObj;
+        }),
       };
+      if (group.type === 'matching_headings') {
+        groupJson.option_pool_label = 'List of Headings';
+        groupJson.option_pool  = group.option_pool;
+        groupJson.allow_reuse  = group.allow_reuse;
+      } else if (group.type === 'matching_information') {
+        groupJson.option_pool  = group.option_pool;
+        groupJson.allow_reuse  = group.allow_reuse;
+      }
+      if (group.constraint)   groupJson.constraint   = group.constraint;
+      if (group.context_html) groupJson.context_html = group.context_html;
+      return groupJson;
     });
+
+    return {
+      part_number:     part.part_number,
+      passage:         { title: part.title, sections: [{ paragraphs }] },
+      question_groups,
+    };
+  });
 
   return { parts };
 }
@@ -294,235 +304,35 @@ function switchTab(name) {
   document.querySelectorAll('.tab-panel').forEach(panel => {
     panel.classList.toggle('active', panel.id === `tab-${name}`);
   });
-  if (name === 'passages')  renderPassages();
   if (name === 'questions') renderQuestionArea();
 }
 
 /* ─────────────────────────────────────────────────────────
-   Basic Edit tab — sync UI ↔ state
-───────────────────────────────────────────────────────── */
-function syncBasicToUI() {
-  document.getElementById('testTitle').value       = B.title;
-  document.getElementById('testSlug').value        = B.slug;
-  document.getElementById('testDescription').value = B.description;
-  document.getElementById('testTime').value        = B.time_limit;
-  document.getElementById('testCategory').value    = B.category;
-  document.getElementById('testStatus').value      = B.is_published ? 'published' : 'draft';
-  _syncHeaderTitle();
-}
-
-function syncBasicFromUI() {
-  B.title        = document.getElementById('testTitle').value.trim();
-  B.slug         = document.getElementById('testSlug').value.trim();
-  B.description  = document.getElementById('testDescription').value.trim();
-  B.time_limit   = parseInt(document.getElementById('testTime').value) || 60;
-  B.category     = document.getElementById('testCategory').value;
-  B.is_published = document.getElementById('testStatus').value === 'published';
-}
-
-function _syncHeaderTitle() {
-  const titleEl  = document.getElementById('headerTitle');
-  const badgeEl  = document.getElementById('statusBadge');
-  if (titleEl) titleEl.textContent = B.title || 'New Reading Test';
-  if (badgeEl) {
-    badgeEl.textContent  = B.is_published ? 'Published' : 'Draft';
-    badgeEl.className    = `status-badge ${B.is_published ? 'published' : 'draft'}`;
-  }
-}
-
-function _snapshotBasic() {
-  B._basicSnapshot = {
-    title: B.title, slug: B.slug, description: B.description,
-    time_limit: B.time_limit, category: B.category, is_published: B.is_published,
-  };
-}
-
-function _restoreBasicSnapshot() {
-  if (!B._basicSnapshot) return;
-  Object.assign(B, B._basicSnapshot);
-  syncBasicToUI();
-}
-
 /* ─────────────────────────────────────────────────────────
-   Passages tab
-───────────────────────────────────────────────────────── */
-function renderPassages() {
-  const container = document.getElementById('passageList');
-  if (!container) return;
-
-  if (!B.passages.length) {
-    container.innerHTML = `
-      <div class="empty-state">
-        <div class="empty-state-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-          </svg>
-        </div>
-        <h3>0 Passages</h3>
-        <p>Click 'Add Passage' to add your first reading passage.</p>
-        <button class="btn btn-primary" onclick="openPassageModal()">+ Add Passage</button>
-      </div>`;
-    return;
-  }
-
-  container.innerHTML = B.passages
-    .slice()
-    .sort((a, b) => a.order - b.order)
-    .map(p => {
-      const wordCount = countPassageWords(p.content);
-      const qCount = B.groups.filter(g => g.passage_id === p.id)
-                              .reduce((s, g) => s + g.questions.length, 0);
-      return `
-        <div class="passage-card">
-          <div class="passage-card-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-            </svg>
-          </div>
-          <div class="passage-card-body">
-            <div class="passage-card-title">${esc(p.title)}</div>
-            <div class="passage-card-meta">Order: ${p.order} &nbsp;·&nbsp; ${wordCount} words &nbsp;·&nbsp; ${qCount} questions</div>
-          </div>
-          <div class="passage-card-actions">
-            <button class="btn-icon" title="Edit passage" onclick="openPassageModal('${p.id}')">
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
-                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
-              </svg>
-            </button>
-            <button class="btn-icon danger" title="Delete passage" onclick="deletePassage('${p.id}')">
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
-                <path d="M10 11v6"/><path d="M14 11v6"/>
-                <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>
-              </svg>
-            </button>
-          </div>
-        </div>`;
-    }).join('');
-}
-
-/* ── Passage modal ──────────────────────────────────────── */
-function openPassageModal(passageId) {
-  B._editingPassageId = passageId || null;
-  const modalTitle = document.getElementById('passageModalTitle');
-  const saveBtn    = document.getElementById('savePassageBtn');
-  const titleInput = document.getElementById('passageTitleInput');
-  const contentTA  = document.getElementById('passageContentInput');
-
-  if (passageId) {
-    const p = B.passages.find(x => x.id === passageId);
-    if (!p) return;
-    modalTitle.textContent   = 'Edit Reading Passage';
-    saveBtn.textContent      = 'Save Changes';
-    titleInput.value         = p.title;
-    contentTA.value          = p.content;
-  } else {
-    modalTitle.textContent = 'Add Reading Passage';
-    saveBtn.textContent    = 'Add Passage';
-    titleInput.value       = '';
-    contentTA.value        = '';
-  }
-  openModal('passageModal');
-}
-
-function savePassage() {
-  const title   = document.getElementById('passageTitleInput').value.trim();
-  const content = document.getElementById('passageContentInput').value.trim();
-
-  if (!title)   { showToast('Passage title is required.', 'error'); return; }
-  if (!content) { showToast('Passage content is required.', 'error'); return; }
-
-  if (B._editingPassageId) {
-    const p = B.passages.find(x => x.id === B._editingPassageId);
-    if (p) { p.title = title; p.content = content; }
-  } else {
-    B.passages.push({
-      id:      uid(),
-      title,
-      content,
-      order:   B.passages.length + 1,
-    });
-  }
-
-  closeModal('passageModal');
-  renderPassages();
-  _syncPassageSelector();
-  showToast(B._editingPassageId ? 'Passage updated.' : 'Passage added.', 'success');
-}
-
-function deletePassage(passageId) {
-  const groupCount = B.groups.filter(g => g.passage_id === passageId).length;
-  const msg = groupCount
-    ? `This passage has ${groupCount} question group(s). Deleting it will also remove all its questions. Continue?`
-    : 'Delete this passage?';
-  if (!confirm(msg)) return;
-
-  B.passages = B.passages.filter(p => p.id !== passageId);
-  B.groups   = B.groups.filter(g => g.passage_id !== passageId);
-  // Re-assign order
-  B.passages.forEach((p, i) => { p.order = i + 1; });
-  renderPassages();
-  _syncPassageSelector();
-  if (B._activePassageId === passageId) {
-    B._activePassageId = null;
-    renderQuestionArea();
-  }
-  showToast('Passage deleted.', 'info');
-}
-
-/* ─────────────────────────────────────────────────────────
-   Questions tab
-───────────────────────────────────────────────────────── */
-function _syncPassageSelector() {
-  const sel = document.getElementById('passageSelector');
-  if (!sel) return;
-  const current = sel.value;
-  sel.innerHTML = '<option value="">— SELECT PASSAGE —</option>';
-  B.passages
-    .slice()
-    .sort((a, b) => a.order - b.order)
-    .forEach(p => {
-      const opt = document.createElement('option');
-      opt.value = p.id;
-      opt.textContent = p.title;
-      if (p.id === current) opt.selected = true;
-      sel.appendChild(opt);
-    });
-  // Restore active or clear
-  if (B._activePassageId && B.passages.find(p => p.id === B._activePassageId)) {
-    sel.value = B._activePassageId;
-  }
+   Passage & Questions tab UI Logic
+   ───────────────────────────────────────────────────────── */
+function _syncPartTabs() {
+  document.querySelectorAll('.part-selector-tab').forEach(tab => {
+    tab.classList.toggle('active', parseInt(tab.dataset.part) === B._activePartNumber);
+  });
 }
 
 function renderQuestionArea() {
-  _syncPassageSelector();
-  const area       = document.getElementById('questionArea');
-  const addWrapper = document.getElementById('addGroupWrapper');
+  _syncPartTabs();
+  const area = document.getElementById('questionArea');
   if (!area) return;
 
-  if (!B._activePassageId) {
-    if (addWrapper) addWrapper.style.display = 'none';
-    area.innerHTML = `
-      <div class="choose-passage-state">
-        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:12px">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-          <polyline points="14 2 14 8 20 8"/>
-        </svg>
-        <p>Select a passage above to view and add questions.</p>
-        ${!B.passages.length ? '<p style="font-size:.8rem;margin:0">No passages yet — create one in the <strong>Passages</strong> tab first.</p>' : ''}
-      </div>`;
-    return;
-  }
+  const partNum = B._activePartNumber;
+  const part = B.parts[partNum - 1];
+  const groups = B.groups.filter(g => g.part_number === partNum);
 
-  if (addWrapper) addWrapper.style.display = '';
+  // ── Passage markup panel ──────────────────────────────────
+  const passageHtml = _buildPassageMarkupPanel(partNum, part);
 
-  const groups = B.groups.filter(g => g.passage_id === B._activePassageId);
-
+  // ── Group list (or empty state) ──────────────────────────
+  let groupsHtml;
   if (!groups.length) {
-    area.innerHTML = `
+    groupsHtml = `
       <div class="empty-state">
         <div class="empty-state-icon">
           <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -530,13 +340,276 @@ function renderQuestionArea() {
             <line x1="12" y1="16" x2="12.01" y2="16"/>
           </svg>
         </div>
-        <h3>No questions yet</h3>
-        <p>Click '+ Add Question' to add your first question group.</p>
+        <h3>No question groups for Part ${partNum}</h3>
+        <p>Click "+ Add Question Group" to add your first group.</p>
       </div>`;
+  } else {
+    groupsHtml = `<div class="group-list">${groups.map(renderGroupCard).join('')}</div>`;
+  }
+
+  area.innerHTML = passageHtml + groupsHtml;
+
+  // Bind events after render
+  _bindPassageMarkupEvents(partNum);
+  _updatePassagePreview(partNum);
+}
+
+function _buildPassageMarkupPanel(partNum, part) {
+  const title = part ? (part.title || '') : '';
+  const content = part ? (part.content || '') : '';
+  const hasContent = content.trim().length > 0;
+
+  return `
+  <div class="tm-panel" id="tmPanel-${partNum}">
+    <div class="tm-panel-header">
+      <div class="tm-panel-title">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        Passage — Part ${partNum}
+        <span class="tm-syntax-hint">Select text → <strong>Mark Answer</strong> to tag question numbers</span>
+      </div>
+      <div class="tm-panel-actions">
+        <button class="btn btn-secondary btn-sm" id="tmMarkBtn-${partNum}" onclick="_markPassageSelection(${partNum})">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 20 7-7-4-4-7 7v4h4z"/><path d="M15 5 19 9"/></svg>
+          Mark Answer
+        </button>
+        <button class="tm-toggle-btn" id="tmToggleBtn-${partNum}" onclick="_toggleTmPreview(${partNum})" title="Toggle preview">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          Preview
+        </button>
+      </div>
+    </div>
+    
+    <!-- Passage Title Input -->
+    <div class="pm-title-group" style="padding: 10px 16px; border-bottom: 1px solid var(--admin-border); background: var(--admin-bg);">
+      <label for="pmTitle-${partNum}" style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--admin-text-muted)">Passage Title *</label>
+      <input type="text" class="form-input" id="pmTitle-${partNum}" placeholder="e.g. The Spoken Word" value="${esc(title)}" oninput="_onPmTitleInput(${partNum}, this)" style="margin-top: 4px; padding: 6px 10px; font-size: 0.85rem;">
+    </div>
+
+    <div class="tm-body" id="tmBody-${partNum}">
+      <div class="tm-col tm-col-edit">
+        <div class="tm-col-label">✏️ Edit passage text</div>
+        <textarea
+          class="tm-markup-textarea"
+          id="tmMarkup-${partNum}"
+          placeholder="Paste passage here...
+Use blank lines to separate paragraphs.
+Then select text → click Mark Answer to tag question locations.
+
+Example:
+{{This is a marked answer}}[[1]] in the first paragraph.
+
+Another paragraph goes here."
+          oninput="_onPmInput(${partNum}, this)"
+          spellcheck="false"
+        >${esc(content)}</textarea>
+        <div class="tm-footer-hint">Syntax: <code>{{answer text}}[[Q number]]</code></div>
+      </div>
+      <!-- Shared sync-scroll track -->
+      <div class="tm-scroll-track" id="tmScrollTrack-${partNum}">
+        <div class="tm-scroll-thumb" id="tmScrollThumb-${partNum}"></div>
+      </div>
+      <div class="tm-col tm-col-preview">
+        <div class="tm-col-label">👁 Preview</div>
+        <div class="tm-preview-panel" id="tmPreview-${partNum}">
+          ${hasContent ? '' : '<span class="tm-preview-empty">Preview will appear here…</span>'}
+        </div>
+      </div>
+    </div>
+    <!-- Mini-modal for question number input -->
+    <div class="tm-qnum-picker hidden" id="tmQnumPicker-${partNum}">
+      <span class="tm-qnum-label">Tag question #</span>
+      <input type="number" class="tm-qnum-input" id="tmQnumInput-${partNum}" min="1" max="40" placeholder="e.g. 1">
+      <button class="btn btn-primary" onclick="_applyPassageMark(${partNum})">Apply</button>
+      <button class="btn btn-secondary" onclick="_cancelPassageMark(${partNum})">Cancel</button>
+    </div>
+  </div>`;
+}
+
+function _onPmTitleInput(partNum, inputEl) {
+  B.parts[partNum - 1].title = inputEl.value.trim();
+}
+
+function _onPmInput(partNum, ta) {
+  B.parts[partNum - 1].content = ta.value;
+  _updatePassagePreview(partNum);
+}
+
+const _pmPending = {};
+
+function _markPassageSelection(partNum) {
+  const ta = document.getElementById(`tmMarkup-${partNum}`);
+  if (!ta) return;
+  const start = ta.selectionStart;
+  const end   = ta.selectionEnd;
+  if (start === end) {
+    showToast('Select some passage text first, then click Mark Answer.', 'info');
+    return;
+  }
+  _pmPending[partNum] = { start, end };
+  const picker = document.getElementById(`tmQnumPicker-${partNum}`);
+  if (picker) {
+    picker.classList.remove('hidden');
+    const inp = document.getElementById(`tmQnumInput-${partNum}`);
+    if (inp) { inp.value = ''; inp.focus(); }
+  }
+}
+
+function _applyPassageMark(partNum) {
+  const pending = _pmPending[partNum];
+  if (!pending) return;
+  const inp = document.getElementById(`tmQnumInput-${partNum}`);
+  const qNum = parseInt(inp ? inp.value : '');
+  if (!qNum || qNum < 1) { showToast('Enter a valid question number.', 'error'); return; }
+
+  const ta = document.getElementById(`tmMarkup-${partNum}`);
+  if (!ta) return;
+
+  const text  = ta.value;
+  const sel   = text.slice(pending.start, pending.end);
+  const marked = `{{${sel}}}[[${qNum}]]`;
+  const newText = text.slice(0, pending.start) + marked + text.slice(pending.end);
+
+  ta.value = newText;
+  B.parts[partNum - 1].content = newText;
+  _updatePassagePreview(partNum);
+  _cancelPassageMark(partNum);
+  showToast(`Q${qNum} answer location marked in passage.`, 'success');
+}
+
+function _cancelPassageMark(partNum) {
+  delete _pmPending[partNum];
+  const picker = document.getElementById(`tmQnumPicker-${partNum}`);
+  if (picker) picker.classList.add('hidden');
+}
+
+function _updatePassagePreview(partNum) {
+  const preview = document.getElementById(`tmPreview-${partNum}`);
+  if (!preview) return;
+
+  const ta = document.getElementById(`tmMarkup-${partNum}`);
+  const raw = ta ? ta.value : (B.parts[partNum - 1]?.content || '');
+
+  if (!raw.trim()) {
+    preview.innerHTML = '<span class="tm-preview-empty">Preview will appear here…</span>';
     return;
   }
 
-  area.innerHTML = `<div class="group-list">${groups.map(renderGroupCard).join('')}</div>`;
+  // Parse {{text}}[[N]] markers
+  let html = '';
+  let lastIndex = 0;
+  const re = /\{\{(.*?)\}\}\[\[(\d+)\]\]/gs;
+  let m;
+  while ((m = re.exec(raw)) !== null) {
+    // Text before this match
+    if (m.index > lastIndex) {
+      html += _tmEscapeText(raw.slice(lastIndex, m.index));
+    }
+    // Highlighted span
+    html += `<span class="tm-highlight">${ _tmEscapeText(m[1]) }<span class="tm-qbubble">${esc(m[2])}</span></span>`;
+    lastIndex = re.lastIndex;
+  }
+  // Remaining text
+  if (lastIndex < raw.length) {
+    html += _tmEscapeText(raw.slice(lastIndex));
+  }
+
+  preview.innerHTML = html;
+}
+
+function _tmEscapeText(str) {
+  return esc(str).replace(/\n/g, '<br>');
+}
+
+// Toggle preview
+function _toggleTmPreview(partNum) {
+  const panel = document.getElementById(`tmPanel-${partNum}`);
+  if (panel) panel.classList.toggle('tm-preview-only');
+}
+
+function _bindPassageMarkupEvents(partNum) {
+  const inp = document.getElementById(`tmQnumInput-${partNum}`);
+  if (inp) {
+    inp.onkeydown = (e) => { if (e.key === 'Enter') _applyPassageMark(partNum); };
+  }
+  _initSyncScroll(partNum);
+}
+
+function _initSyncScroll(partNum) {
+  const ta      = document.getElementById(`tmMarkup-${partNum}`);
+  const preview = document.getElementById(`tmPreview-${partNum}`);
+  const track   = document.getElementById(`tmScrollTrack-${partNum}`);
+  const thumb   = document.getElementById(`tmScrollThumb-${partNum}`);
+  if (!ta || !preview || !track || !thumb) return;
+
+  function _updateThumb() {
+    const trackH = track.clientHeight;
+    const contentH = Math.max(ta.scrollHeight, preview.scrollHeight);
+    const viewH    = ta.clientHeight;
+    if (contentH <= viewH) { thumb.style.display = 'none'; return; }
+    thumb.style.display = '';
+    const ratio   = viewH / contentH;
+    const thumbH  = Math.max(30, trackH * ratio);
+    const scrollRatio = ta.scrollTop / (ta.scrollHeight - ta.clientHeight || 1);
+    const maxThumbTop = trackH - thumbH;
+    thumb.style.height = thumbH + 'px';
+    thumb.style.top    = (scrollRatio * maxThumbTop) + 'px';
+  }
+
+  function _scrollTo(ratio) {
+    ratio = Math.max(0, Math.min(1, ratio));
+    ta.scrollTop      = ratio * (ta.scrollHeight      - ta.clientHeight);
+    preview.scrollTop = ratio * (preview.scrollHeight - preview.clientHeight);
+    _updateThumb();
+  }
+
+  function _onWheel(e) {
+    e.preventDefault();
+    ta.scrollTop += e.deltaY;
+    const maxScroll = ta.scrollHeight - ta.clientHeight;
+    const ratio = maxScroll > 0 ? ta.scrollTop / maxScroll : 0;
+    preview.scrollTop = ratio * (preview.scrollHeight - preview.clientHeight);
+    _updateThumb();
+  }
+  ta.addEventListener('wheel',      _onWheel, { passive: false });
+  preview.addEventListener('wheel', _onWheel, { passive: false });
+
+  let _dragging = false;
+  let _dragStartY = 0;
+  let _dragStartTop = 0;
+
+  thumb.addEventListener('mousedown', (e) => {
+    _dragging = true;
+    _dragStartY   = e.clientY;
+    _dragStartTop = parseFloat(thumb.style.top) || 0;
+    document.body.style.userSelect = 'none';
+    e.preventDefault();
+  });
+
+  window.addEventListener('mousemove', (e) => {
+    if (!_dragging) return;
+    const trackH = track.clientHeight;
+    const thumbH = thumb.clientHeight;
+    const newTop = Math.max(0, Math.min(trackH - thumbH,
+                            _dragStartTop + (e.clientY - _dragStartY)));
+    const ratio  = trackH > thumbH ? newTop / (trackH - thumbH) : 0;
+    _scrollTo(ratio);
+  });
+
+  window.addEventListener('mouseup', () => {
+    if (_dragging) { _dragging = false; document.body.style.userSelect = ''; }
+  });
+
+  track.addEventListener('click', (e) => {
+    if (e.target === thumb) return;
+    const rect  = track.getBoundingClientRect();
+    const ratio = (e.clientY - rect.top) / track.clientHeight;
+    _scrollTo(ratio);
+  });
+
+  new ResizeObserver(_updateThumb).observe(track);
+  new MutationObserver(_updateThumb).observe(preview, { childList: true, subtree: true });
+
+  _updateThumb();
 }
 
 function renderGroupCard(group) {
@@ -730,7 +803,7 @@ function saveGroupConfig() {
   } else {
     B.groups.push({
       id:           uid(),
-      passage_id:   B._activePassageId,
+      part_number:  B._activePartNumber,
       type,
       instructions,
       constraint,
@@ -861,7 +934,7 @@ function saveMHGroup() {
   } else {
     B.groups.push({
       id:          uid(),
-      passage_id:  B._activePassageId,
+      part_number:  B._activePartNumber,
       type,
       instructions,
       option_pool: pool,
@@ -891,7 +964,7 @@ function deleteGroup(groupId) {
 ───────────────────────────────────────────────────────── */
 function _nextQNumber() {
   const allNums = B.groups
-    .filter(g => g.passage_id === B._activePassageId)
+    .filter(g => g.part_number === B._activePartNumber)
     .flatMap(g => g.questions.map(q => q.number));
   return allNums.length ? Math.max(...allNums) + 1 : 1;
 }
@@ -1253,8 +1326,6 @@ function renderAll() {
   syncBasicToUI();
   _snapshotBasic();
   _syncPublishBtn();
-  renderPassages();
-  _syncPassageSelector();
   renderQuestionArea();
 }
 
@@ -1329,13 +1400,11 @@ function bindEvents() {
     showToast('Changes discarded.', 'info');
   });
 
-  // ── Passages tab ─────────────────────────────────────
-  document.getElementById('addPassageBtn').addEventListener('click', () => openPassageModal());
-  document.getElementById('savePassageBtn').addEventListener('click', savePassage);
-
-  // ── Questions tab ────────────────────────────────────
-  document.getElementById('passageSelector').addEventListener('change', function() {
-    B._activePassageId = this.value || null;
+  // ── Passage & Questions tab ──────────────────────────
+  document.getElementById('partSelectorTabs').addEventListener('click', (e) => {
+    const tab = e.target.closest('.part-selector-tab');
+    if (!tab) return;
+    B._activePartNumber = parseInt(tab.dataset.part);
     renderQuestionArea();
   });
 

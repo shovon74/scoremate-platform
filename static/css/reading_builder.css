@@ -785,3 +785,230 @@
   font-size: .8rem;
   color: var(--admin-text-muted);
 }
+
+/* ── Part Selector Tabs (alignment with listening) ───────── */
+.part-selector-tabs {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--admin-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.part-selector-tab {
+  padding: 7px 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--admin-border);
+  cursor: pointer;
+  color: var(--admin-text-muted);
+  transition: all 0.15s;
+  font-family: 'Inter', sans-serif;
+}
+.part-selector-tab:last-child { border-right: none; }
+.part-selector-tab:hover { background: var(--admin-bg); color: var(--admin-text-main); }
+.part-selector-tab.active { background: #6366f1; color: white; }
+
+/* ══════════════════════════════════════════════════════════
+   Passage Markup Panel (Tab 2 — Passage & Questions)
+   ══════════════════════════════════════════════════════════ */
+.tm-panel {
+  background: #ffffff;
+  border: 1px solid var(--admin-border);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.tm-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 16px;
+  background: var(--admin-sidebar-bg);
+  border-bottom: 1px solid var(--admin-border);
+  gap: 12px;
+}
+.tm-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--admin-text-main);
+  flex-wrap: wrap;
+}
+.tm-syntax-hint {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--admin-text-muted);
+  margin-left: 4px;
+}
+.tm-panel-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.tm-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: 1px solid var(--admin-border);
+  border-radius: 7px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--admin-text-muted);
+  transition: background 0.15s, color 0.15s;
+}
+.tm-toggle-btn:hover { background: var(--admin-hover-bg); color: var(--admin-text-main); }
+.tm-body {
+  display: grid;
+  grid-template-columns: 1fr 12px 1fr;
+  height: 360px;          /* fixed height — forces children to scroll */
+  overflow: hidden;
+}
+.tm-col { display: flex; flex-direction: column; overflow: hidden; height: 100%; }
+.tm-col + .tm-col { border-left: 1px solid var(--admin-border); }
+.tm-col-label {
+  padding: 6px 14px 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  border-bottom: 1px solid var(--admin-border);
+  background: #f1f5f9;
+}
+.tm-markup-textarea {
+  flex: 1;
+  min-height: 0;                /* critical: allows flex child to shrink & scroll */
+  border: none;
+  outline: none;
+  resize: none;
+  padding: 14px;
+  font-family: 'Menlo', 'Monaco', 'Consolas', monospace;
+  font-size: 0.81rem;
+  line-height: 1.7;
+  background: #ffffff;
+  color: #1e293b;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.tm-markup-textarea::-webkit-scrollbar { display: none; }
+
+/* Shared sync-scroll track (middle column) */
+.tm-scroll-track {
+  width: 12px;
+  height: 100%;                /* fill the full column height */
+  background: #e8ecf0;
+  position: relative;
+  cursor: pointer;
+  border-left: 1px solid #d1d9e0;
+  border-right: 1px solid #d1d9e0;
+  flex-shrink: 0;
+}
+.tm-scroll-thumb {
+  position: absolute;
+  width: 8px;
+  left: 2px;
+  top: 0;
+  min-height: 30px;
+  background: #94a3b8;
+  border-radius: 4px;
+  cursor: grab;
+  transition: background 0.15s;
+}
+.tm-scroll-thumb:hover  { background: #64748b; }
+.tm-scroll-thumb:active { background: #475569; cursor: grabbing; }
+
+.tm-preview-panel {
+  flex: 1;
+  min-height: 0;                /* critical: allows flex child to shrink & scroll */
+  padding: 14px;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: #1e293b;
+  background: #f8fafc;
+}
+.tm-preview-panel::-webkit-scrollbar { display: none; }
+
+.tm-preview-empty { color: var(--admin-text-muted); font-style: italic; font-size: 0.82rem; }
+/* Highlighted answer span — green underline */
+.tm-highlight {
+  background: rgba(34, 197, 94, 0.13);
+  border-bottom: 2.5px solid #16a34a;
+  border-radius: 2px;
+  padding: 0 2px;
+  display: inline;
+}
+/* Question number bubble */
+.tm-qbubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  background: #16a34a;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  margin-left: 3px;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+  flex-shrink: 0;
+}
+.tm-footer-hint {
+  padding: 6px 14px;
+  font-size: 0.72rem;
+  color: var(--admin-text-muted);
+  border-top: 1px solid var(--admin-border);
+  background: rgba(0,0,0,0.02);
+}
+.tm-footer-hint code {
+  background: rgba(99,102,241,0.1);
+  color: #6366f1;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.72rem;
+}
+/* Question-number picker bar */
+.tm-qnum-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: #fef9ee;
+  border-top: 1px solid #fde68a;
+  animation: tmSlideDown 0.15s ease;
+}
+.tm-qnum-picker.hidden { display: none; }
+@keyframes tmSlideDown {
+  from { opacity: 0; transform: translateY(-5px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.tm-qnum-label { font-size: 0.82rem; font-weight: 600; color: #92400e; white-space: nowrap; }
+.tm-qnum-input {
+  width: 80px;
+  padding: 5px 10px;
+  border: 1.5px solid #fbbf24;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  background: #fff;
+  color: #1e293b;
+  outline: none;
+}
+.tm-qnum-input:focus { border-color: #f59e0b; box-shadow: 0 0 0 3px rgba(245,158,11,0.18); }
+/* Preview-only mode */
+.tm-panel.tm-preview-only .tm-body { grid-template-columns: 0 1fr; }
+.tm-panel.tm-preview-only .tm-col-edit { display: none; }
+.tm-panel.tm-preview-only .tm-col-preview { border-left: none; }
+
