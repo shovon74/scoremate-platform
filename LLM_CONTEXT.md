@@ -1,0 +1,344 @@
+# ScoreMate — LLM Context File
+
+> **Last updated: 2026-09-20**
+> This file is the authoritative high-level summary for any LLM/agent working on this project.
+> For full architectural details, schemas, and gotchas → read `GEMINI.md`.
+
+---
+
+## 1. Project Overview
+
+**ScoreMate** is a web-based IELTS preparation platform. Students practice all four IELTS skills:
+
+| Module | Status | AI-powered? |
+|--------|--------|-------------|
+| Writing Task 1 (Report / Letter) | ✅ Complete | Yes — Gemini 2.5 Flash |
+| Writing Task 2 (Essay) | ✅ Complete | Yes — Gemini 2.5 Flash |
+| Speaking (Parts 1, 2, 3) | ✅ Complete | Yes — Gemini 2.5 Flash |
+| Reading (Academic & General) | ✅ Complete | No — rule-based scoring |
+| Listening (Academic & General) | ✅ Complete | No — rule-based scoring |
+| Band Score Calculators | ✅ Complete | No |
+
+---
+
+## 2. Technology Stack
+
+| Layer | Choice |
+|-------|--------|
+| Backend | Python 3.9 / Flask |
+| Database | SQLite via Flask-SQLAlchemy |
+| Auth | Flask-Login |
+| AI | Google Gemini 2.5 Flash (`google-genai`) |
+| Frontend | Vanilla HTML5 / CSS3 / JS ES6+ — **no framework, no bundler** |
+| Icons | Tabler Icons (`ti ti-*` via CDN) — NOT Lucide |
+| Deploy | `Procfile` + `requirements.txt` (Heroku-compatible) |
+
+---
+
+## 3. Development Setup
+
+```bash
+# Clone and set up
+cd ScoreMate
+pip install -r requirements.txt
+
+# Create .env file:
+GEMINI_API_KEY=your_key_here
+FLASK_DEBUG=1
+
+# Run server
+python app.py
+# → http://localhost:5000
+
+# Note: macOS AirPlay uses port 5000; if conflict:
+# flask run --port=5001
+```
+
+### Key Admin Credentials (local dev)
+- Superadmin: `test_admin@example.com` / `password123`
+- Superadmin: `nits.bubun.cs@gmail.com` (main developer account)
+- Superadmin: `admin_t@t.com`
+
+To promote any user to admin:
+```bash
+python scripts/manage_roles.py
+```
+
+### Database
+`scoremate.db` is **gitignored** — auto-created on first run. On a new machine the DB starts empty.
+Use the upload scripts to re-populate with test content (see Section 6 below).
+
+---
+
+## 4. Project Structure
+
+```
+ScoreMate/
+├── app.py                          # Flask app factory: create_app()
+├── config.py                       # API keys, DB path, secret key
+├── .env                            # GEMINI_API_KEY, FLASK_DEBUG (gitignored)
+├── scoremate.db                    # SQLite DB — gitignored, auto-created
+│
+├── blueprints/
+│   ├── admin/admin.py              # /admin/ — user management
+│   ├── auth/auth.py                # /auth/login, /auth/register
+│   ├── writing/task1.py            # /api/writing/task1/check
+│   ├── writing/task2.py            # /api/writing/task2/check
+│   ├── speaking/speaking.py        # /api/speaking/evaluate|generate
+│   ├── reading/
+│   │   ├── reading_admin.py        # /admin/reading/* — CRUD + image upload
+│   │   └── reading_api.py          # /api/reading/* — student-facing endpoints
+│   └── listening/
+│       ├── listening_admin.py      # /admin/listening/* — CRUD + audio/image upload
+│       └── listening_api.py        # /api/listening/* — student-facing endpoints
+│
+├── models/
+│   ├── __init__.py                 # db = SQLAlchemy()
+│   ├── user.py                     # User, EvaluationResult models
+│   ├── reading.py                  # ReadingTest, ReadingAttempt models
+│   └── listening.py                # ListeningTest, ListeningAttempt models
+│
+├── services/
+│   └── gemini_service.py           # Singleton GeminiService
+│
+├── utils/
+│   └── decorators.py               # @role_required decorator
+│
+├── static/css/                     # One CSS file per feature area
+├── static/js/                      # main.js, reading_builder/renderer, listening_builder/renderer
+├── templates/                      # Jinja2 HTML templates
+│
+├── scripts/
+│   ├── manage_roles.py             # CLI role promotion
+│   ├── engnovate_scraper/          # Cambridge IELTS scraper (from engnovate.com)
+│   │   ├── 0_list_tests.py
+│   │   ├── 1_scrape.py             # Playwright-based (headless=False, Cloudflare bypass)
+│   │   ├── 2_upload.py             # Uploads JSONs → local ScoreMate admin API
+│   │   ├── dom_map.py
+│   │   └── output/
+│   │       ├── scraped/            # Per-test JSON files (committed to repo)
+│   │       └── upload_log.json
+│   └── jumpinto_scraper/           # Alternative scraper (from jumpinto.com)
+│       ├── 0_recon.py
+│       ├── 1_explore_api.py
+│       ├── 2_capture_answers.py
+│       ├── 3_scrape.py
+│       ├── 4_build_tests.py        # Main offline assembler (official answer keys embedded)
+│       ├── probe_submit.py
+│       └── output/
+│           ├── api_responses/      # Captured API JSON + screenshots per part (committed)
+│           └── scraped/            # Final test JSONs (also copied to engnovate_scraper/output/scraped/)
+│
+├── GEMINI.md                       # Full agent onboarding guide — READ THIS
+├── LLM_CONTEXT.md                  # This file — high-level summary
+└── ScoreMate_CSS_Design_Guide.md   # Reading player CSS spec (pixel-exact values)
+```
+
+---
+
+## 5. Current Feature Status (as of 2026-09-20)
+
+| Feature | Status | Notes |
+|---------|--------|-------|
+| Writing Task 1 + Task 2 (Gemini eval) | ✅ Complete | |
+| Speaking eval + sample generation | ✅ Complete | |
+| Auth (login/register/roles) | ✅ Complete | |
+| Unified sidebar + navbar | ✅ Complete | Shared partial; `active_page` var controls highlight |
+| Student + Admin dashboards | ✅ Complete | Last 10 reading + listening attempts shown |
+| Reading module — 9 question types | ✅ Complete | |
+| Reading — Answer Review mode | ✅ Complete | Mirrors listening review mode 1:1 |
+| Listening module — 5 question types | ✅ Complete | |
+| Listening — Transcript / Locate Answer | ✅ Complete | `has_transcript` flag + `{{answer}}[[N]]` markup |
+| Reading builder (admin 3-tab wizard) | ✅ Complete | |
+| Listening builder (admin 3-tab wizard) | ✅ Complete | |
+| Band score calculators | ✅ Complete | |
+
+---
+
+## 6. Test Content — What's Available & How to Restore
+
+> ⚠️ `scoremate.db` is gitignored. All scraped test JSONs ARE in the repo. Re-upload on new machine.
+
+### All scraped JSONs in repo (ready to upload)
+Path: `scripts/engnovate_scraper/output/scraped/`
+
+```
+cambridge-ielts-19-academic-reading-test-1.json   ← official Cambridge 19 answer keys
+cambridge-ielts-19-academic-reading-test-2.json
+cambridge-ielts-19-academic-reading-test-3.json
+cambridge-ielts-19-academic-reading-test-4.json
+cambridge-ielts-20-academic-reading-test-1.json   ← scraped from engnovate.com
+cambridge-ielts-20-academic-reading-test-2.json
+cambridge-ielts-20-academic-reading-test-3.json
+```
+
+### To re-populate DB on a new machine
+```bash
+# 1. Start the server
+python app.py
+
+# 2. Upload everything in one command
+python scripts/engnovate_scraper/2_upload.py
+
+# The uploader:
+# - Reads all JSONs from output/scraped/
+# - Logs in as test_admin@example.com / password123
+# - POSTs to http://127.0.0.1:5000/admin/reading/save
+# - Publishes each test automatically
+# - Logs results to output/upload_log.json
+```
+
+---
+
+## 7. Scraper Pipelines
+
+### Pipeline A — Engnovate Scraper (`scripts/engnovate_scraper/`)
+
+Scrapes Cambridge IELTS reading tests from `engnovate.com`.
+
+```bash
+# Step 1: build test URL list (already done — output/test_list.json exists)
+python scripts/engnovate_scraper/0_list_tests.py
+
+# Step 2: scrape a test (Playwright — requires visible Chrome, headless=False)
+python scripts/engnovate_scraper/1_scrape.py --slug cambridge-ielts-20-academic-reading-test-4
+
+# Step 3: upload to ScoreMate (server must be running)
+python scripts/engnovate_scraper/2_upload.py --slug cambridge-ielts-20-academic-reading-test-4
+```
+
+**Gotchas:**
+- Requires `headless=False` — Cloudflare blocks headless browsers
+- Admin credentials hardcoded in `2_upload.py`: `test_admin@example.com` / `password123`
+- Server URL hardcoded: `http://127.0.0.1:5000`
+
+### Pipeline B — Jumpinto Scraper (`scripts/jumpinto_scraper/`)
+
+Used for Cambridge IELTS 19 Academic. Site: `jumpinto.com`.
+
+**Key design decision:** Official Cambridge answer keys are embedded directly in `4_build_tests.py` (dict `OFFICIAL_ANSWERS`). We do NOT extract answers from the site UI — unreliable and complex. All passage/question data comes from the captured API responses in `output/api_responses/` (committed to repo).
+
+```bash
+# All API data already captured — just run the builder:
+python scripts/jumpinto_scraper/4_build_tests.py           # builds all 4 tests
+python scripts/jumpinto_scraper/4_build_tests.py --test 2  # single test
+
+# Then copy and upload:
+cp scripts/jumpinto_scraper/output/scraped/*.json scripts/engnovate_scraper/output/scraped/
+python scripts/engnovate_scraper/2_upload.py
+```
+
+**Jumpinto auth token** (expires 2027-07-28):
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL3d3dy5qdW1waW50by5jb20iLCJzdWIiOiI5T2Jxc2JhSUZaSHQyNjA4MjFCRCIsImlhdCI6MTc4ODgxMzYwOCwiZXhwIjoxODIwMzQ5NjA4LCJqdGkiOiI4NDY0M2ViOS03ZGMzLTRjODgtYjAzMC0xODFiMjQ4YmNjZWIifQ.7DD76i1S8vwkOpcZS8dxeHYqZ2v0NAugxR8EM3WWph4
+```
+Cookie name: `assessment_access_token`, domain: `www.jumpinto.com`
+
+**Cloudflare bypass:** Raw HTTP requests (even with JWT) get 403. Must use Playwright `headless=False`.
+
+---
+
+## 8. Critical Architecture Decisions (Do NOT change these)
+
+1. **No JS framework** — raw ES6+ only. Never add React, Vue, jQuery, Alpine.js, etc.
+2. **Icons: Tabler Icons only** — `<i class="ti ti-name">`. NOT Lucide, NOT Font Awesome
+3. **SPA pattern** — `index.html` has multiple `.section` divs; one visible at a time, toggled by `showSection()` in `main.js`
+4. **Answers always stripped** — both reading and listening APIs deep-copy + strip `answer`, `acceptable_answers`, `explanation`, `answer_location` before sending to students
+5. **Band score** — both reading and listening use the same IELTS raw→band table (0–40 → 0–9). See `reading_api.py` and `listening_api.py`
+6. **`test_json` is a SQLAlchemy JSON column** — Python dict in backend, JSON in frontend
+7. **Sidebar active state** — pass `active_page='key'` from Flask route; `sidebar.html` checks it
+8. **Student API response structure** — reading test JSON is nested: `response.test.data.parts[...]`
+9. **`[[N]]` markers** — used in `context_html` for all `*_completion` types; N must match question `number` field exactly
+10. **TFNG and YNNG share one builder modal** — radio button in `saveGroupConfig()` resolves which type to save
+
+---
+
+## 9. Reading Question Types (9 total)
+
+| Type key | Description | Key fields |
+|----------|-------------|------------|
+| `tfng` | True / False / Not Given | `questions[].text` (statement) |
+| `ynng` | Yes / No / Not Given | `questions[].text` (statement) |
+| `mcq_single` | Single or double MCQ | `questions[].options: [{letter, text}]` |
+| `matching_headings` | Match Roman numerals to headings | `option_pool: [{text}]`, `allow_reuse` |
+| `matching_information` | Match statements to paragraphs | `option_pool: [{letter, text}]`, `allow_reuse` |
+| `sentence_completion` | Complete sentences | `context_html` with `[[N]]`, `constraint` |
+| `note_completion` | Fill notes/forms | `context_html` with `[[N]]`, `constraint` |
+| `summary_completion` | Complete a summary (may have word bank) | `context_html` with `[[N]]`, optional `option_pool` |
+| `table_completion` | Fill a table | `context_html` with `[[N]]`, `constraint` |
+| `short_answer` | Free-text answer | `questions[].text` (question) |
+
+---
+
+## 10. Listening Question Types (5 total)
+
+| Type key | Description | Key fields |
+|----------|-------------|------------|
+| `form_completion` | Fill-in-the-blank form | `context_html` with `[[N]]`, `constraint` |
+| `note_completion` | Fill-in-the-blank notes | `context_html` with `[[N]]`, `constraint` |
+| `sentence_completion` | Complete sentences | `context_html` with `[[N]]`, `constraint` |
+| `mcq_multiple` | Multi-select MCQ | `options: [{letter, text}]`; answer is list `["B","C"]` |
+| `map_labelling` | Label a diagram | `diagram_url` on group; per-question `answer` is label text |
+
+**Transcript markup:** `{{answer text}}[[N]]` within the `transcript` string field on each part.
+
+---
+
+## 11. GitHub Repository
+
+**Repo:** `https://github.com/shovon74/scoremate-platform`
+**Branch:** `main`
+
+### Full new machine setup
+```bash
+git clone https://github.com/shovon74/scoremate-platform.git scoremate-platform
+cd scoremate-platform
+
+# Python env
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+# Playwright (for scrapers)
+pip install playwright
+playwright install chromium
+
+# Create .env
+cat > .env << EOF
+GEMINI_API_KEY=your_gemini_key_here
+FLASK_DEBUG=1
+EOF
+
+# Start server
+python app.py
+
+# Re-populate DB with all 7 reading tests
+python scripts/engnovate_scraper/2_upload.py
+
+# Promote yourself to superadmin (first register via /auth/register, then run this)
+python scripts/manage_roles.py
+```
+
+---
+
+## 12. Recent Commits & What Changed
+
+### 2026-09-20 (latest push — commit ae40e29)
+- **New**: `scripts/jumpinto_scraper/` — full pipeline for jumpinto.com scraping
+- **New**: Cambridge IELTS 19 Academic tests 1–4 (160 questions, official answer keys)
+- **New**: Cambridge IELTS 20 Academic test 3
+- **Updated**: `reading.css` — major CSS overhaul
+- **Updated**: `reading_renderer.js` — refactored rendering
+- **Updated**: `reading_api.py` — minor fix
+- **Updated**: engnovate_scraper `1_scrape.py`, `upload_log.json`
+
+### 2026-08-14 (commit 07176b2)
+- Refactored reading builder UI
+- Reading renderer DOM highlighting improvements
+- Scraper tools updated
+
+### Earlier commits
+- Full listening module (builder + renderer + API)
+- Reading module (builder + renderer + API + 9 question types)
+- Answer review mode for reading (mirrors listening)
+- Unified sidebar + navbar components

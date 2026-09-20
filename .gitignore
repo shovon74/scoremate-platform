@@ -12,9 +12,9 @@ __pycache__/
 out.txt
 full_models.txt
 
-# LLM Context
-LLM_CONTEXT.md
-CLAUDE.md
+# LLM Context (tracked — needed for new machine onboarding)
+# LLM_CONTEXT.md   ← removed from ignore: now tracked in git
+# CLAUDE.md        ← removed from ignore: now tracked in git
 
 # macOS
 .DS_Store

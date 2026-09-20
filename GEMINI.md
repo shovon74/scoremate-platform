@@ -554,6 +554,7 @@ listening_data = [{
 | Reading hub (browse + filter) | ✅ Complete |
 | Admin reading builder — all question types | ✅ Complete |
 | Admin reading builder — Image upload per question | ✅ Complete |
+| Reading — Answer Review mode | ✅ Complete |
 | Student dashboard reading history | ✅ Complete |
 | **Listening module — full stack** | ✅ Complete |
 | Listening test player (all 5 question types) | ✅ Complete |
@@ -563,16 +564,18 @@ listening_data = [{
 | Admin listening builder — Diagram image upload (map_labelling) | ✅ Complete |
 | Listening transcript / "Locate Answer" feature | ✅ Complete |
 | Student dashboard listening history | ✅ Complete |
-| **Engnovate scraper pipeline** | 🔄 In Progress |
+| **Engnovate scraper pipeline** | ✅ Active |
 | Scraper — test list discovery (28 tests Cambridge 14–20) | ✅ Complete |
-| Scraper — Playwright scraping (1_scrape.py) | 🔄 2/28 scraped |
-| Scraper — upload to DB (2_upload.py) | 🔄 1/28 uploaded |
+| Scraper — Cambridge IELTS 20 Academic (Tests 1,2,3) | ✅ Scraped & uploaded |
+| **Jumpinto scraper pipeline** | ✅ Complete |
+| Scraper — Cambridge IELTS 19 Academic (Tests 1,2,3,4) | ✅ Built & uploaded (official answer keys) |
+| Total reading tests in DB | 7 tests (IELTS 19 × 4 + IELTS 20 × 3) |
 
 ---
 
 ## Known Gotchas — Read Before Making Changes
 
-1. **`scoremate.db` not in git** — run `python app.py` once before any features work (tables auto-created including listening tables)
+1. **`scoremate.db` not in git** — run `python app.py` once before any features work (tables auto-created). On a new machine re-populate with `python scripts/engnovate_scraper/2_upload.py` — all 7 scraped test JSONs are in `scripts/engnovate_scraper/output/scraped/` in the repo.
 2. **Reading image uploads** → `static/images/reading_uploads/` | **Listening diagram uploads** → `static/images/listening/` | **Audio uploads** → `static/audio/listening_uploads/` — all created automatically on first upload
 3. **`test_json` is a JSON column** in SQLite — Flask-SQLAlchemy handles serialization; treat it as a Python dict in backend code
 4. **Band score mapping** lives in both `reading_api.py` and `listening_api.py` — same IELTS raw→band table (0–40 → 0–9)
@@ -587,7 +590,11 @@ listening_data = [{
 13. **Icons are Tabler Icons** (NOT Lucide) — use `<i class="ti ti-icon-name"></i>` syntax. Do not use Lucide class names.
 14. **Sidebar is a shared partial** — `templates/sidebar.html` is `{% include %}`-ed into both admin and student pages. Active state is driven by `active_page` template variable passed from the route.
 15. **Listening `has_transcript`** — when `True`, the submit API returns `transcripts: {part_number: "text with {{answer}}[[N]] markup"}`. The `{{...}}[[N]]` syntax highlights answer locations: text between `{{` and `}}` is the highlighted span, `[[N]]` is the question number.
-16. **Scraper pipeline** (`scripts/engnovate_scraper/`) uses Playwright (headless=False) to avoid bot detection on engnovate.com. Remembered question-type mappings are stored in `output/user_rules.json` across sessions.
+16. **Engnovate scraper** (`scripts/engnovate_scraper/`) uses Playwright (headless=False) to avoid bot detection. Remembered question-type mappings are stored in `output/user_rules.json` across sessions.
+17. **Jumpinto scraper** (`scripts/jumpinto_scraper/`) — jumpinto.com ALSO requires headless=False (Cloudflare). All API responses for Cambridge IELTS 19 are pre-captured in `output/api_responses/`. Run `4_build_tests.py` to rebuild JSONs; official answer keys are hardcoded in `OFFICIAL_ANSWERS` dict.
+18. **Student reading API response** is nested: `response.test.data.parts[...]` — the parts array is under `test.data`, NOT directly under `test`.
+19. **`2_upload.py` credentials** — hardcoded `http://127.0.0.1:5000` and `test_admin@example.com` / `password123`. Edit the constants at the top of the file if needed.
+20. **macOS port conflict** — AirPlay Receiver uses port 5000 by default. If Flask fails to start: System Settings → General → AirDrop & Handoff → disable AirPlay Receiver, OR run `flask run --port=5001`.
 
 ---
 
