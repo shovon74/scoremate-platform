@@ -296,6 +296,21 @@ def _clean_body_html(html: str) -> str:
     Keeps semantic tags: <p>, <strong>, <em>, <ul>, <li>, <table>, <tr>, <td>, <br>.
     Replaces <strong id="ielts-reading-question-number-N"> + sibling <input> with [[N]].
     """
+    # Step 0: Strip the DnD card panel if it leaked into the body HTML.
+    # (Q33-37 pattern: draggable word bank inside section-content div)
+    html = re.sub(
+        r'<div[^>]*class="[^"]*options-dnd-panel[^"]*"[^>]*>.*?</div>',
+        '', html, flags=re.I | re.S
+    )
+    html = re.sub(
+        r'<div[^>]*>\s*\n?\s*<p[^>]*class="[^"]*dnd-panel-instruction[^"]*".*?</div>',
+        '', html, flags=re.I | re.S
+    )
+    html = re.sub(
+        r'<div[^>]*draggable="true"[^>]*data-value="[^"]*"[^>]*>.*?</div>',
+        '', html, flags=re.I | re.S
+    )
+
     # Step 1a: Replace <strong id="ielts-reading-question-number-N">N</strong> <input ...> → [[N]]
     html = _QNUM_PAIR_RE.sub(lambda m: f"[[{m.group(1)}]]", html)
     # Step 1b: Fallback — any remaining <input aria-label="Question N"> → [[N]]
@@ -305,6 +320,24 @@ def _clean_body_html(html: str) -> str:
         r'<strong[^>]*id="ielts-reading-question-number-\d+"[^>]*>\d+</strong>',
         '', html, flags=re.I
     )
+
+    # Step 1d-v2: drop-zone span with data-question-number attribute.
+    html = re.sub(
+        r'<span\\b[^>]*\\bclass="[^"]*(?:options-drop-zone|dnd-zone)[^"]*"[^>]*'
+        r'data-question-number="(\\d+)"[^>]*>.*?</span>',
+        lambda m: f'[[{m.group(1)}]]', html, flags=re.I | re.S
+    )
+    html = re.sub(
+        r'<span\\b[^>]*data-question-number="(\\d+)"[^>]*'
+        r'\\bclass="[^"]*(?:options-drop-zone|dnd-zone)[^"]*"[^>]*>.*?</span>',
+        lambda m: f'[[{m.group(1)}]]', html, flags=re.I | re.S
+    )
+    # Step 1d-v3: ielts-reading-question-item SPAN inline in passage (Q33-37 DnD blank).
+    html = re.sub(
+        r'<span[^>]*id="ielts-reading-question-item-(\\d+)"[^>]*>.*?</span>',
+        lambda m: f'[[{m.group(1)}]]', html, flags=re.I | re.S
+    )
+
 
     # Step 2: Remove hidden inputs (DnD plumbing — no content value)
     html = re.sub(r'<input[^>]*type=["\']hidden["\'][^>]*/?>',  '', html, flags=re.I)

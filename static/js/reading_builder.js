@@ -734,7 +734,9 @@ function openGroupModal(type, groupId) {
   const titles = {
     tfng:                'True/False / Yes/No + Not Given Group',
     ynng:                'True/False / Yes/No + Not Given Group',
-    mcq_single:          'Multiple Choice Group',
+    mcq_single:          'Multiple Choice (Single Answer) Group',
+    mcq_choose_2:        'Multiple Choice (Choose TWO Letters) Group',
+    mcq_choose_3:        'Multiple Choice (Choose THREE Letters) Group',
     sentence_completion: 'Sentence Completion Group',
     note_completion:     'Note / Bullet Completion Group',
     summary_completion:  'Summary / Paragraph Completion Group',
@@ -1110,10 +1112,14 @@ function _configureQuestionModal(group, q) {
         <option value="NOT GIVEN"${q?.answer==='NOT GIVEN'?' selected':''}>NOT GIVEN</option>`;
       break;
 
-    case 'mcq_single': {
+    case 'mcq_single':
+    case 'mcq_choose_2':
+    case 'mcq_choose_3': {
       stemGroup.style.display     = '';
       stemLabel.textContent       = 'Question Stem *';
-      stemHint.textContent        = 'The question students read before choosing from the options.';
+      stemHint.textContent        = type === 'mcq_single'
+        ? 'The question students read before choosing one answer.'
+        : `The question students read before choosing ${type === 'mcq_choose_2' ? 'TWO' : 'THREE'} answers.`;
       mcqOptions.style.display    = '';
       answerDropGrp.style.display = '';
       answerTxtGrp.style.display  = 'none';
@@ -1243,7 +1249,7 @@ function saveQuestion() {
     if (!text)   { showToast('Question text is required.', 'error'); return; }
     if (!answer) { showToast('Correct answer is required.', 'error'); return; }
 
-  } else if (type === 'mcq_single') {
+  } else if (type === 'mcq_single' || type === 'mcq_choose_2' || type === 'mcq_choose_3') {
     text   = document.getElementById('qStem').value.trim();
     answer = document.getElementById('qCorrectAnswer').value;
     const optRows = document.querySelectorAll('#qMcqOptionsList .mcq-option-row');

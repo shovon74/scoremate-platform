@@ -1,0 +1,367 @@
+{
+  "buttons": [
+    {
+      "text": "",
+      "cls": "flex items-center justify-center w-5 h-5 rounded hover:bg-black/5 text-muted-foreground transition-colors",
+      "aria": null,
+      "title": "Switch timer mode",
+      "id": "",
+      "type": "button",
+      "rect": "{\"x\":754.7265625,\"y\":18,\"width\":20,\"height\":20,\"top\":18,\"right\":774.7265625,\"bottom\":38,\"left\":754.7265625}"
+    },
+    {
+      "text": "",
+      "cls": "\n          flex items-center justify-center\n          h-9 w-9\n          rounded-full\n          hover:bg-accent hover:text-accent-foreground\n          ",
+      "aria": "Current theme: Light Mode, click to switch",
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":1304,\"y\":10,\"width\":36,\"height\":36,\"top\":10,\"right\":1340,\"bottom\":46,\"left\":1304}"
+    },
+    {
+      "text": "",
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&",
+      "aria": null,
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":1348,\"y\":10,\"width\":36,\"height\":36,\"top\":10,\"right\":1384,\"bottom\":46,\"left\":1348}"
+    },
+    {
+      "text": "",
+      "cls": "gap-2 whitespace-nowrap text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([cl",
+      "aria": null,
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":1392,\"y\":8,\"width\":40,\"height\":40,\"top\":8,\"right\":1432,\"bottom\":48,\"left\":1392}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "1-0",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":398,\"width\":16,\"height\":16,\"top\":398,\"right\":760,\"bottom\":414,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "1-1",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":434,\"width\":16,\"height\":16,\"top\":434,\"right\":760,\"bottom\":450,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "1-2",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":470,\"width\":16,\"height\":16,\"top\":470,\"right\":760,\"bottom\":486,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "2-0",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":542,\"width\":16,\"height\":16,\"top\":542,\"right\":760,\"bottom\":558,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "2-1",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":578,\"width\":16,\"height\":16,\"top\":578,\"right\":760,\"bottom\":594,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "2-2",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":614,\"width\":16,\"height\":16,\"top\":614,\"right\":760,\"bottom\":630,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "3-0",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":686,\"width\":16,\"height\":16,\"top\":686,\"right\":760,\"bottom\":702,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "3-1",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":722,\"width\":16,\"height\":16,\"top\":722,\"right\":760,\"bottom\":738,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "3-2",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":758,\"width\":16,\"height\":16,\"top\":758,\"right\":760,\"bottom\":774,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "4-0",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":830,\"width\":16,\"height\":16,\"top\":830,\"right\":760,\"bottom\":846,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "4-1",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":866,\"width\":16,\"height\":16,\"top\":866,\"right\":760,\"bottom\":882,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "4-2",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":902,\"width\":16,\"height\":16,\"top\":902,\"right\":760,\"bottom\":918,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "5-0",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":974,\"width\":16,\"height\":16,\"top\":974,\"right\":760,\"bottom\":990,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "5-1",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1010,\"width\":16,\"height\":16,\"top\":1010,\"right\":760,\"bottom\":1026,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "5-2",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1046,\"width\":16,\"height\":16,\"top\":1046,\"right\":760,\"bottom\":1062,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "6-0",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1118,\"width\":16,\"height\":16,\"top\":1118,\"right\":760,\"bottom\":1134,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "6-1",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1154,\"width\":16,\"height\":16,\"top\":1154,\"right\":760,\"bottom\":1170,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "6-2",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1190,\"width\":16,\"height\":16,\"top\":1190,\"right\":760,\"bottom\":1206,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "7-0",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1286,\"width\":16,\"height\":16,\"top\":1286,\"right\":760,\"bottom\":1302,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "7-1",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1322,\"width\":16,\"height\":16,\"top\":1322,\"right\":760,\"bottom\":1338,\"left\":744}"
+    },
+    {
+      "text": "",
+      "cls": "border-input text-primary focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 ",
+      "aria": null,
+      "title": null,
+      "id": "7-2",
+      "type": "button",
+      "rect": "{\"x\":744,\"y\":1358,\"width\":16,\"height\":16,\"top\":1358,\"right\":760,\"bottom\":1374,\"left\":744}"
+    },
+    {
+      "text": "Listening",
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:op",
+      "aria": null,
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":569.5703125,\"y\":856,\"width\":86.8671875,\"height\":36,\"top\":856,\"right\":656.4375,\"bottom\":892,\"left\":569.5703125}"
+    },
+    {
+      "text": "",
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:op",
+      "aria": null,
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":672.4375,\"y\":856,\"width\":36,\"height\":36,\"top\":856,\"right\":708.4375,\"bottom\":892,\"left\":672.4375}"
+    },
+    {
+      "text": "2",
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:op",
+      "aria": null,
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":708.4375,\"y\":856,\"width\":36,\"height\":36,\"top\":856,\"right\":744.4375,\"bottom\":892,\"left\":708.4375}"
+    },
+    {
+      "text": "3",
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:op",
+      "aria": null,
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":744.4375,\"y\":856,\"width\":36,\"height\":36,\"top\":856,\"right\":780.4375,\"bottom\":892,\"left\":744.4375}"
+    },
+    {
+      "text": "Writing",
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:op",
+      "aria": null,
+      "title": null,
+      "id": "",
+      "type": "submit",
+      "rect": "{\"x\":796.4375,\"y\":856,\"width\":73.9921875,\"height\":36,\"top\":856,\"right\":870.4296875,\"bottom\":892,\"left\":796.4375}"
+    }
+  ],
+  "svgs": [
+    {
+      "parent_cls": "flex items-center justify-center w-5 h-5 rounded hover:bg-black/5 text-muted-foreground transition-colors",
+      "parent_tag": "BUTTON",
+      "parent_aria": null,
+      "parent_title": "Switch timer mode",
+      "parent_role": null,
+      "grandparent_cls": "flex items-center gap-1",
+      "svg_cls": "lucide lucide-chevron-down w-3 h-3",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucid"
+    },
+    {
+      "parent_cls": "\n          flex items-center justify-center\n          h-9 w-9\n          rounded-full\n          hover:bg-accent hover:text-accent-foreground\n          ",
+      "parent_tag": "BUTTON",
+      "parent_aria": "Current theme: Light Mode, click to switch",
+      "parent_title": null,
+      "parent_role": null,
+      "grandparent_cls": "relative group ",
+      "svg_cls": "lucide lucide-sun h-5 w-5",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide luc"
+    },
+    {
+      "parent_cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&",
+      "parent_tag": "BUTTON",
+      "parent_aria": null,
+      "parent_title": null,
+      "parent_role": null,
+      "grandparent_cls": "flex items-center gap-2 flex-shrink-0",
+      "svg_cls": "lucide lucide-mail h-5 w-5",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucid"
+    },
+    {
+      "parent_cls": "cursor-pointer",
+      "parent_tag": "DIV",
+      "parent_aria": null,
+      "parent_title": null,
+      "parent_role": null,
+      "grandparent_cls": "flex items-center gap-2 mr-2",
+      "svg_cls": "lucide lucide-sticky-note h-5 w-5",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"luci"
+    },
+    {
+      "parent_cls": "cursor-pointer",
+      "parent_tag": "DIV",
+      "parent_aria": null,
+      "parent_title": null,
+      "parent_role": null,
+      "grandparent_cls": "flex items-center gap-2 mr-2",
+      "svg_cls": "lucide lucide-book-a h-5 w-5",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucid"
+    },
+    {
+      "parent_cls": "cursor-pointer",
+      "parent_tag": "DIV",
+      "parent_aria": null,
+      "parent_title": null,
+      "parent_role": null,
+      "grandparent_cls": "flex items-center gap-2 mr-2",
+      "svg_cls": "lucide lucide-lightbulb",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucid"
+    },
+    {
+      "parent_cls": "answer-eraser flex items-center gap-0.5",
+      "parent_tag": "DIV",
+      "parent_aria": null,
+      "parent_title": "Clear answers",
+      "parent_role": null,
+      "grandparent_cls": "flex justify-end items-center pr-2 gap-2",
+      "svg_cls": "lucide lucide-eraser",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucid"
+    },
+    {
+      "parent_cls": "answer-eraser flex items-center gap-0.5",
+      "parent_tag": "DIV",
+      "parent_aria": null,
+      "parent_title": "Clear answers",
+      "parent_role": null,
+      "grandparent_cls": "flex justify-end items-center pr-2 gap-2",
+      "svg_cls": "lucide lucide-chevron-down",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucid"
+    },
+    {
+      "parent_cls": "animate-spin",
+      "parent_tag": "SPAN",
+      "parent_aria": null,
+      "parent_title": null,
+      "parent_role": null,
+      "grandparent_cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium trans",
+      "svg_cls": "lucide lucide-key",
+      "svg_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucid"
+    }
+  ],
+  "fixed_els": []
+}

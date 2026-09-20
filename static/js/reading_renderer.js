@@ -8,18 +8,18 @@
    Module State
 ──────────────────────────────────────────────────────────── */
 const ReadingTest = {
-  testData:      null,   // full test JSON from API
-  currentPart:   0,      // 0-indexed part
+  testData: null,   // full test JSON from API
+  currentPart: 0,      // 0-indexed part
   timeLimitSecs: 60 * 60,
   timeRemaining: 60 * 60,
   timerInterval: null,
-  answers:       {},     // { q_number: user_answer }
-  startTime:     null,
+  answers: {},     // { q_number: user_answer }
+  startTime: null,
   // Review-mode state
-  submitted:     false,
-  _results:      null,   // array from submit API
-  _resultsMap:   null,   // { q_number: result_object }
-  _band:         null,
+  submitted: false,
+  _results: null,   // array from submit API
+  _resultsMap: null,   // { q_number: result_object }
+  _band: null,
 };
 
 /* ────────────────────────────────────────────────────────────
@@ -56,7 +56,7 @@ window.initReadingTest = async function (slug) {
     if (!res.ok) throw new Error(res.statusText);
     const json = await res.json();
     if (!json.success) throw new Error(json.error || 'Failed to load test');
-    if (!json.test)    throw new Error('Test data not found in API response');
+    if (!json.test) throw new Error('Test data not found in API response');
     if (!json.test.data) throw new Error('Test content (data) missing from API response. Please contact support.');
 
     ReadingTest.testData = json.test;
@@ -80,7 +80,7 @@ window.initReadingTest = async function (slug) {
 /* ────────────────────────────────────────────────────────────
    Part Tabs
 ──────────────────────────────────────────────────────────── */
-function _buildPartTabs () {
+function _buildPartTabs() {
   const parts = ReadingTest.testData?.data?.parts || [];
   const headerTabs = document.getElementById('readingPartTabs');
   const bottomTabs = document.getElementById('readingBottomPartTabs');
@@ -100,7 +100,7 @@ function _buildPartTabs () {
   });
 }
 
-function _switchPart (partIndex) {
+function _switchPart(partIndex) {
   ReadingTest.currentPart = partIndex;
   const parts = ReadingTest.testData?.data?.parts || [];
   const part = parts[partIndex];
@@ -133,7 +133,7 @@ function _stripPassageMarkup(text) {
   return String(text || '').replace(/\{\{(.*?)\}\}\[\[(\d+)\]\]/gs, '$1');
 }
 
-function _renderPassage (passage) {
+function _renderPassage(passage) {
   if (!passage) { _setPassage(''); return; }
 
   let html = '';
@@ -158,7 +158,7 @@ function _renderPassage (passage) {
 /* ────────────────────────────────────────────────────────────
    Question Group Shell Renderer  (patterns wired in Step 5+)
 ──────────────────────────────────────────────────────────── */
-function _renderQuestionGroups (groups) {
+function _renderQuestionGroups(groups) {
   if (!groups.length) {
     _setQuestions('<p class="questions-loading">No questions for this part.</p>');
     return;
@@ -207,12 +207,12 @@ window.renderQuestionGroup = function (group) {
     case 'matching_headings':
     case 'matching_sentence_endings':
       return _renderDropdown(group);
-    case 'summary_completion':    return _renderSummaryCompletion(group);
-    case 'note_completion':       return _renderNoteCompletion(group);
-    case 'sentence_completion':   return _renderSentenceCompletion(group);
-    case 'table_completion':      return _renderTableCompletion(group);
+    case 'summary_completion': return _renderSummaryCompletion(group);
+    case 'note_completion': return _renderNoteCompletion(group);
+    case 'sentence_completion': return _renderSentenceCompletion(group);
+    case 'table_completion': return _renderTableCompletion(group);
     case 'flow_chart_completion': return _renderFlowChartCompletion(group);
-    case 'short_answer':          return _renderShortAnswer(group);
+    case 'short_answer': return _renderShortAnswer(group);
     case 'diagram_labeling':
       return _renderDiagram(group);
     default:
@@ -230,18 +230,18 @@ window.renderQuestionGroup = function (group) {
  */
 const _RADIO_FIXED_OPTS = {
   tfng: [
-    { letter: 'A', text: 'TRUE',      value: 'TRUE'      },
-    { letter: 'B', text: 'FALSE',     value: 'FALSE'     },
+    { letter: 'A', text: 'TRUE', value: 'TRUE' },
+    { letter: 'B', text: 'FALSE', value: 'FALSE' },
     { letter: 'C', text: 'NOT GIVEN', value: 'NOT GIVEN' },
   ],
   ynng: [
-    { letter: 'A', text: 'YES',       value: 'YES'       },
-    { letter: 'B', text: 'NO',        value: 'NO'        },
+    { letter: 'A', text: 'YES', value: 'YES' },
+    { letter: 'B', text: 'NO', value: 'NO' },
     { letter: 'C', text: 'NOT GIVEN', value: 'NOT GIVEN' },
   ],
 };
 
-function _renderRadio (group) {
+function _renderRadio(group) {
   const fixedOpts = _RADIO_FIXED_OPTS[group.type] || null;
 
   let html = '';
@@ -249,11 +249,11 @@ function _renderRadio (group) {
     const opts = fixedOpts
       ? fixedOpts
       : (q.options || []).map(o => ({
-          letter:  o.letter,
-          text:    o.text,
-          subtext: o.subtext || '',
-          value:   o.letter,
-        }));
+        letter: o.letter,
+        text: o.text,
+        subtext: o.subtext || '',
+        value: o.letter,
+      }));
 
     const optionsHtml = opts.map(o => {
       const inputId = `q_${q.number}_${o.letter.toLowerCase()}`;
@@ -288,10 +288,10 @@ function _renderRadio (group) {
 }
 
 /* ─ Stub Renderers (placeholder until Step 5) ─────────────── */
-function _renderRadioStub (group) {
-  const labels = group.type === 'tfng'  ? ['TRUE', 'FALSE', 'NOT GIVEN']
-               : group.type === 'ynng'  ? ['YES', 'NO', 'NOT GIVEN']
-               : null; // mcq_single uses group.questions[].options
+function _renderRadioStub(group) {
+  const labels = group.type === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN']
+    : group.type === 'ynng' ? ['YES', 'NO', 'NOT GIVEN']
+      : null; // mcq_single uses group.questions[].options
 
   let html = '';
   (group.questions || []).forEach(q => {
@@ -322,90 +322,126 @@ function _renderRadioStub (group) {
 ──────────────────────────────────────────────────────────── */
 
 /**
- * Called on every checkbox change.
- * - Collects all checked values for this question group.
- * - If at max: disables every unchecked box in the group.
- * - Below max: re-enables all boxes.
- * - Saves comma-joined answer string (e.g. "A,C").
+ * Called on every checkbox change for mcq_choose_2 / mcq_choose_3.
+ *
+ * Reads data-qnums (comma-separated list of all question numbers in the group,
+ * e.g. "23,24") and data-max (maximum selections allowed).
+ *
+ * Behaviour:
+ *  - Enforces max-selection limit: disables uncheckable boxes once limit hit.
+ *  - Saves answers individually per question number:
+ *      Sort selected letters alphabetically → first → Q[0], second → Q[1], …
+ *      Unselected slots get an empty string (unanswered).
+ *  - Also updates the answered-pill state for each question number.
  */
 window._onCheckboxChange = function (el) {
   const groupId = el.dataset.groupid;
-  const qNum    = el.dataset.qnum;
-  const max     = parseInt(el.dataset.max);
+  const qnums   = el.dataset.qnums.split(',').map(n => parseInt(n.trim(), 10));
+  const max     = parseInt(el.dataset.max, 10);
 
-  // All checkboxes in this question group
-  const allBoxes = document.querySelectorAll(
-    `input[type="checkbox"][data-groupid="${groupId}"]`
+  // All checkboxes belonging to this visual group
+  const allBoxes = Array.from(
+    document.querySelectorAll(`input[type="checkbox"][data-groupid="${groupId}"]`)
   );
-  const checked = Array.from(allBoxes).filter(cb => cb.checked);
+  const checked = allBoxes.filter(cb => cb.checked);
   const count   = checked.length;
 
+  // Enforce max: disable unchecked boxes when limit is reached
   allBoxes.forEach(cb => {
     if (!cb.checked) {
       cb.disabled = count >= max;
-      // Reflect disabled state on label
-      const label = cb.closest('.checkbox-option');
-      if (label) label.classList.toggle('checkbox-disabled', count >= max);
+      const row = cb.closest('.checkbox-option');
+      if (row) row.classList.toggle('checkbox-disabled', count >= max);
     } else {
       cb.disabled = false;
-      const label = cb.closest('.checkbox-option');
-      if (label) label.classList.remove('checkbox-disabled');
+      const row = cb.closest('.checkbox-option');
+      if (row) row.classList.remove('checkbox-disabled');
     }
   });
 
-  // Save answer as sorted comma-separated letters
-  const answer = checked.map(cb => cb.value).sort().join(',');
-  ReadingAnswers.set(qNum, answer);
+  // Sort selected letters and assign one letter per question number.
+  // Unselected slots get '' (empty = unanswered for that Q number).
+  const selected = checked.map(cb => cb.value).sort();
+  qnums.forEach((qnum, idx) => {
+    ReadingAnswers.set(qnum, selected[idx] || '');
+  });
 };
 
 /**
  * Render mcq_choose_2 / mcq_choose_3.
- * All questions in the group share a pool of options (q.options[]).
- * Each question is rendered independently with its own checkbox set.
+ *
+ * All questions in the group are displayed as ONE visual block:
+ *   [23][24]  Which TWO...?  (number badges side-by-side then stem)
+ *   [A] □  option text
+ *   [B] □  option text
+ *   ...
+ *
+ * A red warning banner is shown instead if the question count does not match
+ * the expected number (mcq_choose_2 → 2, mcq_choose_3 → 3). This flags
+ * scraping errors without crashing the page.
  */
-function _renderCheckbox (group) {
-  const max     = group.max_selections
-                    || (group.type === 'mcq_choose_2' ? 2 : 3);
-  const word    = max === 2 ? 'TWO' : 'THREE';
-  const groupId = group.group_id || `grp_${Math.random().toString(36).slice(2)}`;
+function _renderCheckbox(group) {
+  const questions = group.questions || [];
+  const max       = group.type === 'mcq_choose_2' ? 2 : 3;
+  const word      = max === 2 ? 'TWO' : 'THREE';
+  const groupId   = group.group_id || `grp_${Math.random().toString(36).slice(2)}`;
 
-  let html = '';
+  // ── Scraping error guard ─────────────────────────────────────
+  if (questions.length !== max) {
+    const nums = questions.map(q => q.number).join(', ');
+    return `
+      <div class="mcq-choose-error">
+        ⚠️ Scraping error: expected ${max} questions for ${group.type}
+        but got ${questions.length}${nums ? ` (Q${nums})` : ''}.
+        Please re-scrape this test.
+      </div>`;
+  }
 
-  (group.questions || []).forEach(q => {
-    const opts = q.options || [];
+  // All question numbers in this group (e.g. [23, 24])
+  const allNums   = questions.map(q => q.number);
+  const qnumsAttr = allNums.join(',');
 
-    const optionsHtml = opts.map(o => {
-      const inputId = `q_${q.number}_${_esc(o.letter).toLowerCase()}`;
-      return `
-        <div class="checkbox-option" id="cb-row-${inputId}">
+  // Use options and stem from the first question (all questions share identical options)
+  const opts = questions[0].options || [];
+  const stem = (questions.find(q => q.text && q.text.trim()) || {}).text || '';
+  const lastLetter = opts[opts.length - 1]?.letter || 'E';
+
+  // Number badges — one per question number
+  const numBadges = allNums.map(n =>
+    `<span class="question-number" id="q-${n}">${n}</span>`
+  ).join('');
+
+  // Option rows — one shared list, letter circle THEN checkbox THEN text
+  const optionsHtml = opts.map(o => {
+    const inputId = `q_${allNums[0]}_${_esc(o.letter).toLowerCase()}`;
+    return `
+      <div class="checkbox-option" id="cb-row-${inputId}">
+        <label for="${inputId}" class="option-label">
+          <span class="option-letter">${_esc(o.letter)}</span>
           <input type="checkbox"
                  id="${inputId}"
-                 name="q_${q.number}"
+                 name="q_group_${_esc(groupId)}"
                  value="${_esc(o.letter)}"
-                 data-qnum="${q.number}"
+                 data-qnums="${_esc(qnumsAttr)}"
                  data-max="${max}"
                  data-groupid="${_esc(groupId)}"
                  onchange="_onCheckboxChange(this)">
-          <label for="${inputId}" class="option-label">
-            <span class="option-letter">${_esc(o.letter)}</span>
-            <span class="option-text">${_esc(o.text || '')}</span>
-          </label>
-        </div>`;
-    }).join('');
-
-    html += `
-      <div class="question-item" id="q-${q.number}">
-        <div class="question-text-inline">
-          <span class="question-number">${q.number}</span>
-          <span class="question-stem">${_esc(q.text || '')}</span>
-        </div>
-        <div class="checkbox-instruction">Choose <strong>${word}</strong> letters, <strong>A–${_esc(opts[opts.length - 1]?.letter || 'E')}</strong>.</div>
-        <div class="checkbox-group">${optionsHtml}</div>
+          <span class="option-text">${_esc(o.text || '')}</span>
+        </label>
       </div>`;
-  });
+  }).join('');
 
-  return html;
+  return `
+    <div class="question-item mcq-choose-group">
+      <div class="question-text-inline">
+        ${numBadges}
+        <span class="question-stem">${_esc(stem)}</span>
+      </div>
+      <div class="checkbox-instruction">Choose <strong>${word}</strong> letters, <strong>A–${_esc(lastLetter)}</strong>.</div>
+      <div class="checkbox-group">${optionsHtml}</div>
+    </div>`;
 }
+
 
 /* ────────────────────────────────────────────────────────────
    Pattern 3: Dropdown / Matching
@@ -414,17 +450,17 @@ function _renderCheckbox (group) {
 ──────────────────────────────────────────────────────────── */
 
 /** Roman numeral conversion (1-20) */
-const _ROMAN = ['', 'i','ii','iii','iv','v','vi','vii','viii','ix','x',
-                    'xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','xx'];
-function _toRoman (n) { return _ROMAN[n] || String(n); }
+const _ROMAN = ['', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x',
+  'xi', 'xii', 'xiii', 'xiv', 'xv', 'xvi', 'xvii', 'xviii', 'xix', 'xx'];
+function _toRoman(n) { return _ROMAN[n] || String(n); }
 
 /**
  * Build the option pool HTML chip-list.
  * For matching_headings, pool items show Roman numerals.
  * For others, pool items show the letter + period + text chip.
  */
-function _buildPoolHtml (group) {
-  const pool      = group.option_pool || [];
+function _buildPoolHtml(group) {
+  const pool = group.option_pool || [];
   const poolLabel = group.option_pool_label || 'List of Options';
   const isHeadings = group.type === 'matching_headings';
 
@@ -438,7 +474,6 @@ function _buildPoolHtml (group) {
 
   return `
     <div class="option-pool-box">
-      <div class="pool-label">${_esc(poolLabel)}</div>
       <div class="pool-items">${chips}</div>
     </div>`;
 }
@@ -448,12 +483,12 @@ function _buildPoolHtml (group) {
  * For matching_headings, options are Roman numerals.
  * For all others, options are the pool letters (A, B, C…).
  */
-function _buildDropdownHtml (group, qNum) {
+function _buildDropdownHtml(group, qNum) {
   const pool = group.option_pool || [];
   const isHeadings = group.type === 'matching_headings';
 
   const options = pool.map((o, idx) => {
-    const val   = isHeadings ? _toRoman(idx + 1) : _esc(o.letter);
+    const val = isHeadings ? _toRoman(idx + 1) : _esc(o.letter);
     const label = isHeadings
       ? `${_toRoman(idx + 1)}. ${_esc(o.text)}`
       : `${_esc(o.letter)}&nbsp;&nbsp;${_esc(o.text)}`;
@@ -476,10 +511,10 @@ function _buildDropdownHtml (group, qNum) {
  * matching_headings       — Choose Roman numeral heading for each section
  * matching_sentence_endings — Sentence beginnings matched to endings in pool
  */
-function _renderDropdown (group) {
-  const pool      = group.option_pool || [];
+function _renderDropdown(group) {
+  const pool = group.option_pool || [];
   const allowReuse = group.allow_reuse === true;
-  const questions  = group.questions || [];
+  const questions = group.questions || [];
 
   // ── Option pool box ──────────────────────────────────────
   let html = _buildPoolHtml(group);
@@ -529,7 +564,7 @@ function _renderDropdown (group) {
   return html;
 }
 
-function _renderTextInputStub (group) {
+function _renderTextInputStub(group) {
   let html = '';
   (group.questions || []).forEach(q => {
     html += `
@@ -561,12 +596,12 @@ function _renderTextInputStub (group) {
  *   group.questions      — [{number, text, answer}]
  *     q.text is the label shown beside the input, e.g. "Label 20" or a placement hint
  */
-function _renderDiagram (group) {
-  const questions  = group.questions  || [];
-  const pool       = group.option_pool || [];
+function _renderDiagram(group) {
+  const questions = group.questions || [];
+  const pool = group.option_pool || [];
   const answerType = group.answer_type || 'text';
-  const imageUrl   = group.image_url   || '';
-  const caption    = group.image_caption || '';
+  const imageUrl = group.image_url || '';
+  const caption = group.image_caption || '';
 
   // ── Image block ──────────────────────────────────────────
   let html = '<div class="diagram-image-wrapper">';
@@ -609,14 +644,14 @@ function _renderDiagram (group) {
       input = `<input type="text" class="completion-input diagram-input"
                       data-qnum="${q.number}"
                       placeholder="answer"
-                      oninput="ReadingAnswers.set(${q.number}, this.value)">` ;
+                      oninput="ReadingAnswers.set(${q.number}, this.value)">`;
     }
 
     html += `
       <div class="question-item diagram-label-row" id="q-${q.number}">
         <div class="question-text-inline">
           <span class="question-number">${q.number}</span>
-          ${ q.text ? `<span class="question-stem">${_esc(q.text)}</span>` : '' }
+          ${q.text ? `<span class="question-stem">${_esc(q.text)}</span>` : ''}
           ${input}
         </div>
       </div>`;
@@ -631,24 +666,73 @@ function _renderDiagram (group) {
 ──────────────────────────────────────────────────────────── */
 
 /**
- * Replace [[N]] markers in an HTML string with inline <input> elements.
- * context_html is admin-authored content — trusted, not user input.
+ * Replace [[N]] markers with inline text <input> elements.
+ * context_html is admin-authored — trusted, not user input.
  */
-function _replaceBlankMarkers (html) {
+function _replaceBlankMarkers(html) {
   return html.replace(/\[\[(\d+)\]\]/g, (_, n) =>
     `<input type="text" class="completion-input" data-qnum="${n}" ` +
     `placeholder="${n}" oninput="ReadingAnswers.set(${n}, this.value)">`
   );
 }
 
-/** summary_completion — paragraph(s) of text with inline blanks */
-function _renderSummaryCompletion (group) {
+/**
+ * Replace [[N]] markers with inline [number-badge][<select>] elements.
+ * Used when the group has an option_pool (word/letter bank).
+ * The select's option values are the pool letters (A, B, C…).
+ */
+function _replaceBlankMarkersWithSelect(html, pool) {
+  const optionsHtml =
+    `<option value="" disabled selected></option>` +
+    pool.map(o => `<option value="${_esc(o.letter)}">${_esc(o.letter)}</option>`).join('');
+
+  return html.replace(/\[\[(\d+)\]\]/g, (_, n) =>
+    `<span class="pool-blank-wrap" id="q-${n}">` +
+    `<span class="pool-blank-num">${n}</span>` +
+    `<select class="pool-blank-select" data-qnum="${n}" ` +
+    `onchange="ReadingAnswers.set(${n}, this.value)">${optionsHtml}</select>` +
+    `</span>`
+  );
+}
+
+/**
+ * Build the bordered option-pool box shown above the passage.
+ * Matches the SS layout: single bordered box, options listed as "A.  text".
+ */
+function _buildPoolBox(pool) {
+  if (!pool || !pool.length) return '';
+  const rows = pool.map(o =>
+    `<div class="pool-box-row"><span class="pool-box-letter">${_esc(o.letter)}.</span><span class="pool-box-text">${_esc(o.text)}</span></div>`
+  ).join('');
+  return `<div class="pool-option-box">${rows}</div>`;
+}
+
+/**
+ * summary_completion — two modes:
+ *  Pool mode  (option_pool present): bordered pool box + passage with inline <select> dropdowns
+ *  Text mode  (no pool):             passage with inline text <input> elements (existing behaviour)
+ */
+function _renderSummaryCompletion(group) {
+  const pool = group.option_pool || [];
+  if (pool.length > 0) {
+    const poolBox = _buildPoolBox(pool);
+    const ctx    = _replaceBlankMarkersWithSelect(group.context_html || '', pool);
+    return poolBox + `<div class="completion-context-box pool-completion">${ctx}</div>`;
+  }
   const ctx = _replaceBlankMarkers(group.context_html || '');
   return `<div class="completion-context-box">${ctx}</div>`;
 }
 
-/** note_completion — notes / bullet list with inline blanks */
-function _renderNoteCompletion (group) {
+/**
+ * note_completion — same dual-mode as summary_completion.
+ */
+function _renderNoteCompletion(group) {
+  const pool = group.option_pool || [];
+  if (pool.length > 0) {
+    const poolBox = _buildPoolBox(pool);
+    const ctx    = _replaceBlankMarkersWithSelect(group.context_html || '', pool);
+    return poolBox + `<div class="completion-context-box pool-completion">${ctx}</div>`;
+  }
   const ctx = _replaceBlankMarkers(group.context_html || '');
   return `<div class="completion-context-box">${ctx}</div>`;
 }
@@ -657,7 +741,7 @@ function _renderNoteCompletion (group) {
  *  1. context_html present  → render as a note/summary block (same as note_completion)
  *  2. context_html absent   → render each question as a standalone sentence with inline blank
  */
-function _renderSentenceCompletion (group) {
+function _renderSentenceCompletion(group) {
   if (group.context_html && group.context_html.trim()) {
     // Shared-block mode: the note body contains all [[N]] markers
     const ctx = _replaceBlankMarkers(group.context_html);
@@ -679,19 +763,19 @@ function _renderSentenceCompletion (group) {
 }
 
 /** table_completion — context_html is an HTML <table> with [[N]] blanks in cells */
-function _renderTableCompletion (group) {
+function _renderTableCompletion(group) {
   const ctx = _replaceBlankMarkers(group.context_html || '');
   return `<div class="table-completion-wrapper">${ctx}</div>`;
 }
 
 /** flow_chart_completion — context_html contains .flowchart-box / .flowchart-arrow divs */
-function _renderFlowChartCompletion (group) {
+function _renderFlowChartCompletion(group) {
   const ctx = _replaceBlankMarkers(group.context_html || '');
   return `<div class="flowchart-container">${ctx}</div>`;
 }
 
 /** short_answer — question text shown, answer input rendered below */
-function _renderShortAnswer (group) {
+function _renderShortAnswer(group) {
   let html = '';
   (group.questions || []).forEach(q => {
     html += `
@@ -715,38 +799,27 @@ function _renderShortAnswer (group) {
    Answer Tracking
 ──────────────────────────────────────────────────────────── */
 window.ReadingAnswers = {
-  set (qNum, value) {
+  set(qNum, value) {
     ReadingTest.answers[String(qNum)] = value;
     _updatePill(qNum, value !== '');
   }
 };
 
-function _attachAnswerListeners () {
-  // Checkbox max-selection enforcement
-  document.querySelectorAll('input[type="checkbox"][data-max]').forEach(cb => {
-    cb.addEventListener('change', () => {
-      const name  = cb.name;
-      const max   = parseInt(cb.dataset.max);
-      const qNum  = cb.dataset.qnum;
-      const group = document.querySelectorAll(`input[name="${name}"]:checked`);
-      if (group.length > max) { cb.checked = false; return; }
-      const selected = Array.from(document.querySelectorAll(`input[name="${name}"]:checked`))
-                            .map(el => el.value).join(',');
-      ReadingAnswers.set(qNum, selected);
-    });
-  });
+function _attachAnswerListeners() {
+  // Checkbox answer-saving is handled inline via _onCheckboxChange (data-qnums).
+  // No additional listener needed here.
 }
 
 /* ────────────────────────────────────────────────────────────
    Question Pills
 ──────────────────────────────────────────────────────────── */
-function _getAllQuestionNumbers (groups) {
+function _getAllQuestionNumbers(groups) {
   const nums = [];
   groups.forEach(g => (g.questions || []).forEach(q => nums.push(q.number)));
   return nums;
 }
 
-function _buildPills (numbers) {
+function _buildPills(numbers) {
   const container = document.getElementById('readingQuestionPills');
   if (!container) return;
   container.innerHTML = numbers.map(n =>
@@ -755,7 +828,7 @@ function _buildPills (numbers) {
   ).join('');
 }
 
-function _updatePill (qNum, answered) {
+function _updatePill(qNum, answered) {
   const pill = document.getElementById(`pill-${qNum}`);
   if (pill) pill.classList.toggle('answered', answered);
 }
@@ -768,7 +841,7 @@ window._scrollToQuestion = function (qNum) {
 /* ────────────────────────────────────────────────────────────
    Timer
 ──────────────────────────────────────────────────────────── */
-function _startTimer () {
+function _startTimer() {
   clearInterval(ReadingTest.timerInterval);
   _renderTimer();
   ReadingTest.timerInterval = setInterval(() => {
@@ -781,7 +854,7 @@ function _startTimer () {
   }, 1000);
 }
 
-function _renderTimer () {
+function _renderTimer() {
   const el = document.getElementById('readingTimer');
   if (!el) return;
   const t = ReadingTest.timeRemaining;
@@ -793,7 +866,7 @@ function _renderTimer () {
   else if (t <= 600) el.classList.add('warning');
 }
 
-function _handleTimeUp () {
+function _handleTimeUp() {
   _showModal(
     'Time is up! Your answers will be submitted now.',
     () => _submitTest(),   // OK
@@ -815,7 +888,7 @@ window.submitReadingTest = async function () {
   );
 };
 
-async function _submitTest () {
+async function _submitTest() {
   if (ReadingTest.submitted) return;
   ReadingTest.submitted = true;
   clearInterval(ReadingTest.timerInterval);
@@ -830,8 +903,8 @@ async function _submitTest () {
     const data = await res.json();
     if (data.success) {
       // Store results for review mode
-      ReadingTest._results  = data.results || [];
-      ReadingTest._band     = data.band_score;
+      ReadingTest._results = data.results || [];
+      ReadingTest._band = data.band_score;
       const rMap = {};
       (data.results || []).forEach(r => { rMap[r.number] = r; });
       ReadingTest._resultsMap = rMap;
@@ -847,18 +920,18 @@ async function _submitTest () {
   }
 }
 
-function _showScoreOverlay (result) {
+function _showScoreOverlay(result) {
   const overlay = document.getElementById('readingScoreOverlay');
   if (!overlay) return;
   const { score, total, band_score, time_taken } = result;
   const pct = Math.round((score / (total || 1)) * 100);
 
-  overlay.querySelector('.rs-score-num').textContent   = score;
+  overlay.querySelector('.rs-score-num').textContent = score;
   overlay.querySelector('.rs-score-denom').textContent = `/ ${total}`;
-  overlay.querySelector('.rs-band-val').textContent    = (band_score || 0).toFixed(1);
-  overlay.querySelector('.rs-pct-val').textContent     = `${pct}%`;
+  overlay.querySelector('.rs-band-val').textContent = (band_score || 0).toFixed(1);
+  overlay.querySelector('.rs-pct-val').textContent = `${pct}%`;
   const t = time_taken || 0;
-  overlay.querySelector('.rs-time-val').textContent    = `${Math.floor(t / 60)}m ${t % 60}s`;
+  overlay.querySelector('.rs-time-val').textContent = `${Math.floor(t / 60)}m ${t % 60}s`;
 
   // Animate the score ring
   const ring = overlay.querySelector('.rs-score-ring');
@@ -885,7 +958,7 @@ window.exitReadingTest = function () {
   // Remove review wrapper if present
   document.getElementById('rs-review-wrap')?.remove();
   // Restore original test shell elements visibility
-  ['readingTestContainer','reading-header','reading-bottom-nav'].forEach(id => {
+  ['readingTestContainer', 'reading-header', 'reading-bottom-nav'].forEach(id => {
     const el = document.getElementById(id) || document.querySelector('.' + id);
     if (el) el.style.display = '';
   });
@@ -907,7 +980,7 @@ window.toggleSkimmingMode = function (checked) {
    Draggable Resize Handle
 ──────────────────────────────────────────────────────────── */
 window.initReadingResize = function () {
-  const handle   = document.getElementById('readingResizeHandle');
+  const handle = document.getElementById('readingResizeHandle');
   const container = document.getElementById('readingTestContainer');
   if (!handle || !container) return;
 
@@ -915,8 +988,8 @@ window.initReadingResize = function () {
   let startX, startCols;
 
   handle.addEventListener('mousedown', e => {
-    dragging  = true;
-    startX    = e.clientX;
+    dragging = true;
+    startX = e.clientX;
     const cols = getComputedStyle(container).gridTemplateColumns.split(' ');
     startCols = parseFloat(cols[0]);   // px width of left panel
     handle.classList.add('dragging');
@@ -928,7 +1001,7 @@ window.initReadingResize = function () {
     if (!dragging) return;
     const total = container.offsetWidth - 8; // minus handle
     const delta = e.clientX - startX;
-    let leftPx  = Math.min(Math.max(startCols + delta, total * 0.2), total * 0.8);
+    let leftPx = Math.min(Math.max(startCols + delta, total * 0.2), total * 0.8);
     container.style.gridTemplateColumns = `${leftPx}px 8px 1fr`;
   });
 
@@ -942,8 +1015,8 @@ window.initReadingResize = function () {
 
   // Touch support
   handle.addEventListener('touchstart', e => {
-    dragging  = true;
-    startX    = e.touches[0].clientX;
+    dragging = true;
+    startX = e.touches[0].clientX;
     const cols = getComputedStyle(container).gridTemplateColumns.split(' ');
     startCols = parseFloat(cols[0]);
     handle.classList.add('dragging');
@@ -953,7 +1026,7 @@ window.initReadingResize = function () {
     if (!dragging) return;
     const total = container.offsetWidth - 8;
     const delta = e.touches[0].clientX - startX;
-    let leftPx  = Math.min(Math.max(startCols + delta, total * 0.2), total * 0.8);
+    let leftPx = Math.min(Math.max(startCols + delta, total * 0.2), total * 0.8);
     container.style.gridTemplateColumns = `${leftPx}px 8px 1fr`;
   }, { passive: true });
 
@@ -963,24 +1036,24 @@ window.initReadingResize = function () {
 /* ────────────────────────────────────────────────────────────
    Helpers
 ──────────────────────────────────────────────────────────── */
-function _setPassage (html) {
+function _setPassage(html) {
   const el = document.getElementById('readingPassagePanel');
   if (el) el.innerHTML = html;
 }
 
-function _setQuestions (html) {
+function _setQuestions(html) {
   const el = document.getElementById('readingQuestionPanel');
   if (el) el.innerHTML = html;
 }
 
-function _esc (str) {
+function _esc(str) {
   const d = document.createElement('div');
   d.textContent = String(str ?? '');
   return d.innerHTML;
 }
 
 /** Decode HTML entities in a string (e.g. &amp;nbsp; → space, &amp;amp; → &amp;) */
-function _decodeHtml (str) {
+function _decodeHtml(str) {
   const d = document.createElement('div');
   d.innerHTML = String(str ?? '');
   return d.textContent;
@@ -997,9 +1070,9 @@ function _decodeHtml (str) {
  * @param {Function} [onCancel] - called when user clicks Cancel (optional)
  * @param {Object}   [opts]     - { okLabel, okClass, showCancel }
  */
-function _showModal (message, onOk, onCancel, opts = {}) {
-  const okLabel    = opts.okLabel    ?? 'OK';
-  const okClass    = opts.okClass    ?? 'modal-btn-primary';
+function _showModal(message, onOk, onCancel, opts = {}) {
+  const okLabel = opts.okLabel ?? 'OK';
+  const okClass = opts.okClass ?? 'modal-btn-primary';
   const showCancel = opts.showCancel ?? true;
 
   // Remove any existing modal
@@ -1053,21 +1126,21 @@ function _showModal (message, onOk, onCancel, opts = {}) {
    Left = passage (with answer highlights), Right = questions decorated.
    ═══════════════════════════════════════════════════════════ */
 
-function _enterReadingReviewMode () {
+function _enterReadingReviewMode() {
   if (!ReadingTest._results) return;
   const section = document.getElementById('readingTestSection');
   if (!section) return;
 
-  const resultMap    = ReadingTest._resultsMap || {};
-  const parts        = ReadingTest.testData?.data?.parts || [];
+  const resultMap = ReadingTest._resultsMap || {};
+  const parts = ReadingTest.testData?.data?.parts || [];
   const totalCorrect = ReadingTest._results.filter(r => r.is_correct).length;
-  const totalWrong   = ReadingTest._results.filter(r => !r.is_correct).length;
+  const totalWrong = ReadingTest._results.filter(r => !r.is_correct).length;
 
   // ── Build bottom nav HTML ─────────────────────────────────
   const partNavItems = parts.map(part => {
     const qs = (part.question_groups || []).flatMap(g => g.questions || []);
     const bubbles = qs.map(q => {
-      const r   = resultMap[q.number];
+      const r = resultMap[q.number];
       const cls = r ? (r.is_correct ? 'correct' : 'wrong') : 'pending';
       return `<span class="rs-rnav-bubble ${cls}">${q.number}</span>`;
     }).join('');
@@ -1138,7 +1211,7 @@ function _enterReadingReviewMode () {
 }
 
 /* Switch both panels to show only the given part number */
-function _switchReadingReviewPart (partNum) {
+function _switchReadingReviewPart(partNum) {
   const label = document.getElementById('rs-review-part-label');
   if (label) label.textContent = `Part ${partNum} — Answer Review`;
 
@@ -1162,9 +1235,9 @@ function _switchReadingReviewPart (partNum) {
 }
 
 /* Pre-render all parts (passage + questions) into the review DOM */
-function _renderAllPartsForReadingReview (resultMap) {
+function _renderAllPartsForReadingReview(resultMap) {
   const passageBody = document.getElementById('rs-review-passage-body');
-  const rightBody   = document.getElementById('rs-review-right-body');
+  const rightBody = document.getElementById('rs-review-right-body');
   if (!passageBody || !rightBody) return;
 
   const parts = ReadingTest.testData?.data?.parts || [];
@@ -1172,13 +1245,13 @@ function _renderAllPartsForReadingReview (resultMap) {
   parts.forEach(part => {
     // ── Passage block ──────────────────────────────────────
     const passageBlock = document.createElement('div');
-    passageBlock.className    = 'rs-passage-block';
+    passageBlock.className = 'rs-passage-block';
     passageBlock.dataset.part = part.part_number;
     passageBlock.style.display = 'none';
 
     if (part.passage) {
       const hdr = document.createElement('div');
-      hdr.className   = 'rs-passage-part-header';
+      hdr.className = 'rs-passage-part-header';
       hdr.textContent = `Part ${part.part_number} — ${part.passage.title ? _stripPassageMarkup(part.passage.title) : 'Passage'}`;
       passageBlock.appendChild(hdr);
 
@@ -1188,8 +1261,8 @@ function _renderAllPartsForReadingReview (resultMap) {
       (part.passage.sections || []).forEach(sec => {
         if (sec.heading) {
           const hEl = document.createElement('h3');
-          hEl.className   = 'rs-passage-section-heading';
-          hEl.innerHTML   = _parsePassageMarkup(sec.heading, resultMap);
+          hEl.className = 'rs-passage-section-heading';
+          hEl.innerHTML = _parsePassageMarkup(sec.heading, resultMap);
           tmpDiv.appendChild(hEl);
         }
         (sec.paragraphs || []).forEach(p => {
@@ -1208,7 +1281,7 @@ function _renderAllPartsForReadingReview (resultMap) {
 
     // ── Question review section for this part ──────────────
     const partSection = document.createElement('div');
-    partSection.className    = 'rs-review-part-section';
+    partSection.className = 'rs-review-part-section';
     partSection.dataset.part = part.part_number;
     partSection.style.display = 'none';
 
@@ -1224,13 +1297,13 @@ function _renderAllPartsForReadingReview (resultMap) {
 
         if (group.instructions) {
           const instrEl = document.createElement('div');
-          instrEl.className   = 'rs-review-instructions';
+          instrEl.className = 'rs-review-instructions';
           instrEl.textContent = _decodeHtml(group.instructions);
           groupWrap.appendChild(instrEl);
         }
         if (group.constraint) {
           const conEl = document.createElement('div');
-          conEl.className   = 'rs-review-constraint';
+          conEl.className = 'rs-review-constraint';
           conEl.textContent = group.constraint;
           groupWrap.appendChild(conEl);
         }
@@ -1240,11 +1313,11 @@ function _renderAllPartsForReadingReview (resultMap) {
           if (!r) return `<span class="rs-review-blank-empty">[Q${n}]</span>`;
           const ok = r.is_correct;
           return `<span class="rs-review-blank ${ok ? 'correct' : 'wrong'}">`
-               + `<span class="rs-review-qbubble ${ok ? 'correct' : 'wrong'}">${n}</span>`
-               + (ok ? '' : '<span class="rs-wrong-x">✕</span>')
-               + `<span class="rs-review-blank-answer">${_esc(String(r.user_answer || ''))}</span>`
-               + `</span>`
-               + `<span class="rs-review-correct-inline">Answer: <em>${_esc(String(r.correct_answer || ''))}</em></span>`;
+            + `<span class="rs-review-qbubble ${ok ? 'correct' : 'wrong'}">${n}</span>`
+            + (ok ? '' : '<span class="rs-wrong-x">✕</span>')
+            + `<span class="rs-review-blank-answer">${_esc(String(r.user_answer || ''))}</span>`
+            + `</span>`
+            + `<span class="rs-review-correct-inline">Answer: <em>${_esc(String(r.correct_answer || ''))}</em></span>`;
         });
         groupWrap.appendChild(ctxDiv);
 
@@ -1266,7 +1339,7 @@ function _renderAllPartsForReadingReview (resultMap) {
         // Non-completion types: render each question as a review card
         if (group.instructions) {
           const instrEl = document.createElement('div');
-          instrEl.className   = 'rs-review-instructions';
+          instrEl.className = 'rs-review-instructions';
           instrEl.textContent = _decodeHtml(group.instructions);
           groupWrap.appendChild(instrEl);
         }
@@ -1312,7 +1385,7 @@ function _renderAllPartsForReadingReview (resultMap) {
           // Explanation
           if (r && r.explanation) {
             const btn = document.createElement('button');
-            btn.className   = 'rs-explain-btn';
+            btn.className = 'rs-explain-btn';
             btn.textContent = 'Explain more ▸';
             btn.addEventListener('click', () => {
               const body = cardDiv.querySelector('.rs-explain-body');
@@ -1322,7 +1395,7 @@ function _renderAllPartsForReadingReview (resultMap) {
               }
             });
             const body = document.createElement('div');
-            body.className   = 'rs-explain-body';
+            body.className = 'rs-explain-body';
             body.textContent = r.explanation;
             cardDiv.appendChild(btn);
             cardDiv.appendChild(body);
@@ -1345,8 +1418,8 @@ function _parsePassageMarkup(text, resultMap) {
     const r = resultMap[qn];
     const cls = r?.is_correct ? 'correct' : 'wrong';
     return `<mark class="rs-loc-highlight ${cls}" onclick="scrollToReadingReviewCard(${qn})" title="Q${qn}">`
-         + _esc(phrase)
-         + ` <span class="rs-loc-badge">${qn}</span></mark>`;
+      + _esc(phrase)
+      + ` <span class="rs-loc-badge">${qn}</span></mark>`;
   });
 }
 
@@ -1359,30 +1432,30 @@ function _highlightDOMTextNode(node, phrase, qNum, isCorrect) {
       if (parent && parent.tagName === 'MARK' && parent.classList.contains('rs-loc-highlight')) {
         return;
       }
-      
+
       const before = text.substring(0, index);
       const matchText = text.substring(index, index + phrase.length);
       const after = text.substring(index + phrase.length);
-      
+
       const beforeNode = document.createTextNode(before);
       const afterNode = document.createTextNode(after);
-      
+
       const mark = document.createElement('mark');
       mark.className = `rs-loc-highlight ${isCorrect ? 'correct' : 'wrong'}`;
       mark.setAttribute('onclick', `scrollToReadingReviewCard(${qNum})`);
       mark.setAttribute('title', `Q${qNum}`);
       mark.textContent = matchText;
-      
+
       const badge = document.createElement('span');
       badge.className = 'rs-loc-badge';
       badge.textContent = qNum;
       mark.appendChild(badge);
-      
+
       parent.insertBefore(beforeNode, node);
       parent.insertBefore(mark, node);
       parent.insertBefore(afterNode, node);
       parent.removeChild(node);
-      
+
       _highlightDOMTextNode(afterNode, phrase, qNum, isCorrect);
     }
   } else if (node.nodeType === Node.ELEMENT_NODE) {
@@ -1399,11 +1472,11 @@ function _highlightDOMTextNode(node, phrase, qNum, isCorrect) {
 /**
  * Highlight answer_location phrases inside passage DOM container element recursively.
  */
-function _highlightAnswerLocations (containerElement, resultMap, part) {
+function _highlightAnswerLocations(containerElement, resultMap, part) {
   const highlights = [];
   (part.question_groups || []).forEach(group => {
     (group.questions || []).forEach(q => {
-      const r   = resultMap[q.number];
+      const r = resultMap[q.number];
       const loc = (r && r.answer_location) ? r.answer_location.trim() : '';
       if (loc) highlights.push({ phrase: loc, qNum: q.number, isCorrect: r.is_correct });
     });
@@ -1424,38 +1497,38 @@ window.scrollToReadingReviewCard = function (qNum) {
 };
 
 /** Draggable resize between left/right review panes */
-function _initReadingReviewResize () {
-  const layout    = document.getElementById('rs-review-layout');
-  const divider   = document.getElementById('rs-review-divider');
-  const leftPane  = document.getElementById('rs-review-left');
+function _initReadingReviewResize() {
+  const layout = document.getElementById('rs-review-layout');
+  const divider = document.getElementById('rs-review-divider');
+  const leftPane = document.getElementById('rs-review-left');
   const rightPane = document.getElementById('rs-review-right');
   if (!divider || !layout || !leftPane || !rightPane) return;
 
   let startX, startLeftW;
 
   divider.addEventListener('mousedown', e => {
-    startX     = e.clientX;
+    startX = e.clientX;
     startLeftW = leftPane.getBoundingClientRect().width;
     divider.classList.add('dragging');
-    document.body.style.cursor     = 'col-resize';
+    document.body.style.cursor = 'col-resize';
     document.body.style.userSelect = 'none';
 
     const onMove = ev => {
-      const dx       = ev.clientX - startX;
-      const totalW   = layout.getBoundingClientRect().width;
-      const newLeft  = Math.min(Math.max(startLeftW + dx, 220), totalW - 8 - 300);
+      const dx = ev.clientX - startX;
+      const totalW = layout.getBoundingClientRect().width;
+      const newLeft = Math.min(Math.max(startLeftW + dx, 220), totalW - 8 - 300);
       const newRight = totalW - 8 - newLeft;
       layout.style.gridTemplateColumns = `${newLeft}px 8px ${newRight}px`;
     };
     const onUp = () => {
       divider.classList.remove('dragging');
-      document.body.style.cursor     = '';
+      document.body.style.cursor = '';
       document.body.style.userSelect = '';
       window.removeEventListener('mousemove', onMove);
-      window.removeEventListener('mouseup',   onUp);
+      window.removeEventListener('mouseup', onUp);
     };
     window.addEventListener('mousemove', onMove);
-    window.addEventListener('mouseup',   onUp);
+    window.addEventListener('mouseup', onUp);
     e.preventDefault();
   });
 }

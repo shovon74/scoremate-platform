@@ -1,0 +1,230 @@
+{
+  "book19_test1_part1": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/1/reading/1",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=1&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=1"
+    ]
+  },
+  "book19_test1_part2": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/1/reading/2",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=1&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=2"
+    ]
+  },
+  "book19_test1_part3": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/1/reading/3",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=1&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=1&test_part=reading&task_part=3"
+    ]
+  },
+  "book19_test2_part1": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/2/reading/1",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=2&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode"
+    ]
+  },
+  "book19_test2_part2": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/2/reading/2",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=2&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=2"
+    ]
+  },
+  "book19_test2_part3": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/2/reading/3",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=2&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=2&test_part=reading&task_part=3"
+    ]
+  },
+  "book19_test3_part1": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/3/reading/1",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=3&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=1"
+    ]
+  },
+  "book19_test3_part2": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/3/reading/2",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=3&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=2"
+    ]
+  },
+  "book19_test3_part3": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/3/reading/3",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=3&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=3&test_part=reading&task_part=3"
+    ]
+  },
+  "book19_test4_part1": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/4/reading/1",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=4&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=4",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=1",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=1"
+    ]
+  },
+  "book19_test4_part2": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/4/reading/2",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=4",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=4&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=2",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=2"
+    ]
+  },
+  "book19_test4_part3": {
+    "url": "https://www.jumpinto.com/ielts/practice/academic/19/4/reading/3",
+    "api_calls": [
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-detail-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-reading-meta?series_type=academic&series_id=19&test_id=4",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/vocab/vocabulary/get-starred-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/user/profile",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-nice-to-know",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/note/get-text-notes?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/question/get-test-question?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-my-highlight-question-ids-by-test-part?series_type=academic&series_id=19&test_id=4&test_part=reading",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-practice-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/text/get-test-text?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/config/get-dictionary-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/preferences/get-note-mode",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/comprehension/get-my-answer-by-task?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=3",
+      "https://www.jumpinto.com/api/v1/assessment/ielts/practice/highlight/get-highlight-word-gid-list?series_type=academic&series_id=19&test_id=4&test_part=reading&task_part=3"
+    ]
+  }
+}

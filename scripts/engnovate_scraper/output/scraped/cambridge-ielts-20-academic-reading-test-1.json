@@ -224,7 +224,36 @@
           "instructions": "Reading Passage has seven paragraphs, A–G.\nWhich section contains the following information?\nWrite the correct letter, A-G, in boxes on your answer sheet.\nNB You may use any letter more than once.",
           "constraint": "",
           "context_html": "",
-          "option_pool": [],
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "letter": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "letter": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "letter": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "letter": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "letter": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "letter": "G",
+              "text": "Paragraph G"
+            }
+          ],
           "allow_reuse": true,
           "questions": [
             {
@@ -275,7 +304,20 @@
           "instructions": "Look at the following statements and the list of people below.\nMatch each statement with the correct person, A, B, or C.\nNB You may use any letter more than once.\nList of People:\nA. Matt Elliot\nB. Karen Russell\nC. Peter Bourne",
           "constraint": "",
           "context_html": "",
-          "option_pool": [],
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Matt Elliot"
+            },
+            {
+              "letter": "B",
+              "text": "Karen Russell"
+            },
+            {
+              "letter": "C",
+              "text": "Peter Bourne"
+            }
+          ],
           "allow_reuse": true,
           "questions": [
             {
@@ -384,28 +426,11 @@
       "question_groups": [
         {
           "group_id": "g6",
-          "type": "matching_information",
+          "type": "mcq_single",
           "instructions": "Choose the correct letter, A, B, C or D.\nWrite the correct letter in boxes on your answer sheet.",
           "constraint": "",
           "context_html": "",
-          "option_pool": [
-            {
-              "letter": "A",
-              "text": "defining some commonly used terms."
-            },
-            {
-              "letter": "B",
-              "text": "questioning a widely held assumption."
-            },
-            {
-              "letter": "C",
-              "text": "mentioning a challenge faced by everyone."
-            },
-            {
-              "letter": "D",
-              "text": "specifying a situation which makes us most anxious."
-            }
-          ],
+          "option_pool": [],
           "allow_reuse": true,
           "questions": [
             {
@@ -414,7 +439,25 @@
               "answer": "C",
               "answer_location": "From medical decisions to financial and professional ones, we are all sometimes required to weigh up information under stressful conditions.",
               "explanation": "From medical decisions to financial and professional ones, we are all sometimes required to weigh up information under stressful conditions.",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "defining some commonly used terms."
+                },
+                {
+                  "letter": "B",
+                  "text": "questioning a widely held assumption."
+                },
+                {
+                  "letter": "C",
+                  "text": "mentioning a challenge faced by everyone."
+                },
+                {
+                  "letter": "D",
+                  "text": "specifying a situation which makes us most anxious."
+                }
+              ]
             },
             {
               "number": 28,
@@ -422,7 +465,25 @@
               "answer": "A",
               "answer_location": "These ups and downs presented the perfect setting for an experiment on how people’s ability to use information changes when they feel under pressure",
               "explanation": "These ups and downs presented the perfect setting for an experiment on how people’s ability to use information changes when they feel under pressure",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "The regular changes of stress levels in their working lives make them ideal study subjects."
+                },
+                {
+                  "letter": "B",
+                  "text": "The strategies they use to handle stress are of particular interest to researchers."
+                },
+                {
+                  "letter": "C",
+                  "text": "The stressful nature of their job is typical of many public service professions."
+                },
+                {
+                  "letter": "D",
+                  "text": "Their personalities make them especially well-suited to working under stress."
+                }
+              ]
             },
             {
               "number": 29,
@@ -430,7 +491,25 @@
               "answer": "D",
               "answer_location": "We asked the firefighters to estimate their likelihood of experiencing 40 different adverse events in their life, such as being involved in an accident or becoming a victim of card fraud. We then gave them either good news (that their likelihood of experiencing these events was lower than they’d thought) or bad news (that it was higher) and asked them to provide new estimates",
               "explanation": "We asked the firefighters to estimate their likelihood of experiencing 40 different adverse events in their life, such as being involved in an accident or becoming a victim of card fraud. We then gave them either good news (that their likelihood of experiencing these events was lower than they’d thought) or bad news (that it was higher) and asked them to provide new estimates",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Explaining their findings"
+                },
+                {
+                  "letter": "B",
+                  "text": "Justifying their approach"
+                },
+                {
+                  "letter": "C",
+                  "text": "Setting out their objectives"
+                },
+                {
+                  "letter": "D",
+                  "text": "Describing their methodology"
+                }
+              ]
             },
             {
               "number": 30,
@@ -438,7 +517,25 @@
               "answer": "C",
               "answer_location": "When we experience stressful events, a physiological change is triggered that causes us to take in warnings and focus on what might go wrong",
               "explanation": "When we experience stressful events, a physiological change is triggered that causes us to take in warnings and focus on what might go wrong",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Enables people to respond more quickly to stressful situations."
+                },
+                {
+                  "letter": "B",
+                  "text": "Results in increased ability to control our levels of anxiety."
+                },
+                {
+                  "letter": "C",
+                  "text": "Produces heightened sensitivity to indications of external threats."
+                },
+                {
+                  "letter": "D",
+                  "text": "Is activated when there is a need to communicate a sense of danger."
+                }
+              ]
             }
           ]
         },

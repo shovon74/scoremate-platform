@@ -178,16 +178,41 @@
       "question_groups": [
         {
           "group_id": "g3",
-          "type": "summary_completion",
-          "instructions": "Reading Passage has six paragraphs,\nWhich paragraph contains the following information?\nWrite the correct letter, A-F, in boxes on your answer sheet.\nNB You may use any letter more than once.",
+          "type": "matching_information",
+          "instructions": "Reading Passage has six paragraphs,\nWhich paragraph contains the following information?\nWrite the correct letter, A-F, in boxes on your answer sheet.\nNB You may use any letter more than once.",
           "constraint": "",
-          "context_html": "<p>Reading Passage has six paragraphs,</p>\n<p>Which paragraph contains the following information?</p>\n<p>Write the correct letter,&nbsp;<strong>A-F,</strong> in boxes on your answer sheet.</p>\n<p><strong>NB</strong>&nbsp;You may use any letter more than once.</p>",
-          "option_pool": [],
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "letter": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "letter": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "letter": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "letter": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "letter": "F",
+              "text": "Paragraph F"
+            }
+          ],
           "allow_reuse": true,
           "questions": [
             {
               "number": 14,
-              "text": "",
+              "text": "mention of false assumptions about why people procrastinate",
               "answer": "B",
               "answer_location": "Contrary to popular belief, procrastination is not due to laziness or poor time management. Scientific studies suggest procrastination is, in fact, caused by poor mood management",
               "explanation": "Contrary to popular belief, procrastination is not due to laziness or poor time management. Scientific studies suggest procrastination is, in fact, caused by poor mood management",
@@ -195,7 +220,7 @@
             },
             {
               "number": 15,
-              "text": "",
+              "text": "reference to the realisation that others also procrastinate",
               "answer": "F",
               "answer_location": "We should admit that we feel bad, but not be overly critical of ourselves. We should remind ourselves that we’re not the first person to procrastinate, nor the last",
               "explanation": "We should admit that we feel bad, but not be overly critical of ourselves. We should remind ourselves that we’re not the first person to procrastinate, nor the last",
@@ -203,7 +228,7 @@
             },
             {
               "number": 16,
-              "text": "",
+              "text": "neurological evidence of a link between procrastination and emotion",
               "answer": "B",
               "answer_location": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don’t procrastinate frequently",
               "explanation": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don’t procrastinate frequently",
@@ -272,32 +297,11 @@
         },
         {
           "group_id": "g5",
-          "type": "matching_information",
+          "type": "mcq_choose_2",
           "instructions": "Choose TWO letters, A-E\nWrite the correct letters in boxes on your answer sheet.",
           "constraint": "",
           "context_html": "",
-          "option_pool": [
-            {
-              "letter": "A",
-              "text": "Their salaries are lower."
-            },
-            {
-              "letter": "B",
-              "text": "The quality of their work is inferior."
-            },
-            {
-              "letter": "C",
-              "text": "They don’t keep their jobs for as long."
-            },
-            {
-              "letter": "D",
-              "text": "They don’t enjoy their working lives as much."
-            },
-            {
-              "letter": "E",
-              "text": "They have poorer relationships with colleagues."
-            }
-          ],
+          "option_pool": [],
           "allow_reuse": true,
           "questions": [
             {
@@ -306,38 +310,69 @@
               "answer": "A / C",
               "answer_location": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability",
               "explanation": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Their salaries are lower."
+                },
+                {
+                  "letter": "B",
+                  "text": "The quality of their work is inferior."
+                },
+                {
+                  "letter": "C",
+                  "text": "They don’t keep their jobs for as long."
+                },
+                {
+                  "letter": "D",
+                  "text": "They don’t enjoy their working lives as much."
+                },
+                {
+                  "letter": "E",
+                  "text": "They have poorer relationships with colleagues."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "A / C",
+              "answer_location": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability",
+              "explanation": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability",
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Their salaries are lower."
+                },
+                {
+                  "letter": "B",
+                  "text": "The quality of their work is inferior."
+                },
+                {
+                  "letter": "C",
+                  "text": "They don’t keep their jobs for as long."
+                },
+                {
+                  "letter": "D",
+                  "text": "They don’t enjoy their working lives as much."
+                },
+                {
+                  "letter": "E",
+                  "text": "They have poorer relationships with colleagues."
+                }
+              ]
             }
           ]
         },
         {
           "group_id": "g6",
-          "type": "matching_information",
+          "type": "mcq_choose_2",
           "instructions": "Choose TWO letters, A-E\nWrite the correct letters in boxes on your answer sheet.",
           "constraint": "",
           "context_html": "",
-          "option_pool": [
-            {
-              "letter": "A",
-              "text": "not judging ourselves harshly"
-            },
-            {
-              "letter": "B",
-              "text": "setting ourselves manageable aims"
-            },
-            {
-              "letter": "C",
-              "text": "rewarding ourselves for tasks achieved"
-            },
-            {
-              "letter": "D",
-              "text": "prioritising tasks according to their importance"
-            },
-            {
-              "letter": "E",
-              "text": "avoiding things that stop us concentrating on our tasks"
-            }
-          ],
+          "option_pool": [],
           "allow_reuse": true,
           "questions": [
             {
@@ -346,7 +381,59 @@
               "answer": "A / E",
               "answer_location": "There are a number of evidence-based strategies that can help us fend off distractions that can occupy our minds when we should be focusing on the thing we should be getting on with. For example, reminding ourselves about why the task is important and valuable can increase positive feelings towards it. Forgiving ourselves and feeling compassion when we procrastinate can help break the procrastination cycle.",
               "explanation": "There are a number of evidence-based strategies that can help us fend off distractions that can occupy our minds when we should be focusing on the thing we should be getting on with. For example, reminding ourselves about why the task is important and valuable can increase positive feelings towards it. Forgiving ourselves and feeling compassion when we procrastinate can help break the procrastination cycle.",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "not judging ourselves harshly"
+                },
+                {
+                  "letter": "B",
+                  "text": "setting ourselves manageable aims"
+                },
+                {
+                  "letter": "C",
+                  "text": "rewarding ourselves for tasks achieved"
+                },
+                {
+                  "letter": "D",
+                  "text": "prioritising tasks according to their importance"
+                },
+                {
+                  "letter": "E",
+                  "text": "avoiding things that stop us concentrating on our tasks"
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "A / E",
+              "answer_location": "There are a number of evidence-based strategies that can help us fend off distractions that can occupy our minds when we should be focusing on the thing we should be getting on with. For example, reminding ourselves about why the task is important and valuable can increase positive feelings towards it. Forgiving ourselves and feeling compassion when we procrastinate can help break the procrastination cycle.",
+              "explanation": "There are a number of evidence-based strategies that can help us fend off distractions that can occupy our minds when we should be focusing on the thing we should be getting on with. For example, reminding ourselves about why the task is important and valuable can increase positive feelings towards it. Forgiving ourselves and feeling compassion when we procrastinate can help break the procrastination cycle.",
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "not judging ourselves harshly"
+                },
+                {
+                  "letter": "B",
+                  "text": "setting ourselves manageable aims"
+                },
+                {
+                  "letter": "C",
+                  "text": "rewarding ourselves for tasks achieved"
+                },
+                {
+                  "letter": "D",
+                  "text": "prioritising tasks according to their importance"
+                },
+                {
+                  "letter": "E",
+                  "text": "avoiding things that stop us concentrating on our tasks"
+                }
+              ]
             }
           ]
         }
@@ -437,28 +524,95 @@
         },
         {
           "group_id": "g8",
-          "type": "matching_information",
-          "instructions": "Choose the correct letter, A, B, C or D.",
+          "type": "summary_completion",
+          "instructions": "Complete the summary using the list ofphrases, A-H, below.",
           "constraint": "",
-          "context_html": "",
+          "context_html": "<p><strong>Calls by the umpire</strong></p>\n<p>Even after ABS was developed, MLB still wanted human umpires to shout out decisions as they had in their [[33]]. The umpire’s job had, at one time, required a[[34]] about whether a ball was a strike. A ball is considered a strike when the batter does not hit it and it crosses through a[[35]] extending approximately from the batter’s knee to his chest.</p>\n<p>In the past, &nbsp;[[36]] over strike calls were not uncommon, but today everyone accepts the complete ban on pushing or shoving the umpire. One difference, however, is that during the first game DeJesus used ABS, strike calls were met with [[37]]</p>",
           "option_pool": [
             {
               "letter": "A",
-              "text": "It is bound to make key decisions that are wrong."
+              "text": "pitch boundary"
             },
             {
               "letter": "B",
-              "text": "It may reduce some of the appeal of the game."
+              "text": "numerous disputes"
             },
             {
               "letter": "C",
-              "text": "It will lead to the disappearance of human umpires."
+              "text": "team tactics"
             },
             {
               "letter": "D",
-              "text": "lt may increase calls for the rules of baseball to be changed."
+              "text": "subjective assessment"
+            },
+            {
+              "letter": "E",
+              "text": "widespread approval"
+            },
+            {
+              "letter": "F",
+              "text": "former roles"
+            },
+            {
+              "letter": "G",
+              "text": "total silence"
+            },
+            {
+              "letter": "H",
+              "text": "perceived area"
             }
           ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 33,
+              "text": "",
+              "answer": "F",
+              "answer_location": "Major League Baseball (MLB), who had commissioned the system, wanted human umpires to announce the calls, just as they would have done in the past",
+              "explanation": "Major League Baseball (MLB), who had commissioned the system, wanted human umpires to announce the calls, just as they would have done in the past",
+              "image_url": null
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "D",
+              "answer_location": "Previously, calling a strike was a judgment call on the part of the umpire",
+              "explanation": "Previously, calling a strike was a judgment call on the part of the umpire",
+              "image_url": null
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "H",
+              "answer_location": "a pitch that passes through the ‘strike zone’ (an imaginary zone about seventeen inches wide, stretching from the batter’s knees to the middle of his chest) is considered a strike",
+              "explanation": "a pitch that passes through the ‘strike zone’ (an imaginary zone about seventeen inches wide, stretching from the batter’s knees to the middle of his chest) is considered a strike",
+              "image_url": null
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "B",
+              "answer_location": "For a hundred and fifty years or so, the strike zone has been the game’s animating force-countless arguments between a team’s manager and the umpire have taken place over its boundaries",
+              "explanation": "For a hundred and fifty years or so, the strike zone has been the game’s animating force-countless arguments between a team’s manager and the umpire have taken place over its boundaries",
+              "image_url": null
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "G",
+              "answer_location": "During that first game, when DeJesus announced calls, there was no heckling and no shouted disagreement. Nobody said a word",
+              "explanation": "During that first game, when DeJesus announced calls, there was no heckling and no shouted disagreement. Nobody said a word",
+              "image_url": null
+            }
+          ]
+        },
+        {
+          "group_id": "g9",
+          "type": "mcq_single",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
           "allow_reuse": true,
           "questions": [
             {
@@ -467,7 +621,25 @@
               "answer": "B",
               "answer_location": "When he was pitching, he explained, umpires rewarded skill. “Throw it where you aimed, and it would be a strike, even if it was an inch or two outside. There was a dialogue between pitcher and umpire.”",
               "explanation": "When he was pitching, he explained, umpires rewarded skill. “Throw it where you aimed, and it would be a strike, even if it was an inch or two outside. There was a dialogue between pitcher and umpire.”",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It is bound to make key decisions that are wrong."
+                },
+                {
+                  "letter": "B",
+                  "text": "It may reduce some of the appeal of the game."
+                },
+                {
+                  "letter": "C",
+                  "text": "It will lead to the disappearance of human umpires."
+                },
+                {
+                  "letter": "D",
+                  "text": "lt may increase calls for the rules of baseball to be changed."
+                }
+              ]
             },
             {
               "number": 39,
@@ -475,7 +647,25 @@
               "answer": "D",
               "answer_location": "According to Sword, ABS was part of a larger project to make baseball more exciting since executives are terrified of losing younger fans",
               "explanation": "According to Sword, ABS was part of a larger project to make baseball more exciting since executives are terrified of losing younger fans",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "was regarded as an experiment without a guaranteed outcome."
+                },
+                {
+                  "letter": "B",
+                  "text": "was intended to keep up with developments in other sports."
+                },
+                {
+                  "letter": "C",
+                  "text": "was a response to changing attitudes about the role of sport."
+                },
+                {
+                  "letter": "D",
+                  "text": "was an attempt to ensure baseball retained a young audience."
+                }
+              ]
             },
             {
               "number": 40,
@@ -483,7 +673,25 @@
               "answer": "C",
               "answer_location": "Some players I have met take a dissenting stance toward the robots too, believing that accuracy is not the answer",
               "explanation": "Some players I have met take a dissenting stance toward the robots too, believing that accuracy is not the answer",
-              "image_url": null
+              "image_url": null,
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "to show that attitudes to technology vary widely"
+                },
+                {
+                  "letter": "B",
+                  "text": "to argue that people have unrealistic expectations of sport"
+                },
+                {
+                  "letter": "C",
+                  "text": "to indicate that accuracy is not the same thing as enjoyment"
+                },
+                {
+                  "letter": "D",
+                  "text": "to suggest that the number of baseball fans needs to increase"
+                }
+              ]
             }
           ]
         }

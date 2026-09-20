@@ -21,19 +21,29 @@ def raw_to_band(score):
 def _check_answer(q_type, user_answer, correct_answer, acceptable_answers):
     """
     Type-aware answer checking — mirrors listening_api._check_answer().
-    - mcq_choose_2 / mcq_choose_3: answers are comma-joined letters e.g. 'A,C'
+
+    - mcq_choose_2 / mcq_choose_3:
+        Each question in the pair stores the FULL correct set (e.g. 'A / C').
+        The renderer assigns one letter per question number (sorted alphabetically).
+        A question is correct if its assigned letter is IN the correct set.
+        Scoring: 1 mark per question → student gets 1/2 for one correct letter,
+        2/2 for both, 0/2 for none. This matches IELTS Choose TWO marking.
+
     - all others: case-insensitive string match; acceptable_answers also checked
     """
     if q_type in ('mcq_choose_2', 'mcq_choose_3'):
-        if isinstance(user_answer, list):
-            user_set = set(a.strip().upper() for a in user_answer)
-        else:
-            user_set = set(a.strip().upper() for a in str(user_answer).split(',')) if user_answer else set()
+        # Build the correct set from the stored answer (e.g. 'A / C' → {'A', 'C'})
         if isinstance(correct_answer, list):
             correct_set = set(a.strip().upper() for a in correct_answer)
         else:
-            correct_set = set(a.strip().upper() for a in str(correct_answer).replace('/', ',').split(','))
-        return user_set == correct_set
+            correct_set = set(
+                a.strip().upper()
+                for a in str(correct_answer).replace('/', ',').split(',')
+                if a.strip()
+            )
+        # User answer is a single letter assigned by the renderer (or empty if unanswered)
+        u = str(user_answer).strip().upper() if user_answer else ''
+        return bool(u) and u in correct_set
 
     # All text / select / radio types — case-insensitive exact match
     u = str(user_answer).strip().lower() if user_answer else ''
