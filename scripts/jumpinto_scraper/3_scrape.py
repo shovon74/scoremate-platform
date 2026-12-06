@@ -685,35 +685,61 @@ def submit_and_get_answers(page: Page, q_start: int, q_end: int,
         if not paper_plane_clicked:
             print("     ⚠️  Could not find paper plane button — trying keyboard shortcut")
 
-        # Step 3: Handle confirmation popup
+        # Step 3: Handle confirmation popup. Block on the actual
+        # submit-answer-by-task network response instead of guessing a sleep —
+        # it's the authoritative answer-key source and arrives on its own
+        # schedule, independent of the UI confirmation click.
         time.sleep(1)
         confirm_clicked = False
-        for sel in [
-            'button:has-text("Submit")',
-            'button:has-text("Confirm")',
-            'button:has-text("Yes")',
-            '[class*="confirm"] button',
-            '[class*="modal"] button:last-child',
-            'dialog button',
-        ]:
-            try:
-                el = page.locator(sel).last
-                if el.count() > 0:
-                    el.click()
-                    confirm_clicked = True
-                    print(f"     ✓  Clicked confirm ({sel})")
-                    break
-            except Exception:
-                pass
+        submit_response_body = None
+        try:
+            with page.expect_response(
+                lambda r: "submit-answer-by-task" in r.url, timeout=15000
+            ) as resp_info:
+                for sel in [
+                    'button:has-text("Submit")',
+                    'button:has-text("Confirm")',
+                    'button:has-text("Yes")',
+                    '[class*="confirm"] button',
+                    '[class*="modal"] button:last-child',
+                    'dialog button',
+                ]:
+                    try:
+                        el = page.locator(sel).last
+                        if el.count() > 0:
+                            el.click()
+                            confirm_clicked = True
+                            print(f"     ✓  Clicked confirm ({sel})")
+                            break
+                    except Exception:
+                        pass
+            submit_response_body = resp_info.value.json()
+        except Exception as e:
+            print(f"     ⚠️  Did not observe submit-answer-by-task response: {e}")
 
         if not confirm_clicked:
             print("     ⚠️  No confirmation dialog found — may have submitted directly")
 
-        # Wait for answer reveal
-        time.sleep(3)
-
-        # Step 4: Extract answers from DOM
-        answers = _extract_answers_post_submit(page, q_start, q_end, question_blocks)
+        # Step 4: Extract answers — prefer the captured submit-answer-by-task
+        # response (clean question_id -> correct_answer pairs) over DOM scraping
+        answers = {}
+        if submit_response_body is not None:
+            for row in (submit_response_body or {}).get("data") or []:
+                if not isinstance(row, dict):
+                    continue
+                qid, ans = row.get("question_id"), row.get("correct_answer")
+                if qid is None or ans is None:
+                    continue
+                try:
+                    answers[int(qid)] = ans
+                except (TypeError, ValueError):
+                    pass
+        if not answers:
+            answers = _extract_answers_from_submit_response(captured_submit_response)
+        if len(answers) < (q_end - q_start + 1):
+            dom_answers = _extract_answers_post_submit(page, q_start, q_end, question_blocks)
+            for q_num, ans in dom_answers.items():
+                answers.setdefault(q_num, ans)
         return answers
 
     except Exception as e:
@@ -721,6 +747,34 @@ def submit_and_get_answers(page: Page, q_start: int, q_end: int,
         return {}
     finally:
         page.remove_listener("response", on_post_response)
+
+
+def _extract_answers_from_submit_response(captured_submit_response: dict) -> dict:
+    """
+    Pull {question_number: correct_answer} straight out of the
+    submit-answer-by-task JSON response, e.g.:
+      {"data": [{"question_id": "14", "correct_answer": "C", ...}, ...]}
+    This is the authoritative source — far more reliable than DOM scraping.
+    """
+    answers = {}
+    for url, body in captured_submit_response.items():
+        if "submit-answer-by-task" not in url:
+            continue
+        rows = (body or {}).get("data")
+        if not isinstance(rows, list):
+            continue
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            qid = row.get("question_id")
+            ans = row.get("correct_answer")
+            if qid is None or ans is None:
+                continue
+            try:
+                answers[int(qid)] = ans
+            except (TypeError, ValueError):
+                pass
+    return answers
 
 
 def _extract_answers_post_submit(page: Page, q_start: int, q_end: int,
@@ -749,7 +803,9 @@ def _extract_answers_post_submit(page: Page, q_start: int, q_end: int,
             const answerEls = [];
 
             for (const el of allEls) {{
-                const cls = el.className || '';
+                const cls = (typeof el.className === 'string')
+                    ? el.className
+                    : (el.className && el.className.baseVal) || '';
                 const text = el.innerText?.trim() || '';
                 if ((cls.includes('answer') || cls.includes('Answer') ||
                      cls.includes('correct') || cls.includes('Correct') ||
