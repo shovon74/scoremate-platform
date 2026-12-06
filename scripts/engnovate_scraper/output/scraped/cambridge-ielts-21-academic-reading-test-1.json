@@ -1,0 +1,638 @@
+{
+  "title": "Cambridge IELTS 21 Academic Reading Test 1",
+  "slug": "cambridge-ielts-21-academic-reading-test-1",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 21",
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Book review: The World of Sugar by Ulbe Bosma",
+        "sections": [
+          {
+            "heading": "",
+            "paragraphs": [
+              "Ulbe Bosma's The World of Sugar is a genuinely global history.Bosma discusses all the sugar-growing places of the world, beginning with Cuba and Java, the largest exporters of the early 20th century.But this is a history not just of cane sugar but also of beet sugar, an equally important form of traded sugar over the last hundred years.Beet sugar is grown mainly in Europe and the United States.It has also been massively subsidised and sold at artificially low prices on world markets, threatening the livelihood of producers of cane sugar.",
+              "Bosma's discussion of the sugar market in Britain gives a sense of the book's range.The sweet-toothed British first bought cane sugar from their own slavery-dependent colonial plantations.Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which retained the practice, such as Cuba and Brazil.Towards the end of the 19th century, the British started to import beet sugar from continental Europe.Only in the 20th century was there a move to develop a national beet sugar industry.",
+              "The book provides a global labour history, investigating the wide range of labour regimes associated with growing sugar.Contrary to popular belief, cane sugar production was never just restricted to large, dedicated plantations owned by rich men.For example, in Java, a huge exporter of sugar in the early 20th century, sugar cane was grown together with rice in an extraordinarily labour-intensive way by small farmers.",
+              "The World of Sugar is also a story of similarity and continuity in sugar cultivation.For example, imported labour has been used for much large-scale production.German beet fields employed Polish workers; Mexicans and many others, including Sicilians, were vital to US sugar production.Cane cutting, Bosma shows, remains a poorly paid and brutal business to this day in many places in the world.But as well as this, the book is about the continuity of the use of traditional methods on small farms.In the mid 20th-century, this type of sugar production dominated in South Asia and Latin America.",
+              "This is also a history of capitalists and sugar dynasties, as well as corporations that in some cases have remained influential over very long periods.Great firms and great interests have had profound influence on the policies of states.In many places - not just the British Caribbean but Cuba and the Philippines too - a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by trade barriers and subsidies.In the battle for control of the industry, it was inevitably the poor countries which came off worse.All this is explored by Bosma with wonderful subtlety and control.",
+              "But sugar production was never just a matter of agriculture.It also involved the extraction, close to the place of harvest, of sucrose from the sugar plant, a process which required machinery powered by humans, animals, wind or steam.Further processes involved boiling (from the 19th century, this often involved vacuum systems) and the separation of sugar from other materials in a process known as refinement.From very early on, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large.The growth of the industry entailed a very rapid diffusion of ideas and techniques from one country to another.Cuba, for example, developed an extraordinarily dense system of railways to transport workers and cane, as well as steam-powered sugar factories.Particular varieties of cane sugar and beet sugar spread very rapidly across the world, in accordance with local needs and demands.",
+              "Where once only tiny quantities of sugar could be produced, now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical.Over the same time, there has been a massive increase in consumption.Once regarded as a luxury, sugar came to be promoted as a valuable source of energy.But as the consumption of sugar has increased, so has the harm it does, whether to people's teeth or weight.In the face of appalling obstruction from the sugar industry to attempts to reduce consumption, some countries have been forced to tax sugar in order to bring that about.The sugar industry has a history of attacking its critics and, when it comes to obesity, of trying to blame fats, and lack of exercise and self-control.And the recent past has seen worrying new developments in mass sweetening.High-fructose corn syrup made from maize using an enzymatic process invented in Japan in the 1960s has a similar number of calories to table sugar but is far cheaper to produce.It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a leading cause of obesity.",
+              "This is a wonderfully rich book, a model of global history, the history of production and the history of capitalism.Bosma avoids outbursts of emotion, celebratory or critical, even if they might have made his analysis of the multiple tragedies involving sugar all the more powerful.He shows that we could always have done without sugar and that today we have many alternative sources of sweetness.Yet many of the poorest people in the world still depend on it to make a living."
+            ]
+          }
+        ]
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "instructions": "Complete the notes below. Choose NO MORE THAN ONE WORD ONLY from the passage for each answer.",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "their grandfather's wealth came from [[1]] and transportation businessestheir upbringing gave them a sense of social responsibilitytheir <input> was designed to give them an interest in activities such as collecting arttheir governess took them on trips to art galleriesthey took lengthy <input> about the things they saw in art galleries\ntheir [[2]] showed they liked Old Master paintings, but they were expensive to buytheir early purchases were safe, popular paintingsthe first Impressionist paintings they bought showed places in <input>\nthey helped bring artists from Belgium to Walesthey worked in a [[3]] for soldiers in France\nwere not considered typical collectors - they lived in isolation in the countryside and did not have any [[4]] who were artists",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "mining",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "education",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "notes",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "journals",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "Venice",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "canteen",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "friends",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g2",
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in Reading Passage? In boxes on your answer sheet, write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 8,
+              "text": "The Davies sisters' childhood influenced the way they decided to use their wealth.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "The Jean-Baptiste-Camille Corot paintings in the Davies sisters' collection were purchased from a gallery in France.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "Hugh Blaker opposed the Davies sisters' decision to buy art by French Impressionists.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "The exhibition of Cézanne paintings at the Bath gallery was very popular with the public.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "The impact of the First World War encouraged Gwendoline to reconsider her interest in collecting art.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "The Davies sisters bought French Impressionist art during a period when very few people were doing so.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Book review: The World of Sugar by Ulbe Bosma",
+        "sections": [
+          {
+            "heading": "",
+            "paragraphs": [
+              "Ulbe Bosma's The World of Sugar is a genuinely global history.Bosma discusses all the sugar-growing places of the world, beginning with Cuba and Java, the largest exporters of the early 20th century.But this is a history not just of cane sugar but also of beet sugar, an equally important form of traded sugar over the last hundred years.Beet sugar is grown mainly in Europe and the United States.It has also been massively subsidised and sold at artificially low prices on world markets, threatening the livelihood of producers of cane sugar.",
+              "Bosma's discussion of the sugar market in Britain gives a sense of the book's range.The sweet-toothed British first bought cane sugar from their own slavery-dependent colonial plantations.Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which retained the practice, such as Cuba and Brazil.Towards the end of the 19th century, the British started to import beet sugar from continental Europe.Only in the 20th century was there a move to develop a national beet sugar industry.",
+              "The book provides a global labour history, investigating the wide range of labour regimes associated with growing sugar.Contrary to popular belief, cane sugar production was never just restricted to large, dedicated plantations owned by rich men.For example, in Java, a huge exporter of sugar in the early 20th century, sugar cane was grown together with rice in an extraordinarily labour-intensive way by small farmers.",
+              "The World of Sugar is also a story of similarity and continuity in sugar cultivation.For example, imported labour has been used for much large-scale production.German beet fields employed Polish workers; Mexicans and many others, including Sicilians, were vital to US sugar production.Cane cutting, Bosma shows, remains a poorly paid and brutal business to this day in many places in the world.But as well as this, the book is about the continuity of the use of traditional methods on small farms.In the mid 20th-century, this type of sugar production dominated in South Asia and Latin America.",
+              "This is also a history of capitalists and sugar dynasties, as well as corporations that in some cases have remained influential over very long periods.Great firms and great interests have had profound influence on the policies of states.In many places - not just the British Caribbean but Cuba and the Philippines too - a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by trade barriers and subsidies.In the battle for control of the industry, it was inevitably the poor countries which came off worse.All this is explored by Bosma with wonderful subtlety and control.",
+              "But sugar production was never just a matter of agriculture.It also involved the extraction, close to the place of harvest, of sucrose from the sugar plant, a process which required machinery powered by humans, animals, wind or steam.Further processes involved boiling (from the 19th century, this often involved vacuum systems) and the separation of sugar from other materials in a process known as refinement.From very early on, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large.The growth of the industry entailed a very rapid diffusion of ideas and techniques from one country to another.Cuba, for example, developed an extraordinarily dense system of railways to transport workers and cane, as well as steam-powered sugar factories.Particular varieties of cane sugar and beet sugar spread very rapidly across the world, in accordance with local needs and demands.",
+              "Where once only tiny quantities of sugar could be produced, now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical.Over the same time, there has been a massive increase in consumption.Once regarded as a luxury, sugar came to be promoted as a valuable source of energy.But as the consumption of sugar has increased, so has the harm it does, whether to people's teeth or weight.In the face of appalling obstruction from the sugar industry to attempts to reduce consumption, some countries have been forced to tax sugar in order to bring that about.The sugar industry has a history of attacking its critics and, when it comes to obesity, of trying to blame fats, and lack of exercise and self-control.And the recent past has seen worrying new developments in mass sweetening.High-fructose corn syrup made from maize using an enzymatic process invented in Japan in the 1960s has a similar number of calories to table sugar but is far cheaper to produce.It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a leading cause of obesity.",
+              "This is a wonderfully rich book, a model of global history, the history of production and the history of capitalism.Bosma avoids outbursts of emotion, celebratory or critical, even if they might have made his analysis of the multiple tragedies involving sugar all the more powerful.He shows that we could always have done without sugar and that today we have many alternative sources of sweetness.Yet many of the poorest people in the world still depend on it to make a living."
+            ]
+          }
+        ]
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "instructions": "Reading Passage 2 has seven sections, A-G. Which section contains the following information?",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "letter": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "letter": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "letter": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "letter": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "letter": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "letter": "G",
+              "text": "Paragraph G"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 14,
+              "text": "examples of strategies to decrease the noise that the public are exposed to",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "text": "data indicating the extent of the problem of excessive noise",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "a description of physiological changes in our bodies when we hear sudden noises",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "evidence that a relatively quiet environment can be more beneficial than a totally silent one",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g2",
+          "type": "summary_completion",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "Flotation Tanks\n\nAccording to Justin Feinstein, flotation tanks allow people to concentrate on their own [[18]], which helps them relax and enables them to meditate. Feinstein and his colleagues conducted an experiment in which 50 people, who were all suffering from stress and related issues, were given a [[19]] to complete before and after using a flotation tank. Participants reported a reduction in their symptoms after an hour in the tank, together with signs of relaxation and improved general [[20]]. In another experiment, the researchers had 48 people spend periods of 90 minutes either lying back in a chair or floating in a tank. Brain scans then revealed that those people who had been in a tank had decreased activity in parts of the brain associated with [[21]].",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 18,
+              "text": "",
+              "answer": "breath",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "questionnaire",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "wellbeing",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "depression",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "matching_information",
+          "instructions": "Look at the following statements (Questions 22-26) and the list of people below. Match each statement with the correct person, A-D.\nList of People",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Nick Antonio"
+            },
+            {
+              "letter": "B",
+              "text": "Justin Feinstein"
+            },
+            {
+              "letter": "C",
+              "text": "Tal Dotan Ben-Soussan"
+            },
+            {
+              "letter": "D",
+              "text": "Eric Pfeifer"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 22,
+              "text": "It is unpleasant and upsetting for people to be placed in a silent environment against their will.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "The trend towards creating quieter urban locations is likely to increase in the coming years.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "When our body's senses are completely deprived of input, our minds compensate for this by creating the illusion of images and sounds.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "Even a short amount of silent time can have a positive impact.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "External and internal quietness makes us more conscious of events occurring in our surroundings and helps us react appropriately to these events.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Book review: The World of Sugar by Ulbe Bosma",
+        "sections": [
+          {
+            "heading": "",
+            "paragraphs": [
+              "Ulbe Bosma's The World of Sugar is a genuinely global history.Bosma discusses all the sugar-growing places of the world, beginning with Cuba and Java, the largest exporters of the early 20th century.But this is a history not just of cane sugar but also of beet sugar, an equally important form of traded sugar over the last hundred years.Beet sugar is grown mainly in Europe and the United States.It has also been massively subsidised and sold at artificially low prices on world markets, threatening the livelihood of producers of cane sugar.",
+              "Bosma's discussion of the sugar market in Britain gives a sense of the book's range.The sweet-toothed British first bought cane sugar from their own slavery-dependent colonial plantations.Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which retained the practice, such as Cuba and Brazil.Towards the end of the 19th century, the British started to import beet sugar from continental Europe.Only in the 20th century was there a move to develop a national beet sugar industry.",
+              "The book provides a global labour history, investigating the wide range of labour regimes associated with growing sugar.Contrary to popular belief, cane sugar production was never just restricted to large, dedicated plantations owned by rich men.For example, in Java, a huge exporter of sugar in the early 20th century, sugar cane was grown together with rice in an extraordinarily labour-intensive way by small farmers.",
+              "The World of Sugar is also a story of similarity and continuity in sugar cultivation.For example, imported labour has been used for much large-scale production.German beet fields employed Polish workers; Mexicans and many others, including Sicilians, were vital to US sugar production.Cane cutting, Bosma shows, remains a poorly paid and brutal business to this day in many places in the world.But as well as this, the book is about the continuity of the use of traditional methods on small farms.In the mid 20th-century, this type of sugar production dominated in South Asia and Latin America.",
+              "This is also a history of capitalists and sugar dynasties, as well as corporations that in some cases have remained influential over very long periods.Great firms and great interests have had profound influence on the policies of states.In many places - not just the British Caribbean but Cuba and the Philippines too - a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by trade barriers and subsidies.In the battle for control of the industry, it was inevitably the poor countries which came off worse.All this is explored by Bosma with wonderful subtlety and control.",
+              "But sugar production was never just a matter of agriculture.It also involved the extraction, close to the place of harvest, of sucrose from the sugar plant, a process which required machinery powered by humans, animals, wind or steam.Further processes involved boiling (from the 19th century, this often involved vacuum systems) and the separation of sugar from other materials in a process known as refinement.From very early on, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large.The growth of the industry entailed a very rapid diffusion of ideas and techniques from one country to another.Cuba, for example, developed an extraordinarily dense system of railways to transport workers and cane, as well as steam-powered sugar factories.Particular varieties of cane sugar and beet sugar spread very rapidly across the world, in accordance with local needs and demands.",
+              "Where once only tiny quantities of sugar could be produced, now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical.Over the same time, there has been a massive increase in consumption.Once regarded as a luxury, sugar came to be promoted as a valuable source of energy.But as the consumption of sugar has increased, so has the harm it does, whether to people's teeth or weight.In the face of appalling obstruction from the sugar industry to attempts to reduce consumption, some countries have been forced to tax sugar in order to bring that about.The sugar industry has a history of attacking its critics and, when it comes to obesity, of trying to blame fats, and lack of exercise and self-control.And the recent past has seen worrying new developments in mass sweetening.High-fructose corn syrup made from maize using an enzymatic process invented in Japan in the 1960s has a similar number of calories to table sugar but is far cheaper to produce.It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a leading cause of obesity.",
+              "This is a wonderfully rich book, a model of global history, the history of production and the history of capitalism.Bosma avoids outbursts of emotion, celebratory or critical, even if they might have made his analysis of the multiple tragedies involving sugar all the more powerful.He shows that we could always have done without sugar and that today we have many alternative sources of sweetness.Yet many of the poorest people in the world still depend on it to make a living."
+            ]
+          }
+        ]
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "mcq_single",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 27,
+              "text": "What does the reviewer suggest about the cultivation and trading of sugar in the first paragraph?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Sugar has played a major role in international relations."
+                },
+                {
+                  "letter": "B",
+                  "text": "Beet sugar has been made more internationally competitive."
+                },
+                {
+                  "letter": "C",
+                  "text": "Cane sugar is thought to be of superior quality to beet sugar."
+                },
+                {
+                  "letter": "D",
+                  "text": "New locations for cultivating sugar have increased production."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 28,
+              "text": "In the second paragraph, when discussing the sugar market in Britain, the reviewer stresses",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "how the sources used changed over time."
+                },
+                {
+                  "letter": "B",
+                  "text": "how developments in agriculture affected trade."
+                },
+                {
+                  "letter": "C",
+                  "text": "the increased demand for sugar over the years."
+                },
+                {
+                  "letter": "D",
+                  "text": "the growing support for ethical methods of cultivation."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "What is the reviewer doing in the third paragraph?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "describing an efficient approach to sugar cultivation"
+                },
+                {
+                  "letter": "B",
+                  "text": "explaining why the use of sugar plantations declined"
+                },
+                {
+                  "letter": "C",
+                  "text": "addressing a misconception about the growing of cane"
+                },
+                {
+                  "letter": "D",
+                  "text": "evaluating different approaches to the cultivation of sugar cane"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "In the final paragraph, what does the reviewer suggest is the overall message of Bosma's book?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Sugar is a harmful and unnecessary product."
+                },
+                {
+                  "letter": "B",
+                  "text": "Economic pressure is needed to control sugar production."
+                },
+                {
+                  "letter": "C",
+                  "text": "Conditions for workers in sugar production should be improved."
+                },
+                {
+                  "letter": "D",
+                  "text": "Intensive marketing of sugar has had disastrous consequences."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g2",
+          "type": "summary_completion",
+          "instructions": "Complete the summary using the list of words/phrases, A–I, below.",
+          "constraint": "",
+          "context_html": "Sugar cultivation and production\n\nThe book The World of Sugar points out the similarities in the way that sugar was cultivated around the world. In the big industries in both Germany and the US, sugar farming depended on [[31]]. However, in other parts of the world such as South Asia and Latin America, [[32]] continued. Sugar production has also involved [[33]] who were eager to protect their markets. In countries such as Cuba the sugar industry therefore had a major influence on [[34]]. To support the interests of sugar producers, [[35]] were established. As a result of this, [[36]] were penalised.",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "national governments"
+            },
+            {
+              "letter": "B",
+              "text": "agricultural developments"
+            },
+            {
+              "letter": "C",
+              "text": "less wealthy nations"
+            },
+            {
+              "letter": "D",
+              "text": "untrained workers"
+            },
+            {
+              "letter": "E",
+              "text": "small-scale cultivation"
+            },
+            {
+              "letter": "F",
+              "text": "outdated methods"
+            },
+            {
+              "letter": "G",
+              "text": "financial controls"
+            },
+            {
+              "letter": "H",
+              "text": "migrant workers"
+            },
+            {
+              "letter": "I",
+              "text": "powerful individuals and businesses"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "I",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer in the Reading Passage? In boxes on your answer sheet, write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "Sugar has now become available in large quantities due to a range of agricultural developments.",
+              "answer": "YES",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "Advertisers initially marketed sugar as a luxury product.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "The invention of high-fructose corn syrup was a positive development.",
+              "answer": "NO",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "High-fructose corn syrup is an ingredient in many processed foods.",
+              "answer": "YES",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
