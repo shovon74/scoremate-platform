@@ -111,11 +111,8 @@ function _switchPart(partIndex) {
     btn.classList.toggle('active', parseInt(btn.dataset.part) === partIndex);
   });
 
-  // Render passage
-  _renderPassage(part.passage);
-
-  // Render questions placeholder (real renderers come in Step 5+)
-  _renderQuestionGroups(part.question_groups || []);
+  _renderPassage(part.passage, part);
+  _renderQuestionGroups(part.question_groups || [], part.part_number);
 
   // Build question pills for this part
   const allNums = _getAllQuestionNumbers(part.question_groups || []);
@@ -133,32 +130,208 @@ function _stripPassageMarkup(text) {
   return String(text || '').replace(/\{\{(.*?)\}\}\[\[(\d+)\]\]/gs, '$1');
 }
 
-function _renderPassage(passage) {
+/**
+ * Passage layout (Cambridge / jumpinto style):
+ *   PASSAGE N + time hint, centred title, bold-italic subtitle,
+ *   lettered paragraphs (section.label) with the letter in the margin, glossary.
+ */
+function _renderPassage(passage, part) {
   if (!passage) { _setPassage(''); return; }
+  const n = part?.part_number || '';
+  const range = _partRange(part);
 
   let html = '';
+  if (n) {
+    html += `<div class="passage-header">
+      <div class="passage-part-label">PASSAGE ${_esc(n)}</div>
+      ${range ? `<div class="passage-time-hint">You should spend about 20 minutes on Questions ${_esc(range)}, which are based on Reading Passage ${_esc(n)}.</div>` : ''}
+    </div>`;
+  }
   if (passage.title) {
     html += `<h2 class="passage-title">${_esc(_stripPassageMarkup(passage.title))}</h2>`;
   }
+  if (passage.subtitle) {
+    html += `<p class="passage-subtitle">${_esc(_stripPassageMarkup(passage.subtitle))}</p>`;
+  }
 
   (passage.sections || []).forEach(section => {
-    if (section.label || section.heading) {
-      html += `<div class="passage-section-label">${section.label ? _esc(_stripPassageMarkup(section.label)) + '. ' : ''}${_esc(_stripPassageMarkup(section.heading || ''))}</div>`;
+    if (section.heading) {
+      html += `<div class="passage-section-label">${_esc(_stripPassageMarkup(section.heading))}</div>`;
     }
-    html += '<div class="passage-text">';
-    (section.paragraphs || []).forEach(p => {
-      html += `<p>${_stripPassageMarkup(p)}</p>`;
-    });
-    html += '</div>';
+    const paras = (section.paragraphs || []).map(p => `<p>${_stripPassageMarkup(p)}</p>`).join('');
+    if (section.label) {
+      html += `<div class="passage-text passage-lettered">
+        <span class="passage-para-letter">${_esc(section.label)}</span>
+        <div class="passage-lettered-body">${paras}</div>
+      </div>`;
+    } else {
+      html += `<div class="passage-text">${paras}</div>`;
+    }
   });
+
+  if ((passage.glossary || []).length) {
+    html += `<div class="passage-glossary">${passage.glossary.map(g => `<p>${_esc(g)}</p>`).join('')}</div>`;
+  }
+  if ((passage.footer || []).length) {
+    html += `<div class="passage-footer">${passage.footer.map(f => `<p>${_esc(f)}</p>`).join('')}</div>`;
+  }
 
   _setPassage(html);
 }
 
+/** "1-13" for the whole part, from its question numbers. */
+function _partRange(part) {
+  const nums = _getAllQuestionNumbers(part?.question_groups || []);
+  if (!nums.length) return '';
+  const lo = Math.min(...nums), hi = Math.max(...nums);
+  return lo === hi ? String(lo) : `${lo}-${hi}`;
+}
+
+/* ────────────────────────────────────────────────────────────
+   Instructions — Cambridge wording, generated per question type.
+   group.instructions (trusted HTML, or legacy plain text) replaces the
+   intro lines; the standard answer lines are still appended unless
+   group.instructions_custom is true (then it is shown verbatim).
+──────────────────────────────────────────────────────────── */
+const _NUM_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven',
+  'eight', 'nine', 'ten', 'eleven', 'twelve'];
+
+const _DEF_TABLES = {
+  tfng: [
+    ['TRUE', 'if the statement agrees with the information'],
+    ['FALSE', 'if the statement contradicts the information'],
+    ['NOT GIVEN', 'if there is no information on this'],
+  ],
+  ynng: [
+    ['YES', 'if the statement agrees with the claims of the writer'],
+    ['NO', 'if the statement contradicts the claims of the writer'],
+    ['NOT GIVEN', 'if it is impossible to say what the writer thinks about this'],
+  ],
+};
+
+const _COMPLETION_NOUN = {
+  note_completion: 'notes',
+  summary_completion: 'summary',
+  sentence_completion: 'sentences',
+  table_completion: 'table',
+  flow_chart_completion: 'flow-chart',
+  diagram_labeling: 'diagram',
+};
+
+function _groupRange(group) {
+  if (group.question_range) return String(group.question_range).replace('–', '-');
+  const nums = (group.questions || []).map(q => q.number).filter(Number.isFinite);
+  if (!nums.length) return '';
+  const lo = Math.min(...nums), hi = Math.max(...nums);
+  return lo === hi ? String(lo) : `${lo}-${hi}`;
+}
+
+function _letterSpan(letters) {
+  if (!letters.length) return '';
+  return letters.length === 1 ? letters[0] : `${letters[0]}-${letters[letters.length - 1]}`;
+}
+
+function _instructionsToHtml(text) {
+  const s = String(text || '').trim();
+  if (!s) return '';
+  if (/<[a-z][\s\S]*>/i.test(s)) return s;
+  return s.split(/\n+/).map(line => `<p>${_esc(_decodeHtml(line))}</p>`).join('');
+}
+
+window.buildInstructionsHtml = function (group, partNumber) {
+  const given = _instructionsToHtml(group.instructions);
+  if (group.instructions_custom) return given;
+
+  const range = _groupRange(group);
+  const boxes = range.includes('-') ? `boxes ${range}` : `box ${range}`;
+  const passage = `Reading Passage${partNumber ? ' ' + partNumber : ''}`;
+  const pool = group.option_pool || [];
+  const poolSpan = _letterSpan(pool.map(o => o.letter).filter(Boolean));
+  const constraint = String(group.constraint || '').trim();
+  const firstOpts = ((group.questions || [])[0]?.options || []).map(o => o.letter);
+  const p = s => `<p>${s}</p>`;
+  const chooseLine = constraint
+    ? p(`Choose <strong>${_esc(constraint)}</strong> from the passage for each answer.`) : '';
+
+  let intro = '';
+  let tail = '';
+  switch (group.type) {
+    case 'tfng':
+    case 'ynng': {
+      intro = group.type === 'tfng'
+        ? p(`Do the following statements agree with the information given in ${passage}?`)
+        : p(`Do the following statements agree with the claims of the writer in ${passage}?`);
+      const rows = _DEF_TABLES[group.type]
+        .map(([k, v]) => `<tr><td class="instr-def-key">${k}</td><td class="instr-def-val">${v}</td></tr>`)
+        .join('');
+      tail = p(`In ${boxes} on your answer sheet, choose`) + `<table class="instr-defs">${rows}</table>`;
+      break;
+    }
+    case 'mcq_single': {
+      const list = firstOpts.length > 1
+        ? `${firstOpts.slice(0, -1).join(', ')} or ${firstOpts[firstOpts.length - 1]}`
+        : 'A, B, C or D';
+      intro = p(`Choose the correct letter, <strong>${list}</strong>.`);
+      tail = p(`Write the correct letter in ${boxes} on your answer sheet.`);
+      break;
+    }
+    case 'mcq_choose_2':
+    case 'mcq_choose_3': {
+      const word = group.type === 'mcq_choose_2' ? 'TWO' : 'THREE';
+      const nums = (group.questions || []).map(q => q.number);
+      const boxList = nums.length > 1
+        ? `${nums.slice(0, -1).join(', ')} and ${nums[nums.length - 1]}` : range;
+      intro = p(`Choose <strong>${word}</strong> letters, <strong>${_letterSpan(firstOpts) || 'A-E'}</strong>.`);
+      tail = p(`Write the correct letters in boxes ${boxList} on your answer sheet.`);
+      break;
+    }
+    case 'matching_information': {
+      const st = group.section_type || 'paragraph';
+      const count = _NUM_WORDS[pool.length] || pool.length;
+      intro = p(`${passage} has ${count} ${st}s, <strong>${poolSpan}</strong>.`)
+        + p(`Which ${st} contains the following information?`);
+      tail = p(`Choose the correct letter, <strong>${poolSpan}</strong>, in ${boxes} on your answer sheet.`);
+      break;
+    }
+    case 'matching_features':
+      intro = p(`Match each statement with the correct option, <strong>${poolSpan}</strong>.`);
+      tail = p(`Choose the correct letter, <strong>${poolSpan}</strong>, in ${boxes} on your answer sheet.`);
+      break;
+    case 'matching_sentence_endings':
+      intro = p(`Complete each sentence with the correct ending, <strong>${poolSpan}</strong>, below.`);
+      tail = p(`Choose the correct letter, <strong>${poolSpan}</strong>, in ${boxes} on your answer sheet.`);
+      break;
+    case 'matching_headings':
+      intro = p('Choose the correct heading for each paragraph from the list of headings below.');
+      tail = p(`Choose the correct number, <strong>i-${_toRoman(pool.length)}</strong>, in ${boxes} on your answer sheet.`);
+      break;
+    case 'short_answer':
+      intro = p('Answer the questions below.');
+      tail = chooseLine + p(`Write your answers in ${boxes} on your answer sheet.`);
+      break;
+    default: {
+      const noun = _COMPLETION_NOUN[group.type];
+      if (!noun) return given;
+      if (pool.length) {
+        // jumpinto's generated wording (its API stores no per-book text for word-list types)
+        intro = p(`Complete the ${noun} using the list of words or phrases below.`);
+        tail = p(`Choose the correct letter, <strong>${poolSpan}</strong>, in ${boxes} on your answer sheet.`);
+      } else {
+        intro = p(group.type === 'diagram_labeling' ? 'Label the diagram below.' : `Complete the ${noun} below.`);
+        tail = chooseLine + p(`Write your answers in ${boxes} on your answer sheet.`);
+      }
+    }
+  }
+
+  const nb = group.allow_reuse && /^matching_/.test(group.type) && group.type !== 'matching_headings'
+    ? p('<strong>NB</strong> You may use any letter more than once.') : '';
+  return (given || intro) + tail + nb;
+};
+
 /* ────────────────────────────────────────────────────────────
    Question Group Shell Renderer  (patterns wired in Step 5+)
 ──────────────────────────────────────────────────────────── */
-function _renderQuestionGroups(groups) {
+function _renderQuestionGroups(groups, partNumber) {
   if (!groups.length) {
     _setQuestions('<p class="questions-loading">No questions for this part.</p>');
     return;
@@ -166,17 +339,14 @@ function _renderQuestionGroups(groups) {
 
   let html = '';
   groups.forEach(group => {
-    const qRange = group.question_range || '';
-    const instructions = group.instructions || '';
-    const constraint = group.constraint || '';
+    const instructions = buildInstructionsHtml(group, partNumber);
 
     html += `
       <div class="question-section" data-group-type="${_esc(group.type || '')}">
         <div class="question-section-header">
-          <h2 class="question-section-title">Questions ${_esc(qRange)}</h2>
+          <h2 class="question-section-title">Questions ${_esc(_groupRange(group))}</h2>
         </div>
-        ${instructions ? `<div class="question-section-instruction">${_esc(_decodeHtml(instructions))}</div>` : ''}
-        ${constraint ? `<div class="constraint-text">${_esc(constraint)}</div>` : ''}
+        ${instructions ? `<div class="question-section-instruction">${instructions}</div>` : ''}
         <div class="question-group-body" data-group-id="${_esc(group.group_id || '')}">
           ${renderQuestionGroup(group)}
         </div>
@@ -383,7 +553,6 @@ window._onCheckboxChange = function (el) {
 function _renderCheckbox(group) {
   const questions = group.questions || [];
   const max       = group.type === 'mcq_choose_2' ? 2 : 3;
-  const word      = max === 2 ? 'TWO' : 'THREE';
   const groupId   = group.group_id || `grp_${Math.random().toString(36).slice(2)}`;
 
   // ── Scraping error guard ─────────────────────────────────────
@@ -404,7 +573,6 @@ function _renderCheckbox(group) {
   // Use options and stem from the first question (all questions share identical options)
   const opts = questions[0].options || [];
   const stem = (questions.find(q => q.text && q.text.trim()) || {}).text || '';
-  const lastLetter = opts[opts.length - 1]?.letter || 'E';
 
   // Number badges — one per question number
   const numBadges = allNums.map(n =>
@@ -437,7 +605,6 @@ function _renderCheckbox(group) {
         ${numBadges}
         <span class="question-stem">${_esc(stem)}</span>
       </div>
-      <div class="checkbox-instruction">Choose <strong>${word}</strong> letters, <strong>A–${_esc(lastLetter)}</strong>.</div>
       <div class="checkbox-group">${optionsHtml}</div>
     </div>`;
 }
@@ -459,22 +626,26 @@ function _toRoman(n) { return _ROMAN[n] || String(n); }
  * For matching_headings, pool items show Roman numerals.
  * For others, pool items show the letter + period + text chip.
  */
+/** Pool is just the passage's own letters ("Paragraph A", "Section B") — no list box needed. */
+function _isLetterOnlyPool(pool) {
+  return pool.length > 0 && pool.every(o => /^(paragraph|section)\s+[A-Z]$/i.test(String(o.text || '').trim()));
+}
+
 function _buildPoolHtml(group) {
   const pool = group.option_pool || [];
-  const poolLabel = group.option_pool_label || 'List of Options';
+  if (!pool.length || _isLetterOnlyPool(pool)) return '';
   const isHeadings = group.type === 'matching_headings';
+  const label = group.option_pool_label || (isHeadings ? 'List of Headings' : '');
 
-  if (!pool.length) return '';
-
-  const chips = pool.map((o, idx) => {
+  const rows = pool.map((o, idx) => {
     const key = isHeadings ? _toRoman(idx + 1) : _esc(o.letter);
-    const text = _esc(o.text);
-    return `<span class="pool-item"><strong>${key}</strong> &nbsp;${text}</span>`;
+    return `<div class="named-list-row"><span class="named-list-key">${key}</span><span class="named-list-text">${_esc(o.text)}</span></div>`;
   }).join('');
 
   return `
-    <div class="option-pool-box">
-      <div class="pool-items">${chips}</div>
+    <div class="named-list-box">
+      ${label ? `<div class="named-list-title">${_esc(label)}</div>` : ''}
+      ${rows}
     </div>`;
 }
 
@@ -489,16 +660,13 @@ function _buildDropdownHtml(group, qNum) {
 
   const options = pool.map((o, idx) => {
     const val = isHeadings ? _toRoman(idx + 1) : _esc(o.letter);
-    const label = isHeadings
-      ? `${_toRoman(idx + 1)}. ${_esc(o.text)}`
-      : `${_esc(o.letter)}&nbsp;&nbsp;${_esc(o.text)}`;
-    return `<option value="${val}">${isHeadings ? _toRoman(idx + 1) + '. ' + o.text : o.letter + '  ' + o.text}</option>`;
+    return `<option value="${val}" title="${_esc(o.text)}">${val}</option>`;
   }).join('');
 
   return `
-    <select class="select-answer" data-qnum="${qNum}"
+    <select class="select-answer select-inline" data-qnum="${qNum}"
             onchange="ReadingAnswers.set(${qNum}, this.value)">
-      <option value="">— choose —</option>
+      <option value=""></option>
       ${options}
     </select>`;
 }
@@ -512,56 +680,20 @@ function _buildDropdownHtml(group, qNum) {
  * matching_sentence_endings — Sentence beginnings matched to endings in pool
  */
 function _renderDropdown(group) {
-  const pool = group.option_pool || [];
-  const allowReuse = group.allow_reuse === true;
   const questions = group.questions || [];
+  const listBox = _buildPoolHtml(group);
 
-  // ── Option pool box ──────────────────────────────────────
-  let html = _buildPoolHtml(group);
+  // Statements/sentence beginnings with a compact select inline after the text
+  const rows = questions.map(q => `
+      <div class="question-item" id="q-${q.number}">
+        <div class="question-text-inline matching-inline-row">
+          <span class="question-number">${q.number}</span>
+          <span class="question-stem">${_esc(q.text || '')} ${_buildDropdownHtml(group, q.number)}</span>
+        </div>
+      </div>`).join('');
 
-  // ── NB note ──────────────────────────────────────────────
-  if (allowReuse) {
-    html += `
-      <div class="matching-nb-note">
-        <strong>NB</strong> You may use any letter more than once.
-      </div>`;
-  }
-
-  // ── Per-question rows ─────────────────────────────────────
-  questions.forEach(q => {
-    const dropdown = _buildDropdownHtml(group, q.number);
-
-    // For sentence_endings: stem already has the sentence beginning;
-    //   the dropdown completes it — we put dropdown inline at end.
-    // For all others: stem is the question text, dropdown is after.
-    const isEndings = group.type === 'matching_sentence_endings';
-
-    if (isEndings) {
-      // Sentence beginning + inline dropdown on same line
-      html += `
-        <div class="question-item" id="q-${q.number}">
-          <div class="question-text-inline matching-sentence-row">
-            <span class="question-number">${q.number}</span>
-            <span class="question-stem">${_esc(q.text || '')}</span>
-            ${dropdown}
-          </div>
-        </div>`;
-    } else {
-      // Standard layout: question number + stem, then dropdown below-right
-      html += `
-        <div class="question-item" id="q-${q.number}">
-          <div class="question-text-inline">
-            <span class="question-number">${q.number}</span>
-            <span class="question-stem">${_esc(q.text || '')}</span>
-          </div>
-          <div class="matching-dropdown-row">
-            ${dropdown}
-          </div>
-        </div>`;
-    }
-  });
-
-  return html;
+  // jumpinto order: the option list box always sits above the questions
+  return listBox + rows;
 }
 
 function _renderTextInputStub(group) {
@@ -597,6 +729,15 @@ function _renderTextInputStub(group) {
  *     q.text is the label shown beside the input, e.g. "Label 20" or a placement hint
  */
 function _renderDiagram(group) {
+  // Cambridge/jumpinto layout: image on top, then a bordered note box whose
+  // labels carry the numbered blanks in place ([[N]] markers in context_html).
+  if (group.context_html && group.context_html.trim()) {
+    const img = group.image_url
+      ? `<div class="diagram-image-wrapper"><img src="${_esc(group.image_url)}"
+              alt="${_esc(group.image_caption || 'Diagram')}" class="diagram-image" loading="lazy"></div>`
+      : '';
+    return img + `<div class="completion-context-box">${_replaceBlankMarkers(group.context_html)}</div>`;
+  }
   const questions = group.questions || [];
   const pool = group.option_pool || [];
   const answerType = group.answer_type || 'text';
@@ -671,8 +812,9 @@ function _renderDiagram(group) {
  */
 function _replaceBlankMarkers(html) {
   return html.replace(/\[\[(\d+)\]\]/g, (_, n) =>
-    `<input type="text" class="completion-input" data-qnum="${n}" ` +
-    `placeholder="${n}" oninput="ReadingAnswers.set(${n}, this.value)">`
+    `<span class="blank-wrap" id="q-${n}"><span class="blank-num">${n}</span>` +
+    `<input type="text" class="completion-input" data-qnum="${n}" autocomplete="off" ` +
+    `spellcheck="false" oninput="ReadingAnswers.set(${n}, this.value)"></span>`
   );
 }
 
@@ -1286,7 +1428,7 @@ function _renderAllPartsForReadingReview(resultMap) {
     partSection.style.display = 'none';
 
     (part.question_groups || []).forEach(group => {
-      const completionTypes = ['sentence_completion', 'note_completion', 'summary_completion', 'table_completion'];
+      const completionTypes = ['sentence_completion', 'note_completion', 'summary_completion', 'table_completion', 'flow_chart_completion', 'diagram_labeling'];
       const groupWrap = document.createElement('div');
       groupWrap.className = 'rs-review-group';
 
@@ -1295,17 +1437,19 @@ function _renderAllPartsForReadingReview(resultMap) {
         const ctxDiv = document.createElement('div');
         ctxDiv.className = 'rs-review-context';
 
-        if (group.instructions) {
+        const instrHtml = buildInstructionsHtml(group, part.part_number);
+        if (instrHtml) {
           const instrEl = document.createElement('div');
-          instrEl.className = 'rs-review-instructions';
-          instrEl.textContent = _decodeHtml(group.instructions);
+          instrEl.className = 'rs-review-instructions question-section-instruction';
+          instrEl.innerHTML = instrHtml;
           groupWrap.appendChild(instrEl);
         }
-        if (group.constraint) {
-          const conEl = document.createElement('div');
-          conEl.className = 'rs-review-constraint';
-          conEl.textContent = group.constraint;
-          groupWrap.appendChild(conEl);
+
+        if (group.type === 'diagram_labeling' && group.image_url) {
+          const imgWrap = document.createElement('div');
+          imgWrap.className = 'diagram-image-wrapper';
+          imgWrap.innerHTML = `<img src="${_esc(group.image_url)}" alt="Diagram" class="diagram-image" loading="lazy">`;
+          groupWrap.appendChild(imgWrap);
         }
 
         ctxDiv.innerHTML = group.context_html.replace(/\[\[(\d+)\]\]/g, (_, n) => {
@@ -1337,10 +1481,11 @@ function _renderAllPartsForReadingReview(resultMap) {
 
       } else {
         // Non-completion types: render each question as a review card
-        if (group.instructions) {
+        const instrHtml = buildInstructionsHtml(group, part.part_number);
+        if (instrHtml) {
           const instrEl = document.createElement('div');
-          instrEl.className = 'rs-review-instructions';
-          instrEl.textContent = _decodeHtml(group.instructions);
+          instrEl.className = 'rs-review-instructions question-section-instruction';
+          instrEl.innerHTML = instrHtml;
           groupWrap.appendChild(instrEl);
         }
 

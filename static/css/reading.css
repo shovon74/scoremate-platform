@@ -326,13 +326,6 @@
 }
 
 /* ── NB Reuse Note ───────────────────────────────────────────── */
-.matching-nb-note {
-  margin-left: 38px;
-  margin-bottom: 12px;
-  font-size: 15px;
-  color: var(--reading-text-secondary);
-  font-style: italic;
-}
 
 /* ── Matching Dropdown Row (below question stem) ────────────── */
 /* Used by matching_information, matching_features, matching_headings */
@@ -428,24 +421,38 @@ select.select-answer.answered {
   margin: 0;
 }
 
-/* Instructions */
+/* Instructions — Cambridge wording, plain black text, one line per <p> */
 .question-section-instruction {
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 400;
-  color: var(--reading-text-secondary);
-  margin-bottom: 16px;
-  line-height: 1.4;
-  font-style: italic;
+  color: var(--reading-text);
+  margin-bottom: 18px;
+  line-height: 1.5;
 }
 
-/* Constraint "ONE WORD ONLY" */
-.constraint-text {
-  font-size: 14px;
+.question-section-instruction p {
+  margin: 0 0 10px;
+}
+
+/* TRUE / FALSE / NOT GIVEN definitions */
+.instr-defs {
+  border-collapse: collapse;
+  margin: 2px 0 6px 6px;
+}
+
+.instr-defs td {
+  padding: 2px 28px 2px 0;
+  vertical-align: top;
+}
+
+.instr-def-key {
   font-weight: 700;
-  color: var(--reading-text);
-  text-transform: uppercase;
-  letter-spacing: .5px;
-  margin: 4px 0 12px 38px;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.instr-def-val {
+  font-style: italic;
 }
 
 /* ── Question Items ──────────────────────────────────────────── */
@@ -468,12 +475,10 @@ select.select-answer.answered {
 
 .question-number {
   display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 30px;
-  height: 30px;
-  border: 1px solid #000;
-  border-radius: 2px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-width: 26px;
+  height: 27px;
   font-size: 18px;
   font-weight: 700;
   color: var(--reading-text);
@@ -614,13 +619,6 @@ select.select-answer.answered {
 /* ── Pattern 2: Checkbox / Multi-Select ─────────────────────── */
 
 /* "Choose TWO letters, A–E." instruction line */
-.checkbox-instruction {
-  font-size: 15px;
-  color: var(--reading-text-secondary);
-  margin-left: 38px;
-  margin-bottom: 6px;
-  margin-top: 4px;
-}
 
 /* Container for all option rows */
 .checkbox-group {
@@ -1903,4 +1901,218 @@ mark.rs-loc-highlight.wrong .rs-loc-badge {
 .rs-rnav-bubble.pending {
   background: rgba(255, 255, 255, .3);
   color: #fff;
+}
+
+/* ════════════════════════════════════════════════════════════
+   Cambridge / jumpinto layout
+════════════════════════════════════════════════════════════ */
+
+/* Passage header */
+.passage-header {
+  margin-bottom: 18px;
+}
+
+.passage-part-label {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--reading-text);
+  letter-spacing: .3px;
+}
+
+.passage-time-hint {
+  font-size: 15px;
+  color: var(--reading-text-secondary);
+  margin-top: 2px;
+}
+
+.passage-title {
+  text-align: center;
+  font-size: 24px;
+}
+
+.passage-subtitle {
+  text-align: center;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--reading-text);
+  margin: -8px 0 18px;
+}
+
+/* Lettered paragraphs: letter in the left margin */
+.passage-lettered {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  margin-bottom: 16px;
+}
+
+.passage-para-letter {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 36px;
+  color: var(--reading-text);
+}
+
+.passage-glossary,
+.passage-footer {
+  border-top: 1px solid var(--reading-border-section);
+  margin-top: 20px;
+  padding-top: 10px;
+}
+
+.passage-glossary p,
+.passage-footer p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--reading-text);
+  margin: 0 0 4px;
+}
+
+/* Notes / summary / sentences box: bordered, centred title */
+.completion-context-box {
+  background: var(--reading-bg-white);
+  border: 1px solid var(--reading-text);
+  border-radius: 0;
+  padding: 18px 20px;
+  font-size: 17px;
+  line-height: 40px;
+}
+
+.completion-context-box h4,
+.table-completion-wrapper h4,
+.flowchart-container h4 {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.completion-context-box p strong {
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.completion-context-box li {
+  margin-bottom: 0;
+}
+
+/* Blank: circled number + boxed input, inline in the text */
+.blank-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 4px;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.blank-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #c9ccd1;
+  border-radius: 50%;
+  font-size: 11px;
+  color: var(--reading-text-secondary);
+  flex-shrink: 0;
+}
+
+.completion-input {
+  width: 140px;
+  height: 34px;
+  border: 1px solid #d6d8dc;
+  border-radius: 4px;
+  padding: 0 10px;
+  margin: 0;
+  font-size: 15px;
+}
+
+.completion-input:focus {
+  border-color: var(--reading-primary);
+  background: var(--reading-bg-white);
+  border-radius: 4px;
+}
+
+/* Inline compact select for matching questions */
+.matching-inline-row .question-stem {
+  line-height: 36px;
+}
+
+select.select-answer.select-inline {
+  width: auto;
+  min-width: 64px;
+  height: 32px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* Named list (List of People / endings / headings) */
+.named-list-box {
+  border: 1px solid var(--reading-text);
+  padding: 12px 18px;
+  margin: 16px 0 4px;
+  font-size: 17px;
+}
+
+.named-list-title {
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.named-list-row {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  line-height: 1.6;
+}
+
+.named-list-key {
+  font-weight: 700;
+}
+
+/* jumpinto style: options in regular weight (not bold) */
+.option-letter,
+.option-text,
+.checkbox-option .option-text {
+  font-weight: 400;
+}
+
+/* Word bank / named list: compact centred box with a thin black border,
+   placed ABOVE the questions or summary (jumpinto layout) */
+.pool-option-box,
+.named-list-box {
+  display: table;
+  min-width: 0;
+  margin: 8px auto 22px;
+  padding: 8px 20px;
+  border: 1px solid var(--reading-text);
+  border-radius: 0;
+  background: #fff;
+}
+
+.pool-box-row {
+  font-size: 16px;
+  line-height: 1.5;
+  gap: 6px;
+}
+
+.pool-box-letter,
+.named-list-key {
+  font-weight: 400;
+  min-width: 0;
+}
+
+.named-list-row {
+  grid-template-columns: auto 1fr;
+  column-gap: 8px;
+  font-size: 16px;
+}
+
+.table-completion-wrapper td ul {
+  margin: 0;
+  padding-left: 18px;
 }

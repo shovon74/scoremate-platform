@@ -93,7 +93,8 @@ class ScoreMateClient:
                     timeout=30,
                 )
             data = r.json()
-            url  = data.get("url")
+            # reading_admin.upload_image returns "path"; keep "url" for older servers
+            url  = data.get("url") or data.get("path")
             if url:
                 print(f"    📷  Uploaded {file_path.name} → {url}")
                 return url
@@ -167,16 +168,6 @@ class ScoreMateClient:
         )
         return r.json()
 
-    def publish_test(self, test_id: str) -> dict:
-        if self.dry:
-            print(f"    [DRY-RUN] POST /admin/reading/{test_id}/publish")
-            return {"success": True}
-        r = self.sess.post(self._url(f"/admin/reading/{test_id}/publish"), timeout=10)
-        try:
-            return r.json()
-        except Exception:
-            return {"success": r.status_code == 200}
-
 
 # ══════════════════════════════════════════════════════════════════════════
 #  Image URL resolution: LOCAL:path → ScoreMate static URL
@@ -242,7 +233,8 @@ def upload_test(client: ScoreMateClient, json_path: Path) -> dict:
         "time_limit": test_data.get("time_limit", 60),
         "test_json": {
             "parts": test_data.get("parts", [])
-        }
+        },
+        "is_published": True,
     }
 
     try:
@@ -264,15 +256,7 @@ def upload_test(client: ScoreMateClient, json_path: Path) -> dict:
             log["error"] = str(resp)
             return log
 
-        print(f"    ✓  {action.title()}")
-
-        # Publish
-        if test_id and test_id != "UNKNOWN":
-            pub = client.publish_test(test_id)
-            if pub.get("success") or pub.get("dry_run"):
-                print("    ✓  Published")
-            else:
-                print(f"    ⚠️  Publish: {pub}")
+        print(f"    ✓  {action.title()} (published)")
 
         log.update({"status": "ok", "action": action, "test_id": test_id})
 

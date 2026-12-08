@@ -50,6 +50,31 @@ SCRAPED_DIR = Path(__file__).parent / "output" / "scraped"
 RAW_DIR     = Path(__file__).parent / "output" / "raw_api"
 SCRAPED_DIR.mkdir(parents=True, exist_ok=True)
 RAW_DIR.mkdir(parents=True, exist_ok=True)
+# Repo-relative so LOCAL: refs resolve when 2_upload.py runs from the repo root
+IMG_DIR_REL = Path("scripts/jumpinto_scraper/output/images")
+IMG_DIR     = Path(__file__).parent / "output" / "images"
+
+
+def _download_image(img_name: str):
+    """Fetch a jumpinto exam image (e.g. a16t4r1.jpg) once; return repo-relative path."""
+    import urllib.request
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    dest = IMG_DIR / img_name
+    if not dest.exists():
+        book = re.match(r"a(\d+)", img_name)
+        url = f"{BASE_URL}/resource/exam/ielts/image/a{book.group(1) if book else BOOK}/{img_name}"
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0",
+            "Cookie": f"assessment_access_token={AUTH_TOKEN}",
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                dest.write_bytes(r.read())
+            print(f"    📷  Downloaded {img_name}")
+        except Exception as e:
+            print(f"    ⚠️  Image download failed {url}: {e}")
+            return None
+    return IMG_DIR_REL / img_name
 
 AUTH_COOKIE = {
     "name": "assessment_access_token", "value": AUTH_TOKEN,
@@ -59,9 +84,27 @@ AUTH_COOKIE = {
 
 # ── Passage text extraction ─────────────────────────────────────────────────
 
+def _paragraph_text(par: dict) -> str:
+    """Join a paragraph's sentence fragments (jumpinto splits sentences at evidence spans)."""
+    fragments = []
+    for grp in par.get("items", []):
+        if not isinstance(grp, dict):
+            continue
+        for sent in grp.get("items", []):
+            if not isinstance(sent, dict):
+                continue
+            t = sent.get("sentence_raw") or _collect_raw_text(sent)
+            if t and t.strip():
+                fragments.append(t.strip())
+    text = re.sub(r"\s{2,}", " ", " ".join(fragments))
+    return re.sub(r"\s+([,.;:!?])", r"\1", text).strip()
+
+
 def extract_passage_text(text_data: dict) -> dict:
     """
-    Parse get-test-text response → {"title": str, "sections": [{"heading": str, "paragraphs": [...]}]}
+    Parse get-test-text response →
+      {"title", "subtitle", "sections": [{"label", "heading", "paragraphs"}], "glossary", "footer"}
+    section.title in the source is the paragraph letter (A, B, …) for lettered passages.
     """
     test_text = text_data.get("data", {}).get("test_text", {})
     article   = test_text.get("article", {})
@@ -70,40 +113,37 @@ def extract_passage_text(text_data: dict) -> dict:
 
     sections = []
     for sec_obj in sections_raw:
-        items = sec_obj.get("items", [])
+        label = (sec_obj.get("title") or "").strip()
         heading = ""
         paragraphs = []
-
-        for item in items:
-            itype  = item.get("type", "")
-            sub_items = item.get("items", [])
-
-            # heading item
-            if itype in ("heading", "h2", "h3") or itype.startswith("heading"):
-                # Pull raw text
-                heading = _collect_raw_text(item)
+        for item in sec_obj.get("items", []):
+            itype = item.get("type", "") or ""
+            if itype.startswith("heading") or itype in ("h2", "h3"):
+                heading = _collect_raw_text(item).strip()
                 continue
-
-            # paragraph / atom item (each sub_item is a sentence block)
-            for sent_block in sub_items:
-                sentence = sent_block.get("sentence_raw", "")
-                if not sentence:
-                    # Try reconstructing from word tokens
-                    sentence = _collect_raw_text(sent_block)
-                if sentence.strip():
-                    paragraphs.append(sentence.strip())
-
+            text = _paragraph_text(item)
+            if text:
+                paragraphs.append(text)
         if paragraphs:
-            sections.append({"heading": heading, "paragraphs": paragraphs})
+            sections.append({"label": label, "heading": heading, "paragraphs": paragraphs})
 
     if not sections:
         # Fallback: just grab all sentence_raw strings recursively
         all_sentences = []
         _collect_sentences(article, all_sentences)
         if all_sentences:
-            sections = [{"heading": "", "paragraphs": all_sentences}]
+            sections = [{"label": "", "heading": "", "paragraphs": all_sentences}]
 
-    return {"title": title, "sections": sections}
+    def _lines(key):
+        return [s.strip() for s in article.get(key, []) if isinstance(s, str) and s.strip()]
+
+    return {
+        "title": title,
+        "subtitle": " ".join(_lines("subtitles")),
+        "sections": sections,
+        "glossary": _lines("glossary"),
+        "footer": _lines("footer"),
+    }
 
 
 def _collect_raw_text(obj) -> str:
@@ -241,6 +281,61 @@ def parse_answers_from_body_text(body_text: str, q_start: int, q_end: int,
 LETTER_MAP = "ABCDEFGHIJ"
 
 
+def _desc_intro_html(desc: dict, q_start: int, q_end: int) -> str:
+    """
+    jumpinto's own intro lines for a block (desc.text) as <p> HTML, placeholders filled.
+    Standard answer lines ("Choose the correct letter… in boxes…") are added by the
+    ScoreMate renderer, so only the source-specific lines are stored.
+    """
+    lines = desc.get("textReadable") or desc.get("text") or []
+    if isinstance(lines, str):
+        lines = [lines]
+    opt = desc.get("optionRange") or desc.get("sectionRange") or []
+    opt_range = f"{opt[0]}-{opt[1]}" if len(opt) == 2 else ""
+    out = []
+    for line in lines:
+        line = line.replace("<question-range>", f"{q_start}-{q_end}")
+        line = line.replace("<option-range>", opt_range)
+        if line.strip():
+            out.append(f"<p>{line.strip()}</p>")
+    return "".join(out)
+
+
+def _input_replacer(q_start: int):
+    """re.sub callback turning each successive <input> into [[N]] starting at q_start."""
+    counter = [q_start]
+
+    def _r(_m):
+        tag = f"[[{counter[0]}]]"
+        counter[0] += 1
+        return tag
+    return _r
+
+
+def _strip_trailing_input(text: str) -> str:
+    return re.sub(r"\s*<input>\s*$", "", text).strip()
+
+
+def _summary_html(body: dict, q_start: int) -> str:
+    """Summary items are consecutive sentences of one paragraph, under an optional title."""
+    text = " ".join(
+        (i.strip() if isinstance(i, str) else _collect_raw_text(i))
+        for i in body.get("items", [])
+    )
+    text = re.sub(r"<input>", _input_replacer(q_start), text)
+    title = (body.get("title") or "").strip()
+    return (f"<h4>{title}</h4>" if title else "") + f"<p>{text}</p>"
+
+
+def _cell_html(cell, replacer) -> str:
+    """Table cell: a string, or a list of strings rendered as bullets."""
+    if isinstance(cell, list):
+        lis = "".join(f"<li>{re.sub(r'<input>', replacer, str(c))}</li>" for c in cell)
+        return f"<ul>{lis}</ul>"
+    text = cell if isinstance(cell, str) else _collect_raw_text(cell)
+    return re.sub(r"<input>", replacer, text)
+
+
 def build_question_group(q_block: dict, answers_by_number: dict,
                           group_counter: list) -> dict:
     """
@@ -260,6 +355,7 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     group = {
         "group_id": group_id,
         "type": "short_answer",  # default
+        "question_range": f"{q_start}-{q_end}",
         "instructions": "",
         "constraint": "",
         "context_html": "",
@@ -273,12 +369,6 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     # ── option-true-false → tfng ──────────────────────────────────────────
     if q_type_raw == "option-true-false":
         group["type"] = "tfng"
-        group["instructions"] = (
-            "Do the following statements agree with the information given in Reading Passage? "
-            "In boxes on your answer sheet, write TRUE if the statement agrees with the "
-            "information, FALSE if the statement contradicts the information, "
-            "NOT GIVEN if there is no information on this."
-        )
         items = body.get("items", [])
         for i, item_text in enumerate(items):
             num = q_start + i
@@ -294,12 +384,6 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     # ── option-yes-no → ynng ──────────────────────────────────────────────
     elif q_type_raw == "option-yes-no":
         group["type"] = "ynng"
-        group["instructions"] = (
-            "Do the following statements agree with the claims of the writer in the Reading Passage? "
-            "In boxes on your answer sheet, write YES if the statement agrees with the claims of the writer, "
-            "NO if the statement contradicts the claims of the writer, "
-            "NOT GIVEN if it is impossible to say what the writer thinks about this."
-        )
         items = body.get("items", [])
         for i, item_text in enumerate(items):
             num = q_start + i
@@ -339,29 +423,30 @@ def build_question_group(q_block: dict, answers_by_number: dict,
                 "explanation": "",
             })
 
-    # ── checkbox → mcq_single (multi-select, store as e.g. "A, C") ────────
+    # ── checkbox → mcq_choose_2 / mcq_choose_3 ────────────────────────────
     elif q_type_raw == "checkbox":
-        group["type"] = "mcq_single"
-        quantity = desc.get("quantity", 2)
-        group["instructions"] = (
-            f"Choose {_word_for_num(quantity)} letters, A–{desc.get('optionRange', ['A','E'])[1]}. "
-            "Write the correct letters in boxes on your answer sheet."
-        )
-        q_title   = body.get("title", "")
-        options_raw = body.get("options", [])
+        quantity = q_end - q_start + 1
+        group["type"] = "mcq_choose_3" if quantity == 3 else "mcq_choose_2"
+        q_title = (body.get("title", "") or "").strip()
         options = []
-        for j, opt in enumerate(options_raw):
+        for j, opt in enumerate(body.get("options", [])):
             opt_text = opt.strip() if isinstance(opt, str) else _collect_raw_text(opt)
             options.append({"letter": LETTER_MAP[j], "text": opt_text})
 
-        # For multi-select: the answer might be stored as two entries
-        for i in range(q_end - q_start + 1):
-            num = q_start + i
+        # Each question stores the full correct set (scoring accepts any letter in it)
+        letters = []
+        for num in range(q_start, q_end + 1):
+            for part in re.split(r"[,/\s]+", str(answers_by_number.get(num, ""))):
+                if part and part.upper() not in letters:
+                    letters.append(part.upper())
+        full_set = " / ".join(sorted(letters))
+
+        for num in range(q_start, q_end + 1):
             questions.append({
                 "number": num,
-                "text": q_title.strip() if i == 0 else f"(cont.) {q_title.strip()[:40]}",
-                "answer": answers_by_number.get(num, ""),
-                "options": options if i == 0 else None,
+                "text": q_title,
+                "answer": full_set,
+                "options": options,
                 "image_url": None,
                 "explanation": "",
             })
@@ -370,37 +455,46 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     elif q_type_raw == "input-note":
         group["type"] = "note_completion"
         group["constraint"] = desc.get("constraint", "")
-        group["instructions"] = (
-            f"Complete the notes below. "
-            f"Choose {'NO MORE THAN ' if 'WORD' in desc.get('constraint','') else ''}"
-            f"{desc.get('constraint', 'ONE WORD')} from the passage for each answer."
-        )
+        replacer = _input_replacer(q_start)
+
+        def _replace_inputs(text: str) -> str:
+            return re.sub(r"<input>", replacer, text)
+
         rows = body.get("items", [])
-        if isinstance(rows, list) and rows and isinstance(rows[0], list):
-            # items is a list of rows, each row is a list of strings
-            context_lines = []
-            q_num = q_start
+        html_parts = []
+        top_title = body.get("title", "")
+        if top_title:
+            html_parts.append(f"<h4>{top_title}</h4>")
+
+        if isinstance(rows, list) and rows and isinstance(rows[0], dict) and "items" in rows[0]:
+            # Titled sub-sections, each its own bullet list — e.g.:
+            # [{"title": "Family and early life", "items": ["...<input>...", ...]}, ...]
+            for section in rows:
+                sec_title = section.get("title", "")
+                if sec_title:
+                    html_parts.append(f"<p><strong>{sec_title}</strong></p>")
+                html_parts.append("<ul>")
+                for raw_item in section.get("items", []):
+                    item_text = raw_item.strip() if isinstance(raw_item, str) else _collect_raw_text(raw_item)
+                    html_parts.append(f"<li>{_replace_inputs(item_text)}</li>")
+                html_parts.append("</ul>")
+        elif isinstance(rows, list) and rows and isinstance(rows[0], list):
+            # items is a list of rows, each row a list of strings (table-like notes)
             for row in rows:
                 row_parts = []
                 for cell in row:
                     cell_text = cell.strip() if isinstance(cell, str) else _collect_raw_text(cell)
-                    # Replace <input> placeholder
-                    if "<input>" in cell_text or "input" in cell_text.lower():
-                        cell_text = re.sub(r"<input>", f"[[{q_num}]]", cell_text, count=1)
-                        q_num += 1
-                    row_parts.append(cell_text)
-                context_lines.append("  ".join(row_parts))
-            group["context_html"] = "\n".join(context_lines)
+                    row_parts.append(_replace_inputs(cell_text))
+                html_parts.append("<p>" + "  ".join(row_parts) + "</p>")
         else:
-            # Simple list of strings with <input>
-            context_lines = []
-            q_num = q_start
+            # Flat list of bullet strings
+            html_parts.append("<ul>")
             for item in rows:
                 item_text = item.strip() if isinstance(item, str) else _collect_raw_text(item)
-                item_text = re.sub(r"<input>", f"[[{q_num}]]", item_text, count=1)
-                q_num += 1
-                context_lines.append(item_text)
-            group["context_html"] = "\n".join(context_lines)
+                html_parts.append(f"<li>{_replace_inputs(item_text)}</li>")
+            html_parts.append("</ul>")
+
+        group["context_html"] = "\n".join(html_parts)
 
         for num in range(q_start, q_end + 1):
             questions.append({
@@ -416,19 +510,12 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     elif q_type_raw == "input-sentence":
         group["type"] = "sentence_completion"
         group["constraint"] = desc.get("constraint", "")
-        group["instructions"] = (
-            f"Complete the sentences below. "
-            f"Choose {desc.get('constraint', 'ONE WORD ONLY')} from the passage for each answer."
-        )
-        items = body.get("items", [])
-        context_lines = []
-        q_num = q_start
-        for item in items:
+        replacer = _input_replacer(q_start)
+        lines = []
+        for item in body.get("items", []):
             item_text = item.strip() if isinstance(item, str) else _collect_raw_text(item)
-            item_text = re.sub(r"<input>", f"[[{q_num}]]", item_text, count=1)
-            q_num += 1
-            context_lines.append(item_text)
-        group["context_html"] = "\n".join(context_lines)
+            lines.append(f"<p>{re.sub(r'<input>', replacer, item_text)}</p>")
+        group["context_html"] = "\n".join(lines)
 
         for num in range(q_start, q_end + 1):
             questions.append({
@@ -444,27 +531,7 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     elif q_type_raw == "input-summary":
         group["type"] = "summary_completion"
         group["constraint"] = desc.get("constraint", "")
-        group["instructions"] = (
-            f"Complete the summary below. "
-            f"Choose {desc.get('constraint', 'ONE WORD ONLY')} from the passage for each answer."
-        )
-        items = body.get("items", [])
-        full_text = " ".join(
-            (i.strip() if isinstance(i, str) else _collect_raw_text(i))
-            for i in items
-        )
-        # Replace <input> tags sequentially with [[N]]
-        q_num = q_start
-        def replacer(m):
-            nonlocal q_num
-            tag = f"[[{q_num}]]"
-            q_num += 1
-            return tag
-        context_html = re.sub(r"<input>", replacer, full_text)
-        group["context_html"] = context_html
-        title = body.get("title", "")
-        if title:
-            group["context_html"] = title + "\n\n" + group["context_html"]
+        group["context_html"] = _summary_html(body, q_start)
 
         for num in range(q_start, q_end + 1):
             questions.append({
@@ -479,65 +546,71 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     # ── select-section → matching_information (paragraph matching) ─────────
     elif q_type_raw == "select-section":
         group["type"] = "matching_information"
-        sec_range  = desc.get("sectionRange", ["A", "G"])
-        sec_type   = desc.get("sectionType", "paragraph")
-        desc_lines = desc.get("text", [])
-        group["instructions"] = " ".join(desc_lines) if desc_lines else (
-            f"Reading Passage has paragraphs {sec_range[0]}–{sec_range[1]}. "
-            f"Which {sec_type} contains the following information?"
-        )
-        # Build option pool (A–G paragraphs)
-        pool = []
-        a_ord = ord(sec_range[0])
-        z_ord = ord(sec_range[1])
-        for c in range(a_ord, z_ord + 1):
-            pool.append({"letter": chr(c), "text": f"Paragraph {chr(c)}"})
-        group["option_pool"] = pool
-        group["allow_reuse"] = desc.get("nb", True)
-
-        items = body.get("items", [])
-        for i, item in enumerate(items):
+        sec_range = desc.get("sectionRange", ["A", "G"])
+        group["section_type"] = desc.get("sectionType", "paragraph")
+        group["instructions"] = _desc_intro_html(desc, q_start, q_end)
+        group["option_pool"] = [
+            {"letter": chr(c), "text": f"{group['section_type'].title()} {chr(c)}"}
+            for c in range(ord(sec_range[0]), ord(sec_range[1]) + 1)
+        ]
+        group["allow_reuse"] = bool(desc.get("nb", False))
+        for i, item in enumerate(body.get("items", [])):
             num = q_start + i
             item_text = item.strip() if isinstance(item, str) else _collect_raw_text(item)
-            # Strip trailing <input> marker
-            item_text = re.sub(r"\s*<input>\s*$", "", item_text).strip()
             questions.append({
                 "number": num,
-                "text": item_text,
+                "text": _strip_trailing_input(item_text),
                 "answer": answers_by_number.get(num, ""),
                 "options": None,
                 "image_url": None,
                 "explanation": "",
             })
 
-    # ── select-given-list → matching_information (match to named list) ─────
-    elif q_type_raw == "select-given-list":
-        group["type"] = "matching_information"
-        opt_range  = desc.get("optionRange", ["A", "D"])
-        desc_lines = desc.get("textReadable") or desc.get("text", [])
-        group["instructions"] = " ".join(desc_lines) if desc_lines else "Match each statement with the correct option."
-        group["allow_reuse"] = desc.get("nb", True)
-
-        named_list = body.get("list", [])
-        pool = []
-        a_ord = ord(opt_range[0])
-        for j, entry in enumerate(named_list):
-            entry_text = entry.strip() if isinstance(entry, str) else _collect_raw_text(entry)
-            pool.append({"letter": chr(a_ord + j), "text": entry_text})
-        group["option_pool"] = pool
-
-        list_title = body.get("listTitle", "")
-        if list_title:
-            group["instructions"] += f"\n{list_title}"
-
-        items = body.get("items", [])
-        for i, item in enumerate(items):
+    # ── select-section-given-list → matching_headings (roman-numeral list) ──
+    elif q_type_raw == "select-section-given-list":
+        group["type"] = "matching_headings"
+        group["section_type"] = desc.get("sectionType", "paragraph")
+        group["instructions"] = _desc_intro_html(desc, q_start, q_end)
+        group["allow_reuse"] = bool(desc.get("nb", False))
+        group["option_pool_label"] = (body.get("listTitle") or "List of Headings").strip()
+        romans = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x",
+                  "xi", "xii", "xiii", "xiv", "xv"]
+        group["option_pool"] = [
+            {"letter": romans[j] if j < len(romans) else str(j + 1),
+             "text": entry.strip() if isinstance(entry, str) else _collect_raw_text(entry)}
+            for j, entry in enumerate(body.get("list", []))
+        ]
+        for i, item in enumerate(body.get("items", [])):
             num = q_start + i
             item_text = item.strip() if isinstance(item, str) else _collect_raw_text(item)
-            item_text = re.sub(r"\s*<input>\s*$", "", item_text).strip()
             questions.append({
                 "number": num,
-                "text": item_text,
+                "text": _strip_trailing_input(item_text),
+                "answer": answers_by_number.get(num, ""),
+                "options": None,
+                "image_url": None,
+                "explanation": "",
+            })
+
+    # ── select-given-list / select-ending-given-list → named-list matching ──
+    elif q_type_raw in ("select-given-list", "select-ending-given-list"):
+        is_endings = q_type_raw == "select-ending-given-list"
+        group["type"] = "matching_sentence_endings" if is_endings else "matching_features"
+        opt_range = desc.get("optionRange", ["A", "D"])
+        group["instructions"] = _desc_intro_html(desc, q_start, q_end)
+        group["allow_reuse"] = bool(desc.get("nb", False))
+        group["option_pool_label"] = (body.get("listTitle") or "").strip()
+        group["option_pool"] = [
+            {"letter": chr(ord(opt_range[0]) + j),
+             "text": entry.strip() if isinstance(entry, str) else _collect_raw_text(entry)}
+            for j, entry in enumerate(body.get("list", []))
+        ]
+        for i, item in enumerate(body.get("items", [])):
+            num = q_start + i
+            item_text = item.strip() if isinstance(item, str) else _collect_raw_text(item)
+            questions.append({
+                "number": num,
+                "text": _strip_trailing_input(item_text),
                 "answer": answers_by_number.get(num, ""),
                 "options": None,
                 "image_url": None,
@@ -547,35 +620,13 @@ def build_question_group(q_block: dict, answers_by_number: dict,
     # ── select-summary-given-list → summary_completion with word bank ──────
     elif q_type_raw == "select-summary-given-list":
         group["type"] = "summary_completion"
-        opt_range  = desc.get("optionRange", ["A", "J"])
-        group["instructions"] = (
-            f"Complete the summary using the list of words/phrases, {opt_range[0]}–{opt_range[1]}, below."
-        )
-        word_list = body.get("list", [])
-        pool = []
-        a_ord = ord(opt_range[0])
-        for j, word in enumerate(word_list):
-            word_text = word.strip() if isinstance(word, str) else _collect_raw_text(word)
-            pool.append({"letter": chr(a_ord + j), "text": word_text})
-        group["option_pool"] = pool
-
-        title = body.get("title", "")
-        items = body.get("items", [])
-        full_text = " ".join(
-            (i.strip() if isinstance(i, str) else _collect_raw_text(i))
-            for i in items
-        )
-        q_num = q_start
-        def replacer2(m):
-            nonlocal q_num
-            tag = f"[[{q_num}]]"
-            q_num += 1
-            return tag
-        context_html = re.sub(r"<input>", replacer2, full_text)
-        if title:
-            context_html = title + "\n\n" + context_html
-        group["context_html"] = context_html
-
+        opt_range = desc.get("optionRange", ["A", "J"])
+        group["option_pool"] = [
+            {"letter": chr(ord(opt_range[0]) + j),
+             "text": word.strip() if isinstance(word, str) else _collect_raw_text(word)}
+            for j, word in enumerate(body.get("list", []))
+        ]
+        group["context_html"] = _summary_html(body, q_start)
         for num in range(q_start, q_end + 1):
             questions.append({
                 "number": num,
@@ -586,14 +637,132 @@ def build_question_group(q_block: dict, answers_by_number: dict,
                 "explanation": "",
             })
 
-    else:
-        # Fallback: short_answer
-        group["type"] = "short_answer"
-        group["instructions"] = f"Answer questions {q_start}–{q_end}."
+    # ── input-table → table_completion ─────────────────────────────────────
+    elif q_type_raw == "input-table":
+        group["type"] = "table_completion"
+        group["constraint"] = desc.get("constraint", "")
+        replacer = _input_replacer(q_start)
+        rows = body.get("items", [])
+        html = []
+        title = (body.get("title") or "").strip()
+        if title:
+            html.append(f"<h4>{title}</h4>")
+        html.append('<table class="completion-table">')
+        for r_idx, row in enumerate(rows):
+            tag = "th" if r_idx == 0 else "td"
+            cells = "".join(f"<{tag}>{_cell_html(c, replacer)}</{tag}>" for c in row)
+            html.append(f"<tr>{cells}</tr>")
+        html.append("</table>")
+        group["context_html"] = "\n".join(html)
         for num in range(q_start, q_end + 1):
             questions.append({
                 "number": num,
-                "text": f"Question {num}",
+                "text": "",
+                "answer": answers_by_number.get(num, ""),
+                "options": None,
+                "image_url": None,
+                "explanation": "",
+            })
+
+    # ── input-flowchart → flow_chart_completion ────────────────────────────
+    elif q_type_raw == "input-flowchart":
+        group["type"] = "flow_chart_completion"
+        group["constraint"] = desc.get("constraint", "")
+        replacer = _input_replacer(q_start)
+        html = []
+        title = (body.get("title") or "").strip()
+        if title:
+            html.append(f"<h4>{title}</h4>")
+        steps = body.get("items", [])
+        for s_idx, step in enumerate(steps):
+            text = step if isinstance(step, str) else _collect_raw_text(step)
+            html.append(f'<div class="flowchart-box">{re.sub(r"<input>", replacer, text)}</div>')
+            if s_idx < len(steps) - 1:
+                html.append('<div class="flowchart-arrow">&#8595;</div>')
+        group["context_html"] = "\n".join(html)
+        for num in range(q_start, q_end + 1):
+            questions.append({
+                "number": num,
+                "text": "",
+                "answer": answers_by_number.get(num, ""),
+                "options": None,
+                "image_url": None,
+                "explanation": "",
+            })
+
+    # ── input-diagram → diagram_labeling (image + labelled inputs) ─────────
+    elif q_type_raw == "input-diagram":
+        group["type"] = "diagram_labeling"
+        group["constraint"] = desc.get("constraint", "")
+        group["instructions"] = _desc_intro_html(desc, q_start, q_end)  # "Label the diagrams below."
+        img_name = (body.get("img") or "").strip()
+        local = _download_image(img_name) if img_name else None
+        group["image_url"] = f"LOCAL:{local.as_posix()}" if local else None
+        # body.items is either flat label strings or [{title, items}] sub-diagrams.
+        # jumpinto shows the image, then a bordered note box: <h4>title</h4> + bullets
+        # with the numbered blank in place, so build context_html the same way.
+        labels = []
+        sections = []
+        for entry in body.get("items", []):
+            if isinstance(entry, dict):
+                sections.append(((entry.get("title") or "").strip(), entry.get("items", [])))
+                labels.extend(entry.get("items", []))
+            else:
+                if not sections or sections[-1][0]:
+                    sections.append(("", []))
+                sections[-1][1].append(entry)
+                labels.append(entry)
+        replacer = _input_replacer(q_start)
+        html = []
+        for title, items in sections:
+            if title:
+                html.append(f"<h4>{title}</h4>")
+            lis = "".join(
+                "<li>" + re.sub(r"<input>", replacer,
+                                re.sub(r"\s+", " ", it if isinstance(it, str) else _collect_raw_text(it)).strip())
+                + "</li>"
+                for it in items
+            )
+            html.append(f"<ul>{lis}</ul>")
+        group["context_html"] = "\n".join(html)
+        num = q_start
+        for lab in labels:
+            text = lab if isinstance(lab, str) else _collect_raw_text(lab)
+            text = re.sub(r"\s+", " ", text).strip()
+            for _ in range(text.count("<input>")):
+                questions.append({
+                    "number": num,
+                    "text": text.replace("<input>", "__________", 1).replace("<input>", "…"),
+                    "answer": answers_by_number.get(num, ""),
+                    "options": None,
+                    "image_url": None,
+                    "explanation": "",
+                })
+                num += 1
+
+    # ── input-answer → short_answer (question + text box) ──────────────────
+    elif q_type_raw == "input-answer":
+        group["type"] = "short_answer"
+        group["constraint"] = desc.get("constraint", "")
+        for i, item in enumerate(body.get("items", [])):
+            num = q_start + i
+            title = item.get("title", "") if isinstance(item, dict) else str(item)
+            questions.append({
+                "number": num,
+                "text": _strip_trailing_input(re.sub(r"\s+", " ", title).strip()),
+                "answer": answers_by_number.get(num, ""),
+                "options": None,
+                "image_url": None,
+                "explanation": "",
+            })
+
+    else:
+        print(f"    ⚠️  Unmapped jumpinto type '{q_type_raw}' (Q{q_start}-{q_end}) — stored as short_answer")
+        group["type"] = "short_answer"
+        for num in range(q_start, q_end + 1):
+            questions.append({
+                "number": num,
+                "text": "",
                 "answer": answers_by_number.get(num, ""),
                 "options": None,
                 "image_url": None,
@@ -902,6 +1071,17 @@ def _parse_answer_from_text(body_text: str, q_num: int, q_type_raw: str) -> str:
 
 # ── Main scraper ────────────────────────────────────────────────────────────
 
+def assemble_part(part_num: int, question_body: dict, text_body: dict, answers: dict) -> dict:
+    """Build one ScoreMate part from jumpinto question/text API bodies + answer map."""
+    question_blocks = question_body.get("data", {}).get("test_question", [])
+    group_counter = [0]
+    return {
+        "part_number": part_num,
+        "passage": extract_passage_text(text_body),
+        "question_groups": [build_question_group(qb, answers, group_counter) for qb in question_blocks],
+    }
+
+
 def scrape_part(page: Page, test_num: int, part_num: int) -> dict | None:
     """
     Scrape one reading part. Returns partial part data:
@@ -914,17 +1094,20 @@ def scrape_part(page: Page, test_num: int, part_num: int) -> dict | None:
     question_data = {}
     text_data     = {}
 
+    # Only accept responses for THIS part, first one wins: after submit the site
+    # auto-loads the next part, which previously overwrote the passage.
+    part_marker = f"series_id={BOOK}&test_id={test_num}&test_part=reading&task_part={part_num}"
+
     def on_resp(response):
         r_url = response.url
-        if "jumpinto.com/api" in r_url and response.status < 400:
+        if "jumpinto.com/api" in r_url and part_marker in r_url and response.status < 400:
             try:
                 ct = response.headers.get("content-type", "")
                 if "json" in ct:
-                    body = response.json()
-                    if "get-test-question" in r_url:
-                        question_data["body"] = body
-                    elif "get-test-text" in r_url:
-                        text_data["body"] = body
+                    if "get-test-question" in r_url and "body" not in question_data:
+                        question_data["body"] = response.json()
+                    elif "get-test-text" in r_url and "body" not in text_data:
+                        text_data["body"] = response.json()
             except Exception:
                 pass
 
@@ -942,12 +1125,13 @@ def scrape_part(page: Page, test_num: int, part_num: int) -> dict | None:
 
         # Save raw data
         raw = {"url": page.url, "questions": question_data.get("body", {}), "text": text_data.get("body", {})}
-        (RAW_DIR / f"{key}.json").write_text(json.dumps(raw, indent=2, ensure_ascii=False))
+        (RAW_DIR / f"{key}.json").write_text(json.dumps(raw, indent=2, ensure_ascii=False), encoding="utf-8")
 
         if not question_data or not text_data:
             print("    ⚠️  Missing question or text data — skipping")
             return None
 
+        text_body = text_data["body"]  # snapshot before submit
         question_blocks = question_data["body"].get("data", {}).get("test_question", [])
         q_start = question_blocks[0]["start"] if question_blocks else 1
         q_end   = question_blocks[-1]["end"]   if question_blocks else 13
@@ -957,28 +1141,7 @@ def scrape_part(page: Page, test_num: int, part_num: int) -> dict | None:
         answers = submit_and_get_answers(page, q_start, q_end, question_blocks)
         print(f"    ✓  Answers extracted: {len(answers)} / {q_end - q_start + 1}")
 
-        # Rebuild page state for next part (navigate away and back is not needed
-        # since we process parts sequentially — but we DO need fresh API data for
-        # the NEXT page, so we'll navigate to it fresh in the main loop)
-
-        # Build passage
-        passage = extract_passage_text(text_data["body"])
-
-        # Build question groups
-        group_counter = [0]
-        question_groups = []
-        for qb in question_blocks:
-            grp = build_question_group(qb, answers, group_counter)
-            question_groups.append(grp)
-
-        return {
-            "part_number": part_num,
-            "passage": {
-                "title": passage["title"],
-                "sections": passage["sections"],
-            },
-            "question_groups": question_groups,
-        }
+        return assemble_part(part_num, question_data["body"], text_body, answers)
 
     except Exception as e:
         print(f"    ❌  Error: {e}")
@@ -1005,6 +1168,10 @@ def scrape_test(page: Page, test_num: int) -> dict | None:
         print(f"  ❌  No parts scraped for test {test_num}")
         return None
 
+    return write_test(test_num, parts)
+
+
+def write_test(test_num: int, parts: list) -> dict:
     title = f"Cambridge IELTS {BOOK} Academic Reading Test {test_num}"
     slug  = f"cambridge-ielts-{BOOK}-academic-reading-test-{test_num}"
 
@@ -1029,12 +1196,71 @@ def scrape_test(page: Page, test_num: int) -> dict | None:
     return test_json
 
 
+def _load_raw(path: Path) -> dict:
+    raw = path.read_bytes()
+    try:
+        return json.loads(raw.decode("utf-8"))
+    except UnicodeDecodeError:
+        return json.loads(raw.decode("cp1252"))  # older captures were written in the OS codepage
+
+
+def rebuild_offline(test_num: int) -> dict | None:
+    """
+    Re-assemble a test from saved pre-submit raw captures (output/raw_api) and the answers
+    already stored in its scraped JSON. No browser, no new mock submissions.
+    """
+    slug = f"cambridge-ielts-{BOOK}-academic-reading-test-{test_num}"
+    existing_path = SCRAPED_DIR / f"{slug}.json"
+    if not existing_path.exists():
+        print(f"  ❌  {existing_path.name} missing — needs a live scrape first")
+        return None
+    existing = json.loads(existing_path.read_text(encoding="utf-8"))
+    answers = {
+        q["number"]: q.get("answer", "")
+        for part in existing.get("parts", [])
+        for grp in part.get("question_groups", [])
+        for q in grp.get("questions", [])
+    }
+    parts = []
+    for part_num in PARTS:
+        key = f"book{BOOK}_test{test_num}_part{part_num}"
+        raw_path = RAW_DIR / f"{key}.json"
+        explore_path = Path(__file__).parent / "output" / "api_responses" / f"{key}.json"
+        if raw_path.exists():
+            raw = _load_raw(raw_path)
+            q_body, t_body = raw["questions"], raw["text"]
+        elif explore_path.exists():
+            # 1_explore_api.py capture: {"api_calls": {url: body}}
+            calls = _load_raw(explore_path).get("api_calls", {})
+            q_body = next((b for u, b in calls.items() if "get-test-question" in u), None)
+            t_body = next((b for u, b in calls.items() if "get-test-text" in u), None)
+            if not q_body or not t_body:
+                print(f"  ❌  {explore_path.name} lacks question/text bodies")
+                return None
+        else:
+            print(f"  ❌  no raw capture for {key} — needs a live scrape first")
+            return None
+        parts.append(assemble_part(part_num, q_body, t_body, answers))
+    print(f"Cambridge IELTS {BOOK} Academic — Test {test_num} (offline rebuild)")
+    return write_test(test_num, parts)
+
+
 def main():
+    global BOOK
     parser = argparse.ArgumentParser(description="Scrape Jumpinto Cambridge IELTS reading tests")
+    parser.add_argument("--book", default=BOOK, help="Cambridge book number, e.g. 21")
     parser.add_argument("--test", type=int, choices=[1,2,3,4], help="Scrape only this test number")
+    parser.add_argument("--offline", action="store_true",
+                        help="Rebuild from saved raw captures + existing answers (no browser)")
     args = parser.parse_args()
 
+    BOOK = str(args.book)
     tests_to_scrape = [args.test] if args.test else TESTS
+
+    if args.offline:
+        for t in tests_to_scrape:
+            rebuild_offline(t)
+        return
 
     print("=" * 60)
     print(f"Jumpinto Scraper — Cambridge IELTS {BOOK} Academic Reading")
