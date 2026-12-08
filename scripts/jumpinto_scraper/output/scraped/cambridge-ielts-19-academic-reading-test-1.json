@@ -10,8 +10,10 @@
       "part_number": 1,
       "passage": {
         "title": "How tennis rackets have changed",
+        "subtitle": "",
         "sections": [
           {
+            "label": "",
             "heading": "",
             "paragraphs": [
               "In 2016, the British professional tennis player Andy Murray was ranked as the world's number one. It was an incredible achievement by any standard - made even more remarkable by the fact that he did this during a period considered to be one of the strongest in the sport's history, competing against the likes of Rafael Nadal, Roger Federer and Novak Djokovic, to name just a few. Yet five years previously, he had been regarded as a talented outsider who entered but never won the major tournaments.",
@@ -27,13 +29,16 @@
               "Racket customisation and modification have pushed the standards of the game to greater levels that few could have anticipated in the days of natural strings and heavy, wooden frames, and it's exciting to see what further developments there will be in the future."
             ]
           }
-        ]
+        ],
+        "glossary": [],
+        "footer": []
       },
       "question_groups": [
         {
           "group_id": "g1",
           "type": "tfng",
-          "instructions": "Do the following statements agree with the information given in Reading Passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+          "question_range": "1-7",
+          "instructions": "",
           "constraint": "",
           "context_html": "",
           "option_pool": [],
@@ -50,7 +55,7 @@
             {
               "number": 2,
               "text": "The change that Andy Murray made to his rackets attracted a lot of attention.",
-              "answer": "TRUE",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -74,7 +79,7 @@
             {
               "number": 5,
               "text": "Werner Fischer played with a spaghetti-strung racket that he designed himself.",
-              "answer": "TRUE",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -82,7 +87,7 @@
             {
               "number": 6,
               "text": "The weather can affect how professional players adjust the strings on their rackets.",
-              "answer": "NOT GIVEN",
+              "answer": "TRUE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -90,7 +95,7 @@
             {
               "number": 7,
               "text": "It was believed that the change Pete Sampras made to his rackets contributed to his strong serve.",
-              "answer": "FALSE",
+              "answer": "TRUE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -100,16 +105,17 @@
         {
           "group_id": "g2",
           "type": "note_completion",
-          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "question_range": "8-13",
+          "instructions": "",
           "constraint": "ONE WORD ONLY",
-          "context_html": "Mike and Bob Bryan made changes to the types of [[8]] used on their racket frames.  Players were not allowed to use the spaghetti-strung racket because of the amount of [[9]] it created.  Changes to rackets can be regarded as being as important as players' diets or the [[10]] they do.  All rackets used to have natural strings made from the [[11]] of animals.  Pete Sampras had metal [[12]] put into the frames of his rackets.  Gonçalo Oliveira changed the [[13]] on his racket handles.",
+          "context_html": "<h4>The tennis racket and how it has changed</h4>\n<p>Mike and Bob Bryan made changes to the types of [[8]] used on their racket frames.  Players were not allowed to use the spaghetti-strung racket because of the amount of [[9]] it created.  Changes to rackets can be regarded as being as important as players' diets or the [[10]] they do.  All rackets used to have natural strings made from the [[11]] of animals.  Pete Sampras had metal [[12]] put into the frames of his rackets.  Gonçalo Oliveira changed the [[13]] on his racket handles.</p>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [
             {
               "number": 8,
               "text": "",
-              "answer": "gut",
+              "answer": "paint",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -117,7 +123,7 @@
             {
               "number": 9,
               "text": "",
-              "answer": "tension",
+              "answer": "topspin",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -125,7 +131,7 @@
             {
               "number": 10,
               "text": "",
-              "answer": "flexibility",
+              "answer": "training",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -133,7 +139,7 @@
             {
               "number": 11,
               "text": "",
-              "answer": "speed",
+              "answer": "intestines | gut",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -141,7 +147,7 @@
             {
               "number": 12,
               "text": "",
-              "answer": "rules",
+              "answer": "weights",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -149,7 +155,7 @@
             {
               "number": 13,
               "text": "",
-              "answer": "wood",
+              "answer": "grips",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -162,56 +168,69 @@
       "part_number": 2,
       "passage": {
         "title": "The pirates of the ancient Mediterranean",
+        "subtitle": "In the first and second millennia BCE, pirates sailed around the Mediterranean, attacking ships and avoiding pursuers",
         "sections": [
           {
+            "label": "A",
             "heading": "",
             "paragraphs": [
               "When one mentions pirates, an image springs to most people's minds of a crew of misfits, daredevils and adventurers in command of a tall sailing ship in the Caribbean Sea. Yet from the first to the third millennium BCE, thousands of years before these swashbucklers began spreading fear across the Caribbean, pirates prowled the Mediterranean, raiding merchant ships and threatening vital trade routes. However, despite all efforts and the might of various ancient states, piracy could not be stopped. The situation remained unchanged for thousands of years. Only when the pirates directly threatened the interests of ancient Rome did the Roman Republic organise a massive fleet to eliminate piracy. Under the command of the Roman general Pompey, Rome eradicated piracy, transforming the Mediterranean into \"Mare Nostrum\" (Our Sea)."
             ]
           },
           {
+            "label": "B",
             "heading": "",
             "paragraphs": [
               "Although piracy in the Mediterranean is first recorded in ancient Egypt during the reign of Pharaoh Amenhotep III (c 1390-1353 BCE), it is reasonable to assume it predated this powerful civilisation. This is partly due to the great importance the Mediterranean held at this time, and partly due to its geography. While the Mediterranean region is predominantly fertile, some parts are rugged and hilly, even mountainous. In the ancient times, the inhabitants of these areas relied heavily on marine resources, including fish and salt. Most had their own boats, possessed good seafaring skills, and unsurpassed knowledge of the local coastline and sailing routes. Thus, it is not surprising that during hardships, these men turned to piracy. Geography itself further benefited the pirates, with the numerous coves along the coast providing places for them to hide their boats and strike undetected. Before the invention of ocean-going caravels* in the 15th century, ships could not easily cross long distances over open water. Thus, in the ancient world most were restricted to a few well-known navigable routes that followed the coastline. Caught in a trap, a slow merchant ship laden with goods had no other option but to surrender. In addition, knowledge of the local area helped the pirates to avoid retaliation once a state fleet arrived."
             ]
           },
           {
+            "label": "C",
             "heading": "",
             "paragraphs": [
               "One should also add that it was not unknown in the first and second millennia BCE for governments to resort to pirates' services, especially during wartime, employing their skills and numbers against their opponents. A pirate fleet would serve in the first wave of attack, preparing the way for the navy. Some of the regions were known for providing safe harbours to pirates, who, in return, boosted the local economy."
             ]
           },
           {
+            "label": "D",
             "heading": "",
             "paragraphs": [
               "The first known record of a named group of Mediterranean pirates, made during the rule of ancient Egyptian Pharaoh Akhenaten (c 1353-1336 BCE), was in the Amarna Letters. These were extracts of diplomatic correspondence between the pharaoh and his allies, and covered many pressing issues, including piracy. It seems the pharaoh was troubled by two distinct pirate groups, the Lukka and the Sherden. Despite the Egyptian fleet's best efforts, the pirates continued to cause substantial disruption to regional commerce. In the letters, the king of Alashiya (modern Cyprus) rejected Akhenaten's claims of a connection with the Lukka (based in modern-day Turkey). The king assured Akhenaten he was prepared to punish any of his subjects involved in piracy."
             ]
           },
           {
+            "label": "E",
             "heading": "",
             "paragraphs": [
               "The ancient Greek world's experience of piracy was different from that of Egyptian rulers. While Egypt's power was land-based, the ancient Greeks relied on the Mediterranean in almost all aspects of life, from trade to warfare. Interestingly, in his works the Iliad and the Odyssey, the ancient Greek writer Homer not only condones, but praises the lifestyle and actions of pirates. The opinion remained unchanged in the following centuries. The ancient Greek historian Thucydides, for instance, glorified pirates' daring attacks on ships or even cities. For Greeks, piracy was a part of everyday life. Even high-ranking members of the state were not beyond engaging in such activities. According to the Greek orator Demosthenes, in 355 BCE, Athenian ambassadors made a detour from their official travel to capture a ship sailing from Egypt, taking the wealth found onboard for themselves! The Greeks' liberal approach towards piracy does not mean they always tolerated it, but attempts to curtail piracy were hampered by the large number of pirates operating in the Mediterranean."
             ]
           },
           {
+            "label": "F",
             "heading": "",
             "paragraphs": [
               "The rising power of ancient Rome required the Roman Republic to deal with piracy in the Mediterranean. While piracy was a serious issue for the Republic, Rome profited greatly from its existence. Pirate raids provided a steady source of slaves, essential for Rome's agriculture and mining industries. But this arrangement could work only while the pirates left Roman interests alone. Pirate attacks on grain ships, which were essential to Roman citizens, led to angry voices in the Senate, demanding punishment of the culprits. Rome, however, did nothing, further encouraging piracy. By the 1st century BCE, emboldened pirates kidnapped prominent Roman dignitaries, asking for a large ransom to be paid. Their most famous hostage was none other than Julius Caesar, captured in 75 BCE."
             ]
           },
           {
+            "label": "G",
             "heading": "",
             "paragraphs": [
               "By now, Rome was well aware that pirates had outlived their usefulness. The time had come for concerted action. In 67 BCE, a new law granted Pompey vast funds to combat the Mediterranean menace. Taking personal command, Pompey divided the entire Mediterranean into 13 districts, assigning a fleet and commander to each. After cleansing one district of pirates, the fleet would join another in the next district. The process continued until the entire Mediterranean was free of pirates. Although thousands of pirates died at the hands of Pompey's troops, as a long-term solution to the problem, many more were offered land in fertile areas located far from the sea. Instead of a maritime menace, Rome got productive farmers that further boosted its economy."
             ]
           }
-        ]
+        ],
+        "glossary": [
+          "* caravel: a small, highly manoeuvrable sailing ship developed by the Portuguese"
+        ],
+        "footer": []
       },
       "question_groups": [
         {
-          "group_id": "g3",
+          "group_id": "g1",
           "type": "matching_information",
-          "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information?",
+          "question_range": "14-19",
+          "instructions": "<p>Reading Passage 2 has seven paragraphs, A-G.</p><p>Which paragraph contains the following information?</p>",
           "constraint": "",
           "context_html": "",
           "option_pool": [
@@ -249,7 +268,7 @@
             {
               "number": 14,
               "text": "a reference to a denial of involvement in piracy",
-              "answer": "F",
+              "answer": "D",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -257,7 +276,7 @@
             {
               "number": 15,
               "text": "details of how a campaign to eradicate piracy was carried out",
-              "answer": "B",
+              "answer": "G",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -265,7 +284,7 @@
             {
               "number": 16,
               "text": "a mention of the circumstances in which states in the ancient world would make use of pirates",
-              "answer": "A",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -273,7 +292,7 @@
             {
               "number": 17,
               "text": "a reference to how people today commonly view pirates",
-              "answer": "E",
+              "answer": "A",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -281,7 +300,7 @@
             {
               "number": 18,
               "text": "an explanation of how some people were encouraged not to return to piracy",
-              "answer": "D",
+              "answer": "G",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -289,17 +308,19 @@
             {
               "number": 19,
               "text": "a mention of the need for many sailing vessels to stay relatively close to land",
-              "answer": "G",
+              "answer": "B",
               "options": null,
               "image_url": null,
               "explanation": ""
             }
-          ]
+          ],
+          "section_type": "paragraph"
         },
         {
-          "group_id": "g4",
-          "type": "mcq_single",
-          "instructions": "Choose TWO letters, A–E. Write the correct letters in boxes on your answer sheet.",
+          "group_id": "g2",
+          "type": "mcq_choose_2",
+          "question_range": "20-21",
+          "instructions": "",
           "constraint": "",
           "context_html": "",
           "option_pool": [],
@@ -308,7 +329,7 @@
             {
               "number": 20,
               "text": "Which TWO of the following statements does the writer make about inhabitants of the Mediterranean region in the ancient world?",
-              "answer": "A",
+              "answer": "B / D",
               "options": [
                 {
                   "letter": "A",
@@ -336,18 +357,40 @@
             },
             {
               "number": 21,
-              "text": "",
-              "answer": "C",
-              "options": null,
+              "text": "Which TWO of the following statements does the writer make about inhabitants of the Mediterranean region in the ancient world?",
+              "answer": "B / D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "They often used stolen vessels to carry out pirate attacks."
+                },
+                {
+                  "letter": "B",
+                  "text": "They managed to escape capture by the authorities because they knew the area so well."
+                },
+                {
+                  "letter": "C",
+                  "text": "They paid for information about the routes merchant ships would take."
+                },
+                {
+                  "letter": "D",
+                  "text": "They depended more on the sea for their livelihood than on farming."
+                },
+                {
+                  "letter": "E",
+                  "text": "They stored many of the goods taken in pirate attacks in coves along the coastline."
+                }
+              ],
               "image_url": null,
               "explanation": ""
             }
           ]
         },
         {
-          "group_id": "g5",
-          "type": "mcq_single",
-          "instructions": "Choose TWO letters, A–E. Write the correct letters in boxes on your answer sheet.",
+          "group_id": "g3",
+          "type": "mcq_choose_2",
+          "question_range": "22-23",
+          "instructions": "",
           "constraint": "",
           "context_html": "",
           "option_pool": [],
@@ -356,7 +399,7 @@
             {
               "number": 22,
               "text": "Which TWO of the following statements does the writer make about piracy and ancient Greece?",
-              "answer": "B",
+              "answer": "C / E",
               "options": [
                 {
                   "letter": "A",
@@ -384,20 +427,42 @@
             },
             {
               "number": 23,
-              "text": "",
-              "answer": "E",
-              "options": null,
+              "text": "Which TWO of the following statements does the writer make about piracy and ancient Greece?",
+              "answer": "C / E",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "The state estimated that very few people were involved in piracy."
+                },
+                {
+                  "letter": "B",
+                  "text": "Attitudes towards piracy changed shortly after the lliad and the Odyssey were written."
+                },
+                {
+                  "letter": "C",
+                  "text": "Important officials were known to occasionally take part in piracy."
+                },
+                {
+                  "letter": "D",
+                  "text": "Every citizen regarded pirate attacks on cities as unacceptable."
+                },
+                {
+                  "letter": "E",
+                  "text": "A favourable view of piracy is evident in certain ancient Greek texts."
+                }
+              ],
               "image_url": null,
               "explanation": ""
             }
           ]
         },
         {
-          "group_id": "g6",
+          "group_id": "g4",
           "type": "summary_completion",
-          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "question_range": "24-26",
+          "instructions": "",
           "constraint": "ONE WORD ONLY",
-          "context_html": "Ancient Rome and piracy\n\nPiracy was an issue ancient Rome had to deal with, but it also brought some benefits for Rome. For example, pirates supplied slaves that were important for Rome's industries. However, attacks on vessels transporting [[24]] to Rome resulted in calls for [[25]] for the pirates responsible. Nevertheless, piracy continued, with some pirates demanding a [[26]] for the return of the Roman officials they captured.",
+          "context_html": "<h4>Ancient Rome and piracy</h4><p>Piracy was an issue ancient Rome had to deal with, but it also brought some benefits for Rome. For example, pirates supplied slaves that were important for Rome's industries. However, attacks on vessels transporting [[24]] to Rome resulted in calls for [[25]] for the pirates responsible. Nevertheless, piracy continued, with some pirates demanding a [[26]] for the return of the Roman officials they captured.</p>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [
@@ -420,7 +485,7 @@
             {
               "number": 26,
               "text": "",
-              "answer": "legitimate",
+              "answer": "ransom",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -433,8 +498,10 @@
       "part_number": 3,
       "passage": {
         "title": "The persistence and peril of misinformation",
+        "subtitle": "Brian Southwell looks at how human brains verify information and discusses some of the challenges of battling widespread falsehoods",
         "sections": [
           {
+            "label": "",
             "heading": "",
             "paragraphs": [
               "Misinformation - both deliberately promoted and accidentally shared - is perhaps an inevitable part of the world in which we live, but it is not a new problem. People likely have lied to one another for roughly as long as verbal communication has existed. Deceiving others can offer an apparent opportunity to gain strategic advantage, to motivate others to action, or even to protect interpersonal bonds. Moreover, people inadvertently have been sharing inaccurate information with one another for thousands of years.",
@@ -447,13 +514,16 @@
               "We live at a time when widespread misinformation is common. Yet at this time many people also are passionately developing potential solutions and remedies. The journey forward undoubtedly will be a long and arduous one. Future remedies will require not only continued theoretical consideration but also the development and maintenance of consistent monitoring tools - and a recognition among fellow members of society that claims which find prominence in the media that are insufficiently based in scientific consensus and social reality should be countered. Misinformation arises as a result of human fallibility and human information needs. To overcome the worst effects of the phenomenon, we will need coordinated efforts over time, rather than any singular one-time panacea we could hope to offer."
             ]
           }
-        ]
+        ],
+        "glossary": [],
+        "footer": []
       },
       "question_groups": [
         {
-          "group_id": "g7",
+          "group_id": "g1",
           "type": "mcq_single",
-          "instructions": "Choose the correct letter, A–D.",
+          "question_range": "27-30",
+          "instructions": "",
           "constraint": "",
           "context_html": "",
           "option_pool": [],
@@ -462,7 +532,7 @@
             {
               "number": 27,
               "text": "What point does the writer make about misinformation in the first paragraph?",
-              "answer": "C",
+              "answer": "D",
               "options": [
                 {
                   "letter": "A",
@@ -487,7 +557,7 @@
             {
               "number": 28,
               "text": "What does the writer say about the role of technology?",
-              "answer": "B",
+              "answer": "A",
               "options": [
                 {
                   "letter": "A",
@@ -512,7 +582,7 @@
             {
               "number": 29,
               "text": "What is the writer doing in the fourth paragraph?",
-              "answer": "A",
+              "answer": "C",
               "options": [
                 {
                   "letter": "A",
@@ -537,7 +607,7 @@
             {
               "number": 30,
               "text": "What point does the writer make about regulation in the USA?",
-              "answer": "B",
+              "answer": "D",
               "options": [
                 {
                   "letter": "A",
@@ -562,11 +632,12 @@
           ]
         },
         {
-          "group_id": "g8",
+          "group_id": "g2",
           "type": "summary_completion",
-          "instructions": "Complete the summary using the list of words/phrases, A–J, below.",
+          "question_range": "31-36",
+          "instructions": "",
           "constraint": "",
-          "context_html": "What happens when people encounter misinformation?\n\nAlthough people have [[31]] to misinformation, there is debate about precisely how and when we label something as true or untrue. The philosophers Descartes and Spinoza had [[32]] about how people engage with information. While Descartes believed that people accept or reject information after considering whether it is true or not, Spinoza argued that people accepted all information they encountered (and by default misinformation) and did not verify or reject it until afterwards. Moreover, Spinoza believed that a distinct [[33]] is involved in these stages. Recent research has provided [[34]] for Spinoza's theory and it would appear that people accept all encountered information as if it were true, even if this is for an extremely [[35]], and do not label the information as true or false until later. This is consistent with the fact that the resources for scepticism and the resources for perceiving and encoding are in [[36]] in the brain.",
+          "context_html": "<h4>What happens when people encounter misinformation?</h4><p>Although people have [[31]] to misinformation, there is debate about precisely how and when we label something as true or untrue. The philosophers Descartes and Spinoza had [[32]] about how people engage with information. While Descartes believed that people accept or reject information after considering whether it is true or not, Spinoza argued that people accepted all information they encountered (and by default misinformation) and did not verify or reject it until afterwards. Moreover, Spinoza believed that a distinct [[33]] is involved in these stages. Recent research has provided [[34]] for Spinoza's theory and it would appear that people accept all encountered information as if it were true, even if this is for an extremely [[35]], and do not label the information as true or false until later. This is consistent with the fact that the resources for scepticism and the resources for perceiving and encoding are in [[36]] in the brain.</p>",
           "option_pool": [
             {
               "letter": "A",
@@ -622,7 +693,7 @@
             {
               "number": 32,
               "text": "",
-              "answer": "D",
+              "answer": "J",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -638,7 +709,7 @@
             {
               "number": 34,
               "text": "",
-              "answer": "A",
+              "answer": "B",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -646,7 +717,7 @@
             {
               "number": 35,
               "text": "",
-              "answer": "F",
+              "answer": "E",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -654,7 +725,7 @@
             {
               "number": 36,
               "text": "",
-              "answer": "B",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -662,9 +733,10 @@
           ]
         },
         {
-          "group_id": "g9",
+          "group_id": "g3",
           "type": "ynng",
-          "instructions": "Do the following statements agree with the claims of the writer in the Reading Passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "question_range": "37-40",
+          "instructions": "",
           "constraint": "",
           "context_html": "",
           "option_pool": [],
@@ -681,7 +753,7 @@
             {
               "number": 38,
               "text": "Attempts to teach elementary school students about misinformation have been opposed.",
-              "answer": "NO",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -689,7 +761,7 @@
             {
               "number": 39,
               "text": "It may be possible to overcome the problem of misinformation in a relatively short period.",
-              "answer": "NOT GIVEN",
+              "answer": "NO",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -697,7 +769,7 @@
             {
               "number": 40,
               "text": "The need to keep up with new information is hugely exaggerated in today's world.",
-              "answer": "YES",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
