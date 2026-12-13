@@ -147,7 +147,7 @@ ScoreMate/
 | Student + Admin dashboards | ✅ Complete | Last 10 reading + listening attempts shown |
 | Reading module — 9 question types | ✅ Complete | |
 | Reading — Answer Review mode | ✅ Complete | Mirrors listening review mode 1:1 |
-| Listening module — 5 question types | ✅ Complete | |
+| Listening module — 8 question types | ✅ Complete | |
 | Listening — Transcript / Locate Answer | ✅ Complete | `has_transcript` flag + `{{answer}}[[N]]` markup |
 | Reading builder (admin 3-tab wizard) | ✅ Complete | |
 | Listening builder (admin 3-tab wizard) | ✅ Complete | |
@@ -270,17 +270,38 @@ Cookie name: `assessment_access_token`, domain: `www.jumpinto.com`
 
 ---
 
-## 10. Listening Question Types (5 total)
+## 10. Listening Question Types (8 total)
 
 | Type key | Description | Key fields |
 |----------|-------------|------------|
-| `form_completion` | Fill-in-the-blank form | `context_html` with `[[N]]`, `constraint` |
+| `form_completion` | Fill-in-the-blank form or table | `context_html` with `[[N]]`, `constraint` |
 | `note_completion` | Fill-in-the-blank notes | `context_html` with `[[N]]`, `constraint` |
 | `sentence_completion` | Complete sentences | `context_html` with `[[N]]`, `constraint` |
-| `mcq_multiple` | Multi-select MCQ | `options: [{letter, text}]`; answer is list `["B","C"]` |
-| `map_labelling` | Label a diagram | `diagram_url` on group; per-question `answer` is label text |
+| `mcq_single` | Choose ONE letter | `questions[].options: [{letter, text}]` |
+| `mcq_multiple` | Choose TWO/THREE letters | `limit` on group; `options: [{letter, text}]`; answer is list `["B","C"]`; optional `numbers: [21,22]` (v2, one mark per correct letter) |
+| `matching_information` | Match each item to a letter (dropdown) | `option_pool: [{letter, text}]` |
+| `drag_drop_matching` | Drag options onto items | `option_pool: [{letter, text}]` |
+| `map_labelling` | Label a map or plan | `diagram_url` on group; per-question `answer` is label text |
+
+Any other type falls back to plain text inputs.
 
 **Transcript markup:** `{{answer text}}[[N]]` within the `transcript` string field on each part.
+The student API strips `transcript` before the test is submitted, because the markup reveals answers.
+The transcript is returned only by the submit endpoint.
+
+### Listening schema v2 (additive; v1 tests still load)
+
+Part-level fields:
+
+| Field | Purpose |
+|-------|---------|
+| `audio_url` | Per-part MP3 served from `/static/audio/listening_uploads/` (gitignored; fetched per machine) |
+| `audio_duration` | Seconds; Mock-mode section timer fallback if audio metadata fails to load |
+| `source_audio_url` | Origin URL used by the audio fetch script; stripped from the student API |
+| `transcript_segments` | `[{speaker, text, start, end}]`, times in seconds relative to the part audio; used for Practice-mode follow-along and click-to-seek |
+
+`ListeningAttempt` v2 columns: `mode` (`practice` or `mock`), `restart_count` (Mock section restarts caused by a page refresh), and `results_json` (per-question results).
+Columns missing from an existing SQLite DB are added at startup by `utils/db_migrate.py`.
 
 ---
 

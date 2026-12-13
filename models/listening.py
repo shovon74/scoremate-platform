@@ -40,6 +40,9 @@ class ListeningAttempt(db.Model):
     score        = db.Column(db.Integer) # raw correct count out of total_questions
     band_score   = db.Column(db.Float)   # IELTS band 0.0 – 9.0
     time_taken   = db.Column(db.Integer) # seconds elapsed
+    mode          = db.Column(db.String(10), default='practice')  # "practice" | "mock"
+    restart_count = db.Column(db.Integer, default=0)  # Mock: section restarts caused by page refresh
+    results_json  = db.Column(db.JSON)  # per-question results: [{number, user_answer, correct_answer, is_correct}]
 
     completed_at = db.Column(db.DateTime, default=datetime.utcnow)
 

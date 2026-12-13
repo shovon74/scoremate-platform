@@ -35,6 +35,8 @@ def create_app():
         from models.reading import ReadingTest, ReadingAttempt
         from models.listening import ListeningTest, ListeningAttempt
         db.create_all()
+        from utils.db_migrate import ensure_columns
+        ensure_columns(db)
 
     # Register Blueprints
     app.register_blueprint(writing_task2_bp, url_prefix='/api/writing/task2')

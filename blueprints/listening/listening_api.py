@@ -32,6 +32,10 @@ def strip_answers(test_json):
     """
     safe = copy.deepcopy(test_json)
     for part in safe.get('parts', []):
+        # {{answer}}[[N]] markup in the transcript reveals answers; it is
+        # returned by the submit endpoint instead.
+        part.pop('transcript', None)
+        part.pop('source_audio_url', None)
         for group in part.get('question_groups', []):
             for q in group.get('questions', []):
                 q.pop('answer', None)
