@@ -266,8 +266,9 @@ function _initAudio() {
   LT.audio = new window.LTAudio();
   LT.audio.on('time', t => {
     if (LT.mode === 'practice') { _updatePracticeAudioUi(); _highlightSegment(t); }
+    else _updateMockProgress();
   });
-  LT.audio.on('meta', () => { if (LT.mode === 'practice') _updatePracticeAudioUi(); });
+  LT.audio.on('meta', () => { if (LT.mode === 'practice') _updatePracticeAudioUi(); else _updateMockProgress(); });
   LT.audio.on('state', () => { if (LT.mode === 'practice') _updatePracticeAudioUi(); });
   LT.audio.on('ended', () => { if (LT.mode === 'mock' && LT.phase === 'section') _nextMockSection(); });
   LT.audio.on('error', () => {
@@ -301,9 +302,7 @@ function _startPracticeTimer() {
 function _practiceAudioBar(part) {
   const bar = document.createElement('div');
   bar.className = 'lt-audio-bar lt-player';
-  const segs = (LT.test.has_transcript && part.transcript_segments) || [];
   bar.innerHTML = `
-    <span class="lt-part-label">Part ${part.part_number}</span>
     <button class="lt-ap-btn lt-ap-play" id="lt-ap-play" title="Play / pause">▶</button>
     <button class="lt-ap-btn" data-skip="-10" title="Back 10 seconds">−10s</button>
     <button class="lt-ap-btn" data-skip="10" title="Forward 10 seconds">+10s</button>
@@ -313,7 +312,6 @@ function _practiceAudioBar(part) {
       ${[0.75, 1, 1.25, 1.5].map(r => `<option value="${r}" ${r === 1 ? 'selected' : ''}>${r}x</option>`).join('')}
     </select>
     <input type="range" class="lt-ap-volume" id="lt-ap-volume" min="0" max="1" step="0.05" value="${LT.audio.el.volume}" aria-label="Volume">
-    ${segs.length ? `<button class="lt-ap-btn lt-ap-ts" id="lt-ap-ts">${LT.transcriptOpen ? 'Hide' : 'Show'} audioscript</button>` : ''}
     <span class="lt-audio-msg" id="lt-audio-msg">${part.audio_url ? '' : 'No audio uploaded for this part.'}</span>`;
 
   bar.querySelector('#lt-ap-play').addEventListener('click', () => LT.audio.toggle());
@@ -334,14 +332,6 @@ function _practiceAudioBar(part) {
   speed.value = String(LT.audio.el.playbackRate);
   speed.addEventListener('change', () => LT.audio.setRate(Number(speed.value)));
   bar.querySelector('#lt-ap-volume').addEventListener('input', e => LT.audio.setVolume(Number(e.target.value)));
-  const tsBtn = bar.querySelector('#lt-ap-ts');
-  if (tsBtn) tsBtn.addEventListener('click', () => {
-    LT.transcriptOpen = !LT.transcriptOpen;
-    const ts = document.getElementById('lt-ts-panel');
-    if (ts) ts.classList.toggle('open', LT.transcriptOpen);
-    tsBtn.textContent = `${LT.transcriptOpen ? 'Hide' : 'Show'} audioscript`;
-    _highlightSegment(LT.audio.currentTime, true);
-  });
   return bar;
 }
 
@@ -364,7 +354,23 @@ function _practiceTranscriptPanel(part) {
     LT.audio.seek(Number(seg.dataset.start));
     LT.audio.play();
   });
-  return ts;
+
+  const section = document.createElement('section');
+  section.className = 'lt-ts-section';
+  const head = document.createElement('button');
+  head.type = 'button';
+  head.className = 'lt-ts-head';
+  head.setAttribute('aria-expanded', String(LT.transcriptOpen));
+  head.innerHTML = '<span>Audioscript</span><span class="lt-ts-chevron" aria-hidden="true">⌃</span>';
+  head.addEventListener('click', () => {
+    LT.transcriptOpen = !LT.transcriptOpen;
+    ts.classList.toggle('open', LT.transcriptOpen);
+    head.setAttribute('aria-expanded', String(LT.transcriptOpen));
+    _highlightSegment(LT.audio.currentTime, true);
+  });
+  section.appendChild(head);
+  section.appendChild(ts);
+  return section;
 }
 
 function _fmtClock(sec) {
@@ -400,9 +406,10 @@ function _highlightSegment(t, force) {
   if (!el) return;
   el.classList.add('active');
   if (LT.transcriptOpen) {
-    const top = el.offsetTop - ts.offsetTop;
-    if (top < ts.scrollTop || top > ts.scrollTop + ts.clientHeight - 40) {
-      ts.scrollTop = Math.max(0, top - ts.clientHeight / 3);
+    const box = ts.closest('.lt-left') || ts;
+    const r = el.getBoundingClientRect(), b = box.getBoundingClientRect();
+    if (r.top < b.top || r.bottom > b.bottom - 40) {
+      box.scrollTop += r.top - b.top - box.clientHeight / 3;
     }
   }
 }
@@ -503,11 +510,29 @@ function _mockAudioBar(part) {
   bar.className = 'lt-audio-bar lt-mock-bar';
   bar.innerHTML = `
     <span class="lt-part-label">Part ${part.part_number}</span>
-    <span class="lt-mock-status" id="lt-mock-status"></span>
+    <span class="lt-ap-time" id="lt-mock-time">0:00 / 0:00</span>
+    <div class="lt-mock-track" role="progressbar" aria-label="Recording progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="lt-mock-fill" id="lt-mock-fill"></div>
+    </div>
     <label class="lt-mock-volume">🔊 <input type="range" id="lt-ap-volume" min="0" max="1" step="0.05" value="${LT.audio.el.volume}" aria-label="Volume"></label>
+    <span class="lt-mock-status" id="lt-mock-status"></span>
     <span class="lt-audio-msg" id="lt-audio-msg"></span>`;
   bar.querySelector('#lt-ap-volume').addEventListener('input', e => LT.audio.setVolume(Number(e.target.value)));
   return bar;
+}
+
+// Read-only progress of the recording now playing (no seek, no pause).
+function _updateMockProgress() {
+  const time = document.getElementById('lt-mock-time');
+  const fill = document.getElementById('lt-mock-fill');
+  if (!time || !fill) return;
+  const done = LT.phase === 'review' || LT.phase === 'submitting';
+  const d = LT.audio?.duration || 0;
+  const t = done ? d : (LT.audio?.currentTime || 0);
+  const pct = d ? Math.min(100, t / d * 100) : 0;
+  time.textContent = `${_fmtClock(t)} / ${_fmtClock(d)}`;
+  fill.style.width = pct + '%';
+  fill.parentElement.setAttribute('aria-valuenow', String(Math.round(pct)));
 }
 
 function _updateMockBar() {
@@ -520,8 +545,9 @@ function _updateMockBar() {
   } else if (playing && playing.part_number !== LT.activePart) {
     status.textContent = `Now playing: Part ${playing.part_number}. You are viewing Part ${LT.activePart}.`;
   } else {
-    status.textContent = 'Recording playing. It will not pause or replay.';
+    status.textContent = '';
   }
+  _updateMockProgress();
   const msg = document.getElementById('lt-audio-msg');
   if (msg && LT.audio.failed && LT.phase === 'section') {
     msg.textContent = 'Audio could not be loaded. The timer keeps running for this part.';
@@ -579,16 +605,26 @@ function _renderActivePart() {
   }
 
   // ── Audio bar (one shared LTAudio; the bar only draws controls) ──
+  let target = panel;
+  panel.classList.toggle('lt-split', LT.mode !== 'mock');
   if (LT.mode === 'mock') {
     panel.appendChild(_mockAudioBar(part));
     _updateMockBar();
   } else {
-    const sticky = document.createElement('div');
-    sticky.className = 'lt-player-sticky';
-    sticky.appendChild(_practiceAudioBar(part));
+    // Practice: player + audioscript on the left, questions on the right.
+    const left = document.createElement('div');
+    left.className = 'lt-left';
+    const h = document.createElement('h2');
+    h.className = 'lt-left-title';
+    h.textContent = `PART ${part.part_number}`;
+    left.appendChild(h);
+    left.appendChild(_practiceAudioBar(part));
     const ts = _practiceTranscriptPanel(part);
-    if (ts) sticky.appendChild(ts);
-    panel.appendChild(sticky);
+    if (ts) left.appendChild(ts);
+    target = document.createElement('div');
+    target.className = 'lt-right';
+    panel.appendChild(left);
+    panel.appendChild(target);
     _updatePracticeAudioUi();
     _highlightSegment(LT.audio.currentTime, true);
   }
@@ -596,7 +632,7 @@ function _renderActivePart() {
   // ── Question groups ───────────────────────────────────────
   for (const group of (part.question_groups || [])) {
     const groupEl = _renderGroup(group);
-    if (groupEl) panel.appendChild(groupEl);
+    if (groupEl) target.appendChild(groupEl);
   }
 }
 
@@ -702,11 +738,9 @@ function _renderMcqMultiple(group) {
     qWrap.dataset.qs = nums.join(' ');   // lets the palette scroll to 21 or 22
 
     const stemRow = document.createElement('div');
-    stemRow.className = 'lt-q-row';
-    stemRow.style.marginBottom = '10px';
-    stemRow.innerHTML = `
-      <div class="lt-q-num">${nums.length > 1 ? `${nums[0]}–${nums[nums.length - 1]}` : q.number}</div>
-      <div class="lt-q-stem">${_esc(q.text || '')}</div>`;
+    stemRow.className = 'lt-q-row lt-q-row-inline';
+    stemRow.innerHTML = `<span class="lt-q-num lt-q-num-inline">${nums.length > 1 ? `${nums[0]}-${nums[nums.length - 1]}` : q.number}</span>`
+      + `<span class="lt-q-stem">${_esc(q.text || '')}</span>`;
     qWrap.appendChild(stemRow);
 
     // Limit notice
@@ -781,11 +815,9 @@ function _renderMcqSingle(group) {
     qWrap.style.marginBottom = '20px';
 
     const stemRow = document.createElement('div');
-    stemRow.className = 'lt-q-row';
-    stemRow.style.marginBottom = '10px';
-    stemRow.innerHTML = `
-      <div class="lt-q-num">${q.number}</div>
-      <div class="lt-q-stem">${_esc(q.text || '')}</div>`;
+    stemRow.className = 'lt-q-row lt-q-row-inline';
+    stemRow.innerHTML = `<span class="lt-q-num lt-q-num-inline">${q.number}</span>`
+      + `<span class="lt-q-stem">${_esc(q.text || '')}</span>`;
     qWrap.appendChild(stemRow);
 
     const optList = document.createElement('div');
@@ -873,7 +905,7 @@ function _renderMapLabelling(group) {
 
     const placeholder = document.createElement('option');
     placeholder.value = '';
-    placeholder.textContent = '— pick —';
+    placeholder.textContent = String(q.number);
     sel.appendChild(placeholder);
 
     // Letters A–I
@@ -939,7 +971,7 @@ function _renderMatchingInfo(group) {
     if (LT.submitted) sel.disabled = true;
 
     const ph = document.createElement('option');
-    ph.value = ''; ph.textContent = '—';
+    ph.value = ''; ph.textContent = String(q.number);
     sel.appendChild(ph);
 
     (group.option_pool || []).forEach(o => {
