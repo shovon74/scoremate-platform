@@ -78,7 +78,19 @@ def create_app():
     @login_required
     def dashboard():
         from models.user import EvaluationResult
-        # Gather stats per module
+        from models.reading import ReadingAttempt
+        from models.listening import ListeningAttempt
+
+        HISTORY_LIMIT = 10
+
+        def _iso(dt):
+            # Stored times are naive UTC; mark them so the browser reads them right.
+            return dt.isoformat() + 'Z' if dt else None
+
+        def _date(dt):
+            return dt.strftime('%b %d, %Y') if dt else ''
+
+        # Writing and Speaking: summary plus recent history per module
         modules = [
             ('task1_academic', 'Writing Task 1 (Academic)'),
             ('task1_general', 'Writing Task 1 (General)'),
@@ -89,62 +101,72 @@ def create_app():
         ]
         stats = []
         for module_id, module_name in modules:
-            results = EvaluationResult.query.filter_by(
+            query = EvaluationResult.query.filter_by(
                 user_id=current_user.id, module=module_id
-            ).order_by(EvaluationResult.created_at.desc()).all()
-            last_score = results[0].band_score if results else None
+            )
+            results = (query.order_by(EvaluationResult.created_at.desc())
+                       .limit(HISTORY_LIMIT).all())
             stats.append({
                 'id': module_id,
                 'name': module_name,
-                'attempts': len(results),
-                'last_score': last_score,
+                'attempts': query.count(),
+                'last_score': results[0].band_score if results else None,
+                'history': [{
+                    'band_score':    r.band_score,
+                    'completed_at':  _date(r.created_at),
+                    'completed_iso': _iso(r.created_at),
+                } for r in results],
             })
-        from models.reading import ReadingAttempt
-        raw_attempts = (
-            ReadingAttempt.query
-            .filter_by(user_id=current_user.id)
-            .order_by(ReadingAttempt.completed_at.desc())
-            .limit(10)
-            .all()
-        )
+
+        # Reading and Listening: recent attempts plus true totals
+        reading_query = ReadingAttempt.query.filter_by(user_id=current_user.id)
+        raw_attempts = (reading_query
+                        .order_by(ReadingAttempt.completed_at.desc())
+                        .limit(HISTORY_LIMIT).all())
         reading_data = [{
-            'test_title':   a.test.title if a.test else 'Deleted Test',
-            'test_slug':    a.test.slug  if a.test else None,
-            'score':        a.score,
-            'total':        a.test.total_questions if a.test else 0,
-            'band_score':   a.band_score,
-            'time_taken':   a.time_taken,
-            'completed_at': a.completed_at.strftime('%b %d, %Y') if a.completed_at else '',
+            'test_title':    a.test.title if a.test else 'Deleted Test',
+            'test_slug':     a.test.slug  if a.test else None,
+            'score':         a.score,
+            'total':         a.test.total_questions if a.test else 0,
+            'band_score':    a.band_score,
+            'time_taken':    a.time_taken,
+            'completed_at':  _date(a.completed_at),
+            'completed_iso': _iso(a.completed_at),
         } for a in raw_attempts]
 
-        from models.listening import ListeningAttempt
-        raw_listening = (
-            ListeningAttempt.query
-            .filter_by(user_id=current_user.id)
-            .order_by(ListeningAttempt.completed_at.desc())
-            .limit(10)
-            .all()
-        )
+        listening_query = ListeningAttempt.query.filter_by(user_id=current_user.id)
+        raw_listening = (listening_query
+                         .order_by(ListeningAttempt.completed_at.desc())
+                         .limit(HISTORY_LIMIT).all())
+
         def _fmt_time(secs):
             if not secs:
                 return None
             return f"{secs // 60}:{secs % 60:02d}"
 
         listening_data = [{
-            'test_title':   a.test.title if a.test else 'Deleted Test',
-            'test_slug':    a.test.slug  if a.test else None,
-            'score':        a.score,
-            'total':        a.test.total_questions if a.test else 0,
-            'band_score':   a.band_score,
-            'time_str':     _fmt_time(a.time_taken),
-            'completed_at': a.completed_at.strftime('%b %d, %Y') if a.completed_at else '',
+            'test_title':    a.test.title if a.test else 'Deleted Test',
+            'test_slug':     a.test.slug  if a.test else None,
+            'score':         a.score,
+            'total':         a.test.total_questions if a.test else 0,
+            'band_score':    a.band_score,
+            'time_str':      _fmt_time(a.time_taken),
+            'completed_at':  _date(a.completed_at),
+            'completed_iso': _iso(a.completed_at),
         } for a in raw_listening]
+
+        counts = {
+            'reading':   reading_query.count(),
+            'listening': listening_query.count(),
+        }
 
         return render_template(
             'dashboard.html',
             stats=stats,
             reading_data=reading_data,
             listening_data=listening_data,
+            counts=counts,
+            active_page='dashboard',
         )
 
     return app

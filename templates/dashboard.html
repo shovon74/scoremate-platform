@@ -9,124 +9,83 @@
         content="Your personal IELTS preparation dashboard. Track scores, monitor progress, and access all practice tools.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Tabler Icons -->
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
     <!-- Chart.js -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/navbar.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
-    <!-- Anti-FOUC -->
-    <script>
-        (function () {
-            /* dashboard is light-only; no dark-mode switching needed here */
-        })();
-    </script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
 </head>
 
-<body class="dashboard-body">
-
-    <!-- ── TOP NAVBAR ── -->
-    {% set active_page = 'dashboard' %}
+<body class="sm-dashboard">
+    {% from 'partials/icons.html' import skill_icon %}
     {% include 'navbar.html' %}
 
-    <!-- ── MAIN LAYOUT ── -->
-    <div class="dash-layout">
+    <main class="sm-wrap dash">
 
-        {% set active_page = 'dashboard' %}
-        {% include 'sidebar.html' %}
-
-        <!-- ── MAIN CONTENT ── -->
-        <main class="dash-main">
-
-            <!-- Hero Banner -->
-            <div class="dash-hero">
-                <div>
-                    <div class="hero-eyebrow">Good to see you again 👋</div>
-                    <div class="hero-name">Welcome back, {{ current_user.full_name.split()[0] }}</div>
-                    <div class="hero-sub">Your target band is <strong>{{ current_user.target_band }}</strong>. Keep
-                        going — consistency is everything.</div>
+        <div class="dash-top">
+            <!-- Welcome + estimated overall -->
+            <section class="sm-card sm-card--lg dash-welcome" aria-labelledby="dashTitle">
+                <div class="dash-welcome__head">
+                    <h1 class="sm-h1 dash-title" id="dashTitle">Welcome back, {{ current_user.full_name.split()[0] }}</h1>
+                    <span class="sm-sub" id="dashHeadline"></span>
                 </div>
-                <div class="hero-right">
-                    <!-- Total evaluations -->
-                    {% set total_evals = stats | sum(attribute='attempts') %}
-                    <div class="hero-stat-box">
-                        <div class="hero-stat-val">{{ total_evals + (reading_data | length) + (listening_data | length) }}</div>
-                        <div class="hero-stat-lbl">Tests taken</div>
+                <div class="dash-overall">
+                    <div class="dash-overall__num">
+                        <span class="sm-meta">Estimated overall</span>
+                        <span class="sm-num" id="dashOverall">—</span>
+                        <span class="sm-meta" id="dashOverallNote"></span>
                     </div>
-                    <!-- Modules active -->
-                    {% set modules_active = stats | selectattr('attempts', 'gt', 0) | list | length %}
-                    {% set has_reading = 1 if reading_data else 0 %}
-                    {% set has_listening = 1 if listening_data else 0 %}
-                    <div class="hero-stat-box">
-                        <div class="hero-stat-val">{{ modules_active + has_reading + has_listening }}</div>
-                        <div class="hero-stat-lbl">Modules</div>
-                    </div>
-                    <!-- Overall band ring — use latest reading or listening band if available -->
-                    {% set latest_band = '—' %}
-                    {% if reading_data and reading_data[0].band_score %}
-                        {% set latest_band = reading_data[0].band_score %}
-                    {% elif listening_data and listening_data[0].band_score %}
-                        {% set latest_band = listening_data[0].band_score %}
-                    {% endif %}
-                    <div class="hero-band-ring">
-                        <div class="hero-band-val">{{ latest_band }}</div>
-                        <div class="hero-band-lbl">Latest</div>
-                    </div>
-                </div>
-                <a href="{{ url_for('index') }}" class="btn-dash-cta">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M5 12h14" />
-                        <path d="m12 5 7 7-7 7" />
-                    </svg>
-                    Practice Now
-                </a>
-            </div>
-
-            <!-- Module Score Cards -->
-            <div class="sec-lbl">Module scores</div>
-            <div class="modules-grid" id="modGrid">
-                <!-- Injected by JS -->
-            </div>
-
-            <!-- Bottom: Chart + History -->
-            <div class="dash-bottom">
-
-                <!-- Trend Chart -->
-                <div class="dash-card">
-                    <div class="card-hd">
-                        <div>
-                            <div class="card-title" id="chartTitle">Score trend — Reading</div>
-                            <div class="card-sub" id="chartSub">Last attempts</div>
+                    <div class="dash-target">
+                        <div class="dash-target__labels" aria-hidden="true">
+                            <span class="is-min" id="dashBandMin">Band 5.0</span>
+                            <span class="is-target" id="dashTargetLabel">Target {{ '%.1f' % (current_user.target_band or 7.0) }}</span>
+                            <span class="is-max">9.0</span>
                         </div>
-                        <div class="pill-group" id="pillGroup"></div>
-                    </div>
-                    <div class="chart-wrap">
-                        <canvas id="trendChart" role="img" aria-label="Score trend chart"></canvas>
-                    </div>
-                </div>
-
-                <!-- Test History -->
-                <div class="dash-card">
-                    <div class="card-hd">
-                        <div>
-                            <div class="card-title">Test history</div>
-                            <div class="card-sub">Reading &amp; Listening</div>
+                        <div class="sm-progress sm-progress--thick" role="img" id="dashTargetBar">
+                            <div class="sm-progress__fill" id="dashOverallFill"></div>
+                            <div class="sm-progress__marker" id="dashTargetMarker"></div>
                         </div>
                     </div>
-                    <div class="hist-scroll" id="histList"></div>
                 </div>
+            </section>
 
+            <!-- Recommended next (filled by JS) -->
+            <section class="sm-card sm-card--lg sm-card--tint dash-next" id="dashNext" aria-label="Recommended next">
+                <span class="sm-eyebrow dash-next__eyebrow">Recommended next</span>
+                <span class="dash-next__title" id="dashNextTitle"></span>
+                <span class="dash-next__body" id="dashNextBody"></span>
+                <a href="{{ url_for('index') }}" class="sm-btn sm-btn--dark" id="dashNextCta"></a>
+            </section>
+        </div>
+
+        <!-- One card per skill (filled by JS) -->
+        <div class="dash-skills" id="dashSkills"></div>
+
+        <!-- Band trend -->
+        <section class="sm-card dash-trend" aria-labelledby="dashTrendTitle">
+            <div class="dash-trend__head">
+                <h2 class="sm-h3" id="dashTrendTitle">Band trend</h2>
+                <div class="dash-legend" id="dashLegend"></div>
             </div>
+            <div class="dash-chart" id="dashChartWrap">
+                <canvas id="trendChart" role="img" aria-label="Band scores over your recent practice sessions"></canvas>
+            </div>
+        </section>
 
-        </main>
-    </div>
+        <!-- Recent activity -->
+        <section class="sm-card dash-activity" aria-labelledby="dashActivityTitle">
+            <h2 class="sm-h3" id="dashActivityTitle">Recent activity</h2>
+            <div class="dash-table-wrap" id="dashActivity"></div>
+        </section>
+
+    </main>
+
+    <!-- Skill icons, cloned into the JS-built cards -->
+    <template id="dashIcons">
+        <span data-skill="listening">{{ skill_icon('listening', 18) }}</span>
+        <span data-skill="reading">{{ skill_icon('reading', 18) }}</span>
+        <span data-skill="writing">{{ skill_icon('writing', 18) }}</span>
+        <span data-skill="speaking">{{ skill_icon('speaking', 18) }}</span>
+    </template>
 
     <script>
         /* ──────────────────────────────────────────────────────────
@@ -135,280 +94,340 @@
         const READING_DATA = {{ reading_data | tojson }};
         const LISTENING_DATA = {{ listening_data | tojson }};
         const STATS = {{ stats | tojson }};
+        const COUNTS = {{ counts | tojson }};
+        const TARGET = {{ (current_user.target_band or 7.0) | tojson }};
+        const INDEX = {{ url_for('index') | tojson }};
 
-        /* Module definitions (4 cards) */
-        const MOD_DEFS = [
-            { name: 'Listening', icon: 'ti-headphones', color: '#3B4FE4', bg: '#eef0fd' },
-            { name: 'Reading',   icon: 'ti-book-open',  color: '#7C6FCD', bg: '#ede9ff' },
-            { name: 'Writing',   icon: 'ti-pencil',     color: '#5b6ee8', bg: '#eceeff' },
-            { name: 'Speaking',  icon: 'ti-microphone', color: '#9061d4', bg: '#f3eeff' },
+        /* ── Skill definitions, in card order ── */
+        const SKILLS = [
+            {
+                key: 'listening', name: 'Listening', unit: ['test', 'tests'],
+                hint: 'One full test gives you a first band.',
+                link: { href: '#listening', label: 'Take a test →' },
+                next: { title: 'Take a full listening test', cta: 'Start test · 30 min', href: '#listening' },
+            },
+            {
+                key: 'reading', name: 'Reading', unit: ['test', 'tests'],
+                hint: 'One full test gives you a first band.',
+                link: { href: '#reading_hub', label: 'Take a test →' },
+                next: { title: 'Take a full reading test', cta: 'Start test · 60 min', href: '#reading_hub' },
+            },
+            {
+                key: 'writing', name: 'Writing', unit: ['task', 'tasks'],
+                modules: ['task1_academic', 'task1_general', 'task2'],
+                hint: 'A Task 2 essay gives you a first band.',
+                link: { href: '#task2', label: 'Write an essay →' },
+                next: { title: 'Write a Task 2 essay', cta: 'Start essay · 40 min', href: '#task2' },
+            },
+            {
+                key: 'speaking', name: 'Speaking', unit: ['practice', 'practices'],
+                modules: ['speaking_part1', 'speaking_part2', 'speaking_part3'],
+                hint: 'A 5-minute Part 1 practice gives you a first band.',
+                link: { href: '#speaking_part1', label: 'Try Part 1 →' },
+                next: { title: 'Practise Speaking Part 1', cta: 'Start Part 1 · 5 min', href: '#speaking_part1' },
+            },
         ];
 
+        const MODULE_LABELS = {
+            task1_academic: { test: 'Task 1 · Academic report', action: 'Write another', href: '#task1_academic' },
+            task1_general:  { test: 'Task 1 · General Training letter', action: 'Write another', href: '#task1_general' },
+            task2:          { test: 'Task 2 · Essay', action: 'Write another', href: '#task2' },
+            speaking_part1: { test: 'Part 1 · Interview', action: 'Practise again', href: '#speaking_part1' },
+            speaking_part2: { test: 'Part 2 · Long turn', action: 'Practise again', href: '#speaking_part2' },
+            speaking_part3: { test: 'Part 3 · Discussion', action: 'Practise again', href: '#speaking_part3' },
+        };
+
         /* ── Helpers ── */
-        const avg = arr => arr.length ? (arr.reduce((s, v) => s + v, 0) / arr.length) : null;
-        const fmtBand = v => v != null ? parseFloat(v).toFixed(1) : null;
+        const esc = s => String(s ?? '').replace(/[&<>"']/g, c => (
+            { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        const band1 = v => Number(v).toFixed(1);
+        // IELTS rounding: to the nearest half band, x.25 and x.75 round up
+        const ieltsRound = v => Math.floor(v * 2 + 0.5) / 2;
+        const cssVar = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+        const iconFor = key => document.getElementById('dashIcons').content
+            .querySelector(`[data-skill="${key}"]`).innerHTML;
 
-        /* ── Module data aggregation ── */
-        function getModuleData(modName) {
-            if (modName === 'Reading') {
-                const bands = READING_DATA.filter(d => d.band_score).map(d => parseFloat(d.band_score));
-                return { scores: bands, attempts: READING_DATA.length };
+        /* Scored entries per skill, newest first: { band, iso, date, ...source } */
+        function entriesFor(skill) {
+            let rows;
+            if (skill.key === 'reading' || skill.key === 'listening') {
+                const data = skill.key === 'reading' ? READING_DATA : LISTENING_DATA;
+                rows = data.map(d => ({
+                    band: d.band_score, iso: d.completed_iso, date: d.completed_at,
+                    skill: skill.key, title: d.test_title, slug: d.test_slug, score: d.score, total: d.total,
+                }));
+            } else {
+                rows = STATS.filter(s => skill.modules.includes(s.id)).flatMap(s =>
+                    s.history.map(h => ({
+                        band: h.band_score, iso: h.completed_iso, date: h.completed_at,
+                        skill: skill.key, module: s.id,
+                    })));
             }
-            if (modName === 'Listening') {
-                const bands = LISTENING_DATA.filter(d => d.band_score).map(d => parseFloat(d.band_score));
-                return { scores: bands, attempts: LISTENING_DATA.length };
-            }
-            if (modName === 'Writing') {
-                const writingStats = STATS.filter(s =>
-                    s.id === 'task1_academic' || s.id === 'task1_general' || s.id === 'task2'
-                );
-                const allScores = writingStats.filter(s => s.last_score).map(s => parseFloat(s.last_score));
-                const attempts = writingStats.reduce((sum, s) => sum + s.attempts, 0);
-                return { scores: allScores, attempts };
-            }
-            if (modName === 'Speaking') {
-                const speakingStats = STATS.filter(s =>
-                    s.id === 'speaking_part1' || s.id === 'speaking_part2' || s.id === 'speaking_part3'
-                );
-                const allScores = speakingStats.filter(s => s.last_score).map(s => parseFloat(s.last_score));
-                const attempts = speakingStats.reduce((sum, s) => sum + s.attempts, 0);
-                return { scores: allScores, attempts };
-            }
-            return { scores: [], attempts: 0 };
+            return rows
+                .filter(r => r.band != null && r.iso)
+                .sort((a, b) => b.iso.localeCompare(a.iso));
         }
 
-        /* ── Render module cards ── */
-        function renderModCards() {
-            const grid = document.getElementById('modGrid');
-            grid.innerHTML = '';
-            MOD_DEFS.forEach(m => {
-                const { scores, attempts } = getModuleData(m.name);
-                const card = document.createElement('div');
-                card.className = 'mod-card' + (m.name === activeModule ? ' active' : '');
-                card.onclick = () => { activeModule = m.name; renderModCards(); renderChart(); renderPills(); };
-                if (!scores.length) {
-                    card.innerHTML = `
-                        <div class="mod-top">
-                            <span class="mod-name">${m.name}</span>
-                            <span class="mod-icon" style="background:${m.bg}">
-                                <i class="ti ${m.icon}" style="color:${m.color}"></i>
-                            </span>
-                        </div>
-                        <div class="mod-avg" style="color:#c4c8e8">—</div>
-                        <div class="mod-avg-lbl">No data</div>
-                        <hr class="mod-div">
-                        <div class="mod-empty">${attempts > 0 ? attempts + ' attempt' + (attempts !== 1 ? 's' : '') : 'Not started'}</div>`;
-                } else {
-                    const avgBand = avg(scores);
-                    const high = Math.max(...scores);
-                    const low = Math.min(...scores);
-                    card.innerHTML = `
-                        <div class="mod-top">
-                            <span class="mod-name">${m.name}</span>
-                            <span class="mod-icon" style="background:${m.bg}">
-                                <i class="ti ${m.icon}" style="color:${m.color}"></i>
-                            </span>
-                        </div>
-                        <div class="mod-avg" style="color:${m.color}">${avgBand.toFixed(1)}</div>
-                        <div class="mod-avg-lbl">Average band</div>
-                        <hr class="mod-div">
-                        <div class="mod-hl">
-                            <div class="hl-box hl-box-high">
-                                <div class="hl-lbl">Highest</div>
-                                <div class="hl-val hl-high">${high.toFixed(1)}</div>
-                            </div>
-                            <div class="hl-box hl-box-avg" style="background-color: ${m.bg}; border-color: ${m.color}26;">
-                                <div class="hl-lbl" style="color: ${m.color}; opacity: 0.8;">Avg</div>
-                                <div class="hl-val" style="color: ${m.color};">${avgBand.toFixed(1)}</div>
-                            </div>
-                            <div class="hl-box hl-box-low">
-                                <div class="hl-lbl">Lowest</div>
-                                <div class="hl-val hl-low">${low.toFixed(1)}</div>
-                            </div>
-                        </div>`;
+        function attemptsFor(skill) {
+            if (skill.key === 'reading' || skill.key === 'listening') return COUNTS[skill.key] || 0;
+            return STATS.filter(s => skill.modules.includes(s.id)).reduce((n, s) => n + s.attempts, 0);
+        }
+
+        const SUMMARY = SKILLS.map(skill => {
+            const entries = entriesFor(skill);
+            return {
+                ...skill,
+                entries,
+                attempts: attemptsFor(skill),
+                latest: entries.length ? Number(entries[0].band) : null,
+                previous: entries.length > 1 ? Number(entries[1].band) : null,
+            };
+        });
+        const SCORED = SUMMARY.filter(s => s.latest != null);
+
+        /* ── Welcome card: estimated overall vs target ── */
+        function renderOverall() {
+            const overall = SCORED.length
+                ? ieltsRound(SCORED.reduce((n, s) => n + s.latest, 0) / SCORED.length)
+                : null;
+            const lowest = SCORED.length > 1
+                ? [...SCORED].sort((a, b) => a.latest - b.latest)[0]
+                : null;
+
+            document.getElementById('dashOverall').textContent = overall != null ? band1(overall) : '—';
+            document.getElementById('dashOverallNote').textContent =
+                SCORED.length && SCORED.length < 4 ? `From ${SCORED.length} of 4 skills` : '';
+
+            let headline;
+            if (overall == null) {
+                headline = 'Take your first test to get an estimated overall band.';
+            } else if (overall >= TARGET) {
+                headline = 'You’re at your target band. Keep every module there.';
+            } else {
+                const gap = TARGET - overall;
+                const gapText = gap === 0.5 ? 'half a band' : gap === 1 ? 'one band' : `${band1(gap)} bands`;
+                headline = `You’re ${gapText} from your target.`;
+                if (lowest && lowest.latest < TARGET) {
+                    headline += ` ${lowest.name} is the module holding you back.`;
                 }
-                grid.appendChild(card);
-            });
+            }
+            document.getElementById('dashHeadline').textContent = headline;
+
+            const lo = Math.min(5, Math.floor(Math.min(TARGET, overall ?? 9)));
+            const pct = v => Math.max(0, Math.min(100, (v - lo) / (9 - lo) * 100));
+            document.getElementById('dashBandMin').textContent = `Band ${band1(lo)}`;
+            document.getElementById('dashOverallFill').style.width = overall != null ? pct(overall) + '%' : '0';
+            document.getElementById('dashTargetMarker').style.left = pct(TARGET) + '%';
+            const label = document.getElementById('dashTargetLabel');
+            label.style.left = Math.max(12, Math.min(88, pct(TARGET))) + '%';
+            document.getElementById('dashTargetBar').setAttribute('aria-label',
+                overall != null
+                    ? `Estimated overall ${band1(overall)} against a target of ${band1(TARGET)}`
+                    : `No estimated band yet. Target ${band1(TARGET)}`);
         }
 
-        /* ── Chart ── */
-        let activeModule = 'Reading';
-        let chart = null;
+        /* ── Recommended next ── */
+        function renderNext() {
+            const belowTarget = SCORED.filter(s => s.latest < TARGET).sort((a, b) => a.latest - b.latest);
+            const unscored = ['writing', 'speaking', 'reading', 'listening']
+                .map(k => SUMMARY.find(s => s.key === k))
+                .filter(s => s.latest == null);
 
-        function getChartDataset(modName) {
-            const m = MOD_DEFS.find(x => x.name === modName);
-            if (modName === 'Reading') {
-                const items = [...READING_DATA].reverse();
-                return {
-                    labels: items.map(d => d.completed_at),
-                    values: items.map(d => d.band_score ? parseFloat(d.band_score) : null),
-                    color: m.color, bg: m.bg,
-                };
+            let pick, body;
+            if (belowTarget.length) {
+                pick = belowTarget[0];
+                const lowestNote = SCORED.length > 1 ? ', your lowest module' : '';
+                body = `Your latest ${pick.name} band is ${band1(pick.latest)}${lowestNote}. Your target is ${band1(TARGET)}.`;
+            } else if (unscored.length) {
+                pick = unscored[0];
+                body = `You have no ${pick.name} score yet. ${pick.hint}`;
+            } else {
+                pick = [...SCORED].sort((a, b) => a.latest - b.latest)[0];
+                body = `Every module is at your target. ${pick.name} is your lowest at ${band1(pick.latest)}.`;
             }
-            if (modName === 'Listening') {
-                const items = [...LISTENING_DATA].reverse();
-                return {
-                    labels: items.map(d => d.completed_at),
-                    values: items.map(d => d.band_score ? parseFloat(d.band_score) : null),
-                    color: m.color, bg: m.bg,
-                };
-            }
-            return { labels: [], values: [], color: m.color, bg: m.bg };
+
+            const card = document.getElementById('dashNext');
+            card.classList.add('is-' + pick.key);
+            document.getElementById('dashNextTitle').textContent = pick.next.title;
+            document.getElementById('dashNextBody').textContent = body;
+            const cta = document.getElementById('dashNextCta');
+            cta.textContent = pick.next.cta;
+            cta.href = INDEX + pick.next.href;
         }
 
-        function renderChart() {
-            const wrap = document.getElementById('trendChart').parentElement;
-            const ds = getChartDataset(activeModule);
-            document.getElementById('chartTitle').textContent = `Score trend — ${activeModule}`;
-            document.getElementById('chartSub').textContent = ds.values.filter(v => v !== null).length + ' data points';
+        /* ── Skill cards ── */
+        function renderSkills() {
+            const grid = document.getElementById('dashSkills');
+            grid.innerHTML = SUMMARY.map(s => {
+                const head = `<div class="dash-skill__head"><span class="sm-icon-tile sm-icon-tile--sm">${iconFor(s.key)}</span><span>${s.name}</span></div>`;
 
-            if (chart) { chart.destroy(); chart = null; }
+                if (s.latest == null) {
+                    return `<div class="sm-card dash-skill is-empty is-${s.key}">
+                        ${head}
+                        <span class="dash-skill__empty">No score yet. ${esc(s.hint)}</span>
+                        <a class="sm-link" href="${INDEX}${s.link.href}">${s.link.label}</a>
+                    </div>`;
+                }
 
-            if (!ds.values.filter(v => v !== null).length) {
-                wrap.innerHTML = `<div class="chart-empty">No ${activeModule} test data yet.<br>Complete some tests to see your trend.</div>`;
+                let delta = '<span class="dash-skill__delta">First result</span>';
+                if (s.previous != null) {
+                    const d = s.latest - s.previous;
+                    delta = d > 0 ? `<span class="dash-skill__delta is-up">▲ ${band1(d)}</span>`
+                          : d < 0 ? `<span class="dash-skill__delta">▼ ${band1(-d)}</span>`
+                          : '<span class="dash-skill__delta">— no change</span>';
+                }
+
+                const gap = TARGET - s.latest;
+                const vsTarget = gap > 0 ? `${band1(gap)} below target`
+                               : gap < 0 ? `${band1(-gap)} above target` : 'At target';
+                const count = `${s.attempts} ${s.unit[s.attempts === 1 ? 0 : 1]}`;
+
+                return `<div class="sm-card dash-skill is-${s.key}">
+                    ${head}
+                    <div class="dash-skill__band"><span class="sm-num">${band1(s.latest)}</span>${delta}</div>
+                    <span class="sm-meta">${vsTarget} · ${count}</span>
+                </div>`;
+            }).join('');
+        }
+
+        /* ── Band trend chart ── */
+        function renderTrend() {
+            const wrap = document.getElementById('dashChartWrap');
+            const legend = document.getElementById('dashLegend');
+            const withData = SUMMARY.filter(s => s.entries.length);
+
+            if (!withData.length) {
+                wrap.innerHTML = '<div class="dash-empty">Your band trend appears after your first scored test or evaluation.</div>';
+                legend.innerHTML = '';
                 return;
             }
-            // Re-add canvas if removed
-            if (!document.getElementById('trendChart')) {
-                const c = document.createElement('canvas');
-                c.id = 'trendChart';
-                c.setAttribute('role', 'img');
-                c.setAttribute('aria-label', 'Score trend chart');
-                wrap.appendChild(c);
-            }
 
-            chart = new Chart(document.getElementById('trendChart'), {
+            // One point per skill per day (the latest that day), across the last 10 active days
+            const dayOf = iso => iso.slice(0, 10);
+            const days = [...new Set(withData.flatMap(s => s.entries.map(e => dayOf(e.iso))))].sort().slice(-10);
+            const labelFor = day => new Date(day + 'T00:00:00Z')
+                .toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+
+            const datasets = withData.map(s => {
+                const color = cssVar(`--sm-${s.key}`);
+                return {
+                    label: s.name,
+                    data: days.map(day => {
+                        const e = s.entries.find(x => dayOf(x.iso) === day);
+                        return e ? Number(e.band) : null;
+                    }),
+                    borderColor: color,
+                    backgroundColor: color,
+                    borderWidth: 3,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    tension: 0,
+                    spanGaps: true,
+                };
+            });
+            datasets.push({
+                label: 'Target',
+                data: days.map(() => TARGET),
+                borderColor: cssVar('--sm-ink'),
+                borderWidth: 1.5,
+                borderDash: [6, 6],
+                pointRadius: 0,
+                pointHoverRadius: 0,
+            });
+
+            const values = datasets.flatMap(d => d.data).filter(v => v != null);
+            const yMin = Math.max(0, Math.floor(Math.min(...values)) - 1);
+            const yMax = Math.min(9, Math.ceil(Math.max(...values)) + 1);
+
+            legend.innerHTML = withData.map(s =>
+                `<span class="is-${s.key}"><i></i>${s.name}</span>`).join('') +
+                '<span><i class="is-target"></i>Target</span>';
+
+            const grid = '#EEF0F4';
+            const muted = cssVar('--sm-muted');
+            new Chart(document.getElementById('trendChart'), {
                 type: 'line',
-                data: {
-                    labels: ds.labels,
-                    datasets: [{
-                        label: activeModule,
-                        data: ds.values,
-                        borderColor: ds.color,
-                        backgroundColor: ds.bg + 'cc',
-                        pointBackgroundColor: ds.color,
-                        pointRadius: 4,
-                        pointHoverRadius: 6,
-                        fill: true,
-                        tension: 0.4,
-                        borderWidth: 2,
-                        spanGaps: true,
-                    }]
-                },
+                data: { labels: days.map(labelFor), datasets },
                 options: {
                     responsive: true,
                     maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
                     plugins: {
                         legend: { display: false },
                         tooltip: {
-                            callbacks: {
-                                label: c => ` Band ${c.parsed.y ? c.parsed.y.toFixed(1) : '—'}`
-                            }
-                        }
+                            filter: item => item.dataset.label !== 'Target' && item.parsed.y != null,
+                            callbacks: { label: c => ` ${c.dataset.label}: ${band1(c.parsed.y)}` },
+                        },
                     },
                     scales: {
                         y: {
-                            min: 3,
-                            max: 9,
-                            ticks: {
-                                stepSize: 0.5,
-                                callback: v => v % 1 === 0 ? v : v.toFixed(1),
-                                font: { size: 10 },
-                                color: '#9ca3af'
-                            },
-                            grid: { color: 'rgba(59,79,228,0.06)' },
-                            border: { display: false }
+                            min: yMin, max: yMax,
+                            ticks: { stepSize: 1, callback: v => band1(v), color: muted, font: { family: 'Inter', size: 12 } },
+                            grid: { color: grid },
+                            border: { display: false },
                         },
                         x: {
-                            ticks: {
-                                font: { size: 10 },
-                                color: '#9ca3af',
-                                autoSkip: true,
-                                maxRotation: 0,
-                                maxTicksLimit: 6,
-                            },
+                            ticks: { color: muted, font: { family: 'Inter', size: 12 }, maxRotation: 0, autoSkip: true },
                             grid: { display: false },
-                            border: { display: false }
-                        }
-                    }
-                }
+                            border: { display: false },
+                        },
+                    },
+                },
             });
         }
 
-        function renderPills() {
-            const pg = document.getElementById('pillGroup');
-            pg.innerHTML = '';
-            ['Reading', 'Listening'].forEach(name => {
-                const btn = document.createElement('button');
-                btn.className = 'pill' + (name === activeModule ? ' active' : '');
-                btn.textContent = name;
-                btn.onclick = () => { activeModule = name; renderModCards(); renderChart(); renderPills(); };
-                pg.appendChild(btn);
-            });
-        }
+        /* ── Recent activity ── */
+        function renderActivity() {
+            const box = document.getElementById('dashActivity');
+            const rows = SUMMARY.flatMap(s => s.entries).sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, 8);
 
-        /* ── History rows ── */
-        function renderHistory() {
-            const list = document.getElementById('histList');
-
-            // Merge reading + listening, tag each
-            const combined = [
-                ...READING_DATA.map(d => ({ ...d, type: 'reading' })),
-                ...LISTENING_DATA.map(d => ({ ...d, type: 'listening' })),
-            ];
-
-            if (!combined.length) {
-                list.innerHTML = '<div class="hist-empty">No test history yet.<br>Complete a Reading or Listening test to see results here.</div>';
+            if (!rows.length) {
+                box.innerHTML = '<div class="dash-empty">No activity yet. Your tests and evaluations will appear here.</div>';
                 return;
             }
 
-            // Sort by date string (they're formatted "Jan 10, 2026" etc — use index order as is)
-            list.innerHTML = '';
-            combined.forEach(d => {
-                const row = document.createElement('div');
-                row.className = 'hist-row';
+            const body = rows.map(r => {
+                const skill = SKILLS.find(s => s.key === r.skill);
+                let test, score = band1(r.band), action = '';
+                if (r.module) {
+                    const m = MODULE_LABELS[r.module];
+                    test = m.test;
+                    action = `<a href="${INDEX}${m.href}">${m.action}</a>`;
+                } else {
+                    test = esc(r.title);
+                    if (r.score != null && r.total) score += ` <span>(${r.score}/${r.total})</span>`;
+                    if (r.slug) {
+                        const route = r.skill === 'reading' ? 'reading-test' : 'listening-test';
+                        action = `<a href="${INDEX}#${route}/${encodeURIComponent(r.slug)}">Retake</a>`;
+                    }
+                }
+                return `<tr>
+                    <td class="is-date">${esc(r.date)}</td>
+                    <td class="is-${r.skill}"><span class="sm-badge sm-badge--skill">${skill.name}</span></td>
+                    <td>${test}</td>
+                    <td class="is-score">${score}</td>
+                    <td class="is-action">${action}</td>
+                </tr>`;
+            }).join('');
 
-                const bandInt = d.band_score ? Math.floor(parseFloat(d.band_score)) : null;
-                const bandClass = bandInt ? `band-${bandInt}` : 'band-none';
-                const bandLabel = d.band_score ? parseFloat(d.band_score).toFixed(1) : '—';
-                const scoreLabel = d.score != null ? `${d.score}/${d.total}` : '—';
-                const retakeHref = d.type === 'reading'
-                    ? `/#reading-test/${d.test_slug}`
-                    : `/#listening-test/${d.test_slug}`;
-
-                // Bar fill: band / 9 * 100
-                const pct = d.band_score ? ((parseFloat(d.band_score) / 9) * 100).toFixed(0) : 0;
-                const barColor = d.type === 'reading' ? '#3B4FE4' : '#0369a1';
-
-                row.innerHTML = `
-                    <div class="hist-date">${d.completed_at || '—'}</div>
-                    <span class="hist-badge ${d.type}">${d.type === 'reading' ? 'Reading' : 'Listening'}</span>
-                    <div class="hist-bars">
-                        <div class="bar-wrap">
-                            <div class="bar-lbl">${(d.test_title || 'Test').substring(0, 14)}${(d.test_title || '').length > 14 ? '…' : ''}</div>
-                            <div class="bar-track">
-                                <div class="bar-fill" style="width:${pct}%;background:${barColor};"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="hist-score">${scoreLabel}</div>
-                    <div class="hist-band ${bandClass} band-badge">${bandLabel}</div>
-                    ${d.test_slug ? `<a href="${retakeHref}" class="hist-retake">Retake</a>` : ''}
-                `;
-                list.appendChild(row);
-            });
+            box.innerHTML = `<table class="dash-table">
+                <thead><tr>
+                    <th scope="col" style="width: 16%">Date</th>
+                    <th scope="col" style="width: 14%">Module</th>
+                    <th scope="col" style="width: 38%">Test</th>
+                    <th scope="col" style="width: 14%">Score</th>
+                    <th scope="col" style="width: 18%; text-align: right">Action</th>
+                </tr></thead>
+                <tbody>${body}</tbody>
+            </table>`;
         }
 
-        /* ── User dropdown ── */
         /* ── Init ── */
-        renderModCards();
-        renderPills();
-        renderChart();
-        renderHistory();
-
-        if (window.lucide) {
-            lucide.createIcons();
-        }
+        renderOverall();
+        renderNext();
+        renderSkills();
+        renderTrend();
+        renderActivity();
     </script>
 
 </body>

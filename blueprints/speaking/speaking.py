@@ -1,5 +1,6 @@
 from flask import Blueprint, request, jsonify
 from services.gemini_service import gemini_service
+from utils.results import record_result
 
 speaking_bp = Blueprint('speaking', __name__)
 
@@ -47,6 +48,9 @@ def evaluate_speaking():
             return jsonify({'success': False, 'error': 'Either a transcript or an audio file is required'})
             
         evaluation = gemini_service.evaluate_ielts_speaking(part, topic, transcript, audio_file)
+
+        if isinstance(evaluation, dict):
+            record_result(f'speaking_part{part}', evaluation.get('overall_band'))
         
         return jsonify({
             'success': True,

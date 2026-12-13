@@ -1,5 +1,6 @@
 from flask import Blueprint, request, jsonify
 from services.gemini_service import gemini_service
+from utils.results import parse_overall_band, record_result
 
 writing_task2_bp = Blueprint('writing_task2', __name__)
 
@@ -29,6 +30,8 @@ def check_writing():
         
         # Get spelling and grammar errors
         spelling_errors = gemini_service.check_spelling_grammar(answer)
+
+        record_result('task2', parse_overall_band(feedback))
         
         return jsonify({
             'success': True,
