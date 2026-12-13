@@ -35,10 +35,18 @@
             btn.setAttribute('aria-pressed', btn.dataset.track === track ? 'true' : 'false');
         });
 
+        const hubHash = track === 'general' ? '#general-hub' : '#academic-hub';
         const writingCard = document.getElementById('lpWritingCard');
-        if (writingCard) {
-            writingCard.href = track === 'general' ? '#general-hub' : '#academic-hub';
-        }
+        if (writingCard) writingCard.href = hubHash;
+
+        // Task 2 is shared by both tracks: its breadcrumb and Task 1 tab follow the track
+        document.querySelectorAll('[data-track-hub]').forEach(a => { a.href = hubHash; });
+        document.querySelectorAll('[data-track-name]').forEach(el => {
+            el.textContent = track === 'general' ? 'General Training' : 'Academic';
+        });
+        document.querySelectorAll('[data-track-task1]').forEach(a => {
+            a.href = track === 'general' ? '#task1_general' : '#task1_academic';
+        });
     }
 
     document.addEventListener('click', e => {

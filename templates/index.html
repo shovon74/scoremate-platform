@@ -12,10 +12,12 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/listening.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/writing.css') }}">
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/writing.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/reading_renderer.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_audio.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_session.js') }}" defer></script>
@@ -248,235 +250,268 @@
             </div>
         </section>
 
-        <!-- App Section: Task 1 Checker -->
-        <section id="task1Section" class="app-section" style="display: none;">
-            <header>
-                <h1 id="task1Header">Writing Task 1 Evaluation</h1>
-                <p id="task1Subheader">Get instant AI feedback on your report or letter</p>
-                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 10px;">
-                    <i data-lucide="arrow-left"></i> Back
-                </button>
-            </header>
+        <!-- ══════════════════════════════════════════
+             Writing Task 1 (Writing.dc.html). Academic report or General
+             Training letter: showSection() sets data-track and the texts.
+        ══════════════════════════════════════════ -->
+        <section id="task1Section" class="app-section sm-page is-writing wr-page" data-track="academic" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb">
+                <a href="#landing">Practice</a><span>/</span>
+                <a href="#academic-hub" id="task1-crumbHub">Writing</a><span>/</span>
+                <a href="#academic-hub" id="task1-crumbTrack">Academic</a><span>/</span>
+                <span aria-current="page">Task 1</span>
+            </nav>
 
-            <main>
-                <!-- Timer Card -->
-                <div class="glass-panel timer-card">
-                    <div class="timer-display" id="task1-timerDisplay">00:00</div>
-                    <div class="controls">
-                        <button id="task1-startBtn" class="btn btn-primary">
-                            <i data-lucide="play"></i> Start Session
-                        </button>
-                        <button id="task1-stopBtn" class="btn btn-secondary" disabled>
-                            <i data-lucide="pause"></i> Pause
-                        </button>
-                        <button id="task1-resetBtn" class="btn btn-danger">
-                            <i data-lucide="rotate-ccw"></i> Reset
-                        </button>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1" id="task1Header">Writing Task 1 — Report</h1>
+                        <span class="sm-sub" id="task1Subheader">20 minutes · at least 150 words · scored on 4 criteria</span>
                     </div>
                 </div>
+                <div class="sm-segmented" role="group" aria-label="Task">
+                    <a href="#task1_academic" class="sm-segmented__btn is-active" aria-current="page" id="task1-tab1">Task 1</a>
+                    <a href="#task2" class="sm-segmented__btn">Task 2</a>
+                </div>
+            </div>
 
-                <!-- Input Form -->
-                <form id="task1-checkForm" class="glass-panel" enctype="multipart/form-data">
-                    <input type="hidden" id="task1-type" name="task_type" value="academic">
-                    <div id="task1Grid" class="task1-grid">
-                        <!-- Column 1: Topic -->
-                        <div class="input-wrap">
-                            <label for="task1-question" id="task1-label-1">1. Topic / Instructions</label>
-                            <textarea id="task1-question" name="question"
-                                placeholder="Paste the IELTS Writing Task 1 prompt here..."></textarea>
+            <form id="task1-checkForm" class="wr-form" enctype="multipart/form-data">
+                <input type="hidden" id="task1-type" name="task_type" value="academic">
+
+                <!-- Slim timer bar -->
+                <div class="wr-bar">
+                    <div class="wr-bar__left">
+                        <div class="wr-timer">
+                            {{ icon('clock', 20) }}
+                            <span class="wr-timer__time" id="task1-timerDisplay" role="timer">20:00</span>
+                            <span class="wr-timer__label" id="task1-timerLabel">left</span>
+                        </div>
+                        <button type="button" id="task1-startBtn" class="sm-btn sm-btn--outline sm-btn--icon" aria-label="Start timer">
+                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+                        </button>
+                        <button type="button" id="task1-stopBtn" class="sm-btn sm-btn--outline sm-btn--icon" aria-label="Pause timer" disabled>
+                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5v14"/><path d="M15 5v14"/></svg>
+                        </button>
+                        <button type="button" id="task1-resetBtn" class="sm-btn sm-btn--ghost">Reset</button>
+                        <div class="wr-bar__divider" aria-hidden="true"></div>
+                        <div class="wr-words">
+                            <span><b id="task1-wordCount">0</b> <span class="wr-words__of">/ 150 words</span></span>
+                            <div class="sm-progress wr-words__bar"><div class="sm-progress__fill" id="task1-wordFill"></div></div>
+                        </div>
+                    </div>
+                    <button type="submit" id="task1-submitBtn" class="sm-btn sm-btn--primary wr-submit">
+                        {{ icon('sparkle', 18) }}<span id="task1-btn-text">Get my band score</span>
+                    </button>
+                </div>
+
+                <div class="wr-layout" id="task1Grid">
+                    <aside class="wr-aside">
+                        <div class="sm-card">
+                            <div class="wr-card-head">
+                                <label for="task1-question" class="sm-label" id="task1-label-1">Question</label>
+                                <a href="#task1_academic_generator" class="wr-gen only-academic">See a model answer</a>
+                                <a href="#task1_general_generator" class="wr-gen only-general">See a model answer</a>
+                            </div>
+                            <textarea id="task1-question" name="question" class="sm-textarea" rows="7"
+                                placeholder="Paste the Task 1 question here…"></textarea>
                         </div>
 
-                        <!-- Column 2: Chart Upload (Only for Academic) -->
-                        <div class="input-wrap" id="task1-upload-col">
-                            <label>2. Upload Chart/Diagram</label>
+                        <!-- Chart upload: Academic only (showSection hides it for General) -->
+                        <div class="sm-card wr-upload" id="task1-upload-col">
+                            <span class="sm-label">Chart or diagram</span>
                             <div class="upload-box" id="dropZone">
                                 <input type="file" id="task1-image" name="chart_image" accept="image/*" hidden>
                                 <div class="upload-placeholder" id="uploadPlaceholder">
-                                    <i data-lucide="image-plus"
-                                        style="width: 40px; height: 40px; color: var(--text-muted); margin-bottom: 12px;"></i>
-                                    <p>Click to upload or drag & drop</p>
-                                    <span>Supports JPG, PNG (Max 5MB)</span>
+                                    <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
+                                    <p>Click to upload or drag &amp; drop</p>
+                                    <span>JPG or PNG, up to 5 MB</span>
                                 </div>
                                 <div id="imagePreview" class="image-preview" style="display: none;">
-                                    <img src="" alt="Chart Preview">
-                                    <button type="button" class="remove-img" id="removeImg">
-                                        <i data-lucide="x"></i>
+                                    <img src="" alt="Uploaded chart">
+                                    <button type="button" class="remove-img" id="removeImg" aria-label="Remove image">
+                                        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
                                     </button>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Column 3: Answer -->
-                        <div class="input-wrap">
-                            <label for="task1-answer" id="task1-label-3">3. Your Answer</label>
-                            <textarea id="task1-answer" name="answer"
-                                placeholder="Type your 150+ word answer here..."></textarea>
-                            <div class="meta">
-                                <span id="task1-wordCount" class="badge">0 WORDS</span>
-                            </div>
+                        <div class="sm-card wr-checklist">
+                            <span class="sm-label">Before you submit</span>
+                            <label class="wr-check only-academic"><input type="checkbox">An overview of the main trends</label>
+                            <label class="wr-check only-academic"><input type="checkbox">Key figures picked out and compared</label>
+                            <label class="wr-check only-academic"><input type="checkbox">No personal opinion</label>
+                            <label class="wr-check only-general"><input type="checkbox">Purpose clear in the first lines</label>
+                            <label class="wr-check only-general"><input type="checkbox">Every bullet point covered</label>
+                            <label class="wr-check only-general"><input type="checkbox">Tone fits the reader</label>
+                            <label class="wr-check is-auto"><input type="checkbox" id="task1-wordCheck" disabled>150 words or more</label>
                         </div>
+                    </aside>
+
+                    <div class="sm-card wr-essay">
+                        <label for="task1-answer" class="sm-label" id="task1-label-3">Your report</label>
+                        <textarea id="task1-answer" name="answer" class="wr-essay__input" rows="18"
+                            placeholder="Write your report here…"></textarea>
                     </div>
-
-                    <div class="submit-box">
-                        <button type="submit" id="task1-submitBtn" class="btn btn-primary btn-large">
-                            <i data-lucide="sparkles"></i> <span id="task1-btn-text">Analyze Writing</span>
-                        </button>
-                    </div>
-                </form>
-
-
-
-                <!-- Loading State -->
-                <div id="task1-loading" class="loading" style="display: none;">
-                    <div class="shimmer"></div>
-                    <p>Evaluating your task...</p>
                 </div>
+            </form>
 
-                <!-- Result Area -->
-                <div id="task1-resultArea" class="result-area">
-                    <div class="glass-panel">
-                        <h2
-                            style="margin-bottom: 24px; font-size: 1.8rem; display: flex; align-items: center; gap: 12px;">
-                            <i data-lucide="clipboard-check" style="color: var(--accent);"></i> Results
-                        </h2>
-                        <div class="feedback-card">
-                            <div id="task1-feedbackContent" class="feedback-content"></div>
+            <div id="task1-loading" class="loading wr-loading" style="display: none;">
+                <div class="shimmer"></div>
+                <p>Scoring your answer…</p>
+            </div>
+
+            <div id="task1-resultArea" class="result-area wr-results">
+                <div class="sm-card sm-card--lg">
+                    <div id="task1-feedbackContent" class="feedback-content"></div>
+
+                    <div id="task1-spellingSection" class="spelling-section" style="display: none;">
+                        <div class="spelling-header" id="task1-spellingToggle" role="button" tabindex="0">
+                            <div class="spelling-header-left">
+                                <h3>Spelling &amp; grammar</h3>
+                                <span id="task1-errorBadge" class="error-badge">0</span>
+                            </div>
+                            <svg class="chevron-icon" id="task1-chevronIcon" width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
                         </div>
-
-                        <!-- Spelling & Grammar Section -->
-                        <div id="task1-spellingSection" class="spelling-section" style="display: none;">
-                            <div class="spelling-header" id="task1-spellingToggle">
-                                <div class="spelling-header-left">
-                                    <h3>Spelling & Grammar Issues</h3>
-                                    <span id="task1-errorBadge" class="error-badge">0</span>
-                                </div>
-                                <svg class="chevron-icon" id="task1-chevronIcon" width="20" height="20"
-                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <polyline points="6 9 12 15 18 9"></polyline>
-                                </svg>
-                            </div>
-                            <div class="spelling-content" id="task1-spellingContent">
-                                <table class="spelling-table" id="task1-spellingTable">
-                                    <thead>
-                                        <tr>
-                                            <th>Error</th>
-                                            <th>Correction</th>
-                                            <th>Type</th>
-                                            <th>Part of Speech</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody id="task1-spellingTableBody">
-                                        <!-- Rows will be inserted here -->
-                                    </tbody>
-                                </table>
-                            </div>
+                        <div class="spelling-content" id="task1-spellingContent">
+                            <table class="spelling-table" id="task1-spellingTable">
+                                <thead>
+                                    <tr><th>Error</th><th>Correction</th><th>Type</th><th>Part of speech</th></tr>
+                                </thead>
+                                <tbody id="task1-spellingTableBody"></tbody>
+                            </table>
                         </div>
                     </div>
                 </div>
-            </main>
+            </div>
+
+            <section class="sm-card wr-placeholder" aria-live="polite">
+                <span class="wr-placeholder__title">Your band scores will appear here</span>
+                <span class="wr-placeholder__text">You’ll get an overall band, a score for each of the four criteria, and tips on what to fix first.</span>
+            </section>
         </section>
 
 
-        <!-- App Section: Task 2 Checker -->
-        <section id="task2Section" class="app-section" style="display: none;">
-            <header>
-                <h1>ScoreMate</h1>
-                <p>Elevate your IELTS Writing Task 2 with AI-powered insights</p>
-                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 10px;">
-                    <i data-lucide="arrow-left"></i> Back
-                </button>
-            </header>
+        <!-- ══════════════════════════════════════════
+             Writing Task 2 (Writing.dc.html). Same for both tracks; the
+             breadcrumb and Task 1 tab follow the saved track (home.js).
+        ══════════════════════════════════════════ -->
+        <section id="task2Section" class="app-section sm-page is-writing wr-page" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb">
+                <a href="#landing">Practice</a><span>/</span>
+                <a href="#academic-hub" data-track-hub>Writing</a><span>/</span>
+                <a href="#academic-hub" data-track-hub data-track-name>Academic</a><span>/</span>
+                <span aria-current="page">Task 2</span>
+            </nav>
 
-            <main>
-                <!-- Timer Card -->
-                <div class="glass-panel timer-card">
-                    <div class="timer-display" id="timerDisplay">00:00</div>
-                    <div class="controls">
-                        <button id="startBtn" class="btn btn-primary">
-                            <i data-lucide="play"></i> Start Session
-                        </button>
-                        <button id="stopBtn" class="btn btn-secondary" disabled>
-                            <i data-lucide="pause"></i> Pause
-                        </button>
-                        <button id="resetBtn" class="btn btn-danger">
-                            <i data-lucide="rotate-ccw"></i> Reset
-                        </button>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1">Writing Task 2 — Essay</h1>
+                        <span class="sm-sub">40 minutes · at least 250 words · scored on 4 criteria</span>
                     </div>
                 </div>
+                <div class="sm-segmented" role="group" aria-label="Task">
+                    <a href="#task1_academic" class="sm-segmented__btn" data-track-task1>Task 1</a>
+                    <a href="#task2" class="sm-segmented__btn is-active" aria-current="page">Task 2</a>
+                </div>
+            </div>
 
-                <!-- Input Form -->
-                <form id="checkForm" class="glass-panel">
-                    <div class="grid-inputs">
-                        <div class="input-wrap">
-                            <label for="question">Question</label>
-                            <textarea id="question" name="question"
-                                placeholder="Paste the IELTS Writing Task 2 prompt here..."></textarea>
+            <form id="checkForm" class="wr-form">
+                <!-- Slim timer bar -->
+                <div class="wr-bar">
+                    <div class="wr-bar__left">
+                        <div class="wr-timer">
+                            {{ icon('clock', 20) }}
+                            <span class="wr-timer__time" id="timerDisplay" role="timer">40:00</span>
+                            <span class="wr-timer__label" id="timerLabel">left</span>
                         </div>
-                        <div class="input-wrap">
-                            <label for="answer">Essay</label>
-                            <textarea id="answer" name="answer"
-                                placeholder="Type or paste your essay here..."></textarea>
-                            <div class="meta">
-                                <span id="wordCount" class="badge">0 WORDS</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="submit-box">
-                        <button type="submit" id="submitBtn" class="btn btn-primary btn-large">
-                            <i data-lucide="sparkles"></i> Analyze Essay
+                        <button type="button" id="startBtn" class="sm-btn sm-btn--outline sm-btn--icon" aria-label="Start timer">
+                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
                         </button>
-                    </div>
-                </form>
-
-                <!-- Loading State -->
-                <div id="loading" class="loading" style="display: none;">
-                    <div class="shimmer"></div>
-                    <p>Synthesizing feedback...</p>
-                </div>
-
-                <!-- Result Area -->
-                <div id="resultArea" class="result-area">
-                    <div class="glass-panel">
-                        <h2
-                            style="margin-bottom: 24px; font-size: 1.8rem; display: flex; align-items: center; gap: 12px;">
-                            <i data-lucide="clipboard-check" style="color: var(--accent);"></i> Results
-                        </h2>
-                        <div class="feedback-card">
-                            <div id="feedbackContent" class="feedback-content"></div>
-                        </div>
-
-                        <!-- Spelling & Grammar Section -->
-                        <div id="spellingSection" class="spelling-section" style="display: none;">
-                            <div class="spelling-header" id="spellingToggle">
-                                <div class="spelling-header-left">
-                                    <h3>Spelling & Grammar Issues</h3>
-                                    <span id="errorBadge" class="error-badge">0</span>
-                                </div>
-                                <svg class="chevron-icon" id="chevronIcon" width="20" height="20" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2">
-                                    <polyline points="6 9 12 15 18 9"></polyline>
-                                </svg>
-                            </div>
-                            <div class="spelling-content" id="spellingContent">
-                                <table class="spelling-table" id="spellingTable">
-                                    <thead>
-                                        <tr>
-                                            <th>Error</th>
-                                            <th>Correction</th>
-                                            <th>Type</th>
-                                            <th>Part of Speech</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody id="spellingTableBody">
-                                        <!-- Rows will be inserted here -->
-                                    </tbody>
-                                </table>
-                            </div>
+                        <button type="button" id="stopBtn" class="sm-btn sm-btn--outline sm-btn--icon" aria-label="Pause timer" disabled>
+                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5v14"/><path d="M15 5v14"/></svg>
+                        </button>
+                        <button type="button" id="resetBtn" class="sm-btn sm-btn--ghost">Reset</button>
+                        <div class="wr-bar__divider" aria-hidden="true"></div>
+                        <div class="wr-words">
+                            <span><b id="wordCount">0</b> <span class="wr-words__of">/ 250 words</span></span>
+                            <div class="sm-progress wr-words__bar"><div class="sm-progress__fill" id="wordFill"></div></div>
                         </div>
                     </div>
+                    <button type="submit" id="submitBtn" class="sm-btn sm-btn--primary wr-submit">
+                        {{ icon('sparkle', 18) }}Get my band score
+                    </button>
                 </div>
-            </main>
+
+                <div class="wr-layout">
+                    <aside class="wr-aside">
+                        <div class="sm-card">
+                            <div class="wr-card-head">
+                                <label for="question" class="sm-label">Question</label>
+                                <a href="#task2_generator" class="wr-gen">See a model answer</a>
+                            </div>
+                            <textarea id="question" name="question" class="sm-textarea" rows="7"
+                                placeholder="Paste the Task 2 question here…"></textarea>
+                        </div>
+
+                        <div class="sm-card wr-checklist">
+                            <span class="sm-label">Before you submit</span>
+                            <label class="wr-check"><input type="checkbox">Clear position in the introduction</label>
+                            <label class="wr-check"><input type="checkbox">One main idea per body paragraph</label>
+                            <label class="wr-check"><input type="checkbox">Conclusion restates your view</label>
+                            <label class="wr-check is-auto"><input type="checkbox" id="wordCheck" disabled>250 words or more</label>
+                        </div>
+                    </aside>
+
+                    <div class="sm-card wr-essay">
+                        <label for="answer" class="sm-label">Your essay</label>
+                        <textarea id="answer" name="answer" class="wr-essay__input" rows="18"
+                            placeholder="Write your essay here…"></textarea>
+                    </div>
+                </div>
+            </form>
+
+            <div id="loading" class="loading wr-loading" style="display: none;">
+                <div class="shimmer"></div>
+                <p>Scoring your essay…</p>
+            </div>
+
+            <div id="resultArea" class="result-area wr-results">
+                <div class="sm-card sm-card--lg">
+                    <div id="feedbackContent" class="feedback-content"></div>
+
+                    <div id="spellingSection" class="spelling-section" style="display: none;">
+                        <div class="spelling-header" id="spellingToggle" role="button" tabindex="0">
+                            <div class="spelling-header-left">
+                                <h3>Spelling &amp; grammar</h3>
+                                <span id="errorBadge" class="error-badge">0</span>
+                            </div>
+                            <svg class="chevron-icon" id="chevronIcon" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="spelling-content" id="spellingContent">
+                            <table class="spelling-table" id="spellingTable">
+                                <thead>
+                                    <tr><th>Error</th><th>Correction</th><th>Type</th><th>Part of speech</th></tr>
+                                </thead>
+                                <tbody id="spellingTableBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="sm-card wr-placeholder" aria-live="polite">
+                <span class="wr-placeholder__title">Your band scores will appear here</span>
+                <span class="wr-placeholder__text">You’ll get an overall band, a score for each of the four criteria, and tips on what to fix first.</span>
+            </section>
         </section>
         <!-- App Section: Speaking Tool -->
         <section id="speakingSection" class="app-section" style="display: none;">

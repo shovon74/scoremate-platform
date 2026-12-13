@@ -129,34 +129,44 @@ window.showSection = function (sectionId, updateState = true) {
         if (task1Section) {
             const isAcademic = sectionId === 'task1_academic';
             const uploadCol = document.getElementById('task1-upload-col');
-            const grid = document.getElementById('task1Grid');
             const submitBtnText = document.getElementById('task1-btn-text');
             const label1 = document.getElementById('task1-label-1');
             const label3 = document.getElementById('task1-label-3');
             const answerInput = document.getElementById('task1-answer');
 
             document.getElementById('task1Header').textContent = isAcademic
-                ? 'IELTS Academic Writing Task 1'
-                : 'IELTS General Writing Task 1';
-            document.getElementById('task1Subheader').textContent = isAcademic
-                ? 'Analyze your report based on charts, graphs, or diagrams'
-                : 'Evaluate your formal, semi-formal, or informal letter';
+                ? 'Writing Task 1 — Report'
+                : 'Writing Task 1 — Letter';
+            document.getElementById('task1Subheader').textContent =
+                '20 minutes · at least 150 words · scored on 4 criteria';
             document.getElementById('task1-type').value = isAcademic ? 'academic' : 'general';
 
+            // Track: breadcrumb, Task 1 tab, track-only checklist items
+            const track = isAcademic ? 'academic' : 'general';
+            task1Section.dataset.track = track;
+            const hubHash = isAcademic ? '#academic-hub' : '#general-hub';
+            const crumbHub = document.getElementById('task1-crumbHub');
+            const crumbTrack = document.getElementById('task1-crumbTrack');
+            const tab1 = document.getElementById('task1-tab1');
+            if (crumbHub) crumbHub.href = hubHash;
+            if (crumbTrack) {
+                crumbTrack.href = hubHash;
+                crumbTrack.textContent = isAcademic ? 'Academic' : 'General Training';
+            }
+            if (tab1) tab1.href = '#' + sectionId;
+            if (window.smTrack) window.smTrack.set(track);
+
+            if (submitBtnText) submitBtnText.textContent = 'Get my band score';
             if (isAcademic) {
                 if (uploadCol) uploadCol.style.display = 'flex';
-                if (grid) grid.style.gridTemplateColumns = '1fr 1fr 1.5fr';
-                if (submitBtnText) submitBtnText.textContent = 'Analyze Academic Report';
-                if (label1) label1.textContent = '1. Topic / Instructions';
-                if (label3) label3.textContent = '3. Your Report';
-                if (answerInput) answerInput.placeholder = 'Type your 150+ word report here...';
+                if (label1) label1.textContent = 'Question';
+                if (label3) label3.textContent = 'Your report';
+                if (answerInput) answerInput.placeholder = 'Write your report here…';
             } else {
                 if (uploadCol) uploadCol.style.display = 'none';
-                if (grid) grid.style.gridTemplateColumns = '1fr 1.5fr';
-                if (submitBtnText) submitBtnText.textContent = 'Analyze General Letter';
-                if (label1) label1.textContent = '1. Letter Scenario / Topic';
-                if (label3) label3.textContent = '2. Your Letter';
-                if (answerInput) answerInput.placeholder = 'Type your 150+ word letter here...';
+                if (label1) label1.textContent = 'Situation';
+                if (label3) label3.textContent = 'Your letter';
+                if (answerInput) answerInput.placeholder = 'Write your letter here…';
             }
 
             task1Section.style.display = 'block';
@@ -464,7 +474,8 @@ document.addEventListener('DOMContentLoaded', () => {
     let timerInterval;
     let timeElapsed = 0;
     let isRunning = false;
-    const WARNING_TIME = 40 * 60; // 40 minutes
+    const WARNING_TIME = 40 * 60; // Task 2 time limit: the timer counts down from 40:00
+    const LOW_TIME = 5 * 60;      // last five minutes are highlighted
 
     // Elements
     const timerDisplay = document.getElementById('timerDisplay');
@@ -489,16 +500,28 @@ document.addEventListener('DOMContentLoaded', () => {
         return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
     }
 
+    // Shared by both writing timers: show time left, flag the last minutes,
+    // and switch the label to "time's up" at zero.
+    function showCountdown(display, label, elapsed, limit) {
+        const left = Math.max(0, limit - elapsed);
+        display.textContent = formatTime(left);
+        display.classList.toggle('is-low', left > 0 && left <= LOW_TIME);
+        if (label) label.textContent = left === 0 ? 'time’s up' : 'left';
+        return left;
+    }
+
+    const timerLabel = document.getElementById('timerLabel');
+
     function updateTimer() {
-        timerDisplay.textContent = formatTime(timeElapsed);
-        if (timeElapsed >= WARNING_TIME) {
+        if (showCountdown(timerDisplay, timerLabel, timeElapsed, WARNING_TIME) === 0) {
             timerDisplay.classList.add('warning');
             stopTimer();
+            startBtn.disabled = true; // time's up: only Reset is offered
         }
     }
 
     function startTimer() {
-        if (!isRunning) {
+        if (!isRunning && timeElapsed < WARNING_TIME) {
             isRunning = true;
             window.sessionState.timerRunning = true;
             startBtn.disabled = true;
@@ -522,6 +545,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function resetTimer() {
         stopTimer();
+        startBtn.disabled = false;
         timeElapsed = 0;
         updateTimer();
         timerDisplay.classList.remove('warning');
@@ -545,15 +569,17 @@ document.addEventListener('DOMContentLoaded', () => {
     answerInput.addEventListener('input', () => {
         const text = answerInput.value.trim();
         const words = text ? text.split(/\s+/).length : 0;
-        wordCountBadge.textContent = `${words} WORDS`;
-
-        // Visual feedback based on IELTS target (250 words)
-        if (words < 250) {
-            wordCountBadge.style.color = '#ef4444'; // red-500
-        } else {
-            wordCountBadge.style.color = '#10b981'; // emerald-500
-        }
+        updateWordMeter(words, 250, wordCountBadge, 'wordFill', 'wordCheck');
     });
+
+    // Word count, progress bar toward the minimum, and the checklist tick
+    function updateWordMeter(words, target, countEl, fillId, checkId) {
+        if (countEl) countEl.textContent = words;
+        const fill = document.getElementById(fillId);
+        if (fill) fill.style.width = Math.min(100, words / target * 100) + '%';
+        const check = document.getElementById(checkId);
+        if (check) check.checked = words >= target;
+    }
 
     // Form Submission
     form.addEventListener('submit', async (e) => {
@@ -589,7 +615,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
                     .replace(/\n/g, '<br>');
 
-                feedbackContent.innerHTML = formattedFeedback;
+                feedbackContent.innerHTML = window.smWritingFeedbackHtml
+                    ? window.smWritingFeedbackHtml(data.feedback)
+                    : formattedFeedback;
 
                 // Handle spelling/grammar errors
                 displaySpellingErrors(data.spelling_errors || []);
@@ -746,16 +774,29 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    const T1_LIMIT = 20 * 60; // Task 1 time limit: the timer counts down from 20:00
+    const t1TimerLabel = document.getElementById('task1-timerLabel');
+
+    function stopT1Timer() {
+        t1IsRunning = false;
+        window.sessionState.timerRunning = false;
+        clearInterval(t1TimerInterval);
+        if (t1StartBtn) t1StartBtn.disabled = false;
+        if (t1StopBtn) t1StopBtn.disabled = true;
+    }
+
     function updateT1Timer() {
-        if (t1TimerDisplay) t1TimerDisplay.textContent = formatTime(t1TimeElapsed);
-        if (t1TimeElapsed >= 20 * 60 && t1TimerDisplay) { // 20 mins for Task 1
+        if (!t1TimerDisplay) return;
+        if (showCountdown(t1TimerDisplay, t1TimerLabel, t1TimeElapsed, T1_LIMIT) === 0) {
             t1TimerDisplay.classList.add('warning');
+            stopT1Timer();
+            if (t1StartBtn) t1StartBtn.disabled = true; // time's up: only Reset is offered
         }
     }
 
     if (t1StartBtn) {
         t1StartBtn.addEventListener('click', () => {
-            if (!t1IsRunning) {
+            if (!t1IsRunning && t1TimeElapsed < T1_LIMIT) {
                 t1IsRunning = true;
                 window.sessionState.timerRunning = true;
                 t1StartBtn.disabled = true;
@@ -798,12 +839,7 @@ document.addEventListener('DOMContentLoaded', () => {
         t1AnswerInput.addEventListener('input', () => {
             const text = t1AnswerInput.value.trim();
             const words = text ? text.split(/\s+/).length : 0;
-            t1WordCountBadge.textContent = `${words} WORDS`;
-            if (words < 150) {
-                t1WordCountBadge.style.color = '#ef4444';
-            } else {
-                t1WordCountBadge.style.color = '#10b981';
-            }
+            updateWordMeter(words, 150, t1WordCountBadge, 'task1-wordFill', 'task1-wordCheck');
         });
     }
 
@@ -847,7 +883,9 @@ document.addEventListener('DOMContentLoaded', () => {
                         .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
                         .replace(/\n/g, '<br>');
 
-                    t1FeedbackContent.innerHTML = formattedFeedback;
+                    t1FeedbackContent.innerHTML = window.smWritingFeedbackHtml
+                        ? window.smWritingFeedbackHtml(data.feedback)
+                        : formattedFeedback;
                     displaySpellingErrors(data.spelling_errors || [], 'task1-');
                     t1ResultArea.classList.add('show');
                     setTimeout(() => {
