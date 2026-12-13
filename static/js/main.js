@@ -1300,7 +1300,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Listening Score Calculation
     const listeningRawInput = document.getElementById('listening-raw');
-    listeningRawInput.addEventListener('input', (e) => {
+    if (listeningRawInput) listeningRawInput.addEventListener('input', (e) => {
         let raw = parseInt(e.target.value) || 0;
         if (raw > 40) e.target.value = 40;
         if (raw < 0) e.target.value = 0;

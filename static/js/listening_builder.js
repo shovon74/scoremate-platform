@@ -97,6 +97,21 @@ const COMPLETION_TYPES = ['form_completion', 'note_completion', 'sentence_comple
 /* ─────────────────────────────────────────────────────────
    Load existing test (edit mode)
 ───────────────────────────────────────────────────────── */
+/* Fields the builder does not edit are kept as-is and merged back on save,
+   so content from the import pipeline (numbers, transcript_segments,
+   audio_duration, option_range, ...) survives an admin edit. */
+const PART_EDITED  = ['part_number', 'audio_url', 'transcript', 'question_groups'];
+const GROUP_EDITED = ['group_id', 'type', 'instructions', 'constraint', 'context_html', 'limit',
+                      'image_url', 'questions', 'option_pool', 'allow_reuse'];
+const Q_EDITED     = ['number', 'text', 'answer', 'acceptable_answers', 'answer_location',
+                      'options', 'explanation'];
+
+function _extraFields(obj, edited) {
+  const out = {};
+  Object.keys(obj || {}).forEach(k => { if (!edited.includes(k)) out[k] = obj[k]; });
+  return out;
+}
+
 function loadFromTestData(test) {
   LB.testId         = test.id;
   LB.title          = test.title          || '';
@@ -114,6 +129,7 @@ function loadFromTestData(test) {
     if (partIdx < 0 || partIdx > 3) return;
     LB.parts[partIdx].audio_url  = part.audio_url  || '';
     LB.parts[partIdx].transcript = part.transcript || '';
+    LB.parts[partIdx]._extra     = _extraFields(part, PART_EDITED);
 
     (part.question_groups || []).forEach(group => {
       LB.groups.push({
@@ -134,9 +150,11 @@ function loadFromTestData(test) {
           answer_location:   q.answer_location    || '',
           options:           q.options            || null,
           explanation:       q.explanation        || '',
+          _extra:            _extraFields(q, Q_EDITED),
         })),
         option_pool:  (group.option_pool || []).map(o => ({ letter: o.letter || '', text: o.text || '' })),
         allow_reuse:  group.allow_reuse  || false,
+        _extra:       _extraFields(group, GROUP_EDITED),
       });
     });
   });
@@ -154,11 +172,13 @@ function buildTestJson() {
       const qs = group.questions.slice().sort((a, b) => a.number - b.number);
 
       const groupJson = {
+        ...(group._extra || {}),
         group_id:     group.id,
         type:         group.type,
         instructions: group.instructions,
         questions: qs.map(q => {
           const qObj = {
+            ...(q._extra || {}),
             number:            q.number,
             answer:            q.answer,
             explanation:       q.explanation,
@@ -167,6 +187,10 @@ function buildTestJson() {
           };
           if (q.text)    qObj.text    = q.text;
           if (q.options) qObj.options = q.options;
+          // Choose TWO/THREE: keep the number range in step if the first number was edited.
+          if (Array.isArray(qObj.numbers) && qObj.numbers.length && qObj.numbers[0] !== q.number) {
+            qObj.numbers = qObj.numbers.map((_, i) => q.number + i);
+          }
           return qObj;
         }),
       };
@@ -184,6 +208,7 @@ function buildTestJson() {
     });
 
     const partJson = {
+      ...(part._extra || {}),
       part_number:     part.part_number,
       audio_url:       part.audio_url,
       question_groups,
@@ -446,6 +471,7 @@ async function handleAudioFileChange(partNumber, inputEl) {
     if (!json.success) throw new Error(json.error || 'Upload failed');
 
     LB.parts[partNumber - 1].audio_url = json.url;
+    _dropAudioMeta(partNumber);
     showToast(`Part ${partNumber} audio uploaded.`, 'success');
     renderPartsGrid();
   } catch (err) {
@@ -454,9 +480,16 @@ async function handleAudioFileChange(partNumber, inputEl) {
   }
 }
 
+/* A new or removed recording makes the imported duration and source URL stale. */
+function _dropAudioMeta(partNumber) {
+  const extra = LB.parts[partNumber - 1]._extra;
+  if (extra) { delete extra.audio_duration; delete extra.source_audio_url; }
+}
+
 function removeAudio(partNumber) {
   if (!confirm(`Remove audio for Part ${partNumber}?`)) return;
   LB.parts[partNumber - 1].audio_url = '';
+  _dropAudioMeta(partNumber);
   renderPartsGrid();
   showToast(`Part ${partNumber} audio removed.`, 'info');
 }

@@ -799,11 +799,62 @@ function _renderMcqMultiple(group) {
     });
 
     qWrap.appendChild(optList);
-    _applyReviewDecoration(q.number, stemRow, qWrap);
+    if (nums.length > 1) _applyChooseNReview(nums, stemRow, qWrap, optList);
+    else {
+      _applyReviewDecoration(q.number, stemRow, qWrap);
+      _markReviewOptions(optList, LT._resultsMap?.[q.number]?.correct_answer, LT.answers[q.number]);
+    }
     frag.appendChild(qWrap);
   }
 
   return frag;
+}
+
+/* Letters from "B", ["B","D"], "B, D" or "B|D" (upper case, no blanks). */
+function _reviewLetters(v) {
+  const list = Array.isArray(v) ? v : String(v ?? '').split(/[,|\/\s]+/);
+  return list.map(x => String(x ?? '').trim().toUpperCase()).filter(Boolean);
+}
+
+/* Review: correct options green; options the student picked wrongly red. */
+function _markReviewOptions(optList, correct, picked) {
+  if (!LT.submitted || !LT._resultsMap || !optList) return;
+  const ok = _reviewLetters(correct), mine = _reviewLetters(picked);
+  optList.querySelectorAll('.lt-mcq-option').forEach(label => {
+    const letter = String(label.querySelector('input')?.value || '').toUpperCase();
+    label.classList.toggle('lt-opt-correct', ok.includes(letter));
+    label.classList.toggle('lt-opt-wrong', mine.includes(letter) && !ok.includes(letter));
+  });
+}
+
+/* Review for Choose TWO/THREE: one mark per question number (scored per letter). */
+function _applyChooseNReview(nums, stemRow, qWrap, optList) {
+  if (!LT.submitted || !LT._resultsMap) return;
+  const rows = nums.map(n => LT._resultsMap[n]).filter(Boolean);
+  if (!rows.length) return;
+
+  // Every number in the range scrolls to this card.
+  qWrap.id = `lt-review-card-${nums[0]}`;
+  nums.slice(1).forEach(n => {
+    const anchor = document.createElement('span');
+    anchor.id = `lt-review-card-${n}`;
+    qWrap.prepend(anchor);
+  });
+
+  const numEl = stemRow.querySelector('.lt-q-num');
+  const allRight = rows.every(r => r.is_correct);
+  const allWrong = rows.every(r => !r.is_correct);
+  if (numEl) numEl.classList.add(allRight ? 'correct' : allWrong ? 'wrong' : 'partial');
+
+  const correctLetters = rows.map(r => r.correct_answer).filter(Boolean);
+  const marks = document.createElement('div');
+  marks.className = 'lt-choose-review';
+  marks.innerHTML = rows.map(r =>
+    `<span class="lt-choose-mark ${r.is_correct ? 'correct' : 'wrong'}">${r.number} ${r.is_correct ? '✓' : '✕'}</span>`
+  ).join('') + `<span class="lt-review-correct-inline">Answer: <em>${_esc(correctLetters.join(', '))}</em></span>`;
+  stemRow.after(marks);
+
+  _markReviewOptions(optList, correctLetters, LT.answers[nums[0]]);
 }
 
 /* ── MCQ Single (Choose ONE) ────────────────────────────── */
@@ -857,6 +908,7 @@ function _renderMcqSingle(group) {
 
     qWrap.appendChild(optList);
     _applyReviewDecoration(q.number, stemRow, qWrap);
+    _markReviewOptions(optList, LT._resultsMap?.[q.number]?.correct_answer, LT.answers[q.number]);
     frag.appendChild(qWrap);
   }
 
@@ -1476,11 +1528,12 @@ function _enterReviewMode() {
 
   // ── Build bottom nav HTML ──────────────────────────────────
   const partNavItems = parts.map(part => {
-    const qs = (part.question_groups || []).flatMap(g => g.questions || []);
-    const bubbles = qs.map(q => {
-      const r = resultMap[q.number];
+    // One bubble per question number (Choose TWO 21-22 gives 21 and 22).
+    const qs = (part.question_groups || []).flatMap(g => g.questions || []).flatMap(_qNumbers);
+    const bubbles = qs.map(n => {
+      const r = resultMap[n];
       const cls = r ? (r.is_correct ? 'correct' : 'wrong') : 'pending';
-      return `<span class="lt-rnav-bubble ${cls}">${q.number}</span>`;
+      return `<span class="lt-rnav-bubble ${cls}">${n}</span>`;
     }).join('');
     return `<button class="lt-rnav-part-btn" data-part="${part.part_number}">
       <span class="lt-rnav-part-label">Part ${part.part_number}: ${qs.length} questions</span>

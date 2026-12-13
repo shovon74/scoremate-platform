@@ -315,6 +315,13 @@ The player is split across three files:
 - `listening_session.js`: `LTSession`, which keeps localStorage drafts under `sm-listening:<slug>:<mode>` for 24 hours.
 - `listening_renderer.js`: the UI and the logic for both modes.
 
+**Layout**
+- Practice: two panes. The left pane holds the part title, the audio player and the audioscript; the right pane holds the questions. Each pane scrolls on its own. Below 900px wide the panes stack.
+- Mock: questions use the full width, under a read-only time bar.
+- The bottom bar is one row: part tabs, the answer palette, and a Submit button on the right.
+- MCQ stems show the question number in bold, inline with the text (e.g. `21-22 Which TWO …`).
+- Empty answer dropdowns (map labelling, matching) show the question number as their placeholder.
+
 **Practice**
 - Per-part audio with play/pause, seek, −10s/+10s, speed and volume.
 - Students move freely between parts.
@@ -323,6 +330,7 @@ The player is split across three files:
 
 **Mock** (computer-delivered IELTS)
 - Each part's audio plays once. It cannot be paused, sought or replayed.
+- A read-only time bar shows the elapsed and total time of the recording that is playing. Only volume can be changed.
 - When the audio ends, the test moves to the next part. If the audio fails or stalls, the stored `audio_duration` (plus 20 s) ends the part instead.
 - After Part 4 there is a 2-minute review, then the test submits itself.
 - Students may go back to earlier parts and change answers.
@@ -336,6 +344,16 @@ The player is split across three files:
 **Choose TWO**
 - The answer is stored under the first number as a list, e.g. `answers["21"] = ["B","D"]`.
 - The palette shows a bubble for every number in `numbers`.
+
+**Review (after submit)**
+- The review uses the per-number `results` returned by submit.
+- Choose TWO shows one mark per number (e.g. `21 ✓ 22 ✕`), the correct letters, and a bubble per number in the bottom bar.
+- In every MCQ, correct options are green and wrong picks are red.
+
+**Admin builder**
+- The builder edits only some fields. Every other field on a part, group or question (`numbers`, `transcript_segments`, `audio_duration`, `option_range`, …) is kept as loaded and merged back on save.
+- Replacing or removing a part's audio drops that part's `audio_duration` and `source_audio_url`.
+- Editing the transcript text in the builder does not update `transcript_segments`; re-import the test to refresh them.
 
 ### Listening schema v2 (additive; v1 tests still load)
 

@@ -1797,3 +1797,29 @@
 .lt-q-num.lt-q-num-inline.correct { color: #16a34a; }
 .lt-q-num.lt-q-num-inline.wrong   { color: #dc2626; }
 .lt-q-row-inline .lt-q-stem { padding-top: 0; font-size: 1rem; }
+
+/* Review: Choose TWO/THREE marks one result per question number */
+.lt-q-num.lt-q-num-inline.partial { color: #d97706; }
+.lt-choose-review {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin: -4px 0 10px;
+}
+.lt-choose-mark {
+  font-size: .8rem; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px;
+}
+.lt-choose-mark.correct { background: rgba(22,163,74,.12); color: #16a34a; }
+.lt-choose-mark.wrong   { background: rgba(220,38,38,.12); color: #dc2626; }
+.lt-choose-review .lt-review-correct-inline { font-size: .8rem; color: #475569; font-weight: 600; margin-left: 4px; }
+.lt-choose-review .lt-review-correct-inline em { color: #1e293b; font-weight: 700; }
+
+/* Review: correct options green, wrong picks red */
+.lt-mcq-option.lt-opt-correct { border-color: #16a34a; background: rgba(22,163,74,.08); }
+.lt-mcq-option.lt-opt-correct .lt-opt-letter { background: #16a34a; border-color: #16a34a; color: #fff; }
+.lt-mcq-option.lt-opt-wrong { border-color: #dc2626; background: rgba(220,38,38,.08); }
+.lt-mcq-option.lt-opt-wrong .lt-opt-letter { background: #dc2626; border-color: #dc2626; color: #fff; }
+
+/* The review-footer .lt-exit-btn rule (full width, dark text) must not reach
+   the test header or the dark review top bar. */
+.lt-header .lt-exit-btn { width: auto; }
+.lt-review-topbar .lt-exit-btn-top { width: auto; color: #fff; padding: 5px 16px; }
