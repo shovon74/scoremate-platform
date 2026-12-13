@@ -40,6 +40,9 @@ def strip_answers(test_json):
         # returned by the submit endpoint instead.
         part.pop('transcript', None)
         part.pop('source_audio_url', None)
+        # q_refs says which sentence answers which question; keep only the text and timing.
+        for seg in part.get('transcript_segments') or []:
+            seg.pop('q_refs', None)
         for group in part.get('question_groups', []):
             for q in group.get('questions', []):
                 q.pop('answer', None)

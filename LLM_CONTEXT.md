@@ -306,6 +306,37 @@ Any other type falls back to plain text inputs.
 The student API strips `transcript` before the test is submitted, because the markup reveals answers.
 The transcript is returned only by the submit endpoint.
 
+### Listening player: Practice and Mock modes
+
+The student chooses a mode on a start screen before the test begins.
+
+The player is split across three files:
+- `listening_audio.js`: `LTAudio`, one detached `<audio>` element per test. Re-rendering the page never interrupts playback.
+- `listening_session.js`: `LTSession`, which keeps localStorage drafts under `sm-listening:<slug>:<mode>` for 24 hours.
+- `listening_renderer.js`: the UI and the logic for both modes.
+
+**Practice**
+- Per-part audio with play/pause, seek, −10s/+10s, speed and volume.
+- Students move freely between parts.
+- When `has_transcript` is on, a collapsible audioscript built from `transcript_segments` highlights the sentence being spoken; clicking a sentence seeks the audio to it.
+- The timer counts down from `time_limit`, then runs into negative overtime. It never submits on its own.
+
+**Mock** (computer-delivered IELTS)
+- Each part's audio plays once. It cannot be paused, sought or replayed.
+- When the audio ends, the test moves to the next part. If the audio fails or stalls, the stored `audio_duration` (plus 20 s) ends the part instead.
+- After Part 4 there is a 2-minute review, then the test submits itself.
+- Students may go back to earlier parts and change answers.
+- Reloading the page restarts the current part, or the review, and adds 1 to `restart_count` on the attempt.
+
+**Drafts**
+- Drafts are saved on every answer change.
+- Submit clears the draft. So does Exit, after the student confirms.
+- Leaving the test any other way keeps the draft.
+
+**Choose TWO**
+- The answer is stored under the first number as a list, e.g. `answers["21"] = ["B","D"]`.
+- The palette shows a bubble for every number in `numbers`.
+
 ### Listening schema v2 (additive; v1 tests still load)
 
 Part-level fields:

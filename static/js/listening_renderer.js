@@ -16,7 +16,22 @@ const LT = {
   submitted:      false,
   _results:       null,   // per-question results after submit
   _transcripts:   null,   // {"1": "Part 1 transcript text", ...}
+
+  // ── Modes (listening v2) ──
+  mode:           null,   // 'practice' | 'mock'; null on the start screen
+  audio:          null,   // LTAudio instance
+  section:        0,      // Mock: index into parts of the section now playing
+  phase:          null,   // Mock: 'section' | 'review' | 'submitting'
+  restartCount:   0,      // Mock: sections restarted because the page was reloaded
+  sectionStartedAt: 0,    // Mock: wall-clock ms when the current section's audio began
+  reviewEndsAt:   0,      // Mock: wall-clock ms when the 2-minute review ends
+  transcriptOpen: false,  // Practice: audioscript panel expanded
+  _multiOwner:    {},     // Choose-N: { 22: {key: 21, idx: 1}, 21: {key: 21, idx: 0} }
+  _template:      null,   // pristine #listeningTestSection HTML (review mode replaces it)
 };
+
+const LT_REVIEW_SECONDS = 120;   // Mock: review time after the last section
+const LT_STALL_GRACE    = 20;    // Mock: seconds past a section's length before forcing it to end
 
 /* ── Helpers ─────────────────────────────────────────────── */
 function _esc(str) {
@@ -44,14 +59,47 @@ function _qRangeForPart(partNum) {
   return `Q${nums[0]}–${nums[nums.length - 1]}`;
 }
 
+/* Question numbers a question object covers: [21, 22] for Choose TWO, else [n]. */
+function _qNumbers(q) {
+  return Array.isArray(q.numbers) && q.numbers.length ? q.numbers.map(Number) : [Number(q.number)];
+}
+
 function _allQuestionNumbers() {
   const nums = [];
   for (const part of (LT.test?.data?.parts || [])) {
     for (const g of (part.question_groups || [])) {
-      for (const q of (g.questions || [])) nums.push(q.number);
+      for (const q of (g.questions || [])) nums.push(..._qNumbers(q));
     }
   }
   return nums.sort((a, b) => a - b);
+}
+
+/* Map every number of a Choose-N question to the answer key it is stored under. */
+function _buildMultiOwner() {
+  LT._multiOwner = {};
+  for (const part of (LT.test?.data?.parts || [])) {
+    for (const g of (part.question_groups || [])) {
+      for (const q of (g.questions || [])) {
+        const nums = _qNumbers(q);
+        if (nums.length > 1) nums.forEach((n, idx) => { LT._multiOwner[n] = { key: Number(q.number), idx }; });
+      }
+    }
+  }
+}
+
+/* A Choose-TWO bubble i counts as answered once at least i+1 letters are picked. */
+function _isAnswered(n) {
+  const owner = LT._multiOwner[n];
+  if (owner) {
+    const picked = LT.answers[owner.key];
+    return Array.isArray(picked) && picked.length > owner.idx;
+  }
+  const ans = LT.answers[n];
+  return Array.isArray(ans) ? ans.length > 0 : !!ans;
+}
+
+function _partIndexOf(partNum) {
+  return (LT.test?.data?.parts || []).findIndex(p => p.part_number === partNum);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -61,8 +109,12 @@ window.initListeningTest = async function (slug) {
   const section = document.getElementById('listeningTestSection');
   if (!section) return;
 
+  // Review mode replaces the section's HTML; always start from the original.
+  if (LT._template === null) LT._template = section.innerHTML;
+  else window._cleanupListeningTest();   // stops a previous test's audio and timers
+
   // Show section (spinner)
-  section.classList.add('lt-active');
+  section.className = 'lt-active lt-start';
   document.getElementById('lt-questions-panel').innerHTML =
     '<div style="padding:48px;text-align:center;color:var(--text-muted)">Loading test…</div>';
 
@@ -70,6 +122,8 @@ window.initListeningTest = async function (slug) {
   LT.answers   = {};
   LT.submitted = false;
   LT.activePart = 1;
+  LT.mode      = null;
+  LT.phase     = null;
 
   try {
     const res  = await fetch(`/api/listening/tests/${slug}`);
@@ -78,20 +132,401 @@ window.initListeningTest = async function (slug) {
 
     LT.test      = data.test;
     LT.timeLimit = data.test.time_limit || 30;
-    LT.startTime = Date.now();
+    _buildMultiOwner();
 
     document.getElementById('lt-test-title').textContent = LT.test.title;
-
-    _renderPartTabs();
-    _renderActivePart();
-    _renderPalette();
-    _startListeningTimer();
+    _renderStartScreen();
 
   } catch (err) {
     document.getElementById('lt-questions-panel').innerHTML =
       `<div style="padding:48px;text-align:center;color:#dc2626">Failed to load test: ${_esc(err.message)}</div>`;
   }
 };
+
+/* ═══════════════════════════════════════════════════════════
+   v2 — Start screen: choose Practice or Mock (or resume a draft)
+   ═══════════════════════════════════════════════════════════ */
+function _renderStartScreen() {
+  const panel = document.getElementById('lt-questions-panel');
+  if (!panel) return;
+  const parts = LT.test?.data?.parts || [];
+  const practiceDraft = window.LTSession.load(LT.slug, 'practice');
+  const mockDraft     = window.LTSession.load(LT.slug, 'mock');
+  const countAnswered = d => Object.values(d.answers || {})
+    .filter(a => Array.isArray(a) ? a.length : !!a).length;
+
+  const mockResumeNote = d => {
+    if (d.phase === 'review') return 'Your 2-minute review restarts from the beginning.';
+    const p = parts[d.section || 0];
+    return `Part ${p ? p.part_number : (d.section || 0) + 1} restarts from the beginning.`;
+  };
+
+  const card = (mode, title, lines, draft, note) => `
+    <div class="lt-mode-card" data-mode="${mode}">
+      <h3>${title}</h3>
+      <ul>${lines.map(l => `<li>${l}</li>`).join('')}</ul>
+      ${draft ? `
+        <p class="lt-mode-resume">Saved progress: ${countAnswered(draft)} answered. ${note ? _esc(note) : ''}</p>
+        <div class="lt-mode-actions">
+          <button class="lt-mode-btn primary" data-action="resume">Continue</button>
+          <button class="lt-mode-btn" data-action="new">Start over</button>
+        </div>` : `
+        <div class="lt-mode-actions">
+          <button class="lt-mode-btn primary" data-action="new">Start ${mode === 'mock' ? 'Mock Test' : 'Practice'}</button>
+        </div>`}
+    </div>`;
+
+  panel.innerHTML = `
+    <div class="lt-start-wrap">
+      <h2 class="lt-start-title">${_esc(LT.test.title)}</h2>
+      <p class="lt-start-sub">${parts.length} parts · ${_allQuestionNumbers().length} questions · choose how you want to take this test</p>
+      <div class="lt-mode-grid">
+        ${card('practice', 'Practice', [
+          'Play, pause, rewind or skip 10 seconds, and change the speed',
+          'Move freely between parts',
+          LT.test.has_transcript ? 'Audioscript available while you listen' : 'No audioscript for this test',
+          `${LT.timeLimit}-minute timer that keeps counting into overtime`,
+        ], practiceDraft, '')}
+        ${card('mock', 'Mock Test (exam conditions)', [
+          'Each part’s recording plays once, with no pause or rewind',
+          'Moves to the next part automatically when the recording ends',
+          'You can go back and change answers, but audio never replays',
+          `${LT_REVIEW_SECONDS / 60} minutes to check your answers, then it submits itself`,
+        ], mockDraft, mockDraft ? mockResumeNote(mockDraft) : '')}
+      </div>
+      <p class="lt-start-foot">Answers are saved in this browser as you go. Use headphones for the best experience.</p>
+    </div>`;
+
+  panel.querySelectorAll('.lt-mode-card').forEach(cardEl => {
+    cardEl.querySelectorAll('.lt-mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => _startMode(cardEl.dataset.mode, btn.dataset.action === 'resume'));
+    });
+  });
+}
+
+function _startMode(mode, resume) {
+  const section = document.getElementById('listeningTestSection');
+  const draft = resume ? window.LTSession.load(LT.slug, mode) : null;
+  if (!resume) window.LTSession.clear(LT.slug, mode);
+
+  LT.mode       = mode;
+  LT.answers    = (draft && draft.answers) || {};
+  LT.startTime  = (draft && draft.startedAt) || Date.now();
+  LT.restartCount = 0;
+  LT.transcriptOpen = false;
+  section.classList.remove('lt-start');
+  section.classList.add(`lt-mode-${mode}`);
+
+  _initAudio();
+  _renderPartTabs();
+  _renderPalette();
+
+  if (mode === 'practice') {
+    const parts = LT.test?.data?.parts || [];
+    const saved = draft && parts.find(p => p.part_number === draft.activePart);
+    _ltSwitchPart(saved ? saved.part_number : (parts[0]?.part_number || 1));
+    _startPracticeTimer();
+    _saveDraft();
+  } else {
+    window.addEventListener('beforeunload', _ltBeforeUnload);
+    if (draft) {
+      LT.restartCount = (draft.restartCount || 0) + 1;   // a reload restarted this section
+      if (draft.phase === 'review') _startMockReview();
+      else _startMockSection(draft.section || 0);
+    } else {
+      _startMockSection(0);
+    }
+    _startMockTimer();
+  }
+}
+
+function _saveDraft() {
+  if (!LT.mode || LT.submitted || !LT.slug) return;
+  window.LTSession.save(LT.slug, LT.mode, {
+    answers:      LT.answers,
+    startedAt:    LT.startTime,
+    activePart:   LT.activePart,
+    section:      LT.section,
+    phase:        LT.phase === 'submitting' ? 'review' : LT.phase,
+    restartCount: LT.restartCount,
+  });
+}
+
+function _ltBeforeUnload(e) {
+  if (LT.mode === 'mock' && !LT.submitted) {
+    e.preventDefault();
+    e.returnValue = '';
+    return '';
+  }
+}
+
+/* ── Audio controller wiring (both modes) ───────────────── */
+function _initAudio() {
+  if (LT.audio) LT.audio.destroy();
+  LT.audio = new window.LTAudio();
+  LT.audio.on('time', t => {
+    if (LT.mode === 'practice') { _updatePracticeAudioUi(); _highlightSegment(t); }
+  });
+  LT.audio.on('meta', () => { if (LT.mode === 'practice') _updatePracticeAudioUi(); });
+  LT.audio.on('state', () => { if (LT.mode === 'practice') _updatePracticeAudioUi(); });
+  LT.audio.on('ended', () => { if (LT.mode === 'mock' && LT.phase === 'section') _nextMockSection(); });
+  LT.audio.on('error', () => {
+    const msg = document.getElementById('lt-audio-msg');
+    if (msg) msg.textContent = LT.mode === 'mock'
+      ? 'Audio could not be loaded. The timer keeps running for this part.'
+      : 'Audio could not be loaded for this part.';
+  });
+}
+
+/* ═══════════════════════════════════════════════════════════
+   v2 — Practice mode
+   ═══════════════════════════════════════════════════════════ */
+function _startPracticeTimer() {
+  const el    = document.getElementById('lt-timer');
+  const label = document.querySelector('.lt-timer-label');
+  if (LT.timerInterval) clearInterval(LT.timerInterval);
+  const tick = () => {
+    if (LT.submitted) { clearInterval(LT.timerInterval); return; }
+    const remaining = LT.timeLimit * 60 - Math.floor((Date.now() - LT.startTime) / 1000);
+    if (el) {
+      el.textContent = _fmt(remaining);          // goes negative: overtime, no auto-submit
+      el.classList.toggle('warning', remaining < 120);
+    }
+    if (label) label.textContent = remaining < 0 ? 'Overtime' : 'Time Remaining';
+  };
+  tick();
+  LT.timerInterval = setInterval(tick, 1000);
+}
+
+function _practiceAudioBar(part) {
+  const bar = document.createElement('div');
+  bar.className = 'lt-audio-bar lt-player';
+  const segs = (LT.test.has_transcript && part.transcript_segments) || [];
+  bar.innerHTML = `
+    <span class="lt-part-label">Part ${part.part_number}</span>
+    <button class="lt-ap-btn lt-ap-play" id="lt-ap-play" title="Play / pause">▶</button>
+    <button class="lt-ap-btn" data-skip="-10" title="Back 10 seconds">−10s</button>
+    <button class="lt-ap-btn" data-skip="10" title="Forward 10 seconds">+10s</button>
+    <span class="lt-ap-time" id="lt-ap-time">0:00 / 0:00</span>
+    <input type="range" class="lt-ap-seek" id="lt-ap-seek" min="0" max="1000" value="0" aria-label="Seek">
+    <select class="lt-ap-speed" id="lt-ap-speed" aria-label="Playback speed">
+      ${[0.75, 1, 1.25, 1.5].map(r => `<option value="${r}" ${r === 1 ? 'selected' : ''}>${r}x</option>`).join('')}
+    </select>
+    <input type="range" class="lt-ap-volume" id="lt-ap-volume" min="0" max="1" step="0.05" value="${LT.audio.el.volume}" aria-label="Volume">
+    ${segs.length ? `<button class="lt-ap-btn lt-ap-ts" id="lt-ap-ts">${LT.transcriptOpen ? 'Hide' : 'Show'} audioscript</button>` : ''}
+    <span class="lt-audio-msg" id="lt-audio-msg">${part.audio_url ? '' : 'No audio uploaded for this part.'}</span>`;
+
+  bar.querySelector('#lt-ap-play').addEventListener('click', () => LT.audio.toggle());
+  bar.querySelectorAll('[data-skip]').forEach(b =>
+    b.addEventListener('click', () => LT.audio.skip(Number(b.dataset.skip))));
+  const seek = bar.querySelector('#lt-ap-seek');
+  seek.addEventListener('input', () => {
+    seek.dataset.dragging = '1';
+    const d = LT.audio.duration;
+    const t = document.getElementById('lt-ap-time');
+    if (t && d) t.textContent = `${_fmtClock(seek.value / 1000 * d)} / ${_fmtClock(d)}`;
+  });
+  seek.addEventListener('change', () => {
+    delete seek.dataset.dragging;
+    LT.audio.seek(seek.value / 1000 * LT.audio.duration);
+  });
+  const speed = bar.querySelector('#lt-ap-speed');
+  speed.value = String(LT.audio.el.playbackRate);
+  speed.addEventListener('change', () => LT.audio.setRate(Number(speed.value)));
+  bar.querySelector('#lt-ap-volume').addEventListener('input', e => LT.audio.setVolume(Number(e.target.value)));
+  const tsBtn = bar.querySelector('#lt-ap-ts');
+  if (tsBtn) tsBtn.addEventListener('click', () => {
+    LT.transcriptOpen = !LT.transcriptOpen;
+    const ts = document.getElementById('lt-ts-panel');
+    if (ts) ts.classList.toggle('open', LT.transcriptOpen);
+    tsBtn.textContent = `${LT.transcriptOpen ? 'Hide' : 'Show'} audioscript`;
+    _highlightSegment(LT.audio.currentTime, true);
+  });
+  return bar;
+}
+
+function _practiceTranscriptPanel(part) {
+  const segs = (LT.test.has_transcript && part.transcript_segments) || [];
+  if (!segs.length) return null;
+  const ts = document.createElement('div');
+  ts.className = 'lt-ts-panel' + (LT.transcriptOpen ? ' open' : '');
+  ts.id = 'lt-ts-panel';
+  let lastSpeaker = null;
+  ts.innerHTML = segs.map((s, i) => {
+    const speaker = s.speaker && s.speaker !== lastSpeaker
+      ? `${i ? '</p>' : ''}<p class="lt-ts-turn"><strong>${_esc(s.speaker)}:</strong> ` : (i ? '' : '<p class="lt-ts-turn">');
+    lastSpeaker = s.speaker || lastSpeaker;
+    return `${speaker}<span class="lt-ts-seg" data-i="${i}" data-start="${Number(s.start) || 0}">${_esc(s.text)}</span> `;
+  }).join('') + '</p>';
+  ts.addEventListener('click', e => {
+    const seg = e.target.closest('.lt-ts-seg');
+    if (!seg) return;
+    LT.audio.seek(Number(seg.dataset.start));
+    LT.audio.play();
+  });
+  return ts;
+}
+
+function _fmtClock(sec) {
+  sec = Math.max(0, Math.floor(sec || 0));
+  return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
+}
+
+function _updatePracticeAudioUi() {
+  const play = document.getElementById('lt-ap-play');
+  if (play) play.textContent = LT.audio.paused ? '▶' : '❚❚';
+  const d = LT.audio.duration, t = LT.audio.currentTime;
+  const time = document.getElementById('lt-ap-time');
+  const seek = document.getElementById('lt-ap-seek');
+  if (seek && seek.dataset.dragging) return;
+  if (time) time.textContent = `${_fmtClock(t)} / ${_fmtClock(d)}`;
+  if (seek && d) seek.value = String(Math.round(t / d * 1000));
+}
+
+let _ltActiveSeg = -1;
+function _highlightSegment(t, force) {
+  const ts = document.getElementById('lt-ts-panel');
+  if (!ts) return;
+  const part = (LT.test?.data?.parts || []).find(p => p.part_number === LT.activePart);
+  const segs = part?.transcript_segments || [];
+  let idx = -1;
+  for (let i = 0; i < segs.length; i++) {
+    if (Number(segs[i].start) <= t) idx = i; else break;
+  }
+  if (idx === _ltActiveSeg && !force) return;
+  ts.querySelectorAll('.lt-ts-seg.active').forEach(el => el.classList.remove('active'));
+  _ltActiveSeg = idx;
+  const el = idx >= 0 ? ts.querySelector(`.lt-ts-seg[data-i="${idx}"]`) : null;
+  if (!el) return;
+  el.classList.add('active');
+  if (LT.transcriptOpen) {
+    const top = el.offsetTop - ts.offsetTop;
+    if (top < ts.scrollTop || top > ts.scrollTop + ts.clientHeight - 40) {
+      ts.scrollTop = Math.max(0, top - ts.clientHeight / 3);
+    }
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   v2 — Mock mode (computer-delivered IELTS rules)
+   ═══════════════════════════════════════════════════════════ */
+function _startMockSection(i) {
+  const parts = LT.test?.data?.parts || [];
+  if (i >= parts.length) { _startMockReview(); return; }
+  const part = parts[i];
+  LT.phase   = 'section';
+  LT.section = i;
+  _ltSwitchPart(part.part_number);
+  LT.audio.lock(true);
+  LT.audio.load(part.audio_url, part.audio_duration);
+  LT.sectionStartedAt = Date.now();
+  LT.audio.play().then(ok => {
+    if (!ok && !LT.audio.failed && LT.phase === 'section') _showMockPlayPrompt();
+  });
+  _saveDraft();
+  _updateMockBar();
+}
+
+/* Browsers may block playback without a recent click; offer one. */
+function _showMockPlayPrompt() {
+  const msg = document.getElementById('lt-audio-msg');
+  if (!msg) return;
+  msg.innerHTML = '<button class="lt-ap-btn lt-ap-play">▶ Start audio</button>';
+  msg.querySelector('button').addEventListener('click', () => {
+    LT.sectionStartedAt = Date.now();
+    LT.audio.play().then(ok => { if (ok) msg.textContent = ''; });
+  });
+}
+
+function _nextMockSection() {
+  if (LT.phase !== 'section') return;
+  const parts = LT.test?.data?.parts || [];
+  if (LT.section + 1 < parts.length) _startMockSection(LT.section + 1);
+  else _startMockReview();
+}
+
+function _startMockReview() {
+  LT.phase = 'review';
+  LT.audio.lock(false);
+  LT.audio.pause();
+  LT.reviewEndsAt = Date.now() + LT_REVIEW_SECONDS * 1000;
+  _saveDraft();
+  _updateMockBar();
+}
+
+function _mockSectionRemaining() {
+  const d = LT.audio.duration;
+  if (!d) return null;
+  if (LT.audio.failed) return d - (Date.now() - LT.sectionStartedAt) / 1000;
+  return d - LT.audio.currentTime;
+}
+
+function _startMockTimer() {
+  const el    = document.getElementById('lt-timer');
+  const label = document.querySelector('.lt-timer-label');
+  const parts = LT.test?.data?.parts || [];
+  if (LT.timerInterval) clearInterval(LT.timerInterval);
+  const tick = () => {
+    if (LT.submitted) { clearInterval(LT.timerInterval); return; }
+    if (LT.phase === 'section') {
+      const remaining = _mockSectionRemaining();
+      const elapsed = (Date.now() - LT.sectionStartedAt) / 1000;
+      if (el) {
+        el.textContent = remaining === null ? '--:--' : _fmt(Math.max(0, Math.ceil(remaining)));
+        el.classList.remove('warning');
+      }
+      if (label) label.textContent = `Part ${parts[LT.section]?.part_number ?? LT.section + 1} of ${parts.length}`;
+      const d = LT.audio.duration;
+      // Fallbacks when the 'ended' event cannot come: audio failed, or playback stalled.
+      if ((LT.audio.failed && (!d || remaining <= 0)) || (d && elapsed > d + LT_STALL_GRACE)) {
+        _nextMockSection();
+      }
+    } else if (LT.phase === 'review') {
+      const remaining = Math.ceil((LT.reviewEndsAt - Date.now()) / 1000);
+      if (el) {
+        el.textContent = _fmt(Math.max(0, remaining));
+        el.classList.toggle('warning', remaining <= 30);
+      }
+      if (label) label.textContent = 'Review time';
+      if (remaining <= 0) {
+        LT.phase = 'submitting';
+        _doSubmit();
+      }
+    }
+  };
+  tick();
+  LT.timerInterval = setInterval(tick, 500);
+}
+
+function _mockAudioBar(part) {
+  const bar = document.createElement('div');
+  bar.className = 'lt-audio-bar lt-mock-bar';
+  bar.innerHTML = `
+    <span class="lt-part-label">Part ${part.part_number}</span>
+    <span class="lt-mock-status" id="lt-mock-status"></span>
+    <label class="lt-mock-volume">🔊 <input type="range" id="lt-ap-volume" min="0" max="1" step="0.05" value="${LT.audio.el.volume}" aria-label="Volume"></label>
+    <span class="lt-audio-msg" id="lt-audio-msg"></span>`;
+  bar.querySelector('#lt-ap-volume').addEventListener('input', e => LT.audio.setVolume(Number(e.target.value)));
+  return bar;
+}
+
+function _updateMockBar() {
+  const status = document.getElementById('lt-mock-status');
+  if (!status) return;
+  const parts = LT.test?.data?.parts || [];
+  const playing = parts[LT.section];
+  if (LT.phase === 'review' || LT.phase === 'submitting') {
+    status.textContent = 'All recordings have finished. Check your answers.';
+  } else if (playing && playing.part_number !== LT.activePart) {
+    status.textContent = `Now playing: Part ${playing.part_number}. You are viewing Part ${LT.activePart}.`;
+  } else {
+    status.textContent = 'Recording playing. It will not pause or replay.';
+  }
+  const msg = document.getElementById('lt-audio-msg');
+  if (msg && LT.audio.failed && LT.phase === 'section') {
+    msg.textContent = 'Audio could not be loaded. The timer keeps running for this part.';
+  }
+}
 
 /* ═══════════════════════════════════════════════════════════
    STEP 3.5 — Part tabs + Audio player
@@ -113,7 +548,14 @@ function _renderPartTabs() {
 }
 
 function _ltSwitchPart(partNum) {
+  // Practice: each part has its own recording; switching parts loads it (paused).
+  if (LT.mode === 'practice' && LT.audio && (partNum !== LT.activePart || !LT.audio.el.getAttribute('src'))) {
+    const part = (LT.test?.data?.parts || []).find(p => p.part_number === partNum);
+    LT.audio.load(part?.audio_url, part?.audio_duration);
+    _ltActiveSeg = -1;
+  }
   LT.activePart = partNum;
+  if (LT.mode === 'practice') _saveDraft();
   // Update tab active state
   document.querySelectorAll('.lt-part-tab').forEach(t => {
     t.classList.toggle('active', Number(t.dataset.part) === partNum);
@@ -136,29 +578,20 @@ function _renderActivePart() {
     return;
   }
 
-  // ── Audio bar ─────────────────────────────────────────────
-  const audioBar = document.createElement('div');
-  audioBar.className = 'lt-audio-bar';
-
-  const partBadge = document.createElement('span');
-  partBadge.className = 'lt-part-label';
-  partBadge.textContent = `Part ${part.part_number}`;
-  audioBar.appendChild(partBadge);
-
-  if (part.audio_url) {
-    const audio   = document.createElement('audio');
-    audio.controls = true;
-    audio.src      = part.audio_url;
-    audio.preload  = 'metadata';
-    audioBar.appendChild(audio);
+  // ── Audio bar (one shared LTAudio; the bar only draws controls) ──
+  if (LT.mode === 'mock') {
+    panel.appendChild(_mockAudioBar(part));
+    _updateMockBar();
   } else {
-    const noAudio = document.createElement('span');
-    noAudio.style.cssText = 'font-size:.8rem;color:var(--text-muted)';
-    noAudio.textContent   = 'No audio uploaded for this part.';
-    audioBar.appendChild(noAudio);
+    const sticky = document.createElement('div');
+    sticky.className = 'lt-player-sticky';
+    sticky.appendChild(_practiceAudioBar(part));
+    const ts = _practiceTranscriptPanel(part);
+    if (ts) sticky.appendChild(ts);
+    panel.appendChild(sticky);
+    _updatePracticeAudioUi();
+    _highlightSegment(LT.audio.currentTime, true);
   }
-
-  panel.appendChild(audioBar);
 
   // ── Question groups ───────────────────────────────────────
   for (const group of (part.question_groups || [])) {
@@ -265,16 +698,19 @@ function _renderMcqMultiple(group) {
     qWrap.style.marginBottom = '20px';
 
     // Question stem row
+    const nums = _qNumbers(q);
+    qWrap.dataset.qs = nums.join(' ');   // lets the palette scroll to 21 or 22
+
     const stemRow = document.createElement('div');
     stemRow.className = 'lt-q-row';
     stemRow.style.marginBottom = '10px';
     stemRow.innerHTML = `
-      <div class="lt-q-num">${q.number}</div>
+      <div class="lt-q-num">${nums.length > 1 ? `${nums[0]}–${nums[nums.length - 1]}` : q.number}</div>
       <div class="lt-q-stem">${_esc(q.text || '')}</div>`;
     qWrap.appendChild(stemRow);
 
     // Limit notice
-    const limit = group.limit || 2;
+    const limit = group.limit || (nums.length > 1 ? nums.length : 2);
     const notice = document.createElement('div');
     notice.className = 'lt-mcq-limit';
     notice.textContent = `Choose ${limit} letter${limit > 1 ? 's' : ''}`;
@@ -786,9 +1222,7 @@ function _renderPalette() {
     bub.id          = `lt-bub-${n}`;
     bub.textContent = n;
 
-    const ans = LT.answers[n];
-    const filled = Array.isArray(ans) ? ans.length > 0 : !!ans;
-    if (filled) bub.classList.add('answered');
+    if (_isAnswered(n)) bub.classList.add('answered');
 
     bub.addEventListener('click', () => _scrollToQuestion(n));
     palette.appendChild(bub);
@@ -797,21 +1231,24 @@ function _renderPalette() {
   _updateProgress();
 }
 
+/* Called after every answer change: refresh bubbles, progress and the saved draft. */
 function _updatePaletteBubble(qNum) {
-  const bub = document.getElementById(`lt-bub-${qNum}`);
-  if (!bub) return;
-  const ans    = LT.answers[qNum];
-  const filled = Array.isArray(ans) ? ans.length > 0 : !!ans;
-  bub.classList.toggle('answered', filled);
+  const n = Number(qNum);
+  // A Choose-N answer is stored under its first number but fills several bubbles.
+  const nums = Object.keys(LT._multiOwner)
+    .filter(k => LT._multiOwner[k].key === n).map(Number);
+  (nums.length ? nums : [n]).forEach(num => {
+    const bub = document.getElementById(`lt-bub-${num}`);
+    if (bub) bub.classList.toggle('answered', _isAnswered(num));
+  });
   _updateProgress();
+  _saveDraft();
 }
 
 function _updateProgress() {
-  const total    = _allQuestionNumbers().length;
-  const answered = _allQuestionNumbers().filter(n => {
-    const ans = LT.answers[n];
-    return Array.isArray(ans) ? ans.length > 0 : !!ans;
-  }).length;
+  const all      = _allQuestionNumbers();
+  const total    = all.length;
+  const answered = all.filter(_isAnswered).length;
 
   const bar   = document.getElementById('lt-progress-bar');
   const label = document.getElementById('lt-progress-label');
@@ -826,7 +1263,7 @@ function _scrollToQuestion(qNum) {
   const parts = (LT.test?.data?.parts || []);
   for (const part of parts) {
     for (const group of (part.question_groups || [])) {
-      const found = (group.questions || []).some(q => String(q.number) === String(qNum));
+      const found = (group.questions || []).some(q => _qNumbers(q).includes(Number(qNum)));
       if (found && part.part_number !== LT.activePart) {
         _ltSwitchPart(part.part_number);
         // Wait for render, then scroll
@@ -840,37 +1277,13 @@ function _scrollToQuestion(qNum) {
 
 function _doScrollToQuestion(qNum) {
   // Scroll the input into view
-  const inp = document.querySelector(`[data-q="${qNum}"]`);
+  const inp = document.querySelector(`#lt-questions-panel [data-q="${qNum}"]`)
+           || document.querySelector(`#lt-questions-panel [data-qs~="${qNum}"]`)
+           || document.querySelector(`#lt-questions-panel input[name="mcq_single_${qNum}"]`);
   if (inp) {
     inp.scrollIntoView({ behavior: 'smooth', block: 'center' });
     inp.focus();
   }
-}
-
-/* ── Timer ───────────────────────────────────────────────── */
-function _startListeningTimer() {
-  const el = document.getElementById('lt-timer');
-  if (LT.timerInterval) clearInterval(LT.timerInterval);
-
-  LT.timerInterval = setInterval(() => {
-    if (LT.submitted) { clearInterval(LT.timerInterval); return; }
-    const elapsed = Math.floor((Date.now() - LT.startTime) / 1000);
-    const remaining = (LT.timeLimit * 60) - elapsed;
-    if (el) {
-      el.textContent = _fmt(Math.max(remaining, 0));
-      el.classList.toggle('warning', remaining < 120);
-    }
-    if (remaining <= 0 && !LT.submitted) {
-      clearInterval(LT.timerInterval);
-      _autoSubmit();
-    }
-  }, 1000);
-}
-
-function _autoSubmit() {
-  if (LT.submitted) return;
-  // Time's up — auto-submit silently (do not use alert() which blocks reading test)
-  _doSubmit();
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -879,16 +1292,15 @@ function _autoSubmit() {
 window.submitListeningTest = async function () {
   if (LT.submitted) return;
 
-  const total   = _allQuestionNumbers().length;
-  const answered = _allQuestionNumbers().filter(n => {
-    const a = LT.answers[n];
-    return Array.isArray(a) ? a.length > 0 : !!a;
-  }).length;
+  if (!LT.mode) return;   // still on the start screen
 
-  const unanswered = total - answered;
-  if (!window.confirm(unanswered > 0
+  const all        = _allQuestionNumbers();
+  const unanswered = all.length - all.filter(_isAnswered).length;
+  const audioNote  = LT.mode === 'mock' && LT.phase === 'section'
+    ? ' The recording will stop and cannot be replayed.' : '';
+  if (!window.confirm((unanswered > 0
     ? `You have ${unanswered} unanswered question${unanswered > 1 ? 's' : ''}. Submit anyway?`
-    : 'Submit your answers? This cannot be undone.')) return;
+    : 'Submit your answers? This cannot be undone.') + audioNote)) return;
 
   _doSubmit();
 };
@@ -897,36 +1309,45 @@ async function _doSubmit() {
   if (LT.submitted) return;
   LT.submitted = true;
   clearInterval(LT.timerInterval);
+  if (LT.audio) { LT.audio.lock(false); LT.audio.pause(); }
 
   const timeTaken = Math.floor((Date.now() - LT.startTime) / 1000);
-
-  // Normalise answers to strings for API
-  const payload = {};
-  for (const [k, v] of Object.entries(LT.answers)) {
-    payload[k] = v;
-  }
 
   try {
     const res  = await fetch(`/api/listening/tests/${LT.slug}/submit`, {
       method:  'POST',
       headers: { 'Content-Type': 'application/json' },
-      body:    JSON.stringify({ answers: payload, time_taken: timeTaken }),
+      body:    JSON.stringify({
+        answers:       LT.answers,
+        time_taken:    timeTaken,
+        mode:          LT.mode,
+        restart_count: LT.restartCount,
+      }),
     });
     const data = await res.json();
     if (!data.success) throw new Error(data.error || 'Submit failed');
 
-    // Store transcripts for Phase 4 review
+    window.LTSession.clear(LT.slug, LT.mode);
+    window.removeEventListener('beforeunload', _ltBeforeUnload);
+    LT.phase = null;
+
+    // Store transcripts for review
     LT._transcripts = data.transcripts || {};
 
     _showScoreModal(data);
   } catch (err) {
     console.error('Listening submission failed:', err.message);
-    // Show error in the score overlay area instead of blocking alert
-    const errEl = document.getElementById('lt-score-overlay');
-    if (errEl) {
-      // Briefly show an error inside the overlay section
-    }
     LT.submitted = false;
+    const msg = document.getElementById('lt-audio-msg');
+    if (msg) msg.textContent = 'Could not submit your answers. Check your connection; trying again shortly.';
+    // Keep the clock running; Mock retries automatically after 30 seconds.
+    if (LT.mode === 'mock') {
+      LT.phase = 'review';
+      LT.reviewEndsAt = Date.now() + 30000;
+      _startMockTimer();
+    } else {
+      _startPracticeTimer();
+    }
   }
 }
 
@@ -969,6 +1390,11 @@ function _showScoreModal(result) {
 }
 
 window.exitListeningTest = function () {
+  // Leaving an unfinished test discards its saved answers (after confirming).
+  if (LT.mode && !LT.submitted && LT.slug) {
+    if (!window.confirm('Exit the test? Your answers will be discarded.')) return;
+    window.LTSession.clear(LT.slug, LT.mode);
+  }
   _cleanupListeningTest();
   // Close score modal if open
   const overlay = document.getElementById('lt-score-overlay');
@@ -1358,34 +1784,29 @@ function _initReviewResize(divider, layout, leftPane, rightPane) {
 
 
 window._cleanupListeningTest = function _cleanupListeningTest() {
+  // Navigating away keeps the saved draft; only Exit and Submit remove it.
   clearInterval(LT.timerInterval);
+  if (LT.audio) { LT.audio.destroy(); LT.audio = null; }
+  window.removeEventListener('beforeunload', _ltBeforeUnload);
   LT.test         = null;
   LT.slug         = null;
   LT.answers      = {};
   LT.submitted    = false;
   LT._results     = null;
+  LT._resultsMap  = null;
   LT._transcripts = null;
   LT.activePart   = 1;
+  LT.mode         = null;
+  LT.phase        = null;
+  LT._multiOwner  = {};
 
-  const panel    = document.getElementById('lt-questions-panel');
-  const partBar  = document.getElementById('lt-part-bar');
-  const palette  = document.getElementById('lt-palette');
-  const timer    = document.getElementById('lt-timer');
-  const bottomNav = document.querySelector('.lt-bottom-nav');
-  const reviewWrap = document.getElementById('lt-review-panel-wrap');
-  const progressLabel = document.getElementById('lt-progress-label');
-
-  if (panel) {
-    panel.innerHTML = '';
-    panel.className = 'lt-questions-panel';
-    panel.removeAttribute('style');
+  // Review mode replaced the section's HTML: put the original player back.
+  const section = document.getElementById('listeningTestSection');
+  if (section && LT._template !== null) {
+    const wasActive = section.classList.contains('lt-active');
+    section.innerHTML = LT._template;
+    section.className = wasActive ? 'lt-active' : '';
   }
-  if (partBar) partBar.innerHTML = '';
-  if (palette) palette.innerHTML = '';
-  if (timer)   timer.textContent = '00:00';
-  if (bottomNav) bottomNav.style.display = '';
-  if (reviewWrap) reviewWrap.remove();
-  if (progressLabel) progressLabel.textContent = '0 / 0 answered';
 }
 
 

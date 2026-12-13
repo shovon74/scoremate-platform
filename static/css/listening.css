@@ -135,7 +135,7 @@
 #listeningTestSection {
   position: fixed;
   inset: 0;
-  z-index: 500;
+  z-index: 1000;  /* above the site navbar (1000, earlier in the DOM), same as #readingTestSection */
   background: var(--bg-main, #f1f5f9);
   display: none;
   flex-direction: column;
@@ -1580,3 +1580,92 @@
   .lt-ddm-wrap { grid-template-columns: 1fr; }
   .lt-drop-zone { min-width: 120px; }
 }
+
+/* ══════════════════════════════════════════════════════════
+   Listening v2 — start screen, Practice player, Mock bar
+   ══════════════════════════════════════════════════════════ */
+
+/* Multi-line instructions ("Label the map below.\nChoose …") */
+.lt-group-instructions { white-space: pre-line; }
+
+/* Start screen: hide the clock, palette and submit until a mode is chosen */
+#listeningTestSection.lt-start .lt-timer-wrap,
+#listeningTestSection.lt-start .lt-bottom-nav { display: none; }
+
+.lt-start-wrap {
+  max-width: 920px; width: 100%;
+  margin: 0 auto; padding: 40px 24px;
+}
+.lt-start-title { font-size: 1.4rem; font-weight: 800; color: var(--text-primary, #1e293b); margin: 0 0 6px; }
+.lt-start-sub, .lt-start-foot { font-size: .875rem; color: var(--text-secondary, #64748b); margin: 0 0 24px; }
+.lt-start-foot { margin: 20px 0 0; }
+.lt-mode-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.lt-mode-card {
+  background: var(--bg-card, #fff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 14px; padding: 22px 22px 20px;
+  display: flex; flex-direction: column;
+  box-shadow: var(--shadow-sm);
+}
+.lt-mode-card h3 { margin: 0 0 12px; font-size: 1.05rem; color: var(--text-primary, #1e293b); }
+.lt-mode-card ul { margin: 0 0 16px; padding-left: 18px; flex: 1; }
+.lt-mode-card li { font-size: .85rem; line-height: 1.6; color: var(--text-secondary, #475569); }
+.lt-mode-resume {
+  font-size: .8rem; color: var(--text-primary, #1e293b);
+  background: rgba(99,102,241,.08); border-radius: 8px;
+  padding: 8px 10px; margin: 0 0 12px;
+}
+.lt-mode-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.lt-mode-btn {
+  border: 1px solid var(--border, #e2e8f0); background: transparent;
+  color: var(--text-primary, #1e293b);
+  border-radius: 10px; padding: 9px 16px;
+  font-size: .85rem; font-weight: 700; cursor: pointer;
+}
+.lt-mode-btn.primary { background: var(--primary, #6366f1); border-color: var(--primary, #6366f1); color: #fff; }
+.lt-mode-btn:hover { filter: brightness(.95); }
+
+/* Practice player */
+.lt-player-sticky { position: sticky; top: 0; z-index: 5; }
+.lt-player-sticky .lt-audio-bar { position: static; }
+.lt-audio-bar { flex-wrap: wrap; }
+.lt-ap-btn {
+  border: 1px solid var(--border, #e2e8f0);
+  background: var(--bg-main, #f1f5f9);
+  color: var(--text-primary, #1e293b);
+  border-radius: 8px; padding: 5px 10px;
+  font-size: .78rem; font-weight: 700; cursor: pointer; white-space: nowrap;
+}
+.lt-ap-btn:hover { border-color: var(--primary, #6366f1); color: var(--primary, #6366f1); }
+.lt-ap-play { min-width: 40px; }
+.lt-ap-time { font-family: 'Roboto Mono', monospace; font-size: .78rem; color: var(--text-secondary, #64748b); white-space: nowrap; }
+.lt-ap-seek { flex: 1; min-width: 120px; accent-color: var(--primary, #6366f1); }
+.lt-ap-volume, .lt-mock-volume input { width: 80px; accent-color: var(--primary, #6366f1); }
+.lt-ap-speed {
+  border: 1px solid var(--border, #e2e8f0); border-radius: 8px;
+  background: var(--bg-card, #fff); color: var(--text-primary, #1e293b);
+  font-size: .78rem; padding: 4px 6px;
+}
+.lt-audio-msg { font-size: .78rem; color: #dc2626; }
+.lt-audio-msg:empty { display: none; }
+
+/* Practice audioscript (collapsed by default, follows the audio) */
+.lt-ts-panel {
+  display: none;
+  max-height: 32vh; overflow-y: auto;
+  background: var(--bg-card, #fff);
+  border-bottom: 1px solid var(--border, #e2e8f0);
+  padding: 12px 24px;
+  font-size: .875rem; line-height: 1.7;
+  color: var(--text-primary, #1e293b);
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+.lt-ts-panel.open { display: block; }
+.lt-ts-turn { margin: 0 0 8px; }
+.lt-ts-seg { cursor: pointer; border-radius: 4px; transition: background .15s; }
+.lt-ts-seg:hover { background: rgba(99,102,241,.08); }
+.lt-ts-seg.active { background: rgba(250,204,21,.35); }
+
+/* Mock bar: status only, no playback controls */
+.lt-mock-status { flex: 1; font-size: .85rem; font-weight: 600; color: var(--text-primary, #1e293b); }
+.lt-mock-volume { display: inline-flex; align-items: center; gap: 6px; font-size: .85rem; }
