@@ -1,0 +1,2283 @@
+{
+  "title": "Cambridge IELTS 19 Academic Listening Test 1",
+  "slug": "cambridge-ielts-19-academic-listening-test-1",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 19",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-19-academic-listening-test-1-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a19/a19t1l1.mp3",
+      "audio_duration": 419.42,
+      "transcript": "School Visit to Hinchingbrooke Country Park\n\nANNOUNCER: Part 1, you will hear a teaching assistant calling a country park about a school visit. First, you have some time to look at questions 1 to 6. Now listen carefully, and answer questions 1 to 6.\n\nSALLY: Good morning, Hinchingbrooke Country Park, Sally speaking. I'm one of the rangers.\n\nJOHN: Oh, hello, uh, my name is John Chapman, and I'm a teaching assistant at a local primary school. I've been asked to arrange a visit to the park for two of our classes.\n\nSALLY: OK, what would you like to know?\n\nJOHN: Well, I'm new to this area. So perhaps you could tell me something about the park first, please.\n\nSALLY: Of course. Altogether the park covers 170 acres. That's {{69}}[[1]] hectares. There are three main types of habitat, wetland, grassland, and woodland. The woods are well established and varied. With an oak plantation and other areas of mixed species.\n\nJOHN: Right.\n\nSALLY: The wetland is quite varied too. The original farmland was dug up around 40 years ago to extract gravel. Once this work was completed, the gravel pits filled with water, forming the two large lakes. There are also several smaller ones. Ponds and a {{stream}}[[2]] that flows through the park.\n\nJOHN: OK, so I suppose with these different habitats, there's quite a variety of wildlife.\n\nSALLY: There certainly is. A lot of different species of birds and insects, and also animals like deer and rabbits.\n\nJOHN: And I understand you organize educational visits for school parties.\n\nSALLY: That's right. We can organize a wide range of activities, and adapt them to suit all ages.\n\nJOHN: Can you give me some examples of the activities?\n\nSALLY: Well, one focus is on science, where we help children to discover and study plants, trees and insects. They also collect and analyze {{data}}[[3]] about the things they see.\n\nJOHN: Uh huh.\n\nSALLY: Another focus is on geography. The park is a great environment to learn and practice reading a {{map}}[[4]]. And using a compass to navigate around the park.\n\nJOHN: Do you do anything connected with history?\n\nSALLY: Yes, we do. For instance, the children can explore how the use of the land has changed over time. Then there's leisure and tourism.\n\nJOHN: That focuses on your visitors, I would imagine.\n\nSALLY: Yes, mostly. {{The children find out about them, their requirements, the problems they may cause, and how we manage these.}}[[5]] And another subject we cover is music. Here the children experiment with natural materials to create {{sounds}}[[6]] and explore rhythm and tempo.\n\nJOHN: That must be fun.\n\nSALLY: Most children really enjoy it.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 7 to 10. Now listen and answer questions 7 to 10.\n\nSALLY: And of course, all the activities are educational too. Learning outside the classroom encourages children to be creative and to explore and discover for themselves.\n\nJOHN: I would imagine they get a sense of {{freedom}}[[7]] that might not be a normal part of their lives.\n\nSALLY: That's right. And very often the children discover that they can do things they didn't know they could do. And they develop new {{skills}}[[8]]. This gives them greater self-confidence.\n\nJOHN: It sounds great. So what about the practical side of it? How much does it cost for a full day visit? We would expect to bring between 30 and 40 children\n\nSALLY: If there are over 30, it costs £{{4.95}}[[9]] for each child who attends on the day. We invoice you afterwards, so you don't pay for children who can't come because of sickness, for example. There's no charge for {{leaders}}[[10]] and other adults, as many as you want to bring.\n\nJOHN: That sounds very fair. Well, thanks for all the information. I'll need to discuss it with my colleagues, and I hope to get back to you soon to make a booking.\n\nSALLY: We'll look forward to hearing from you. Goodbye.\n\nJOHN: Goodbye, and thank you.\n\nANNOUNCER: That is the end of part 1. You now have one minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1, you will hear a teaching assistant calling a country park about a school visit.",
+          "start": 0.68,
+          "end": 6.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 6.",
+          "start": 7.07,
+          "end": 11.08
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 1 to 6.",
+          "start": 41.17,
+          "end": 45.43
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Good morning, Hinchingbrooke Country Park, Sally speaking.",
+          "start": 48.65,
+          "end": 52.91
+        },
+        {
+          "speaker": "SALLY",
+          "text": "I'm one of the rangers.",
+          "start": 53.26,
+          "end": 54.91
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Oh, hello, uh, my name is John Chapman, and I'm a teaching assistant at a local primary school.",
+          "start": 55.26,
+          "end": 62.27
+        },
+        {
+          "speaker": "JOHN",
+          "text": "I've been asked to arrange a visit to the park for two of our classes.",
+          "start": 62.62,
+          "end": 67.04
+        },
+        {
+          "speaker": "SALLY",
+          "text": "OK, what would you like to know?",
+          "start": 67.39,
+          "end": 70.0
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Well, I'm new to this area.",
+          "start": 70.35,
+          "end": 73.12
+        },
+        {
+          "speaker": "JOHN",
+          "text": "So perhaps you could tell me something about the park first, please.",
+          "start": 73.47,
+          "end": 77.45
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Of course.",
+          "start": 77.8,
+          "end": 78.45
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Altogether the park covers 170 acres.",
+          "start": 78.8,
+          "end": 82.97
+        },
+        {
+          "speaker": "SALLY",
+          "text": "That's 69 hectares.",
+          "start": 83.32,
+          "end": 85.93,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "SALLY",
+          "text": "There are three main types of habitat, wetland, grassland, and woodland.",
+          "start": 86.28,
+          "end": 92.09
+        },
+        {
+          "speaker": "SALLY",
+          "text": "The woods are well established and varied.",
+          "start": 92.44,
+          "end": 95.57
+        },
+        {
+          "speaker": "SALLY",
+          "text": "With an oak plantation and other areas of mixed species.",
+          "start": 95.92,
+          "end": 100.338
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Right.",
+          "start": 100.338,
+          "end": 100.78
+        },
+        {
+          "speaker": "SALLY",
+          "text": "The wetland is quite varied too.",
+          "start": 101.13,
+          "end": 103.58
+        },
+        {
+          "speaker": "SALLY",
+          "text": "The original farmland was dug up around 40 years ago to extract gravel.",
+          "start": 103.93,
+          "end": 109.54
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Once this work was completed, the gravel pits filled with water, forming the two large lakes.",
+          "start": 109.89,
+          "end": 116.9
+        },
+        {
+          "speaker": "SALLY",
+          "text": "There are also several smaller ones.",
+          "start": 117.25,
+          "end": 119.66
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Ponds and a stream that flows through the park.",
+          "start": 120.01,
+          "end": 124.22,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "JOHN",
+          "text": "OK, so I suppose with these different habitats, there's quite a variety of wildlife.",
+          "start": 124.57,
+          "end": 131.74
+        },
+        {
+          "speaker": "SALLY",
+          "text": "There certainly is.",
+          "start": 131.98,
+          "end": 133.22
+        },
+        {
+          "speaker": "SALLY",
+          "text": "A lot of different species of birds and insects, and also animals like deer and rabbits.",
+          "start": 133.57,
+          "end": 141.0
+        },
+        {
+          "speaker": "JOHN",
+          "text": "And I understand you organize educational visits for school parties.",
+          "start": 141.35,
+          "end": 146.04
+        },
+        {
+          "speaker": "SALLY",
+          "text": "That's right.",
+          "start": 146.39,
+          "end": 147.36
+        },
+        {
+          "speaker": "SALLY",
+          "text": "We can organize a wide range of activities, and adapt them to suit all ages.",
+          "start": 147.71,
+          "end": 153.52
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Can you give me some examples of the activities?",
+          "start": 153.87,
+          "end": 156.92
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Well, one focus is on science, where we help children to discover and study plants, trees and insects.",
+          "start": 157.27,
+          "end": 165.66
+        },
+        {
+          "speaker": "SALLY",
+          "text": "They also collect and analyze data about the things they see.",
+          "start": 166.01,
+          "end": 171.05,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Uh huh.",
+          "start": 171.2,
+          "end": 172.03
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Another focus is on geography.",
+          "start": 172.03,
+          "end": 174.37
+        },
+        {
+          "speaker": "SALLY",
+          "text": "The park is a great environment to learn and practice reading a map.",
+          "start": 174.72,
+          "end": 179.97,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "SALLY",
+          "text": "And using a compass to navigate around the park.",
+          "start": 180.32,
+          "end": 183.7
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Do you do anything connected with history?",
+          "start": 184.05,
+          "end": 187.06
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Yes, we do.",
+          "start": 187.41,
+          "end": 189.02
+        },
+        {
+          "speaker": "SALLY",
+          "text": "For instance, the children can explore how the use of the land has changed over time.",
+          "start": 189.37,
+          "end": 195.51
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Then there's leisure and tourism.",
+          "start": 195.86,
+          "end": 197.99
+        },
+        {
+          "speaker": "JOHN",
+          "text": "That focuses on your visitors, I would imagine.",
+          "start": 198.34,
+          "end": 201.99
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Yes, mostly.",
+          "start": 202.34,
+          "end": 203.62
+        },
+        {
+          "speaker": "SALLY",
+          "text": "The children find out about them, their requirements, the problems they may cause, and how we manage these.",
+          "start": 203.97,
+          "end": 211.741,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "SALLY",
+          "text": "And another subject we cover is music.",
+          "start": 211.741,
+          "end": 215.12
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Here the children experiment with natural materials to create sounds and explore rhythm and tempo.",
+          "start": 215.47,
+          "end": 223.56,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "JOHN",
+          "text": "That must be fun.",
+          "start": 223.91,
+          "end": 225.0
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Most children really enjoy it.",
+          "start": 225.35,
+          "end": 227.7
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+          "start": 230.97,
+          "end": 237.11
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 7 to 10.",
+          "start": 256.97,
+          "end": 260.55
+        },
+        {
+          "speaker": "SALLY",
+          "text": "And of course, all the activities are educational too.",
+          "start": 263.66,
+          "end": 268.36
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Learning outside the classroom encourages children to be creative and to explore and discover for themselves.",
+          "start": 268.71,
+          "end": 276.84
+        },
+        {
+          "speaker": "JOHN",
+          "text": "I would imagine they get a sense of freedom that might not be a normal part of their lives.",
+          "start": 277.19,
+          "end": 283.38,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "SALLY",
+          "text": "That's right.",
+          "start": 283.73,
+          "end": 284.62
+        },
+        {
+          "speaker": "SALLY",
+          "text": "And very often the children discover that they can do things they didn't know they could do.",
+          "start": 284.97,
+          "end": 290.54
+        },
+        {
+          "speaker": "SALLY",
+          "text": "And they develop new skills.",
+          "start": 290.69,
+          "end": 293.1,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "SALLY",
+          "text": "This gives them greater self-confidence.",
+          "start": 293.45,
+          "end": 295.98
+        },
+        {
+          "speaker": "JOHN",
+          "text": "It sounds great.",
+          "start": 296.33,
+          "end": 297.82
+        },
+        {
+          "speaker": "JOHN",
+          "text": "So what about the practical side of it?",
+          "start": 298.17,
+          "end": 302.3
+        },
+        {
+          "speaker": "JOHN",
+          "text": "How much does it cost for a full day visit?",
+          "start": 302.65,
+          "end": 305.57
+        },
+        {
+          "speaker": "JOHN",
+          "text": "We would expect to bring between 30 and 40 children",
+          "start": 305.92,
+          "end": 310.935
+        },
+        {
+          "speaker": "SALLY",
+          "text": "If there are over 30, it costs £4.95 for each child who attends on the day.",
+          "start": 310.935,
+          "end": 318.96,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "SALLY",
+          "text": "We invoice you afterwards, so you don't pay for children who can't come because of sickness, for example.",
+          "start": 319.31,
+          "end": 326.12
+        },
+        {
+          "speaker": "SALLY",
+          "text": "There's no charge for leaders and other adults, as many as you want to bring.",
+          "start": 326.47,
+          "end": 332.59,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "JOHN",
+          "text": "That sounds very fair.",
+          "start": 332.84,
+          "end": 334.47
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Well, thanks for all the information.",
+          "start": 334.82,
+          "end": 337.59
+        },
+        {
+          "speaker": "JOHN",
+          "text": "I'll need to discuss it with my colleagues, and I hope to get back to you soon to make a booking.",
+          "start": 337.94,
+          "end": 344.36
+        },
+        {
+          "speaker": "SALLY",
+          "text": "We'll look forward to hearing from you.",
+          "start": 344.41,
+          "end": 346.8
+        },
+        {
+          "speaker": "SALLY",
+          "text": "Goodbye.",
+          "start": 346.95,
+          "end": 347.72
+        },
+        {
+          "speaker": "JOHN",
+          "text": "Goodbye, and thank you.",
+          "start": 347.87,
+          "end": 350.04
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 353.1,
+          "end": 355.28
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 1.",
+          "start": 355.63,
+          "end": 359.72
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Hinchingbrooke Country Park</h4>\n<p><strong>The park</strong></p>\n<ul>\n<li>Area: [[1]] hectares</li>\n<li>Habitats: wetland, grassland and woodland</li>\n<li>Wetland: lakes, ponds and a [[2]]</li>\n<li>Wildlife includes birds, insects and animals</li>\n</ul>\n<p><strong>Subjects studied in educational visits include</strong></p>\n<ul>\n<li>Science: Children look at [[3]] about plants, etc.</li>\n<li>Geography: includes learning to use a [[4]] and compass</li>\n<li>History: changes in land use</li>\n<li>Leisure and tourism: mostly concentrates on the park's [[5]]</li>\n<li>Music: Children make [[6]] with natural materials, and experiment with rhythm and speed.</li>\n</ul>\n<p><strong>Benefits of outdoor educational visits</strong></p>\n<ul>\n<li>They give children a feeling of [[7]] that they may not have elsewhere.</li>\n<li>Children learn new [[8]] and gain self-confidence.</li>\n</ul>\n<p><strong>Practical issues</strong></p>\n<ul>\n<li>Cost per child: £[[9]]</li>\n<li>Adults, such as [[10]], free</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "69",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "sixty-nine"
+              ],
+              "answer_location": "69"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "stream",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "stream"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "data",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "data"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "map",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "map"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "visitors",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The children find out about them, their requirements, the problems they may cause, and how we manage these."
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "sounds",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "sounds"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "freedom",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "freedom"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "skills",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "skills"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "4.95",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "4.95"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "leaders",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "leaders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-19-academic-listening-test-1-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a19/a19t1l2.mp3",
+      "audio_duration": 436.192667,
+      "transcript": "Stanthorpe and Malatte Twinning Association\n\nANNOUNCER: Part 2, you will hear the chairman of Stanthorpe Twinning Association, which organizes the link between Stanthorpe in England and a town in France. Talking to members about the year's events. First you have some time to look at questions 11 to 15. Now listen carefully, and answer questions 11 to 15.\n\nSPEAKER: It's great to see so many members of the Twinning Association here tonight. Since the twinning link between our two towns, Stanthorpe here in England, and Malatte in France was established, the relationship between the towns has gone from strength to strength. Last month, 25 members of the association from Stanthorpe spent a weekend in Malatte. Our hosts had arranged a great program. We learned how cheese is produced in the region, and had the chance to taste the products. The theme park trip had to be cancelled, but we all had a great time on the final boat trip down the river. {{That was the real highlight.}}[[11]] This is a special year for the association, because it's 25 years since we were founded. In Malatte, they're planning to mark this by building a footbridge in the municipal park. {{We've been discussing what to do here, and we've decided to plant a Poplar tree in the museum gardens.}}[[12]] We considered buying a garden seat to put there. But the authorities weren't happy with that idea. In terms of fund raising to support our activities, we've done very well. {{Our pancake evening was well attended and made record profits, and everyone enjoyed the demonstration of French cookery, which was nearly as successful.}}[[13]] Numbers for our film show were limited because of the venue, so we're looking for somewhere bigger next year. We're looking forward to welcoming our French visitors here next week. And I know that many of you here will be hosting individuals or families. The coach from France will arrive at 5 pm on Friday. Don't try to do too much that first evening, as they'll be tired. {{So have dinner in the house or garden rather than eating out.}}[[14]] The weather looks as if it'll be OK, so you might like to plan a barbecue. Then the next morning's market day in town, and that's always a good place to stroll round. On Saturday evening, we'll all meet up at the football club. {{Where once again we'll have Toby Sharp and his band performing English and Scottish country songs.}}[[15]] Toby will already be well known to many of you, as last year he organized our special quiz night. And presented the prizes.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 16 to 20. Now listen and answer questions 16 to 20.\n\nSPEAKER: Now, on Sunday, we'll be taking our visitors to Farley House. You may not all be familiar with it, so here's a map to help you. You can see the car park at the bottom of the map. There's an excellent farm shop in the grounds where our visitors can buy local produce. It's in the old stables, which is the first building you come to. {{They're built round a courtyard, and the shop's in the far corner on the left.}}[[16]] There's also a small cafe on the right as you go in. I know that one or two of our visitors may not be all that mobile. The main entrance to the house has a lot of steps, so you might want to use the disabled entry. {{This is on the far side of the house from the car park.}}[[17]] Children will probably be most interested in the adventure playground. {{That's at the northern end of the larger lake, in a bend on the path that leads to the lake.}}[[18]] There's lots for children to do there. There are a number of lovely gardens near the house. The kitchen gardens are rectangular and surrounded by a wall. {{They're to the northeast of the house, quite near the smaller lake.}}[[19]] They're still in use, and have a great collection of fruit and vegetables. The Temple of the Four Winds is a bit more of a walk, but it's worth it. Take the path from the car park, and go past the western sides of the stables and the house. Then, when the path forks, take the right-hand path. {{Go up there with the woods on your left, and the temple is right at the end.}}[[20]] There are great views over the whole area. OK, so that's the...\n\nANNOUNCER: That is the end of part 2. You now have 30 seconds to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear the chairman of Stanthorpe Twinning Association, which organizes the link between Stanthorpe in England and a town in France.",
+          "start": 0.25,
+          "end": 10.57
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Talking to members about the year's events.",
+          "start": 11.43,
+          "end": 13.75
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First you have some time to look at questions 11 to 15.",
+          "start": 15.15,
+          "end": 18.87
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 11 to 15.",
+          "start": 54.53,
+          "end": 58.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's great to see so many members of the Twinning Association here tonight.",
+          "start": 62.53,
+          "end": 67.41
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Since the twinning link between our two towns, Stanthorpe here in England, and Malatte in France was established, the relationship between the towns has gone from strength to strength.",
+          "start": 68.41,
+          "end": 81.85
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Last month, 25 members of the association from Stanthorpe spent a weekend in Malatte.",
+          "start": 82.89,
+          "end": 89.77
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Our hosts had arranged a great program.",
+          "start": 90.52,
+          "end": 93.64
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We learned how cheese is produced in the region, and had the chance to taste the products.",
+          "start": 94.2,
+          "end": 99.92
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The theme park trip had to be cancelled, but we all had a great time on the final boat trip down the river.",
+          "start": 100.92,
+          "end": 108.4,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That was the real highlight.",
+          "start": 109.16,
+          "end": 110.64,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is a special year for the association, because it's 25 years since we were founded.",
+          "start": 111.89,
+          "end": 118.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In Malatte, they're planning to mark this by building a footbridge in the municipal park.",
+          "start": 119.45,
+          "end": 125.69
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We've been discussing what to do here, and we've decided to plant a Poplar tree in the museum gardens.",
+          "start": 126.55,
+          "end": 133.99,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We considered buying a garden seat to put there.",
+          "start": 134.71,
+          "end": 137.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But the authorities weren't happy with that idea.",
+          "start": 138.31,
+          "end": 140.79
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In terms of fund raising to support our activities, we've done very well.",
+          "start": 142.11,
+          "end": 147.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Our pancake evening was well attended and made record profits, and everyone enjoyed the demonstration of French cookery, which was nearly as successful.",
+          "start": 148.65,
+          "end": 160.37,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Numbers for our film show were limited because of the venue, so we're looking for somewhere bigger next year.",
+          "start": 161.67,
+          "end": 169.07
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We're looking forward to welcoming our French visitors here next week.",
+          "start": 170.35,
+          "end": 174.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And I know that many of you here will be hosting individuals or families.",
+          "start": 175.2,
+          "end": 179.96
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The coach from France will arrive at 5 pm on Friday.",
+          "start": 180.96,
+          "end": 185.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Don't try to do too much that first evening, as they'll be tired.",
+          "start": 186.83,
+          "end": 190.95
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So have dinner in the house or garden rather than eating out.",
+          "start": 191.71,
+          "end": 196.23,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The weather looks as if it'll be OK, so you might like to plan a barbecue.",
+          "start": 197.17,
+          "end": 202.53
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Then the next morning's market day in town, and that's always a good place to stroll round.",
+          "start": 203.37,
+          "end": 210.14
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "On Saturday evening, we'll all meet up at the football club.",
+          "start": 211.5,
+          "end": 215.54
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Where once again we'll have Toby Sharp and his band performing English and Scottish country songs.",
+          "start": 216.0,
+          "end": 222.88,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Toby will already be well known to many of you, as last year he organized our special quiz night.",
+          "start": 223.88,
+          "end": 230.88
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And presented the prizes.",
+          "start": 231.38,
+          "end": 232.89
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+          "start": 236.6,
+          "end": 242.32
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 16 to 20.",
+          "start": 267.85,
+          "end": 271.29
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Now, on Sunday, we'll be taking our visitors to Farley House.",
+          "start": 275.24,
+          "end": 279.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You may not all be familiar with it, so here's a map to help you.",
+          "start": 280.68,
+          "end": 284.96
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You can see the car park at the bottom of the map.",
+          "start": 285.84,
+          "end": 288.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There's an excellent farm shop in the grounds where our visitors can buy local produce.",
+          "start": 289.32,
+          "end": 295.0
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's in the old stables, which is the first building you come to.",
+          "start": 295.48,
+          "end": 299.96,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They're built round a courtyard, and the shop's in the far corner on the left.",
+          "start": 300.87,
+          "end": 306.07,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There's also a small cafe on the right as you go in.",
+          "start": 307.11,
+          "end": 310.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I know that one or two of our visitors may not be all that mobile.",
+          "start": 311.92,
+          "end": 316.96
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The main entrance to the house has a lot of steps, so you might want to use the disabled entry.",
+          "start": 317.56,
+          "end": 324.36,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is on the far side of the house from the car park.",
+          "start": 325.15,
+          "end": 328.75,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Children will probably be most interested in the adventure playground.",
+          "start": 330.03,
+          "end": 334.07,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That's at the northern end of the larger lake, in a bend on the path that leads to the lake.",
+          "start": 335.07,
+          "end": 341.43,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There's lots for children to do there.",
+          "start": 342.37,
+          "end": 344.53
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There are a number of lovely gardens near the house.",
+          "start": 345.69,
+          "end": 349.01
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The kitchen gardens are rectangular and surrounded by a wall.",
+          "start": 349.57,
+          "end": 353.89,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They're to the northeast of the house, quite near the smaller lake.",
+          "start": 354.96,
+          "end": 358.8,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They're still in use, and have a great collection of fruit and vegetables.",
+          "start": 359.84,
+          "end": 364.28
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The Temple of the Four Winds is a bit more of a walk, but it's worth it.",
+          "start": 365.62,
+          "end": 370.97
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Take the path from the car park, and go past the western sides of the stables and the house.",
+          "start": 371.73,
+          "end": 378.21,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Then, when the path forks, take the right-hand path.",
+          "start": 379.23,
+          "end": 383.27,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Go up there with the woods on your left, and the temple is right at the end.",
+          "start": 384.19,
+          "end": 389.07,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There are great views over the whole area.",
+          "start": 389.8,
+          "end": 392.96
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "OK, so that's the...",
+          "start": 393.84,
+          "end": 396.301
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 396.301,
+          "end": 400.61
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 2.",
+          "start": 401.53,
+          "end": 405.65
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-15",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "During the visit to Malatte, in France, members especially enjoyed",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "going to a theme park."
+                },
+                {
+                  "letter": "B",
+                  "text": "experiencing a river trip."
+                },
+                {
+                  "letter": "C",
+                  "text": "visiting a cheese factory."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "That was the real highlight."
+            },
+            {
+              "number": 12,
+              "text": "What will happen in Stanthorpe to mark the 25th anniversary of the Twinning Association?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "A tree will be planted."
+                },
+                {
+                  "letter": "B",
+                  "text": "A garden seat will be bought."
+                },
+                {
+                  "letter": "C",
+                  "text": "A footbridge will be built."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We've been discussing what to do here, and we've decided to plant a Poplar tree in the museum gardens."
+            },
+            {
+              "number": 13,
+              "text": "Which event raised most funds this year?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the film show"
+                },
+                {
+                  "letter": "B",
+                  "text": "the pancake evening"
+                },
+                {
+                  "letter": "C",
+                  "text": "the cookery demonstration"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Our pancake evening was well attended and made record profits, and everyone enjoyed the demonstration of French cookery, which was nearly as successful."
+            },
+            {
+              "number": 14,
+              "text": "For the first evening with the French visitors host families are advised to",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "take them for a walk round the town."
+                },
+                {
+                  "letter": "B",
+                  "text": "go to a local restaurant."
+                },
+                {
+                  "letter": "C",
+                  "text": "have a meal at home."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So have dinner in the house or garden rather than eating out."
+            },
+            {
+              "number": 15,
+              "text": "On Saturday evening there will be the chance to",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "listen to a concert."
+                },
+                {
+                  "letter": "B",
+                  "text": "watch a match."
+                },
+                {
+                  "letter": "C",
+                  "text": "take part in a competition."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Where once again we'll have Toby Sharp and his band performing English and Scottish country songs."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "map_labelling",
+          "question_range": "16-20",
+          "instructions": "Label the map below.\nChoose the correct letter, A–H, next to Questions 16–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "option_range": [
+            "A",
+            "H"
+          ],
+          "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a19t1l2.jpg",
+          "questions": [
+            {
+              "number": 16,
+              "text": "Farm shop",
+              "answer": "G",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "They're built round a courtyard, and the shop's in the far corner on the left."
+            },
+            {
+              "number": 17,
+              "text": "Disabled entry",
+              "answer": "C",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "This is on the far side of the house from the car park."
+            },
+            {
+              "number": 18,
+              "text": "Adventure playground",
+              "answer": "B",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "That's at the northern end of the larger lake, in a bend on the path that leads to the lake."
+            },
+            {
+              "number": 19,
+              "text": "Kitchen gardens",
+              "answer": "D",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "They're to the northeast of the house, quite near the smaller lake."
+            },
+            {
+              "number": 20,
+              "text": "The Temple of the Four Winds",
+              "answer": "A",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Go up there with the woods on your left, and the temple is right at the end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-19-academic-listening-test-1-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a19/a19t1l3.mp3",
+      "audio_duration": 425.0645,
+      "transcript": "Colin and Marie's Discussion on Food Trends, Projects and Innovations\n\nANNOUNCER: Part 3, you will hear two food science students called Marie and Colin discussing their final year projects. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nCOLIN: I haven't seen you for a bit, Marie.\n\nMARIE: No, I've been busy with my project.\n\nCOLIN: You're making a vegan alternative to eggs, aren't you? Something that doesn't use animal products.\n\nMARIE: Yes. I'm using chickpeas. I had two main aims when I first started looking for an alternative to eggs, but actually I found chickpeas have got more advantages.\n\nCOLIN: Right.\n\nMARIE: But how about your project on reusing waste food? You were looking at bread, weren't you?\n\nCOLIN: Yes, it's been hard work, but I've enjoyed it. The basic process was quite straightforward, breaking the stale bread down to a paste, then reforming it.\n\nMARIE: But you were using 3D printing, weren't you, to make the paste into biscuits?\n\nCOLIN: {{Yeah, I'd used that before, but in this project, I had time to play around with different patterns for the biscuits, and finding how I could add fruit and vegetables to make them a more appetizing color.}}[[21]] And I was really pleased with what I managed to produce.\n\nMARIE: {{It must have been a great feeling to make something appetizing out of bits of old bread that would have been thrown away otherwise.}}[[22]]\n\nCOLIN: It was. And I'm hoping that some of the restaurants in town will be interested in the biscuits. I'm going to send them some samples.\n\nMARIE: I came across something on the internet yesterday that might interest you. It was a company that's developed touch sensitive sensors for food labels. Hmm. It's a special sort of label on the food package. When the label's smooth, the food is fresh. And then when you can feel bumps on the label, that means the food's gone bad. It started off as a project to help visually impaired people. To know whether food was fit to eat or not.\n\nCOLIN: Interesting. So just solid food?\n\nMARIE: No, things like milk and juice as well. {{But actually I thought it might be really good for drug storage in hospitals and pharmacies.}}[[23]]\n\nCOLIN: Right. And coming back to food, maybe it would be possible to use it for other things besides freshness. {{Like how many kilograms a joint of meat is, for example?}}[[24]]\n\nMARIE: Yes, there's all sorts of possibilities.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nCOLIN: I was reading an article about food trends, predicting how eating habits might change in the next few years.\n\nMARIE: Oh, things like more focus on local products. That seems so obvious, but the shops are still full of imported foods. {{Yes, they need to be more proactive to address that, and somehow motivate consumers to change, yes.}}[[25]]\n\nCOLIN: One thing everyone's aware of is the need for a reduction in unnecessary packaging, but just about everything you buy in supermarkets is still covered in plastic. {{The government needs to do something about it.}}[[26]]\n\nMARIE: Absolutely. It's got to change.\n\nCOLIN: Do you think there'll be more interest in gluten and lactose free food?\n\nMARIE: For people with allergies or food intolerances. {{I don't know, lots of people I know have been buying that type of food for years now.}}[[27]]\n\nCOLIN: Yes, even if they haven't been diagnosed with an allergy.\n\nMARIE: That's right. One thing I've noticed is the number of branded products related to celebrity chefs. People watch them cooking on TV. And then buy things like spice mixes or frozen foods with the chef's name on. I bought something like that once, but I won't again.\n\nCOLIN: Yeah, I bought a ready made spice mix for chicken, which was supposed to be used by a chef I'd seen on television. {{And it didn't actually taste of anything.}}[[28]]\n\nMARIE: Hmm. Did the article mention ghost kitchens used to produce takeaway food?\n\nCOLIN: No, what are they?\n\nMARIE: Well, they might have the name of a restaurant, but actually they're a cooking facility just for delivery meals. The public don't ever go there. {{But people aren't aware of that, it's all kept very quiet.}}[[29]]\n\nCOLIN: So, people don't realize the food's not actually from the restaurant?\n\nMARIE: Right.\n\nCOLIN: Hmm. Did you know more and more people are using all sorts of different mushrooms now to treat different health concerns, uh, things like heart problems.\n\nMARIE: {{Hmm, they might be taking a big risk there.}}[[30]]\n\nCOLIN: Yes, it's hard to know which varieties are safe to eat. Anyway, maybe now we should...\n\nANNOUNCER: That is the end of part 3. You now have 30 seconds to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two food science students called Marie and Colin discussing their final year projects.",
+          "start": 0.24,
+          "end": 8.44
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 9.44,
+          "end": 14.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 34.86,
+          "end": 40.233
+        },
+        {
+          "speaker": "COLIN",
+          "text": "I haven't seen you for a bit, Marie.",
+          "start": 40.233,
+          "end": 45.01
+        },
+        {
+          "speaker": "MARIE",
+          "text": "No, I've been busy with my project.",
+          "start": 45.73,
+          "end": 48.17
+        },
+        {
+          "speaker": "COLIN",
+          "text": "You're making a vegan alternative to eggs, aren't you?",
+          "start": 48.89,
+          "end": 52.33
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Something that doesn't use animal products.",
+          "start": 52.65,
+          "end": 54.73
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Yes.",
+          "start": 55.49,
+          "end": 55.77
+        },
+        {
+          "speaker": "MARIE",
+          "text": "I'm using chickpeas.",
+          "start": 56.28,
+          "end": 57.88
+        },
+        {
+          "speaker": "MARIE",
+          "text": "I had two main aims when I first started looking for an alternative to eggs, but actually I found chickpeas have got more advantages.",
+          "start": 58.48,
+          "end": 67.32
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Right.",
+          "start": 67.6,
+          "end": 68.08
+        },
+        {
+          "speaker": "MARIE",
+          "text": "But how about your project on reusing waste food?",
+          "start": 69.28,
+          "end": 73.16
+        },
+        {
+          "speaker": "MARIE",
+          "text": "You were looking at bread, weren't you?",
+          "start": 74.16,
+          "end": 76.12
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yes, it's been hard work, but I've enjoyed it.",
+          "start": 76.56,
+          "end": 80.0
+        },
+        {
+          "speaker": "COLIN",
+          "text": "The basic process was quite straightforward, breaking the stale bread down to a paste, then reforming it.",
+          "start": 80.69,
+          "end": 88.16
+        },
+        {
+          "speaker": "MARIE",
+          "text": "But you were using 3D printing, weren't you, to make the paste into biscuits?",
+          "start": 88.68,
+          "end": 93.44
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yeah, I'd used that before, but in this project, I had time to play around with different patterns for the biscuits, and finding how I could add fruit and vegetables to make them a more appetizing color.",
+          "start": 93.99,
+          "end": 107.23,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "And I was really pleased with what I managed to produce.",
+          "start": 108.06,
+          "end": 111.02
+        },
+        {
+          "speaker": "MARIE",
+          "text": "It must have been a great feeling to make something appetizing out of bits of old bread that would have been thrown away otherwise.",
+          "start": 111.86,
+          "end": 119.9,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "It was.",
+          "start": 120.34,
+          "end": 120.74
+        },
+        {
+          "speaker": "COLIN",
+          "text": "And I'm hoping that some of the restaurants in town will be interested in the biscuits.",
+          "start": 121.59,
+          "end": 126.46
+        },
+        {
+          "speaker": "COLIN",
+          "text": "I'm going to send them some samples.",
+          "start": 126.94,
+          "end": 128.7
+        },
+        {
+          "speaker": "MARIE",
+          "text": "I came across something on the internet yesterday that might interest you.",
+          "start": 129.46,
+          "end": 133.98
+        },
+        {
+          "speaker": "MARIE",
+          "text": "It was a company that's developed touch sensitive sensors for food labels.",
+          "start": 134.77,
+          "end": 139.41
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Hmm. It's a special sort of label on the food package.",
+          "start": 139.77,
+          "end": 144.25
+        },
+        {
+          "speaker": "MARIE",
+          "text": "When the label's smooth, the food is fresh.",
+          "start": 145.14,
+          "end": 147.78
+        },
+        {
+          "speaker": "MARIE",
+          "text": "And then when you can feel bumps on the label, that means the food's gone bad.",
+          "start": 148.22,
+          "end": 153.38
+        },
+        {
+          "speaker": "MARIE",
+          "text": "It started off as a project to help visually impaired people.",
+          "start": 154.34,
+          "end": 157.78
+        },
+        {
+          "speaker": "MARIE",
+          "text": "To know whether food was fit to eat or not.",
+          "start": 158.47,
+          "end": 160.59
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Interesting.",
+          "start": 161.23,
+          "end": 161.27
+        },
+        {
+          "speaker": "COLIN",
+          "text": "So just solid food?",
+          "start": 162.63,
+          "end": 164.27
+        },
+        {
+          "speaker": "MARIE",
+          "text": "No, things like milk and juice as well.",
+          "start": 164.79,
+          "end": 168.11
+        },
+        {
+          "speaker": "MARIE",
+          "text": "But actually I thought it might be really good for drug storage in hospitals and pharmacies.",
+          "start": 168.99,
+          "end": 174.87,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Right.",
+          "start": 175.35,
+          "end": 175.59
+        },
+        {
+          "speaker": "COLIN",
+          "text": "And coming back to food, maybe it would be possible to use it for other things besides freshness.",
+          "start": 176.51,
+          "end": 182.79
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Like how many kilograms a joint of meat is, for example?",
+          "start": 183.41,
+          "end": 186.85,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Yes, there's all sorts of possibilities.",
+          "start": 187.61,
+          "end": 190.25
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 194.43,
+          "end": 200.83
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 231.59,
+          "end": 235.35
+        },
+        {
+          "speaker": "COLIN",
+          "text": "I was reading an article about food trends, predicting how eating habits might change in the next few years.",
+          "start": 239.14,
+          "end": 246.01
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Oh, things like more focus on local products.",
+          "start": 246.73,
+          "end": 250.33
+        },
+        {
+          "speaker": "MARIE",
+          "text": "That seems so obvious, but the shops are still full of imported foods.",
+          "start": 251.41,
+          "end": 256.09
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Yes, they need to be more proactive to address that, and somehow motivate consumers to change, yes.",
+          "start": 256.45,
+          "end": 263.37,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "One thing everyone's aware of is the need for a reduction in unnecessary packaging, but just about everything you buy in supermarkets is still covered in plastic.",
+          "start": 264.04,
+          "end": 274.96
+        },
+        {
+          "speaker": "COLIN",
+          "text": "The government needs to do something about it.",
+          "start": 275.82,
+          "end": 278.37,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Absolutely.",
+          "start": 279.09,
+          "end": 279.13
+        },
+        {
+          "speaker": "MARIE",
+          "text": "It's got to change.",
+          "start": 279.93,
+          "end": 281.09
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Do you think there'll be more interest in gluten and lactose free food?",
+          "start": 282.17,
+          "end": 287.33
+        },
+        {
+          "speaker": "MARIE",
+          "text": "For people with allergies or food intolerances.",
+          "start": 288.0,
+          "end": 290.68
+        },
+        {
+          "speaker": "MARIE",
+          "text": "I don't know, lots of people I know have been buying that type of food for years now.",
+          "start": 292.0,
+          "end": 298.04,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yes, even if they haven't been diagnosed with an allergy.",
+          "start": 298.28,
+          "end": 301.52
+        },
+        {
+          "speaker": "MARIE",
+          "text": "That's right.",
+          "start": 301.92,
+          "end": 302.44
+        },
+        {
+          "speaker": "MARIE",
+          "text": "One thing I've noticed is the number of branded products related to celebrity chefs.",
+          "start": 303.42,
+          "end": 310.02
+        },
+        {
+          "speaker": "MARIE",
+          "text": "People watch them cooking on TV.",
+          "start": 310.46,
+          "end": 312.42
+        },
+        {
+          "speaker": "MARIE",
+          "text": "And then buy things like spice mixes or frozen foods with the chef's name on.",
+          "start": 313.02,
+          "end": 318.46
+        },
+        {
+          "speaker": "MARIE",
+          "text": "I bought something like that once, but I won't again.",
+          "start": 319.18,
+          "end": 322.42
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yeah, I bought a ready made spice mix for chicken, which was supposed to be used by a chef I'd seen on television.",
+          "start": 322.9,
+          "end": 330.34
+        },
+        {
+          "speaker": "COLIN",
+          "text": "And it didn't actually taste of anything.",
+          "start": 331.09,
+          "end": 333.61,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Hmm.",
+          "start": 334.05,
+          "end": 334.25
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Did the article mention ghost kitchens used to produce takeaway food?",
+          "start": 335.29,
+          "end": 340.13
+        },
+        {
+          "speaker": "COLIN",
+          "text": "No, what are they?",
+          "start": 340.69,
+          "end": 341.93
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Well, they might have the name of a restaurant, but actually they're a cooking facility just for delivery meals.",
+          "start": 342.53,
+          "end": 349.49
+        },
+        {
+          "speaker": "MARIE",
+          "text": "The public don't ever go there.",
+          "start": 349.93,
+          "end": 351.85
+        },
+        {
+          "speaker": "MARIE",
+          "text": "But people aren't aware of that, it's all kept very quiet.",
+          "start": 352.54,
+          "end": 356.02,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "So, people don't realize the food's not actually from the restaurant?",
+          "start": 356.66,
+          "end": 361.28
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Right.",
+          "start": 361.28,
+          "end": 361.7
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Hmm.",
+          "start": 362.26,
+          "end": 362.46
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Did you know more and more people are using all sorts of different mushrooms now to treat different health concerns, uh, things like heart problems.",
+          "start": 363.56,
+          "end": 373.04
+        },
+        {
+          "speaker": "MARIE",
+          "text": "Hmm, they might be taking a big risk there.",
+          "start": 373.9,
+          "end": 377.18,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yes, it's hard to know which varieties are safe to eat.",
+          "start": 377.58,
+          "end": 381.14
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Anyway, maybe now we should...",
+          "start": 382.42,
+          "end": 385.37
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 385.37,
+          "end": 389.5
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 3.",
+          "start": 390.38,
+          "end": 394.54
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO things did Colin find most satisfying about his bread reuse project?",
+              "answer": [
+                "B",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "receiving support from local restaurants"
+                },
+                {
+                  "letter": "B",
+                  "text": "finding a good way to prevent waste"
+                },
+                {
+                  "letter": "C",
+                  "text": "overcoming problems in a basic process"
+                },
+                {
+                  "letter": "D",
+                  "text": "experimenting with designs and colours"
+                },
+                {
+                  "letter": "E",
+                  "text": "learning how to apply 3-D printing"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Yeah, I'd used that before, but in this project, I had time to play around with different patterns for the biscuits, and finding how I could add fruit and vegetables to make them a more appetizing color."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO ways do the students agree that touch-sensitive sensors for food labels could be developed in future?",
+              "answer": [
+                "A",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "for use on medical products"
+                },
+                {
+                  "letter": "B",
+                  "text": "to show that food is no longer fit to eat"
+                },
+                {
+                  "letter": "C",
+                  "text": "for use with drinks as well as foods"
+                },
+                {
+                  "letter": "D",
+                  "text": "to provide applications for blind people"
+                },
+                {
+                  "letter": "E",
+                  "text": "to indicate the weight of certain foods"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "But actually I thought it might be really good for drug storage in hospitals and pharmacies."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "What is the students' opinion about each of the following food trends?\nOpinions\nChoose the correct letter, A–H, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "This is only relevant to young people."
+            },
+            {
+              "letter": "B",
+              "text": "This may have disappointing results."
+            },
+            {
+              "letter": "C",
+              "text": "This already seems to be widespread."
+            },
+            {
+              "letter": "D",
+              "text": "Retailers should do more to encourage this."
+            },
+            {
+              "letter": "E",
+              "text": "More financial support is needed for this."
+            },
+            {
+              "letter": "F",
+              "text": "Most people know little about this."
+            },
+            {
+              "letter": "G",
+              "text": "There should be stricter regulations about this."
+            },
+            {
+              "letter": "H",
+              "text": "This could be dangerous."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Use of local products",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, they need to be more proactive to address that, and somehow motivate consumers to change, yes."
+            },
+            {
+              "number": 26,
+              "text": "Reduction in unnecessary packaging",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The government needs to do something about it."
+            },
+            {
+              "number": 27,
+              "text": "Gluten-free and lactose-free food",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I don't know, lots of people I know have been buying that type of food for years now."
+            },
+            {
+              "number": 28,
+              "text": "Use of branded products related to celebrity chefs",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And it didn't actually taste of anything."
+            },
+            {
+              "number": 29,
+              "text": "Development of 'ghost kitchens' for takeaway food",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But people aren't aware of that, it's all kept very quiet."
+            },
+            {
+              "number": 30,
+              "text": "Use of mushrooms for common health concerns",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Hmm, they might be taking a big risk there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-19-academic-listening-test-1-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a19/a19t1l4.mp3",
+      "audio_duration": 437.212494,
+      "transcript": "The Céide Fields: A Neolithic Site in Ireland\n\nANNOUNCER: Part 4, you will hear an archaeology student giving a presentation on an important site in Ireland called the Céide Fields. First you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: For my presentation today, I'm going to talk about the Céide Fields in the northwest of Ireland, one of the largest Neolithic sites in the world. I recently visited this site and observed the work that is currently being done by a team of archaeologists there. The site was first discovered in the 1930s by a local teacher, Patrick Caulfield. He noticed that when local people were digging in the bog, they were constantly hitting against what seemed to be rows of stones. He realized that these must be {{walls}}[[31]], and that they must be thousands of years old for them to predate the bog which subsequently grew over them. He wrote to the National Museum in Dublin to ask them to investigate, but no one took him seriously. It wasn't until 40 years later, when Patrick Caulfield's {{son}}[[32]] Seamus, who had become an archaeologist by then, began to explore further. He inserted iron probes into the bog, to map the formation of the stones. A traditional method which local people had always used for finding {{fuel}}[[33]] buried in the bog for thousands of years. Carbon dating later proved that the site was over 5,000 years old, and was the largest Neolithic site in Ireland. Thanks to the bog which covers the area, the remains of the settlement at Céide fields, which is over 5,000 years old, are extremely well preserved. A bog is 90% water, its soil so saturated that when the grasses and heathers that grow on its surface die, they don't fully decay, but accumulate in layers. Objects remain so well preserved in these conditions because of the acidity of the peat, and the deficiency of {{oxygen}}[[34]]. At least 175 days of rain a year are required for this to happen. This part of Ireland gets an average of 225 days. The Neolithic farmers at Céide would have enjoyed several centuries of relative peace and stability. Neolithic farmers generally lived in larger communities than their predecessors. With a number of houses built around a community building. As they lived in permanent settlements, Neolithic farmers were able to build bigger houses. These weren't round as people often assume, but {{rectangular}}[[35]], with a small hole in the roof that allowed smoke to escape. This is one of many innovations, and indicates that the Neolithic farmers were the first people to cook indoors. Another new technology that Neolithic settlers brought to Ireland was pottery. Fragments of Neolithic pots have been found in Céide and elsewhere in Ireland. The pots were used for many things, as well as for storing food. Pots were filled with a small amount of fat, and when this was set alight, they served as {{lamps}}[[36]]. It's thought that the Céide fields were mainly used as paddocks for animals to graze in. Evidence from the Céide fields suggests that each plot of land was of a suitable size, to sustain an extended {{family}}[[37]]. Uh. They may have used a system of rotational grazing in order to prevent overgrazing and to allow for plant recovery and regrowth. This must have been a year-round activity, as no structures have been found which would have been used to shelter animals in the {{winter}}[[38]]. However, archaeologists believe that this way of life at Céide ceased abruptly. Why was this? Well, several factors may have contributed to the changing circumstances. The {{soil}}[[39]] would have become less productive, and led to the abandonment of farming. The crop rotation system was partly responsible for this, as it would have been very intensive and was not sustainable. But there were also climatic pressures too. The farmers at Céide would have enjoyed a relatively dry period, but this began to change, and the conditions became wetter as there was a lot more {{rain}}[[40]]. It was these conditions that encouraged the bog to form over the area, which survives today. So now I'd like to show you some...\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear an archaeology student giving a presentation on an important site in Ireland called the Céide Fields.",
+          "start": 0.25,
+          "end": 9.13
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First you have some time to look at questions 31 to 40.",
+          "start": 10.53,
+          "end": 14.45
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 80.02,
+          "end": 84.06
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For my presentation today, I'm going to talk about the Céide Fields in the northwest of Ireland, one of the largest Neolithic sites in the world.",
+          "start": 87.97,
+          "end": 99.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I recently visited this site and observed the work that is currently being done by a team of archaeologists there.",
+          "start": 100.17,
+          "end": 106.61
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The site was first discovered in the 1930s by a local teacher, Patrick Caulfield.",
+          "start": 107.33,
+          "end": 113.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He noticed that when local people were digging in the bog, they were constantly hitting against what seemed to be rows of stones.",
+          "start": 114.21,
+          "end": 121.65
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He realized that these must be walls, and that they must be thousands of years old for them to predate the bog which subsequently grew over them.",
+          "start": 123.1,
+          "end": 132.1,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He wrote to the National Museum in Dublin to ask them to investigate, but no one took him seriously.",
+          "start": 133.36,
+          "end": 139.2
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It wasn't until 40 years later, when Patrick Caulfield's son Seamus, who had become an archaeologist by then, began to explore further.",
+          "start": 140.08,
+          "end": 149.58,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He inserted iron probes into the bog, to map the formation of the stones.",
+          "start": 150.74,
+          "end": 155.86
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A traditional method which local people had always used for finding fuel buried in the bog for thousands of years.",
+          "start": 156.8,
+          "end": 163.08,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Carbon dating later proved that the site was over 5,000 years old, and was the largest Neolithic site in Ireland.",
+          "start": 164.55,
+          "end": 173.27
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Thanks to the bog which covers the area, the remains of the settlement at Céide fields, which is over 5,000 years old, are extremely well preserved.",
+          "start": 174.82,
+          "end": 184.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A bog is 90% water, its soil so saturated that when the grasses and heathers that grow on its surface die, they don't fully decay, but accumulate in layers.",
+          "start": 186.05,
+          "end": 198.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Objects remain so well preserved in these conditions because of the acidity of the peat, and the deficiency of oxygen.",
+          "start": 199.83,
+          "end": 206.43,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "At least 175 days of rain a year are required for this to happen.",
+          "start": 207.43,
+          "end": 212.67
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This part of Ireland gets an average of 225 days.",
+          "start": 213.52,
+          "end": 217.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The Neolithic farmers at Céide would have enjoyed several centuries of relative peace and stability.",
+          "start": 223.89,
+          "end": 229.28
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Neolithic farmers generally lived in larger communities than their predecessors.",
+          "start": 230.6,
+          "end": 234.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "With a number of houses built around a community building.",
+          "start": 235.29,
+          "end": 238.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As they lived in permanent settlements, Neolithic farmers were able to build bigger houses.",
+          "start": 239.45,
+          "end": 244.85
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These weren't round as people often assume, but rectangular, with a small hole in the roof that allowed smoke to escape.",
+          "start": 246.16,
+          "end": 253.92,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is one of many innovations, and indicates that the Neolithic farmers were the first people to cook indoors.",
+          "start": 255.31,
+          "end": 262.11
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Another new technology that Neolithic settlers brought to Ireland was pottery.",
+          "start": 263.99,
+          "end": 267.83
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Fragments of Neolithic pots have been found in Céide and elsewhere in Ireland.",
+          "start": 269.07,
+          "end": 273.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The pots were used for many things, as well as for storing food.",
+          "start": 274.48,
+          "end": 278.35
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Pots were filled with a small amount of fat, and when this was set alight, they served as lamps.",
+          "start": 279.15,
+          "end": 285.07,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's thought that the Céide fields were mainly used as paddocks for animals to graze in.",
+          "start": 286.69,
+          "end": 292.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Evidence from the Céide fields suggests that each plot of land was of a suitable size, to sustain an extended family.",
+          "start": 293.57,
+          "end": 300.0,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Uh. They may have used a system of rotational grazing in order to prevent overgrazing and to allow for plant recovery and regrowth.",
+          "start": 301.28,
+          "end": 309.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This must have been a year-round activity, as no structures have been found which would have been used to shelter animals in the winter.",
+          "start": 310.97,
+          "end": 317.25,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, archaeologists believe that this way of life at Céide ceased abruptly.",
+          "start": 318.77,
+          "end": 324.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Why was this?",
+          "start": 325.9,
+          "end": 326.86
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, several factors may have contributed to the changing circumstances.",
+          "start": 327.54,
+          "end": 331.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The soil would have become less productive, and led to the abandonment of farming.",
+          "start": 332.2,
+          "end": 336.72,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The crop rotation system was partly responsible for this, as it would have been very intensive and was not sustainable.",
+          "start": 337.56,
+          "end": 344.6
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But there were also climatic pressures too.",
+          "start": 345.56,
+          "end": 347.79
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The farmers at Céide would have enjoyed a relatively dry period, but this began to change, and the conditions became wetter as there was a lot more rain.",
+          "start": 348.23,
+          "end": 357.79,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It was these conditions that encouraged the bog to form over the area, which survives today.",
+          "start": 358.8,
+          "end": 364.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So now I'd like to show you some...",
+          "start": 365.72,
+          "end": 368.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 370.0,
+          "end": 372.74
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 373.58,
+          "end": 377.22
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Céide Fields</h4>\n<p>an important Neolithic archaeological site in the northwest of Ireland</p>\n<p>items  title</p>\n<p>items  title</p>\n<p>items  title</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "walls",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "walls"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "son",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "son"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "fuel",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "fuel"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "oxygen",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "oxygen"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "rectangular",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "rectangular"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "lamps",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "lamps"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "family",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "family"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "winter",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "winter"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "soil",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "soil"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "rain",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "rain"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

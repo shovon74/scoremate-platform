@@ -1,0 +1,2409 @@
+{
+  "title": "Cambridge IELTS 17 Academic Listening Test 3",
+  "slug": "cambridge-ielts-17-academic-listening-test-3",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 17",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-3-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t3l1.mp3",
+      "audio_duration": 377.521111,
+      "transcript": "Advice on Surfing Holidays\n\nANNOUNCER: Part 1, you will hear a man called Jack giving advice to a friend about surfing holidays. First, you have some time to look at questions 1 to 6. Now listen carefully and answer questions 1 to 6.\n\nWOMAN: Jack, I'm thinking of taking the kids to the seaside on a surfing holiday this summer, and I wanted to ask your advice, as I know you're such an expert.\n\nJACK: Well, I don't know about that. But yes, I've done a bit of surfing over the years. I'd thoroughly recommend it. I think it's the kind of holiday all the {{family}}[[1]] can enjoy together. The thing about surfing is that it's great for all ages and all abilities. My youngest started when he was only 3.\n\nWOMAN: Wow! But it's quite physically demanding, isn't it? I've heard you need to be pretty fit.\n\nJACK: {{Yes, you'll certainly learn more quickly, and won't tire as easily.}}[[2]]\n\nWOMAN: Well, that should be OK for us. You've been surfing a few times in Ireland, haven't you?\n\nJACK: Yes, there's some great surfing there, which people don't always realize.\n\nWOMAN: And which locations would you recommend? There seem to be quite a few.\n\nJACK: Yes, there are loads. Last year we went to County Donegal. There are several great places to surf there.\n\nWOMAN: What about in County Clare? I read that's also really good for surfing.\n\nJACK: Yes, it is. I've been there a few times. Most people go to Lahinch. My kids love it there, the waves aren't too challenging, and the town is very lively.\n\nWOMAN: Are there good hotels there?\n\nJACK: {{Yes, some very nice ones.}}[[3]] And there are also a few basic hostels and camp sites. It's great if you need lessons, as the surf schools are excellent.\n\nWOMAN: Sounds good.\n\nJACK: Yes, and there's lots to see in the area. Like those well-known cliffs, I've forgotten the name of them.\n\nWOMAN: Oh, don't worry, I can look them up.\n\nJACK: I've also been surfing in County Mayo. Which is less well known for surfing, but we had a really good time. That was a few years ago, when the kids were younger. There's a good surf school at {{Carrowniskey}}[[4]] beach.\n\nWOMAN: How do you spell that?\n\nJACK: CARROWNISKEY.\n\nWOMAN: OK.\n\nJACK: I put the kids into the surf camp they run during the summer for 10 to 16 year olds.\n\nWOMAN: Oh, right. How long was that for?\n\nJACK: 3 hours every day for a {{week}}[[5]]. It was perfect. They were so tired out after that.\n\nWOMAN: I can imagine.\n\nJACK: One thing we did while the kids were surfing was to rent some kayaks to have a look around the {{bay}}[[6]], which is nearby. It's really beautiful.\n\nWOMAN: Oh, I'd love to do that.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 7 to 10. Now listen and answer questions 7 to 10.\n\nWOMAN: Now, the only time I went to Ireland, it rained practically every day.\n\nJACK: Hmm. Yes, that can be a problem, but you can surf in the rain, you know.\n\nWOMAN: It doesn't have the same appeal somehow.\n\nJACK: Well, the weather's been fine the last couple of years when I've been there, but actually it tends to rain more in August than in the spring or autumn. {{September}}[[7]]'s my favorite month, because the water is warmer then.\n\nWOMAN: The only problem is that the kids are back to school then.\n\nJACK: I know, but one good thing about Irish summers is that it doesn't get too hot. The average temperature is about {{19}}[[8]] degrees, and it usually doesn't go above 25 degrees.\n\nWOMAN: That sounds all right. Now what about costs?\n\nJACK: Surfing is a pretty cheap holiday really, the only cost is the hire of equipment. You can expect to pay a daily rate of about €{{30}}[[9]] for the hire of a wetsuit and board, but you can save about €40 if you hire by the week.\n\nWOMAN: That's not too bad.\n\nJACK: No, it's important to make sure you get good quality wetsuits. You'll all get too cold if you don't, and make sure you also get {{boots}}[[10]]. They keep your feet warm, and it's easier to surf with them on too.\n\nWOMAN: OK, well, thanks very much for that.\n\nANNOUNCER: That is the end of part 1. You now have half a minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1, you will hear a man called Jack giving advice to a friend about surfing holidays.",
+          "start": 0.23,
+          "end": 6.91
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 6.",
+          "start": 7.91,
+          "end": 11.63
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 6.",
+          "start": 42.28,
+          "end": 46.12
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Jack, I'm thinking of taking the kids to the seaside on a surfing holiday this summer, and I wanted to ask your advice, as I know you're such an expert.",
+          "start": 50.44,
+          "end": 61.36
+        },
+        {
+          "speaker": "JACK",
+          "text": "Well, I don't know about that.",
+          "start": 61.46,
+          "end": 63.2
+        },
+        {
+          "speaker": "JACK",
+          "text": "But yes, I've done a bit of surfing over the years.",
+          "start": 63.3,
+          "end": 66.32
+        },
+        {
+          "speaker": "JACK",
+          "text": "I'd thoroughly recommend it.",
+          "start": 66.42,
+          "end": 68.64
+        },
+        {
+          "speaker": "JACK",
+          "text": "I think it's the kind of holiday all the family can enjoy together.",
+          "start": 68.74,
+          "end": 72.84,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "JACK",
+          "text": "The thing about surfing is that it's great for all ages and all abilities.",
+          "start": 72.94,
+          "end": 78.33
+        },
+        {
+          "speaker": "JACK",
+          "text": "My youngest started when he was only 3.",
+          "start": 78.43,
+          "end": 81.37
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Wow!",
+          "start": 81.47,
+          "end": 82.09
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But it's quite physically demanding, isn't it?",
+          "start": 82.19,
+          "end": 86.38
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I've heard you need to be pretty fit.",
+          "start": 86.48,
+          "end": 88.9
+        },
+        {
+          "speaker": "JACK",
+          "text": "Yes, you'll certainly learn more quickly, and won't tire as easily.",
+          "start": 89.0,
+          "end": 93.46,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Well, that should be OK for us.",
+          "start": 93.56,
+          "end": 96.38
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "You've been surfing a few times in Ireland, haven't you?",
+          "start": 96.48,
+          "end": 100.5
+        },
+        {
+          "speaker": "JACK",
+          "text": "Yes, there's some great surfing there, which people don't always realize.",
+          "start": 100.6,
+          "end": 105.42
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And which locations would you recommend?",
+          "start": 105.52,
+          "end": 108.91
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "There seem to be quite a few.",
+          "start": 109.01,
+          "end": 111.03
+        },
+        {
+          "speaker": "JACK",
+          "text": "Yes, there are loads.",
+          "start": 111.13,
+          "end": 112.47
+        },
+        {
+          "speaker": "JACK",
+          "text": "Last year we went to County Donegal.",
+          "start": 112.57,
+          "end": 115.15
+        },
+        {
+          "speaker": "JACK",
+          "text": "There are several great places to surf there.",
+          "start": 115.25,
+          "end": 118.15
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "What about in County Clare?",
+          "start": 118.25,
+          "end": 121.02
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I read that's also really good for surfing.",
+          "start": 121.12,
+          "end": 124.42
+        },
+        {
+          "speaker": "JACK",
+          "text": "Yes, it is.",
+          "start": 124.52,
+          "end": 125.94
+        },
+        {
+          "speaker": "JACK",
+          "text": "I've been there a few times.",
+          "start": 126.04,
+          "end": 127.54
+        },
+        {
+          "speaker": "JACK",
+          "text": "Most people go to Lahinch.",
+          "start": 127.64,
+          "end": 129.66
+        },
+        {
+          "speaker": "JACK",
+          "text": "My kids love it there, the waves aren't too challenging, and the town is very lively.",
+          "start": 129.76,
+          "end": 135.14
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Are there good hotels there?",
+          "start": 135.24,
+          "end": 137.66
+        },
+        {
+          "speaker": "JACK",
+          "text": "Yes, some very nice ones.",
+          "start": 137.76,
+          "end": 140.06,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "JACK",
+          "text": "And there are also a few basic hostels and camp sites.",
+          "start": 140.16,
+          "end": 144.04
+        },
+        {
+          "speaker": "JACK",
+          "text": "It's great if you need lessons, as the surf schools are excellent.",
+          "start": 144.14,
+          "end": 148.16
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Sounds good.",
+          "start": 148.26,
+          "end": 149.64
+        },
+        {
+          "speaker": "JACK",
+          "text": "Yes, and there's lots to see in the area.",
+          "start": 149.74,
+          "end": 152.56
+        },
+        {
+          "speaker": "JACK",
+          "text": "Like those well-known cliffs, I've forgotten the name of them.",
+          "start": 152.66,
+          "end": 156.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, don't worry, I can look them up.",
+          "start": 156.66,
+          "end": 159.4
+        },
+        {
+          "speaker": "JACK",
+          "text": "I've also been surfing in County Mayo.",
+          "start": 159.5,
+          "end": 162.36
+        },
+        {
+          "speaker": "JACK",
+          "text": "Which is less well known for surfing, but we had a really good time.",
+          "start": 162.46,
+          "end": 166.68
+        },
+        {
+          "speaker": "JACK",
+          "text": "That was a few years ago, when the kids were younger.",
+          "start": 166.78,
+          "end": 170.0
+        },
+        {
+          "speaker": "JACK",
+          "text": "There's a good surf school at Carrowniskey beach.",
+          "start": 170.1,
+          "end": 173.64,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "How do you spell that?",
+          "start": 173.74,
+          "end": 175.39
+        },
+        {
+          "speaker": "JACK",
+          "text": "CARROWNISKEY.",
+          "start": 175.49,
+          "end": 183.79
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK.",
+          "start": 183.89,
+          "end": 186.71
+        },
+        {
+          "speaker": "JACK",
+          "text": "I put the kids into the surf camp they run during the summer for 10 to 16 year olds.",
+          "start": 186.81,
+          "end": 192.59
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, right.",
+          "start": 192.69,
+          "end": 193.83
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "How long was that for?",
+          "start": 193.93,
+          "end": 195.92
+        },
+        {
+          "speaker": "JACK",
+          "text": "3 hours every day for a week.",
+          "start": 196.02,
+          "end": 198.4,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "JACK",
+          "text": "It was perfect.",
+          "start": 198.5,
+          "end": 199.68
+        },
+        {
+          "speaker": "JACK",
+          "text": "They were so tired out after that.",
+          "start": 199.78,
+          "end": 202.36
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I can imagine.",
+          "start": 202.46,
+          "end": 203.44
+        },
+        {
+          "speaker": "JACK",
+          "text": "One thing we did while the kids were surfing was to rent some kayaks to have a look around the bay, which is nearby.",
+          "start": 203.54,
+          "end": 211.47,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "JACK",
+          "text": "It's really beautiful.",
+          "start": 211.57,
+          "end": 212.83
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, I'd love to do that.",
+          "start": 212.93,
+          "end": 215.27
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+          "start": 219.22,
+          "end": 224.86
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 7 to 10.",
+          "start": 245.22,
+          "end": 248.22
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Now, the only time I went to Ireland, it rained practically every day.",
+          "start": 252.17,
+          "end": 256.64
+        },
+        {
+          "speaker": "JACK",
+          "text": "Hmm. Yes, that can be a problem, but you can surf in the rain, you know.",
+          "start": 256.74,
+          "end": 261.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It doesn't have the same appeal somehow.",
+          "start": 261.66,
+          "end": 264.38
+        },
+        {
+          "speaker": "JACK",
+          "text": "Well, the weather's been fine the last couple of years when I've been there, but actually it tends to rain more in August than in the spring or autumn.",
+          "start": 264.48,
+          "end": 273.98
+        },
+        {
+          "speaker": "JACK",
+          "text": "September's my favorite month, because the water is warmer then.",
+          "start": 274.08,
+          "end": 278.48,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The only problem is that the kids are back to school then.",
+          "start": 278.58,
+          "end": 282.44
+        },
+        {
+          "speaker": "JACK",
+          "text": "I know, but one good thing about Irish summers is that it doesn't get too hot.",
+          "start": 282.54,
+          "end": 288.0
+        },
+        {
+          "speaker": "JACK",
+          "text": "The average temperature is about 19 degrees, and it usually doesn't go above 25 degrees.",
+          "start": 288.1,
+          "end": 295.88,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That sounds all right.",
+          "start": 295.98,
+          "end": 297.4
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Now what about costs?",
+          "start": 297.5,
+          "end": 299.84
+        },
+        {
+          "speaker": "JACK",
+          "text": "Surfing is a pretty cheap holiday really, the only cost is the hire of equipment.",
+          "start": 299.94,
+          "end": 305.6
+        },
+        {
+          "speaker": "JACK",
+          "text": "You can expect to pay a daily rate of about €30 for the hire of a wetsuit and board, but you can save about €40 if you hire by the week.",
+          "start": 305.7,
+          "end": 317.16,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That's not too bad.",
+          "start": 317.26,
+          "end": 318.75
+        },
+        {
+          "speaker": "JACK",
+          "text": "No, it's important to make sure you get good quality wetsuits.",
+          "start": 318.85,
+          "end": 323.43
+        },
+        {
+          "speaker": "JACK",
+          "text": "You'll all get too cold if you don't, and make sure you also get boots.",
+          "start": 323.53,
+          "end": 328.87,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "JACK",
+          "text": "They keep your feet warm, and it's easier to surf with them on too.",
+          "start": 328.97,
+          "end": 333.71
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, well, thanks very much for that.",
+          "start": 333.81,
+          "end": 337.07
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 341.52,
+          "end": 343.2
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 1.",
+          "start": 343.8,
+          "end": 347.52
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Advice on surfing holidays</h4>\n<p><strong>Jack's advice</strong></p>\n<ul>\n<li>Recommends surfing for [[1]] holidays in the summer</li>\n<li>Need to be quite [[2]]</li>\n</ul>\n<p><strong>Irish surfing locations</strong></p>\n<ul>\n<li>Lahinch has some good quality [[3]] and surf schoolsThere are famous cliffs nearby                        </li>\n<li>Good surf school at [[4]] beach          Surf camp lasts for one [[5]]            Can also explore the local [[6]] by kayak</li>\n</ul>\n<p><strong>Weather</strong></p>\n<ul>\n<li>Best month to go: [[7]]</li>\n<li>Average temperature in summer: approx. [[8]] degrees</li>\n</ul>\n<p><strong>Costs</strong></p>\n<ul>\n<li>Wetsuit and surfboard: [[9]] euros per dayAlso advisable to hire [[10]] for warmth   </li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "family",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "family"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "fit",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, you'll certainly learn more quickly, and won't tire as easily."
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "hotels",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, some very nice ones."
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "Carrowniskey",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Carrowniskey"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "week",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "week"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "bay",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "bay"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "September",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "September"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "19",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "nineteen"
+              ],
+              "answer_location": "19"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "30",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "thirty"
+              ],
+              "answer_location": "30"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "boots",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "boots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-3-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t3l2.mp3",
+      "audio_duration": 449.771111,
+      "transcript": "Childcare Services\n\nANNOUNCER: Part 2, you will hear the manager of a childcare service at a primary school talking to parents at an open day about the school's childcare service offered before and after school. First, you have some time to look at questions 11 to 15. Now listen carefully and answer questions 11 to 15.\n\nMRS CARTER: Good afternoon. My name's Mrs Carter, and I run the before and after school extended hours childcare service. I hope you've had a chance to have a good look around the school, and talk to staff and pupils. I know that many of you are interested in using our childcare service when your child joins the school, and perhaps you already know something about it, but for those that don't, I'll go through the main details now. We offer child care for children from the ages of 4 to 11, both before and after school. I know that many parents who work find this service invaluable. You can leave your child with us, safe in the knowledge that they will be extremely well cared for. {{We are insured to provide care for up to 70 children, although we rarely have this many attending at any one session.}}[[11]] {{I think we generally expect around 50 to 60 children for the afternoon sessions.}}[[12]] And about half that number for the breakfast sessions, although we currently do have 70 children registered with us, not all of these attend every day. It's 10 years since we began offering an extended hours service, and we've come a long way during that time. When we first opened, we only had about 20 children attending regularly. {{We try to keep our costs as low as we can, and we think we provide very good value for money. For the afternoon sessions, which run from 3.30 until 6 p.m., it's £7.20.}}[[13]] But if you prefer, you can pay for one hour only, which costs £3.50, or two hours which costs £5.70. The cost of the child care includes food and snacks. They'll be given breakfast in the morning, and in the afternoon, a healthy snack as soon as they finish school. {{At 5 pm, children are given something more substantial, such as pasta or a casserole.}}[[14]] Please inform us of any allergies that your child might have. And we'll make sure they're offered a suitable alternative. As you may know, the childcare service runs through the school holidays from 8:00 am to 6:00 pm. We offer a really varied and exciting program to keep the children entertained. We don't want them to feel as if they are still at school. {{It will also feel different because they'll get the chance to make new friends with children from other schools.}}[[15]] Spaces are available for them, because a lot of our term time children don't always attend during the holiday. In the past, parents have asked if children over the age of 11 are allowed to come with their younger brothers and sisters, but I'm afraid we're unable to do this. Because of the type of insurance we have.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 16 to 20. Now listen and answer questions 16 to 20.\n\nMRS CARTER: So now let me tell you about some of the activities that your child can do during the after-school sessions, as well as being able to use the playground equipment, computers, and the library. There is usually at least one special activity that children can do each day. For example, Spanish. We have a specialist teacher coming in every Thursday. To give a basic introduction to the language through games and songs. She does two sessions: one for the over 8s, and one for the younger children. {{This is the only activity which we have to make an extra charge for, but it's well worth it.}}[[16]] Once a week the children have the opportunity to do some music. We're very lucky that one of our staff is a member of a folk band. On Mondays, she teaches singing and percussion to groups of children. {{We do rely on parental support for this, so if any of you sing or play an instrument, and would be prepared to help out at these sessions, we'd be delighted.}}[[17]] Painting continues to be one of the most popular activities. {{To begin with, we weren't keen on offering this because of the extra mess involved, but children kept asking if they could do some art.}}[[18]] And so we finally gave in. Art is great for helping the children to relax after working hard at school all day. {{Yoga is something that we've been meaning to introduce for some time, but haven't been able to find anyone available to teach it until now, that is.}}[[19]] So we'll see how this goes. Hopefully, children will benefit in all sorts of ways from this. Cooking is another popular activity. They make a different sort of cake or pizza or bread each week, although the younger children love doing it. {{We found that the mess was just too much, so we've decided to restrict this to the over 8s, as they are better able to clean up after themselves.}}[[20]]\n\nANNOUNCER: That is the end of part 2. You now have half a minute to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear the manager of a childcare service at a primary school talking to parents at an open day about the school's childcare service offered before and after school.",
+          "start": 0.27,
+          "end": 13.15
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 15.",
+          "start": 14.23,
+          "end": 17.43
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 15.",
+          "start": 53.09,
+          "end": 56.81
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Good afternoon.",
+          "start": 60.68,
+          "end": 60.96
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "My name's Mrs Carter, and I run the before and after school extended hours childcare service.",
+          "start": 61.06,
+          "end": 68.0
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "I hope you've had a chance to have a good look around the school, and talk to staff and pupils.",
+          "start": 68.1,
+          "end": 73.72
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "I know that many of you are interested in using our childcare service when your child joins the school, and perhaps you already know something about it, but for those that don't, I'll go through the main details now.",
+          "start": 73.82,
+          "end": 88.18
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We offer child care for children from the ages of 4 to 11, both before and after school.",
+          "start": 88.28,
+          "end": 95.7
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "I know that many parents who work find this service invaluable.",
+          "start": 95.8,
+          "end": 100.57
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "You can leave your child with us, safe in the knowledge that they will be extremely well cared for.",
+          "start": 100.67,
+          "end": 107.17
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We are insured to provide care for up to 70 children, although we rarely have this many attending at any one session.",
+          "start": 107.27,
+          "end": 116.0,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "I think we generally expect around 50 to 60 children for the afternoon sessions.",
+          "start": 116.1,
+          "end": 122.2,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "And about half that number for the breakfast sessions, although we currently do have 70 children registered with us, not all of these attend every day.",
+          "start": 122.3,
+          "end": 133.89,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "It's 10 years since we began offering an extended hours service, and we've come a long way during that time.",
+          "start": 133.99,
+          "end": 141.49
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "When we first opened, we only had about 20 children attending regularly.",
+          "start": 141.59,
+          "end": 146.45
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We try to keep our costs as low as we can, and we think we provide very good value for money. For the afternoon sessions, which run from 3.30 until 6 p.m., it's £7.20.",
+          "start": 146.55,
+          "end": 160.66,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "But if you prefer, you can pay for one hour only, which costs £3.50, or two hours which costs £5.70.",
+          "start": 160.76,
+          "end": 170.62
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "The cost of the child care includes food and snacks.",
+          "start": 170.72,
+          "end": 175.36
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "They'll be given breakfast in the morning, and in the afternoon, a healthy snack as soon as they finish school.",
+          "start": 175.46,
+          "end": 182.56
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "At 5 pm, children are given something more substantial, such as pasta or a casserole.",
+          "start": 182.66,
+          "end": 189.68,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Please inform us of any allergies that your child might have.",
+          "start": 189.78,
+          "end": 194.48
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "And we'll make sure they're offered a suitable alternative.",
+          "start": 194.58,
+          "end": 198.03
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "As you may know, the childcare service runs through the school holidays from 8:00 am to 6:00 pm.",
+          "start": 198.13,
+          "end": 205.27
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We offer a really varied and exciting program to keep the children entertained.",
+          "start": 205.37,
+          "end": 211.11
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We don't want them to feel as if they are still at school.",
+          "start": 211.21,
+          "end": 214.53
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "It will also feel different because they'll get the chance to make new friends with children from other schools.",
+          "start": 214.63,
+          "end": 221.49,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Spaces are available for them, because a lot of our term time children don't always attend during the holiday.",
+          "start": 221.59,
+          "end": 228.72
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "In the past, parents have asked if children over the age of 11 are allowed to come with their younger brothers and sisters, but I'm afraid we're unable to do this.",
+          "start": 228.82,
+          "end": 240.07
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Because of the type of insurance we have.",
+          "start": 240.17,
+          "end": 242.7
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+          "start": 246.49,
+          "end": 252.37
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 16 to 20.",
+          "start": 277.91,
+          "end": 281.31
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "So now let me tell you about some of the activities that your child can do during the after-school sessions, as well as being able to use the playground equipment, computers, and the library.",
+          "start": 285.12,
+          "end": 297.12
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "There is usually at least one special activity that children can do each day.",
+          "start": 297.22,
+          "end": 302.27
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "For example, Spanish.",
+          "start": 302.37,
+          "end": 304.55
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We have a specialist teacher coming in every Thursday.",
+          "start": 304.65,
+          "end": 308.39
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "To give a basic introduction to the language through games and songs.",
+          "start": 308.49,
+          "end": 312.55
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "She does two sessions: one for the over 8s, and one for the younger children.",
+          "start": 312.65,
+          "end": 317.95
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "This is the only activity which we have to make an extra charge for, but it's well worth it.",
+          "start": 318.05,
+          "end": 325.25,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Once a week the children have the opportunity to do some music.",
+          "start": 325.35,
+          "end": 329.53
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We're very lucky that one of our staff is a member of a folk band.",
+          "start": 329.63,
+          "end": 334.36
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "On Mondays, she teaches singing and percussion to groups of children.",
+          "start": 334.46,
+          "end": 339.04
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We do rely on parental support for this, so if any of you sing or play an instrument, and would be prepared to help out at these sessions, we'd be delighted.",
+          "start": 339.14,
+          "end": 350.2,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Painting continues to be one of the most popular activities.",
+          "start": 350.3,
+          "end": 355.23
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "To begin with, we weren't keen on offering this because of the extra mess involved, but children kept asking if they could do some art.",
+          "start": 355.33,
+          "end": 364.35,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "And so we finally gave in.",
+          "start": 364.45,
+          "end": 366.49
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Art is great for helping the children to relax after working hard at school all day.",
+          "start": 366.59,
+          "end": 372.29
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Yoga is something that we've been meaning to introduce for some time, but haven't been able to find anyone available to teach it until now, that is.",
+          "start": 372.39,
+          "end": 382.27,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "So we'll see how this goes.",
+          "start": 382.37,
+          "end": 384.27
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Hopefully, children will benefit in all sorts of ways from this.",
+          "start": 384.37,
+          "end": 389.26
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "Cooking is another popular activity.",
+          "start": 389.36,
+          "end": 392.61
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "They make a different sort of cake or pizza or bread each week, although the younger children love doing it.",
+          "start": 392.71,
+          "end": 400.05
+        },
+        {
+          "speaker": "MRS CARTER",
+          "text": "We found that the mess was just too much, so we've decided to restrict this to the over 8s, as they are better able to clean up after themselves.",
+          "start": 400.15,
+          "end": 409.56,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 413.69,
+          "end": 415.29
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 2.",
+          "start": 416.05,
+          "end": 419.77
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_multiple",
+          "question_range": "11-12",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "numbers": [
+                11,
+                12
+              ],
+              "text": "Which TWO facts are given about the school’s extended hours childcare service?",
+              "answer": [
+                "B",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It started recently."
+                },
+                {
+                  "letter": "B",
+                  "text": "More children attend after school than before school."
+                },
+                {
+                  "letter": "C",
+                  "text": "An average of 50 children attend in the mornings."
+                },
+                {
+                  "letter": "D",
+                  "text": "A child cannot attend both the before and after school sessions."
+                },
+                {
+                  "letter": "E",
+                  "text": "The maximum number of children who can attend is 70."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We are insured to provide care for up to 70 children, although we rarely have this many attending at any one session."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_single",
+          "question_range": "13-15",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 13,
+              "text": "How much does childcare cost for a complete afternoon session per child?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "£3.50"
+                },
+                {
+                  "letter": "B",
+                  "text": "£5.70"
+                },
+                {
+                  "letter": "C",
+                  "text": "£7.20"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We try to keep our costs as low as we can, and we think we provide very good value for money. For the afternoon sessions, which run from 3.30 until 6 p.m., it's £7.20."
+            },
+            {
+              "number": 14,
+              "text": "What does the manager say about food?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Children with allergies should bring their own food."
+                },
+                {
+                  "letter": "B",
+                  "text": "Children may bring healthy snacks with them."
+                },
+                {
+                  "letter": "C",
+                  "text": "Children are given a proper meal at 5 p.m."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "At 5 pm, children are given something more substantial, such as pasta or a casserole."
+            },
+            {
+              "number": 15,
+              "text": "What is different about arrangements in the school holidays?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Children from other schools can attend."
+                },
+                {
+                  "letter": "B",
+                  "text": "Older children can attend."
+                },
+                {
+                  "letter": "C",
+                  "text": "A greater number of children can attend."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It will also feel different because they'll get the chance to make new friends with children from other schools."
+            }
+          ]
+        },
+        {
+          "group_id": "g4",
+          "type": "matching_information",
+          "question_range": "16-20",
+          "instructions": "What information is given about each of the following activities on offer?\nInformation\nChoose the correct letter, A–G, next to Questions 16–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "has limited availability"
+            },
+            {
+              "letter": "B",
+              "text": "is no longer available"
+            },
+            {
+              "letter": "C",
+              "text": "is for over 8s only"
+            },
+            {
+              "letter": "D",
+              "text": "requires help from parents"
+            },
+            {
+              "letter": "E",
+              "text": "involves an additional fee"
+            },
+            {
+              "letter": "F",
+              "text": "is a new activity"
+            },
+            {
+              "letter": "G",
+              "text": "was requested by children"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 16,
+              "text": "Spanish",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "This is the only activity which we have to make an extra charge for, but it's well worth it."
+            },
+            {
+              "number": 17,
+              "text": "Music",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We do rely on parental support for this, so if any of you sing or play an instrument, and would be prepared to help out at these sessions, we'd be delighted."
+            },
+            {
+              "number": 18,
+              "text": "Painting",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "To begin with, we weren't keen on offering this because of the extra mess involved, but children kept asking if they could do some art."
+            },
+            {
+              "number": 19,
+              "text": "Yoga",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yoga is something that we've been meaning to introduce for some time, but haven't been able to find anyone available to teach it until now, that is."
+            },
+            {
+              "number": 20,
+              "text": "Cooking",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We found that the mess was just too much, so we've decided to restrict this to the over 8s, as they are better able to clean up after themselves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-3-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t3l3.mp3",
+      "audio_duration": 452.171179,
+      "transcript": "Holly's Work Placement Tutorial\n\nANNOUNCER: Part 3, you will hear Holly, a student on an events management course, talking to her tutor about her work placement. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nHOLLY: Hello, Doctor Green. I'm here to talk to you about my work placement.\n\nTUTOR: Oh, yes, it's Holly, isn't it?\n\nHOLLY: Yes.\n\nTUTOR: So, which work placement have you chosen?\n\nHOLLY: I decided to go for the Orion Stadium placement. The event I'll be managing is one where I'm helping to set up a sports competition for primary school children.\n\nTUTOR: Yep, that's always a popular placement, even though it can be tougher than you think working with children.\n\nHOLLY: {{I know, but it's the fresh air that attracts me.}}[[21]] Organizing something indoors doesn't have the same appeal, even though it might be fun.\n\nTUTOR: OK, so obviously safety is going to be one of your key concerns for this event.\n\nHOLLY: Yes, I've already thought about that. I'll need to make sure none of the equipment's damaged.\n\nTUTOR: Uh. Well you'll be working with schools, so the equipment will be their responsibility. However, the grounds and what goes on there will be yours.\n\nHOLLY: Oh, I see. That'll include keeping everyone within the boundary once they're in their kit and on the field.\n\nTUTOR: Exactly. You'll need to inspect areas like changing rooms as well, for anything someone can trip over. {{But your main priority will be not to lose anyone.}}[[22]]\n\nHOLLY: Uh. Right. I'll need staff to help with that.\n\nTUTOR: And don't forget about the spectators.\n\nHOLLY: Hmm. I was thinking that many of them will be parents who could help run the event.\n\nTUTOR: I wouldn't rely on that. They'll be more interested in filming their children than volunteering.\n\nHOLLY: I'll need to make sure they don't interfere with events doing that.\n\nTUTOR: {{And that's not always easy, especially when a proud parent's trying to get a snap of their child,}}[[23]] and you want them to move elsewhere.\n\nHOLLY: OK, uh, what about the scheduling?\n\nTUTOR: With sporting events, there are all sorts of things that can alter the timetable. Like rain for instance, though so far we've always been lucky with that.\n\nHOLLY: Yeah, and I was thinking about what to do if someone got hurt as well. {{I know that last year that caused a terrible delay.}}[[24]]\n\nTUTOR: You have to be prepared for such things.\n\nHOLLY: Oh, what if a match ends in a draw? Do you let the teams keep going until someone wins?\n\nTUTOR: That'll be up to you, and again, you need to plan for it.\n\nHOLLY: Right.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nTUTOR: Now, the aim of your work placement is to give you the opportunity to develop the skills that an events manager needs. So, let's talk about those a bit.\n\nHOLLY: Well, I think my communication skills are pretty good. I can talk on the phone to people, and book venues, and that kind of thing.\n\nTUTOR: Good. Just remember, it isn't only about what you say. If you meet someone face to face and want to persuade them to be a sponsor, for example.\n\nHOLLY: {{Oh, I'll dress up for that, sure.}}[[25]]\n\nTUTOR: Good. Let's go on to think about your organizational skills. You're working in a very people-based industry, and that means things won't always go to plan.\n\nHOLLY: {{I guess it's being prepared to make changes that matters.}}[[26]]\n\nTUTOR: That's right. You may have to make an on-the-spot change to a timetable because of a problem you hadn't anticipated.\n\nHOLLY: Just do it! OK.\n\nTUTOR: How's your time management these days?\n\nHOLLY: I'm working on it. I'm certainly better when I have a deadline, which is why this work suits me.\n\nTUTOR: Yes, but it's how you respond as that deadline approaches.\n\nHOLLY: {{I know I've got to look calm, even if I'm in a panic.}}[[27]]\n\nTUTOR: Just think to yourself, no one must know I'm under pressure.\n\nHOLLY: Yeah, even though I'm multitasking like crazy.\n\nTUTOR: Another skill that events managers need is creativity. {{Often your client has what we call the big picture idea, but it's up to the events manager to think of all the fine points that go to making it work.}}[[28]]\n\nHOLLY: Right, so I need to listen carefully to that idea, and then fill in all the gaps.\n\nTUTOR: That's right, and you'll have a team working under you. So another key skill is leadership. Your team may have lots of ideas too, but you've got to make the ultimate choices. Do we have refreshments inside or out for example?\n\nHOLLY: Isn't it better to be democratic?\n\nTUTOR: It's a nice idea, but you have the ultimate responsibility. {{So believe in what you think best.}}[[29]] Be prepared to say yes, that's a good idea, but it won't work here.\n\nHOLLY: I see what you mean. What about the networking side of things? I know it's an area that a lot of students worry about, because we don't have much experience to offer others.\n\nTUTOR: But even without it, you can still be an interesting person with useful ideas. And the more people you impress, the better.\n\nHOLLY: I guess that will help me when I apply for a real job.\n\nTUTOR: Exactly. {{Think ahead, remember what your ambitions are.}}[[30]] And keep them in mind.\n\nHOLLY: Uh. Definitely.\n\nANNOUNCER: That is the end of part 3. You now have half a minute to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear Holly, a student on an events management course, talking to her tutor about her work placement.",
+          "start": 0.33,
+          "end": 9.45
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 10.59,
+          "end": 14.39
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 45.29,
+          "end": 52.212
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Hello, Doctor Green.",
+          "start": 52.212,
+          "end": 54.52
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I'm here to talk to you about my work placement.",
+          "start": 54.62,
+          "end": 57.76
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Oh, yes, it's Holly, isn't it?",
+          "start": 57.86,
+          "end": 60.4
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Yes.",
+          "start": 60.5,
+          "end": 61.185
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "So, which work placement have you chosen?",
+          "start": 61.185,
+          "end": 63.88
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I decided to go for the Orion Stadium placement.",
+          "start": 63.98,
+          "end": 68.049
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "The event I'll be managing is one where I'm helping to set up a sports competition for primary school children.",
+          "start": 68.149,
+          "end": 74.649
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Yep, that's always a popular placement, even though it can be tougher than you think working with children.",
+          "start": 74.749,
+          "end": 80.92
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I know, but it's the fresh air that attracts me.",
+          "start": 81.02,
+          "end": 84.64,
+          "q_refs": [
+            21
+          ]
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Organizing something indoors doesn't have the same appeal, even though it might be fun.",
+          "start": 84.74,
+          "end": 89.8
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "OK, so obviously safety is going to be one of your key concerns for this event.",
+          "start": 89.9,
+          "end": 95.92
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Yes, I've already thought about that.",
+          "start": 96.02,
+          "end": 98.92
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I'll need to make sure none of the equipment's damaged.",
+          "start": 99.02,
+          "end": 102.52
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Uh. Well you'll be working with schools, so the equipment will be their responsibility.",
+          "start": 102.62,
+          "end": 107.62
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "However, the grounds and what goes on there will be yours.",
+          "start": 107.72,
+          "end": 112.22
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Oh, I see.",
+          "start": 112.32,
+          "end": 113.72
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "That'll include keeping everyone within the boundary once they're in their kit and on the field.",
+          "start": 113.82,
+          "end": 119.68
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Exactly.",
+          "start": 119.78,
+          "end": 120.56
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "You'll need to inspect areas like changing rooms as well, for anything someone can trip over.",
+          "start": 120.66,
+          "end": 126.8
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "But your main priority will be not to lose anyone.",
+          "start": 127.48,
+          "end": 130.24,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Uh. Right.",
+          "start": 130.34,
+          "end": 131.4
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I'll need staff to help with that.",
+          "start": 131.5,
+          "end": 134.723
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "And don't forget about the spectators.",
+          "start": 134.723,
+          "end": 136.92
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Hmm. I was thinking that many of them will be parents who could help run the event.",
+          "start": 137.02,
+          "end": 142.2
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "I wouldn't rely on that.",
+          "start": 142.3,
+          "end": 144.5
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "They'll be more interested in filming their children than volunteering.",
+          "start": 144.6,
+          "end": 147.9
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I'll need to make sure they don't interfere with events doing that.",
+          "start": 148.0,
+          "end": 152.308
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "And that's not always easy, especially when a proud parent's trying to get a snap of their child,",
+          "start": 152.308,
+          "end": 157.9,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "and you want them to move elsewhere.",
+          "start": 158.0,
+          "end": 160.4
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "OK, uh, what about the scheduling?",
+          "start": 160.5,
+          "end": 164.0
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "With sporting events, there are all sorts of things that can alter the timetable.",
+          "start": 164.1,
+          "end": 169.12
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Like rain for instance, though so far we've always been lucky with that.",
+          "start": 169.22,
+          "end": 174.73
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Yeah, and I was thinking about what to do if someone got hurt as well.",
+          "start": 174.83,
+          "end": 180.17
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I know that last year that caused a terrible delay.",
+          "start": 180.27,
+          "end": 183.57,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "You have to be prepared for such things.",
+          "start": 183.67,
+          "end": 186.29
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Oh, what if a match ends in a draw?",
+          "start": 186.39,
+          "end": 189.09
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Do you let the teams keep going until someone wins?",
+          "start": 189.19,
+          "end": 193.41
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "That'll be up to you, and again, you need to plan for it.",
+          "start": 193.51,
+          "end": 197.95
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Right.",
+          "start": 198.05,
+          "end": 198.51
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 203.02,
+          "end": 209.1
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 239.79,
+          "end": 243.51
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Now, the aim of your work placement is to give you the opportunity to develop the skills that an events manager needs.",
+          "start": 247.32,
+          "end": 254.08
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "So, let's talk about those a bit.",
+          "start": 254.18,
+          "end": 256.88
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Well, I think my communication skills are pretty good.",
+          "start": 256.98,
+          "end": 260.8
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I can talk on the phone to people, and book venues, and that kind of thing.",
+          "start": 260.9,
+          "end": 266.0
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Good.",
+          "start": 266.1,
+          "end": 266.8
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Just remember, it isn't only about what you say.",
+          "start": 266.9,
+          "end": 270.2
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "If you meet someone face to face and want to persuade them to be a sponsor, for example.",
+          "start": 270.3,
+          "end": 275.44,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Oh, I'll dress up for that, sure.",
+          "start": 275.54,
+          "end": 278.08,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Good. Let's go on to think about your organizational skills.",
+          "start": 278.18,
+          "end": 282.8
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "You're working in a very people-based industry, and that means things won't always go to plan.",
+          "start": 282.9,
+          "end": 289.0
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I guess it's being prepared to make changes that matters.",
+          "start": 289.1,
+          "end": 292.62,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "That's right.",
+          "start": 292.72,
+          "end": 294.02
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "You may have to make an on-the-spot change to a timetable because of a problem you hadn't anticipated.",
+          "start": 294.12,
+          "end": 300.14
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Just do it! OK.",
+          "start": 300.24,
+          "end": 302.02
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "How's your time management these days?",
+          "start": 302.12,
+          "end": 305.07
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I'm working on it.",
+          "start": 305.17,
+          "end": 306.99
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I'm certainly better when I have a deadline, which is why this work suits me.",
+          "start": 307.09,
+          "end": 311.87
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Yes, but it's how you respond as that deadline approaches.",
+          "start": 311.97,
+          "end": 315.59
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I know I've got to look calm, even if I'm in a panic.",
+          "start": 315.69,
+          "end": 319.55,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Just think to yourself, no one must know I'm under pressure.",
+          "start": 319.65,
+          "end": 323.75
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Yeah, even though I'm multitasking like crazy.",
+          "start": 323.85,
+          "end": 326.75
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Another skill that events managers need is creativity.",
+          "start": 326.85,
+          "end": 331.16
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Often your client has what we call the big picture idea, but it's up to the events manager to think of all the fine points that go to making it work.",
+          "start": 331.26,
+          "end": 341.32,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Right, so I need to listen carefully to that idea, and then fill in all the gaps.",
+          "start": 341.42,
+          "end": 347.47
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "That's right, and you'll have a team working under you.",
+          "start": 347.57,
+          "end": 351.31
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "So another key skill is leadership.",
+          "start": 351.41,
+          "end": 354.21
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Your team may have lots of ideas too, but you've got to make the ultimate choices.",
+          "start": 354.31,
+          "end": 360.41
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Do we have refreshments inside or out for example?",
+          "start": 360.51,
+          "end": 364.37
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Isn't it better to be democratic?",
+          "start": 364.47,
+          "end": 367.24
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "It's a nice idea, but you have the ultimate responsibility.",
+          "start": 367.34,
+          "end": 371.36
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "So believe in what you think best.",
+          "start": 371.46,
+          "end": 374.8,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Be prepared to say yes, that's a good idea, but it won't work here.",
+          "start": 374.9,
+          "end": 380.54
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I see what you mean.",
+          "start": 380.64,
+          "end": 382.18
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "What about the networking side of things?",
+          "start": 382.28,
+          "end": 385.46
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I know it's an area that a lot of students worry about, because we don't have much experience to offer others.",
+          "start": 385.56,
+          "end": 392.41
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "But even without it, you can still be an interesting person with useful ideas.",
+          "start": 392.51,
+          "end": 398.01
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "And the more people you impress, the better.",
+          "start": 398.11,
+          "end": 401.55
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "I guess that will help me when I apply for a real job.",
+          "start": 401.65,
+          "end": 404.99
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Exactly.",
+          "start": 405.09,
+          "end": 405.91
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Think ahead, remember what your ambitions are.",
+          "start": 406.01,
+          "end": 409.83,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "And keep them in mind.",
+          "start": 409.93,
+          "end": 411.15
+        },
+        {
+          "speaker": "HOLLY",
+          "text": "Uh. Definitely.",
+          "start": 411.25,
+          "end": 412.35
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 415.89,
+          "end": 417.57
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 3.",
+          "start": 418.25,
+          "end": 422.17
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_single",
+          "question_range": "21-24",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "Holly has chosen the Orion Stadium placement because",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "it involves children."
+                },
+                {
+                  "letter": "B",
+                  "text": "it is outdoors."
+                },
+                {
+                  "letter": "C",
+                  "text": "it sounds like fun."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I know, but it's the fresh air that attracts me."
+            },
+            {
+              "number": 22,
+              "text": "Which aspect of safety does Dr Green emphasise most?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "ensuring children stay in the stadium"
+                },
+                {
+                  "letter": "B",
+                  "text": "checking the equipment children will use"
+                },
+                {
+                  "letter": "C",
+                  "text": "removing obstacles in changing rooms"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But your main priority will be not to lose anyone."
+            },
+            {
+              "number": 23,
+              "text": "What does Dr Green say about the spectators?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "They can be hard to manage."
+                },
+                {
+                  "letter": "B",
+                  "text": "They make useful volunteers."
+                },
+                {
+                  "letter": "C",
+                  "text": "They shouldn't take photographs."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And that's not always easy, especially when a proud parent's trying to get a snap of their child,"
+            },
+            {
+              "number": 24,
+              "text": "What has affected the schedule in the past?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "bad weather"
+                },
+                {
+                  "letter": "B",
+                  "text": "an injury"
+                },
+                {
+                  "letter": "C",
+                  "text": "extra time"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I know that last year that caused a terrible delay."
+            }
+          ]
+        },
+        {
+          "group_id": "g6",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "What do Holly and her tutor agree is an important aspect of each of the following events management skills?\nImportant aspects\nChoose the correct letter, A–H, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "being flexible"
+            },
+            {
+              "letter": "B",
+              "text": "focusing on details"
+            },
+            {
+              "letter": "C",
+              "text": "having a smart appearance"
+            },
+            {
+              "letter": "D",
+              "text": "hiding your emotions"
+            },
+            {
+              "letter": "E",
+              "text": "relying on experts"
+            },
+            {
+              "letter": "F",
+              "text": "trusting your own views"
+            },
+            {
+              "letter": "G",
+              "text": "doing one thing at a time"
+            },
+            {
+              "letter": "H",
+              "text": "thinking of the future"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Communication",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Oh, I'll dress up for that, sure."
+            },
+            {
+              "number": 26,
+              "text": "Organisation",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I guess it's being prepared to make changes that matters."
+            },
+            {
+              "number": 27,
+              "text": "Time management",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I know I've got to look calm, even if I'm in a panic."
+            },
+            {
+              "number": 28,
+              "text": "Creativity",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Often your client has what we call the big picture idea, but it's up to the events manager to think of all the fine points that go to making it work."
+            },
+            {
+              "number": 29,
+              "text": "Leadership",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So believe in what you think best."
+            },
+            {
+              "number": 30,
+              "text": "Networking",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Think ahead, remember what your ambitions are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-3-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t3l4.mp3",
+      "audio_duration": 471.981474,
+      "transcript": "Bird Migration Theory\n\nANNOUNCER: Part 4, you will hear a zoology student giving a presentation on bird migration. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: Scientists believe that a majority of the Earth's bird population migrate in some fashion or other. Some travel seasonally for relatively short distances. Such as birds that move from their winter habitats in lowlands to mountaintops for the summers. Others, like the Arctic Tern, travel more than 25,000 miles seasonally. Between the northern and southern poles. Bird migration has been studied over many centuries through a variety of observations, but until relatively recently, where birds went to in the winter was considered something of a mystery. The lack of modern science and technology led to many theories that we now recognize as error filled, and even somewhat amusing. Take hibernation theory for example, 2000 years ago, it was commonly believed that when birds left an area, they went underwater to hibernate in the seas and oceans. Another theory for the regular appearance and disappearance of birds was that they spent winter hidden in {{mud}}[[31]], till the weather changed and food became abundant again. The theory that some birds hibernate persisted until experiments were done on caged birds in the 1940s which demonstrated that birds have no hibernation instinct. One of the earliest naturalists and philosophers from ancient Greece was Aristotle, who was the first writer to discuss the disappearance and reappearance of some bird species. At certain times of year, he developed the theory of transmutation, the seasonal change of one species into another, by observing redstarts and robins. He observed that in the autumn, small birds called redstarts began to lose their {{feathers}}[[32]], which convinced Aristotle that they changed into robins for the winter. And back into redstarts in the summer. These assumptions are understandable, given that this pair of species are similar in {{shape}}[[33]]. But are a classic example of an incorrect interpretation based on correct observations. The most bizarre theory was put forward by an English amateur scientist, Charles Morton, in the 17th century. He wrote a surprisingly well regarded paper. Claiming that birds migrate to the {{moon}}[[34]] and back every year. He came to this conclusion as the only logical explanation for the total disappearance of some species. One of the key moments in the development of migration theory came in 1822 when a white stork was shot in Germany. This particular stork made history because of the long spear in its {{neck}}[[35]], which incredibly had not killed it. Everyone immediately realized this spear was definitely not European. It turned out to be a spear from a tribe in central Africa. This was a truly defining moment in the history of ornithology. Because it was the first {{evidence}}[[36]] that storks spend their winters in sub-Saharan Africa. You can still see the arrow stork in the zoological collection of the university of Rostock in Germany. People gradually became aware that European birds moved south in autumn and north in summer, but didn't know much about it until the practice of catching birds. And putting rings on their legs became established. Before this, very little information was available about the actual {{destinations}}[[37]] of particular species. And how they traveled there. People speculated that larger birds provided a kind of taxi service for smaller birds by carrying them on their backs. This idea came about, because it seemed impossible that small birds weighing only a few grams could fly over vast {{oceans}}[[38]]. This idea was supported by observations of bird behavior, such as the harassment of larger birds by smaller birds. The development of bird ringing, by a Danish school teacher, Hans Christian Cornelius Mortensen, made many discoveries possible. This is still common practice today, and relies upon what is known as {{recovery}}[[39]]. This is when ringed birds are found dead in the place they have migrated to. And identified. Huge amounts of data were gathered in the early part of the 20th century, and for the first time in history, people understood where birds actually went to in winter. In 1931, an {{atlas}}[[40]] was published showing where the most common species of European birds migrated to. More recent theories about bird migration...\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear a zoology student giving a presentation on bird migration.",
+          "start": 0.29,
+          "end": 6.49
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 7.45,
+          "end": 11.25
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 62.1,
+          "end": 66.14
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Scientists believe that a majority of the Earth's bird population migrate in some fashion or other.",
+          "start": 70.19,
+          "end": 76.67
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Some travel seasonally for relatively short distances.",
+          "start": 76.77,
+          "end": 80.91
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Such as birds that move from their winter habitats in lowlands to mountaintops for the summers. Others, like the Arctic Tern, travel more than 25,000 miles seasonally.",
+          "start": 81.01,
+          "end": 94.71
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Between the northern and southern poles.",
+          "start": 94.81,
+          "end": 97.63
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Bird migration has been studied over many centuries through a variety of observations, but until relatively recently, where birds went to in the winter was considered something of a mystery.",
+          "start": 97.73,
+          "end": 111.86
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The lack of modern science and technology led to many theories that we now recognize as error filled, and even somewhat amusing.",
+          "start": 111.96,
+          "end": 122.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Take hibernation theory for example, 2000 years ago, it was commonly believed that when birds left an area, they went underwater to hibernate in the seas and oceans.",
+          "start": 122.65,
+          "end": 136.51
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Another theory for the regular appearance and disappearance of birds was that they spent winter hidden in mud, till the weather changed and food became abundant again.",
+          "start": 136.61,
+          "end": 149.32,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The theory that some birds hibernate persisted until experiments were done on caged birds in the 1940s which demonstrated that birds have no hibernation instinct.",
+          "start": 149.42,
+          "end": 162.33
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One of the earliest naturalists and philosophers from ancient Greece was Aristotle, who was the first writer to discuss the disappearance and reappearance of some bird species.",
+          "start": 162.43,
+          "end": 176.67
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "At certain times of year, he developed the theory of transmutation, the seasonal change of one species into another, by observing redstarts and robins.",
+          "start": 176.77,
+          "end": 188.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He observed that in the autumn, small birds called redstarts began to lose their feathers, which convinced Aristotle that they changed into robins for the winter.",
+          "start": 188.85,
+          "end": 200.86,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And back into redstarts in the summer.",
+          "start": 200.96,
+          "end": 204.21
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These assumptions are understandable, given that this pair of species are similar in shape.",
+          "start": 204.31,
+          "end": 211.25,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But are a classic example of an incorrect interpretation based on correct observations.",
+          "start": 211.35,
+          "end": 218.27
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The most bizarre theory was put forward by an English amateur scientist, Charles Morton, in the 17th century.",
+          "start": 218.37,
+          "end": 227.38
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He wrote a surprisingly well regarded paper.",
+          "start": 227.48,
+          "end": 230.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Claiming that birds migrate to the moon and back every year.",
+          "start": 231.08,
+          "end": 236.12,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He came to this conclusion as the only logical explanation for the total disappearance of some species.",
+          "start": 236.22,
+          "end": 243.48
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One of the key moments in the development of migration theory came in 1822 when a white stork was shot in Germany.",
+          "start": 243.58,
+          "end": 258.21
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This particular stork made history because of the long spear in its neck, which incredibly had not killed it.",
+          "start": 258.31,
+          "end": 267.799,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Everyone immediately realized this spear was definitely not European.",
+          "start": 267.899,
+          "end": 273.599
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It turned out to be a spear from a tribe in central Africa.",
+          "start": 273.699,
+          "end": 278.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This was a truly defining moment in the history of ornithology.",
+          "start": 278.4,
+          "end": 283.5
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Because it was the first evidence that storks spend their winters in sub-Saharan Africa.",
+          "start": 283.6,
+          "end": 289.96,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You can still see the arrow stork in the zoological collection of the university of Rostock in Germany.",
+          "start": 290.06,
+          "end": 298.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "People gradually became aware that European birds moved south in autumn and north in summer, but didn't know much about it until the practice of catching birds.",
+          "start": 298.84,
+          "end": 311.6
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And putting rings on their legs became established.",
+          "start": 311.7,
+          "end": 314.94
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Before this, very little information was available about the actual destinations of particular species.",
+          "start": 315.04,
+          "end": 322.82,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And how they traveled there.",
+          "start": 322.92,
+          "end": 324.69
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "People speculated that larger birds provided a kind of taxi service for smaller birds by carrying them on their backs.",
+          "start": 324.79,
+          "end": 333.77
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This idea came about, because it seemed impossible that small birds weighing only a few grams could fly over vast oceans.",
+          "start": 333.87,
+          "end": 343.62,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This idea was supported by observations of bird behavior, such as the harassment of larger birds by smaller birds.",
+          "start": 343.72,
+          "end": 352.54
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The development of bird ringing, by a Danish school teacher, Hans Christian Cornelius Mortensen, made many discoveries possible.",
+          "start": 352.64,
+          "end": 364.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is still common practice today, and relies upon what is known as recovery.",
+          "start": 364.19,
+          "end": 370.53,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is when ringed birds are found dead in the place they have migrated to.",
+          "start": 370.63,
+          "end": 376.13
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And identified.",
+          "start": 376.23,
+          "end": 377.69
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Huge amounts of data were gathered in the early part of the 20th century, and for the first time in history, people understood where birds actually went to in winter.",
+          "start": 377.79,
+          "end": 389.29
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In 1931, an atlas was published showing where the most common species of European birds migrated to.",
+          "start": 389.39,
+          "end": 398.6,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "More recent theories about bird migration...",
+          "start": 398.7,
+          "end": 402.16
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 405.87,
+          "end": 407.5
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 408.26,
+          "end": 411.98
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Bird Migration Theory</h4>\n<ul>\n<li>Most birds are believed to migrate seasonally.</li>\n<li>It was believed that birds hibernated underwater or buried themselves in [[31]].This theory was later disproved by experiments on caged birds.                   </li>\n<li>In autumn he observed that redstarts experience the loss of [[32]] and thought they then turned into robins.Aristotle’s assumptions were logical because the two species of birds had a similar [[33]].         </li>\n<li>Charles Morton popularised the idea that birds fly to the [[34]] in winter.</li>\n<li>previously there had been no [[35]] that storks migrate to AfricaIt was thought large birds carried small birds on some journeys because they were considered incapable of travelling across huge [[36]].Ringing depended on what is called the '[[37]]' of dead birds.                                                                          In 1931, the first [[38]] to show the migration of European birds was printed.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "mud",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "mud"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "feathers",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "feathers"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "shape",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "shape"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "moon",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "moon"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "neck",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "neck"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "evidence",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "evidence"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "destinations",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "destinations"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "oceans",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "oceans"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "recovery",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "recovery"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "atlas",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "atlas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

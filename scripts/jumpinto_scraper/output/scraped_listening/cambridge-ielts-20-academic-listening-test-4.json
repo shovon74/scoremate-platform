@@ -1,0 +1,2450 @@
+{
+  "title": "Cambridge IELTS 20 Academic Listening Test 4",
+  "slug": "cambridge-ielts-20-academic-listening-test-4",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 20",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-4-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t4l1.mp3",
+      "audio_duration": 399.570583,
+      "transcript": "Advice on City Activities for Family Visitors\n\nANNOUNCER: Part 1. You will hear a man asking a friend for advice on things to do in the city with a family of visitors. For you have some time to look at questions 1 to 6. Now listen carefully and answer questions 1 to 6.\n\nMAN: Sandra, I seem to remember you had some family visitors staying with you recently.\n\nSANDRA: Yeah, that's right. My brother and his family were here a couple of months ago.\n\nMAN: Ok, good. Well, I wanted to ask your advice. I've got my cousin and her family visiting next month, and as I don't have kids, I've no idea where to take them.\n\nSANDRA: Right, what about accommodation? Are they going to stay with you in your flat?\n\nMAN: No, thankfully, there wouldn't be room. My cousin wants me to recommend a hotel. Do you know anywhere?\n\nSANDRA: Yes, I do actually. I always recommend people stay at the Kings Hotel.\n\nMAN: Where's that near?\n\nSANDRA: It's about 5 minutes' walk from Murray station, so nice and central. {{It's actually on George Street.}}[[1]]\n\nMAN: Oh, yes, I know. I think they're on quite a tight budget, so how much roughly is it to stay there?\n\nSANDRA: If you book a family room, it's about £{{125}}[[2]] per night. My brother paid for two double rooms in the end, and I think that was around £95 for each room.\n\nMAN: Oh, that's not so bad.\n\nSANDRA: So how old are your cousin's kids?\n\nMAN: 12 and 9. So I want to organize some trips while they're here. I was thinking of doing a bus tour of the city center, as none of them have been here before.\n\nSANDRA: Those bus tours are quite expensive. I think it's better to do a {{walking}}[[3]] tour. It gives you a much better feel for the city. There's one that starts from Carlton Square. It takes a couple of hours and doesn't cost that much.\n\nMAN: Sounds good. I'll look that up, thanks.\n\nSANDRA: If the weather's nice, one thing you could do is visit the old fort. You could get there by {{boat}}[[4]]. The whole trip takes half a day.\n\nMAN: That's a really good idea. I'd like to do that myself. And if the weather's bad, I was thinking they could go to the science museum. But maybe they could do that when I'm at work.\n\nSANDRA: Yeah, don't forget it's closed on Mondays.\n\nMAN: They're here from Saturday for 4 nights, so {{Tuesday}}[[5]] would be best I think.\n\nSANDRA: And it won't be so crowded then. Saturdays are terrible. I took my kids to the exhibition on old computers there, and it was far too crowded. I wanted to go back, but it's finished now.\n\nMAN: That's a shame. My cousin's kids would have enjoyed that.\n\nSANDRA: There's another one starting soon on {{space}}[[6]], which looks really good too.\n\nMAN: Ok, well I'll mention that to my cousin.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 7 to 10. Now listen and answer questions 7 to 10.\n\nSANDRA: Have you thought about where to take them to eat?\n\nMAN: Well, I really like all the food stalls at Clacton Market. uh My cousin's {{vegetarian}}[[7]], I know it's one of the best places for that kind of food.\n\nSANDRA: Definitely. And there'll be loads of choice for the kids too. You need to get there quite early though, at the weekend most of the stalls stop serving lunch at {{2:30}}[[8]].\n\nMAN: Good point, it's all going to need careful planning. My cousin said she'd love to take the kids to a show at the theater, but tickets are so expensive.\n\nSANDRA: I know, but you can get some good deals if you book online with bargaintickets.com for the following day. On some seats, there's a {{75}}[[9]]% discount.\n\nMAN: Really? Hmm, I must try and get some.\n\nSANDRA: Yeah, there are lots of things you can do for free as well. No need to spend a fortune.\n\nMAN: Like what?\n\nSANDRA: They're coming next month, right? Well check and see if it's the same weekend as the Roots Music Festival in Blakewell Gardens.\n\nMAN: R double O T S.\n\nSANDRA: Yeah, check it out online. It's always a family friendly event, and there's no entry charge.\n\nMAN: That sounds perfect.\n\nSANDRA: And if you're in Blakewell Gardens - climb Telegraph Hill - you'll be able to look right down on the {{port}}[[10]]. Everyone's always really impressed because it's so huge.\n\nMAN: Oh, yeah. I've been meaning to do that for ages. I've heard the view's amazing.\n\nSANDRA: Yeah, it's really worth the effort.\n\nMAN: Well, that's given me loads of ideas. Thanks so much...\n\nANNOUNCER: That is the end of part 1. You now have one minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 0.47,
+          "end": 1.07
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a man asking a friend for advice on things to do in the city with a family of visitors.",
+          "start": 2.66,
+          "end": 8.74
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "For you have some time to look at questions 1 to 6.",
+          "start": 9.74,
+          "end": 13.5
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 6.",
+          "start": 44.07,
+          "end": 47.7
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sandra, I seem to remember you had some family visitors staying with you recently.",
+          "start": 51.63,
+          "end": 56.63
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Yeah, that's right.",
+          "start": 57.11,
+          "end": 57.95
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "My brother and his family were here a couple of months ago.",
+          "start": 58.43,
+          "end": 61.39
+        },
+        {
+          "speaker": "MAN",
+          "text": "Ok, good.",
+          "start": 61.79,
+          "end": 62.63
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, I wanted to ask your advice.",
+          "start": 63.0,
+          "end": 64.84
+        },
+        {
+          "speaker": "MAN",
+          "text": "I've got my cousin and her family visiting next month, and as I don't have kids, I've no idea where to take them.",
+          "start": 65.48,
+          "end": 73.56
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Right, what about accommodation?",
+          "start": 74.22,
+          "end": 75.82
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Are they going to stay with you in your flat?",
+          "start": 76.26,
+          "end": 78.3
+        },
+        {
+          "speaker": "MAN",
+          "text": "No, thankfully, there wouldn't be room.",
+          "start": 78.62,
+          "end": 80.66
+        },
+        {
+          "speaker": "MAN",
+          "text": "My cousin wants me to recommend a hotel.",
+          "start": 81.26,
+          "end": 83.66
+        },
+        {
+          "speaker": "MAN",
+          "text": "Do you know anywhere?",
+          "start": 84.49,
+          "end": 85.33
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Yes, I do actually.",
+          "start": 85.69,
+          "end": 86.73
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "I always recommend people stay at the Kings Hotel.",
+          "start": 87.37,
+          "end": 90.21
+        },
+        {
+          "speaker": "MAN",
+          "text": "Where's that near?",
+          "start": 91.01,
+          "end": 91.69
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "It's about 5 minutes' walk from Murray station, so nice and central.",
+          "start": 92.33,
+          "end": 96.21
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "It's actually on George Street.",
+          "start": 96.86,
+          "end": 98.34,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, yes, I know.",
+          "start": 98.86,
+          "end": 100.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "I think they're on quite a tight budget, so how much roughly is it to stay there?",
+          "start": 100.7,
+          "end": 106.3
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "If you book a family room, it's about £125 per night.",
+          "start": 106.75,
+          "end": 111.18,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "My brother paid for two double rooms in the end, and I think that was around £95 for each room.",
+          "start": 111.94,
+          "end": 118.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, that's not so bad.",
+          "start": 118.58,
+          "end": 119.7
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "So how old are your cousin's kids?",
+          "start": 120.57,
+          "end": 122.37
+        },
+        {
+          "speaker": "MAN",
+          "text": "12 and 9.",
+          "start": 122.81,
+          "end": 123.45
+        },
+        {
+          "speaker": "MAN",
+          "text": "So I want to organize some trips while they're here.",
+          "start": 123.97,
+          "end": 126.97
+        },
+        {
+          "speaker": "MAN",
+          "text": "I was thinking of doing a bus tour of the city center, as none of them have been here before.",
+          "start": 127.53,
+          "end": 133.61
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Those bus tours are quite expensive.",
+          "start": 134.18,
+          "end": 135.94
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "I think it's better to do a walking tour.",
+          "start": 136.54,
+          "end": 139.18,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "It gives you a much better feel for the city.",
+          "start": 139.5,
+          "end": 141.3
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "There's one that starts from Carlton Square.",
+          "start": 142.42,
+          "end": 144.22,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "It takes a couple of hours and doesn't cost that much.",
+          "start": 144.87,
+          "end": 147.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sounds good.",
+          "start": 147.94,
+          "end": 148.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'll look that up, thanks.",
+          "start": 148.78,
+          "end": 149.9
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "If the weather's nice, one thing you could do is visit the old fort.",
+          "start": 150.34,
+          "end": 153.82,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "You could get there by boat.",
+          "start": 154.85,
+          "end": 155.8,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "The whole trip takes half a day.",
+          "start": 156.32,
+          "end": 157.8
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's a really good idea.",
+          "start": 158.12,
+          "end": 159.52
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'd like to do that myself.",
+          "start": 160.2,
+          "end": 161.52
+        },
+        {
+          "speaker": "MAN",
+          "text": "And if the weather's bad, I was thinking they could go to the science museum.",
+          "start": 162.08,
+          "end": 166.96
+        },
+        {
+          "speaker": "MAN",
+          "text": "But maybe they could do that when I'm at work.",
+          "start": 167.61,
+          "end": 170.21
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Yeah, don't forget it's closed on Mondays.",
+          "start": 170.73,
+          "end": 173.05
+        },
+        {
+          "speaker": "MAN",
+          "text": "They're here from Saturday for 4 nights, so Tuesday would be best I think.",
+          "start": 173.73,
+          "end": 179.01,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "And it won't be so crowded then.",
+          "start": 179.17,
+          "end": 180.97
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Saturdays are terrible.",
+          "start": 181.53,
+          "end": 182.29
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "I took my kids to the exhibition on old computers there, and it was far too crowded.",
+          "start": 183.01,
+          "end": 187.53
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "I wanted to go back, but it's finished now.",
+          "start": 188.13,
+          "end": 190.13
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's a shame.",
+          "start": 190.33,
+          "end": 190.93
+        },
+        {
+          "speaker": "MAN",
+          "text": "My cousin's kids would have enjoyed that.",
+          "start": 191.77,
+          "end": 193.85
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "There's another one starting soon on space, which looks really good too.",
+          "start": 194.29,
+          "end": 198.13,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Ok, well I'll mention that to my cousin.",
+          "start": 198.57,
+          "end": 200.69
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+          "start": 204.55,
+          "end": 210.07
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 7 to 10.",
+          "start": 230.4,
+          "end": 233.56
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Have you thought about where to take them to eat?",
+          "start": 237.24,
+          "end": 239.36
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, I really like all the food stalls at Clacton Market.",
+          "start": 240.36,
+          "end": 244.12
+        },
+        {
+          "speaker": "MAN",
+          "text": "uh My cousin's vegetarian, I know it's one of the best places for that kind of food.",
+          "start": 244.8,
+          "end": 249.8,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Definitely.",
+          "start": 250.28,
+          "end": 250.76
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "And there'll be loads of choice for the kids too.",
+          "start": 251.27,
+          "end": 253.38
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "You need to get there quite early though, at the weekend most of the stalls stop serving lunch at 2:30.",
+          "start": 253.98,
+          "end": 259.34,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Good point, it's all going to need careful planning.",
+          "start": 260.02,
+          "end": 263.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "My cousin said she'd love to take the kids to a show at the theater, but tickets are so expensive.",
+          "start": 263.98,
+          "end": 270.1
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "I know, but you can get some good deals if you book online with bargaintickets.com for the following day.",
+          "start": 270.42,
+          "end": 277.06
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "On some seats, there's a 75% discount.",
+          "start": 277.79,
+          "end": 280.71,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Really?",
+          "start": 280.99,
+          "end": 281.15
+        },
+        {
+          "speaker": "MAN",
+          "text": "Hmm, I must try and get some.",
+          "start": 281.59,
+          "end": 283.43
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Yeah, there are lots of things you can do for free as well.",
+          "start": 283.67,
+          "end": 286.79
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "No need to spend a fortune.",
+          "start": 287.11,
+          "end": 288.15
+        },
+        {
+          "speaker": "MAN",
+          "text": "Like what?",
+          "start": 288.79,
+          "end": 289.31
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "They're coming next month, right?",
+          "start": 290.1,
+          "end": 291.42
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Well check and see if it's the same weekend as the Roots Music Festival in Blakewell Gardens.",
+          "start": 291.54,
+          "end": 297.62
+        },
+        {
+          "speaker": "MAN",
+          "text": "R double O T S.",
+          "start": 298.42,
+          "end": 300.46
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Yeah, check it out online.",
+          "start": 301.26,
+          "end": 302.66
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "It's always a family friendly event, and there's no entry charge.",
+          "start": 303.22,
+          "end": 306.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "That sounds perfect.",
+          "start": 306.66,
+          "end": 307.42
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "And if you're in Blakewell Gardens - climb Telegraph Hill - you'll be able to look right down on the port.",
+          "start": 308.02,
+          "end": 314.06,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Everyone's always really impressed because it's so huge.",
+          "start": 315.1,
+          "end": 317.3
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, yeah.",
+          "start": 317.82,
+          "end": 318.38
+        },
+        {
+          "speaker": "MAN",
+          "text": "I've been meaning to do that for ages.",
+          "start": 318.7,
+          "end": 320.38
+        },
+        {
+          "speaker": "MAN",
+          "text": "I've heard the view's amazing.",
+          "start": 321.3,
+          "end": 322.98
+        },
+        {
+          "speaker": "SANDRA",
+          "text": "Yeah, it's really worth the effort.",
+          "start": 323.3,
+          "end": 324.7
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, that's given me loads of ideas.",
+          "start": 325.51,
+          "end": 327.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "Thanks so much...",
+          "start": 328.67,
+          "end": 330.971
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 330.971,
+          "end": 335.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 1.",
+          "start": 335.64,
+          "end": 339.76
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Advice on family visit</h4>\n<p><strong>Accommodation</strong></p>\n<ul>\n<li>[[1]] Hotel on George Street</li>\n<li>cost of family room per night: £[[2]] (approx.)</li>\n</ul>\n<p><strong>Recommended trips</strong></p>\n<ul>\n<li>a [[3]] tour of the city centre (starts in Carlton Square)</li>\n<li>a trip by [[4]] to the old fort</li>\n</ul>\n<p><strong>Science Museum</strong></p>\n<ul>\n<li>best day to visit: [[5]]</li>\n<li>see the exhibition about [[6]], which opens soon</li>\n</ul>\n<p><strong>Food</strong></p>\n<ul>\n<li>good for [[7]] food                 need to have lunch before [[8]] p.m.</li>\n</ul>\n<p><strong>Theatre tickets</strong></p>\n<ul>\n<li>save up to [[9]]% on ticket prices at bargaintickets.com</li>\n</ul>\n<p><strong>Free activities</strong></p>\n<ul>\n<li>Roots Music Festival                             climb Telegraph Hill to see a view of the [[10]]</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "King's",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "Kings"
+              ],
+              "answer_location": "It's actually on George Street."
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "125",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "one hundred twenty-five",
+                "one hundred and twenty-five"
+              ],
+              "answer_location": "125"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "walking",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "walking"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "boat",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "boat"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "Tuesday",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Tuesday"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "space",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "space"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "vegetarian",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "vegetarian"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "2:30",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "2.30",
+                "two thirty"
+              ],
+              "answer_location": "2:30"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "75",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "seventy-five"
+              ],
+              "answer_location": "75"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "port",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "port"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-4-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t4l2.mp3",
+      "audio_duration": 478.798367,
+      "transcript": "UK Football Stadium Tour and Football History Introduction\n\nANNOUNCER: Part 2, you will hear a guide talking to members of the public who are visiting a football stadium in the UK. First, you have some time to look at questions 11 to 14. Now listen carefully and answer questions 11 to 14.\n\nSPEAKER: Good morning and welcome to City Football Club. I'd like to give you some useful information about your visit to the stadium today. And then we'll start the tour of the areas of the stadium that are open to visitors. I can see lots of children here today, so just to let mums and dads know a few things before we start. The stadium has lots of stairs, and the players' tunnel is very dark. {{Please don't let your children wander off on their own, even for a minute.}}[[12]] We don't want any accidents or anyone getting frightened. Cameras are permitted everywhere, and you can take pictures of your child shooting a penalty. Assistants are helping to organize this, and hopefully the queue won't be too long. It's very hot and sunny out on the pitch today. You can get food and drink at the cafe, and I really recommend the healthy lunch boxes for children. {{Also in the cafe, children are invited to do a football themed drawing.}}[[11]] We'll pick the best one at the end of the afternoon, so don't forget to put your name and contact details on the back. That way, if you've left the stadium before then, we'll send your prize, but sadly we can't return drawings. I'd like to mention some features of the tour. We'll start with the three-sixty cinema experience, which has been very popular over the years. And then I'll take you to the players' dressing rooms, before going outside to the seating area and the pitch. I should say if you'd prefer your visit to be self-guided, please collect headphones from the reception, and then you can listen to the pre-recorded information at your own speed. {{We've only just introduced this feature.}}[[14]] And would appreciate your feedback. We're thinking of offering tours in other languages in future, so if you have any thoughts on that, we'd welcome those too. {{If you plan to return another time, you might like to book one of our VIP tours.}}[[13]] We've only just started offering these. And they can be booked online.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\n\nSPEAKER: Now, the stadium you see today was built in 1989, as part of a three-year redevelopment project. While that project was going on the team had to play its matches at the ground of another club. Apart from that, the club has been here on this site since 1870. As some of you may know, that was the start of a really important decade in the history of football in this country. {{For example, 1870 was also the year that football teams started to include a player whose role it was to guard the goal.}}[[15]] It's hard to imagine what the game must have been like without someone in that position, isn't it? {{In 1872 and 73, many other clubs were established, both here and abroad, and the following year, in 1874, referees were allowed to send players off if they committed certain offenses, and also in that year, teams started having to swap ends at half-time.}}[[16]] One fact I was interested to discover was that in early football games, the aim was for the scorer to get the ball between two flag posts, and later between sticks joined at the top with a piece of tape. {{In 1875, that tape was replaced with the solid crossbar that we're familiar with today.}}[[17]] {{1877 saw the founding of further new clubs, and the history books tell us that in the same year, all the clubs decided to set a limit of 90 minutes for each match.}}[[18]] Before that, it was a more casual arrangement, and this sometimes caused huge arguments. And sometimes fights during matches, when one team called the end of the game, and the other team wanted to play on to try and score a winning goal. By 1878 the number of teams in the Football League increased again. In addition, referees started using whistles. {{And electric lamps were installed on certain pitches.}}[[19]] This was a significant change, as games could then be played in the evenings all year round. {{In 1880, clubs began to charge fans for admission to games, even though players were still amateurs, and had other proper jobs.}}[[20]] That's hard to imagine in the modern professional game, where top players earn significant sums of money from both playing and commercial activities.\n\nANNOUNCER: That is the end of part 2. You now have 30 seconds to check your answers to part two.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear a guide talking to members of the public who are visiting a football stadium in the UK.",
+          "start": 0.26,
+          "end": 7.7
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 14.",
+          "start": 9.2,
+          "end": 13.2
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 43.75,
+          "end": 47.83
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Good morning and welcome to City Football Club.",
+          "start": 51.72,
+          "end": 55.36
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I'd like to give you some useful information about your visit to the stadium today.",
+          "start": 55.96,
+          "end": 61.32
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And then we'll start the tour of the areas of the stadium that are open to visitors.",
+          "start": 61.99,
+          "end": 66.62
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I can see lots of children here today, so just to let mums and dads know a few things before we start.",
+          "start": 67.7,
+          "end": 74.58
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The stadium has lots of stairs, and the players' tunnel is very dark.",
+          "start": 75.61,
+          "end": 80.0
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Please don't let your children wander off on their own, even for a minute.",
+          "start": 80.8,
+          "end": 85.2,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We don't want any accidents or anyone getting frightened.",
+          "start": 85.95,
+          "end": 89.11
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Cameras are permitted everywhere, and you can take pictures of your child shooting a penalty.",
+          "start": 90.63,
+          "end": 96.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Assistants are helping to organize this, and hopefully the queue won't be too long.",
+          "start": 98.22,
+          "end": 103.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's very hot and sunny out on the pitch today.",
+          "start": 104.22,
+          "end": 107.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You can get food and drink at the cafe, and I really recommend the healthy lunch boxes for children.",
+          "start": 108.08,
+          "end": 115.08
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Also in the cafe, children are invited to do a football themed drawing.",
+          "start": 116.56,
+          "end": 122.12,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We'll pick the best one at the end of the afternoon, so don't forget to put your name and contact details on the back.",
+          "start": 123.36,
+          "end": 132.04,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That way, if you've left the stadium before then, we'll send your prize, but sadly we can't return drawings.",
+          "start": 132.84,
+          "end": 140.48
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I'd like to mention some features of the tour.",
+          "start": 142.24,
+          "end": 145.08
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We'll start with the three-sixty cinema experience, which has been very popular over the years.",
+          "start": 145.96,
+          "end": 152.64
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And then I'll take you to the players' dressing rooms, before going outside to the seating area and the pitch.",
+          "start": 153.51,
+          "end": 161.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I should say if you'd prefer your visit to be self-guided, please collect headphones from the reception, and then you can listen to the pre-recorded information at your own speed.",
+          "start": 162.67,
+          "end": 175.71,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We've only just introduced this feature.",
+          "start": 176.75,
+          "end": 179.63,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And would appreciate your feedback.",
+          "start": 180.18,
+          "end": 182.02
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We're thinking of offering tours in other languages in future, so if you have any thoughts on that, we'd welcome those too.",
+          "start": 183.14,
+          "end": 191.66
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "If you plan to return another time, you might like to book one of our VIP tours.",
+          "start": 192.96,
+          "end": 199.24,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We've only just started offering these.",
+          "start": 199.8,
+          "end": 202.32,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And they can be booked online.",
+          "start": 202.95,
+          "end": 204.79
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 208.75,
+          "end": 214.31
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15 to 20.",
+          "start": 249.77,
+          "end": 253.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Now, the stadium you see today was built in 1989, as part of a three-year redevelopment project.",
+          "start": 256.99,
+          "end": 265.11
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "While that project was going on the team had to play its matches at the ground of another club.",
+          "start": 265.75,
+          "end": 272.71
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Apart from that, the club has been here on this site since 1870.",
+          "start": 273.47,
+          "end": 278.27
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As some of you may know, that was the start of a really important decade in the history of football in this country.",
+          "start": 279.98,
+          "end": 287.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For example, 1870 was also the year that football teams started to include a player whose role it was to guard the goal.",
+          "start": 288.94,
+          "end": 299.05,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's hard to imagine what the game must have been like without someone in that position, isn't it?",
+          "start": 299.81,
+          "end": 306.15
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In 1872 and 73, many other clubs were established, both here and abroad, and the following year, in 1874, referees were allowed to send players off if they committed certain offenses, and also in that year, teams started having to swap ends at half-time.",
+          "start": 307.77,
+          "end": 330.87,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One fact I was interested to discover was that in early football games, the aim was for the scorer to get the ball between two flag posts, and later between sticks joined at the top with a piece of tape.",
+          "start": 332.48,
+          "end": 349.828
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In 1875, that tape was replaced with the solid crossbar that we're familiar with today.",
+          "start": 349.828,
+          "end": 356.6,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "1877 saw the founding of further new clubs, and the history books tell us that in the same year, all the clubs decided to set a limit of 90 minutes for each match.",
+          "start": 358.25,
+          "end": 372.785,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Before that, it was a more casual arrangement, and this sometimes caused huge arguments.",
+          "start": 372.785,
+          "end": 379.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And sometimes fights during matches, when one team called the end of the game, and the other team wanted to play on to try and score a winning goal.",
+          "start": 380.51,
+          "end": 391.11
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "By 1878 the number of teams in the Football League increased again.",
+          "start": 392.74,
+          "end": 398.42
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In addition, referees started using whistles.",
+          "start": 399.14,
+          "end": 402.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And electric lamps were installed on certain pitches.",
+          "start": 402.95,
+          "end": 406.66,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This was a significant change, as games could then be played in the evenings all year round.",
+          "start": 407.78,
+          "end": 414.34
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In 1880, clubs began to charge fans for admission to games, even though players were still amateurs, and had other proper jobs.",
+          "start": 416.31,
+          "end": 426.71,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That's hard to imagine in the modern professional game, where top players earn significant sums of money from both playing and commercial activities.",
+          "start": 427.72,
+          "end": 437.4
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 441.25,
+          "end": 442.93
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part two.",
+          "start": 443.77,
+          "end": 448.25
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_multiple",
+          "question_range": "11-12",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "numbers": [
+                11,
+                12
+              ],
+              "text": "Which TWO things does the speaker say about visiting the football stadium with children?",
+              "answer": [
+                "B",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Children can get their photo taken with a football player."
+                },
+                {
+                  "letter": "B",
+                  "text": "There is a competition for children today."
+                },
+                {
+                  "letter": "C",
+                  "text": "Parents must stay with their children at all times."
+                },
+                {
+                  "letter": "D",
+                  "text": "Children will need sunhats and drinks."
+                },
+                {
+                  "letter": "E",
+                  "text": "The café has a special offer on meals for children."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Also in the cafe, children are invited to do a football themed drawing."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_multiple",
+          "question_range": "13-14",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 13,
+              "numbers": [
+                13,
+                14
+              ],
+              "text": "Which TWO features of the stadium tour are new this year?",
+              "answer": [
+                "A",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "VIP tour"
+                },
+                {
+                  "letter": "B",
+                  "text": "360 cinema experience"
+                },
+                {
+                  "letter": "C",
+                  "text": "audio guide"
+                },
+                {
+                  "letter": "D",
+                  "text": "dressing room tour"
+                },
+                {
+                  "letter": "E",
+                  "text": "tours in other languages"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "If you plan to return another time, you might like to book one of our VIP tours."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g4",
+          "type": "matching_information",
+          "question_range": "15-20",
+          "instructions": "Which event in the history of football in the UK took place in each of the following years?\nEvents in the history of football\nChoose the correct letter, A–H, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "the introduction of pay for the players"
+            },
+            {
+              "letter": "B",
+              "text": "a change to the design of the goal"
+            },
+            {
+              "letter": "C",
+              "text": "the first use of lights for matches"
+            },
+            {
+              "letter": "D",
+              "text": "the introduction of goalkeepers"
+            },
+            {
+              "letter": "E",
+              "text": "the first international match"
+            },
+            {
+              "letter": "F",
+              "text": "two changes to the rules of the game"
+            },
+            {
+              "letter": "G",
+              "text": "the introduction of a fee for spectators"
+            },
+            {
+              "letter": "H",
+              "text": "an agreement on the length of a game"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "1870",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "For example, 1870 was also the year that football teams started to include a player whose role it was to guard the goal."
+            },
+            {
+              "number": 16,
+              "text": "1874",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In 1872 and 73, many other clubs were established, both here and abroad, and the following year, in 1874, referees were allowed to send players off if they committed certain offenses, and also in that year, teams started having to swap ends at half-time."
+            },
+            {
+              "number": 17,
+              "text": "1875",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In 1875, that tape was replaced with the solid crossbar that we're familiar with today."
+            },
+            {
+              "number": 18,
+              "text": "1877",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "1877 saw the founding of further new clubs, and the history books tell us that in the same year, all the clubs decided to set a limit of 90 minutes for each match."
+            },
+            {
+              "number": 19,
+              "text": "1878",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And electric lamps were installed on certain pitches."
+            },
+            {
+              "number": 20,
+              "text": "1880",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In 1880, clubs began to charge fans for admission to games, even though players were still amateurs, and had other proper jobs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-4-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t4l3.mp3",
+      "audio_duration": 481.645714,
+      "transcript": "Discussion on Teaching Handwriting to Children\n\nANNOUNCER: Part 3, you will hear two education students discussing an assignment on teaching handwriting to children. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nMAN: How are you getting on with the assignment on handwriting?\n\nWOMAN: Not too bad. You know, I hadn't realized that children benefit in so many ways from learning to write. It's such an important skill, and yet most people think handwriting is less important than in the past, because people hardly ever write by hand these days.\n\nMAN: Yes. And all the evidence suggests children should learn to write by hand before they learn to type, not least because it helps their memory.\n\nWOMAN: That's right, the physical act of writing helps children to remember letters. That seems pretty obvious when you think about it.\n\nMAN: {{Ha, what's less obvious is how it helps develop their concentration.}}[[21]] They have to sit still and focus on one thing.\n\nWOMAN: Yeah. That aspect of handwriting had never occurred to me before.\n\nMAN: Hmm, same here. {{I'm not sure I understand how it improves children's imagination though.}}[[22]]\n\nWOMAN: Well, there was that study which showed that primary age children generated more ideas when they were writing by hand than using a keyboard. I would have guessed that would be the case.\n\nMAN: Hmm, yeah. I've never associated spatial awareness with handwriting either. I thought spatial awareness was more to do with knowing where you are in relation to objects or other people.\n\nWOMAN: Hmm, I thought that too. But good spatial awareness is essential for writing, because you have to space words correctly. It's not just fine motor skills that improve through writing, as I'd always assumed.\n\nMAN: hmm Handwriting is so much harder for children with dyspraxia, who have problems coordinating movement. It's good there are lots of things you can do in the classroom to help them. They need so much more support with letter formation. You need to play lots of games to help them distinguish letter shapes. Huh, it takes a lot of patience. Yeah.\n\nWOMAN: {{I like the idea of using one of those pens that lights up if you press too hard.}}[[23]] That seems like a really simple solution.\n\nMAN: Yes, absolutely. I'm not sure there's much you can do about children with dyspraxia writing very slowly. It's more important to focus on accuracy, and as they get more confident. I think they eventually speed up.\n\nWOMAN: {{One quite simple thing you can do is to use grid paper.}}[[24]] So they write each letter in a box, and that trains them to space the letters correctly.\n\nMAN: Indeed. That's more important for legibility than trying to get them to write in a straight line.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nMAN: For some children, it might be better to teach them to write on a laptop, rather than by hand. Like children with dyslexia, they often really struggle with handwriting, and some just give up.\n\nWOMAN: {{Yeah, it's not as frustrating for them if they get things wrong on a keyboard, they can be more willing to have a go, but I read that developing fluency isn't any faster.}}[[25]]\n\nMAN: That's right. Did you read that article on the benefits of teaching print rather than cursive handwriting, where the letters are joined up?\n\nWOMAN: Yes. Well, in the past cursive writing was certainly considered more stylish and educated. But not anymore. {{Teachers' attitudes have changed because it's been proved that cursive is more difficult to learn, especially for children with learning difficulties who find joining up letters really challenging.}}[[26]]\n\nMAN: I agree. I was always worried that my poor handwriting affected my exam results, and now research shows that I was right to worry. I'm sure a lot of students think it's unfair that they're being judged on their handwriting.\n\nWOMAN: {{Not just their knowledge, marks are definitely affected if examiners can't read the script.}}[[27]] That's why it's always been so important to teach children to write legibly. Do you think the role of handwriting will change in the future?\n\nMAN: hmm I can't see that changing much. Touch typing still isn't taught in most schools. Which is a shame, but maybe that won't be necessary in the future, because people will also be able to write by hand on digital devices. Anyway. {{Teachers understand the value of handwriting.}}[[28]] It's a basic life skill. True.\n\nWOMAN: However, the fact is that people are writing by hand less and less and relying on digital devices. That does cause some problems.\n\nMAN: hmm You mean like notetaking?\n\nWOMAN: There are lots of apps for that, and for reading historical documents apparently. {{But my mom is shocked by my awful spelling and the fact that my punctuation is really inconsistent.}}[[29]] I think you can put that down to lack of practice.\n\nMAN: Ha ha, I expect so. Personally, I miss writing by hand. {{I hardly ever write anything now.}}[[30]] I remember my grandparents had such beautiful handwriting, and it was so individual. Nobody I know would be able to identify my handwriting now. It's a shame.\n\nWOMAN: I know, I feel the same way. I used to write a diary by hand. And now I do that digitally. It just seems less effort to do it that way. hmm So it's not just a problem.\n\nANNOUNCER: That is the end of part 3. You now have 30 seconds to check your answers to part three.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two education students discussing an assignment on teaching handwriting to children.",
+          "start": 0.28,
+          "end": 7.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 9.08,
+          "end": 13.32
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 39.04,
+          "end": 44.117
+        },
+        {
+          "speaker": "MAN",
+          "text": "How are you getting on with the assignment on handwriting?",
+          "start": 44.117,
+          "end": 49.76
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Not too bad.",
+          "start": 50.72,
+          "end": 51.52
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "You know, I hadn't realized that children benefit in so many ways from learning to write.",
+          "start": 52.2,
+          "end": 57.68
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's such an important skill, and yet most people think handwriting is less important than in the past, because people hardly ever write by hand these days.",
+          "start": 58.6,
+          "end": 68.44
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes.",
+          "start": 69.0,
+          "end": 69.2
+        },
+        {
+          "speaker": "MAN",
+          "text": "And all the evidence suggests children should learn to write by hand before they learn to type, not least because it helps their memory.",
+          "start": 69.74,
+          "end": 77.29
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That's right, the physical act of writing helps children to remember letters.",
+          "start": 77.77,
+          "end": 82.69
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That seems pretty obvious when you think about it.",
+          "start": 84.03,
+          "end": 86.38
+        },
+        {
+          "speaker": "MAN",
+          "text": "Ha, what's less obvious is how it helps develop their concentration.",
+          "start": 86.54,
+          "end": 90.74,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "They have to sit still and focus on one thing.",
+          "start": 91.3,
+          "end": 94.14
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yeah.",
+          "start": 94.46,
+          "end": 94.66
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That aspect of handwriting had never occurred to me before.",
+          "start": 95.44,
+          "end": 98.48
+        },
+        {
+          "speaker": "MAN",
+          "text": "Hmm, same here.",
+          "start": 98.72,
+          "end": 99.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'm not sure I understand how it improves children's imagination though.",
+          "start": 100.48,
+          "end": 104.6,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Well, there was that study which showed that primary age children generated more ideas when they were writing by hand than using a keyboard.",
+          "start": 105.0,
+          "end": 113.92
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I would have guessed that would be the case.",
+          "start": 114.67,
+          "end": 116.55
+        },
+        {
+          "speaker": "MAN",
+          "text": "Hmm, yeah.",
+          "start": 116.99,
+          "end": 117.95
+        },
+        {
+          "speaker": "MAN",
+          "text": "I've never associated spatial awareness with handwriting either.",
+          "start": 118.67,
+          "end": 122.55,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "I thought spatial awareness was more to do with knowing where you are in relation to objects or other people.",
+          "start": 123.31,
+          "end": 129.63
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Hmm, I thought that too.",
+          "start": 129.99,
+          "end": 131.23
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But good spatial awareness is essential for writing, because you have to space words correctly.",
+          "start": 131.88,
+          "end": 137.84
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's not just fine motor skills that improve through writing, as I'd always assumed.",
+          "start": 138.76,
+          "end": 143.88
+        },
+        {
+          "speaker": "MAN",
+          "text": "hmm Handwriting is so much harder for children with dyspraxia, who have problems coordinating movement.",
+          "start": 144.08,
+          "end": 150.7
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's good there are lots of things you can do in the classroom to help them.",
+          "start": 151.74,
+          "end": 154.82
+        },
+        {
+          "speaker": "MAN",
+          "text": "They need so much more support with letter formation.",
+          "start": 155.44,
+          "end": 157.8
+        },
+        {
+          "speaker": "MAN",
+          "text": "You need to play lots of games to help them distinguish letter shapes.",
+          "start": 158.6,
+          "end": 162.08
+        },
+        {
+          "speaker": "MAN",
+          "text": "Huh, it takes a lot of patience.",
+          "start": 162.72,
+          "end": 164.24
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah.",
+          "start": 164.64,
+          "end": 164.84
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I like the idea of using one of those pens that lights up if you press too hard.",
+          "start": 165.5,
+          "end": 170.3,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That seems like a really simple solution.",
+          "start": 171.02,
+          "end": 173.18
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, absolutely.",
+          "start": 173.46,
+          "end": 174.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'm not sure there's much you can do about children with dyspraxia writing very slowly.",
+          "start": 175.47,
+          "end": 180.06
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's more important to focus on accuracy, and as they get more confident.",
+          "start": 181.14,
+          "end": 186.18
+        },
+        {
+          "speaker": "MAN",
+          "text": "I think they eventually speed up.",
+          "start": 186.68,
+          "end": 188.4
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "One quite simple thing you can do is to use grid paper.",
+          "start": 188.88,
+          "end": 192.52,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So they write each letter in a box, and that trains them to space the letters correctly.",
+          "start": 193.24,
+          "end": 198.48
+        },
+        {
+          "speaker": "MAN",
+          "text": "Indeed.",
+          "start": 199.24,
+          "end": 199.28
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's more important for legibility than trying to get them to write in a straight line.",
+          "start": 199.91,
+          "end": 204.03
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 207.83,
+          "end": 213.83
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 264.68,
+          "end": 268.12
+        },
+        {
+          "speaker": "MAN",
+          "text": "For some children, it might be better to teach them to write on a laptop, rather than by hand.",
+          "start": 272.43,
+          "end": 277.99
+        },
+        {
+          "speaker": "MAN",
+          "text": "Like children with dyslexia, they often really struggle with handwriting, and some just give up.",
+          "start": 278.75,
+          "end": 285.03
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yeah, it's not as frustrating for them if they get things wrong on a keyboard, they can be more willing to have a go, but I read that developing fluency isn't any faster.",
+          "start": 285.45,
+          "end": 297.37,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's right.",
+          "start": 297.77,
+          "end": 298.25
+        },
+        {
+          "speaker": "MAN",
+          "text": "Did you read that article on the benefits of teaching print rather than cursive handwriting, where the letters are joined up?",
+          "start": 299.1,
+          "end": 306.34
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yes.",
+          "start": 306.58,
+          "end": 306.82
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Well, in the past cursive writing was certainly considered more stylish and educated.",
+          "start": 307.62,
+          "end": 312.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But not anymore.",
+          "start": 313.65,
+          "end": 314.93
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Teachers' attitudes have changed because it's been proved that cursive is more difficult to learn, especially for children with learning difficulties who find joining up letters really challenging.",
+          "start": 315.65,
+          "end": 327.45,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "I agree.",
+          "start": 327.89,
+          "end": 328.61
+        },
+        {
+          "speaker": "MAN",
+          "text": "I was always worried that my poor handwriting affected my exam results, and now research shows that I was right to worry.",
+          "start": 329.19,
+          "end": 337.51
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'm sure a lot of students think it's unfair that they're being judged on their handwriting.",
+          "start": 338.23,
+          "end": 342.67
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Not just their knowledge, marks are definitely affected if examiners can't read the script.",
+          "start": 343.42,
+          "end": 348.66,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That's why it's always been so important to teach children to write legibly.",
+          "start": 349.22,
+          "end": 353.38
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Do you think the role of handwriting will change in the future?",
+          "start": 354.63,
+          "end": 357.51
+        },
+        {
+          "speaker": "MAN",
+          "text": "hmm I can't see that changing much.",
+          "start": 358.15,
+          "end": 360.75
+        },
+        {
+          "speaker": "MAN",
+          "text": "Touch typing still isn't taught in most schools.",
+          "start": 361.67,
+          "end": 364.15
+        },
+        {
+          "speaker": "MAN",
+          "text": "Which is a shame, but maybe that won't be necessary in the future, because people will also be able to write by hand on digital devices.",
+          "start": 364.69,
+          "end": 372.8
+        },
+        {
+          "speaker": "MAN",
+          "text": "Anyway.",
+          "start": 373.88,
+          "end": 374.32
+        },
+        {
+          "speaker": "MAN",
+          "text": "Teachers understand the value of handwriting.",
+          "start": 375.01,
+          "end": 377.37,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's a basic life skill.",
+          "start": 378.01,
+          "end": 379.65
+        },
+        {
+          "speaker": "MAN",
+          "text": "True.",
+          "start": 380.13,
+          "end": 380.29
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "However, the fact is that people are writing by hand less and less and relying on digital devices.",
+          "start": 381.37,
+          "end": 387.77
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That does cause some problems.",
+          "start": 388.87,
+          "end": 390.19
+        },
+        {
+          "speaker": "MAN",
+          "text": "hmm You mean like notetaking?",
+          "start": 390.55,
+          "end": 392.47
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "There are lots of apps for that, and for reading historical documents apparently.",
+          "start": 393.43,
+          "end": 397.91
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But my mom is shocked by my awful spelling and the fact that my punctuation is really inconsistent.",
+          "start": 399.12,
+          "end": 405.15,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I think you can put that down to lack of practice.",
+          "start": 405.83,
+          "end": 408.15
+        },
+        {
+          "speaker": "MAN",
+          "text": "Ha ha, I expect so.",
+          "start": 408.35,
+          "end": 409.95
+        },
+        {
+          "speaker": "MAN",
+          "text": "Personally, I miss writing by hand.",
+          "start": 410.81,
+          "end": 413.01,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "I hardly ever write anything now.",
+          "start": 413.61,
+          "end": 415.65,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "I remember my grandparents had such beautiful handwriting, and it was so individual.",
+          "start": 416.21,
+          "end": 421.21
+        },
+        {
+          "speaker": "MAN",
+          "text": "Nobody I know would be able to identify my handwriting now.",
+          "start": 422.33,
+          "end": 425.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's a shame.",
+          "start": 426.25,
+          "end": 426.77
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I know, I feel the same way.",
+          "start": 427.17,
+          "end": 429.45
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I used to write a diary by hand.",
+          "start": 429.97,
+          "end": 431.89
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And now I do that digitally.",
+          "start": 432.61,
+          "end": 434.49
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It just seems less effort to do it that way.",
+          "start": 435.25,
+          "end": 437.85
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "hmm So it's not just a problem.",
+          "start": 438.05,
+          "end": 440.73
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 444.61,
+          "end": 446.25
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part three.",
+          "start": 447.05,
+          "end": 451.13
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO benefits for children of learning to write did both students find surprising?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "improved fine motor skills"
+                },
+                {
+                  "letter": "B",
+                  "text": "improved memory"
+                },
+                {
+                  "letter": "C",
+                  "text": "improved concentration"
+                },
+                {
+                  "letter": "D",
+                  "text": "improved imagination"
+                },
+                {
+                  "letter": "E",
+                  "text": "improved spatial awareness"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Ha, what's less obvious is how it helps develop their concentration."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct?",
+              "answer": [
+                "A",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "not spacing letters correctly"
+                },
+                {
+                  "letter": "B",
+                  "text": "not writing in a straight line"
+                },
+                {
+                  "letter": "C",
+                  "text": "applying too much pressure when writing"
+                },
+                {
+                  "letter": "D",
+                  "text": "confusing letter shapes"
+                },
+                {
+                  "letter": "E",
+                  "text": "writing very slowly"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I like the idea of using one of those pens that lights up if you press too hard."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g7",
+          "type": "mcq_single",
+          "question_range": "25-30",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "What does the woman say about using laptops to teach writing to children with dyslexia?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Children often lack motivation to learn that way."
+                },
+                {
+                  "letter": "B",
+                  "text": "Children become fluent relatively quickly."
+                },
+                {
+                  "letter": "C",
+                  "text": "Children react more positively if they make a mistake."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yeah, it's not as frustrating for them if they get things wrong on a keyboard, they can be more willing to have a go, but I read that developing fluency isn't any faster."
+            },
+            {
+              "number": 26,
+              "text": "When discussing whether to teach cursive or print writing, the woman thinks that",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "cursive writing disadvantages a certain group of children."
+                },
+                {
+                  "letter": "B",
+                  "text": "print writing is associated with lower academic performance."
+                },
+                {
+                  "letter": "C",
+                  "text": "most teachers in the UK prefer a traditional approach to handwriting."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Teachers' attitudes have changed because it's been proved that cursive is more difficult to learn, especially for children with learning difficulties who find joining up letters really challenging."
+            },
+            {
+              "number": 27,
+              "text": "According to the students, what impact does poor handwriting have on exam performance?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "There is evidence to suggest grades are affected by poor handwriting."
+                },
+                {
+                  "letter": "B",
+                  "text": "Neat handwriting is less important now than it used to be."
+                },
+                {
+                  "letter": "C",
+                  "text": "Candidates write more slowly and produce shorter answers."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Not just their knowledge, marks are definitely affected if examiners can't read the script."
+            },
+            {
+              "number": 28,
+              "text": "What prediction does the man make about the future of handwriting?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Touch typing will be taught before writing by hand."
+                },
+                {
+                  "letter": "B",
+                  "text": "Children will continue to learn to write by hand."
+                },
+                {
+                  "letter": "C",
+                  "text": "People will dislike handwriting on digital devices."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Teachers understand the value of handwriting."
+            },
+            {
+              "number": 29,
+              "text": "The woman is concerned that relying on digital devices has made it difficult for her to",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "take detailed notes."
+                },
+                {
+                  "letter": "B",
+                  "text": "spell and punctuate."
+                },
+                {
+                  "letter": "C",
+                  "text": "read old documents."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But my mom is shocked by my awful spelling and the fact that my punctuation is really inconsistent."
+            },
+            {
+              "number": 30,
+              "text": "How do the students feel about their own handwriting?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "concerned they are unable to write quickly"
+                },
+                {
+                  "letter": "B",
+                  "text": "embarrassed by comments made about it"
+                },
+                {
+                  "letter": "C",
+                  "text": "regretful that they have lost the habit"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I hardly ever write anything now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-4-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t4l4.mp3",
+      "audio_duration": 465.011905,
+      "transcript": "The Impact of Birds of Prey on a Zambian Farming Community\n\nANNOUNCER: Part 4, you will hear part of an environmental science lecture about the impact of birds of prey on a farming community in Africa. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: We've been looking at different types of conflicts that may arise between wildlife and humans at the boundaries of protected areas, such as national parks and animal sanctuaries. I'd like to illustrate this by telling you about some research that I've been involved in recently, in the Central African country of Zambia, in the area around the Chembe Bird Sanctuary. Which contains over 300 of the listed birds of Zambia. These include a number of birds of prey such as eagles, hawks and owls that live by hunting and killing other birds and animals. Now, most of the people living in the local communities near to the bird sanctuary are small scale farmers, and these birds of prey provide important social and ecological benefits to them. For example, a lot of damage can be caused to farmers' crops by rodents such as {{rats}}[[31]], which would consume the crops as they grow in the fields, as well as after harvesting, if they weren't hunted and killed by the birds. And the predatory habits of these birds also protect farmers in other ways. uh For example, a major danger to rural workers is {{snakes}}[[32]], whose bite may be dangerous or even fatal. And birds of prey have a major role in keeping their populations under control. Local people have always been aware of these benefits, and for years even before the sanctuary was opened in 1973, the birds played a key role in the culture of the region. However, more recently the sanctuary and its birds have also become increasingly important to the community in economic terms, because at present, after a relatively slow start. {{Tourism}}[[33]] has become an important source of revenue for them. However, although these birds of prey are protected by the government, their numbers are falling. Some of these deaths are accidental. Fatalities occur when birds alight on roads to catch and eat their prey, and are hit by fast-moving {{traffic}}[[34]]. Drivers in Zambia have to take special care at night, as birds may regard the quieter roads as safe places to sleep. Accidental deaths may also occur if these birds fly close to high voltage power lines, as they may be electrocuted. This is a particular danger in the heavy {{rain}}[[35]] which can occur in the region in the months from December to April. And local farmers also pose a threat to these birds. As well as growing crops, small scale farmers in the area also rear chickens. These provide food for the farmer's families, as well as being an important source of income. But they're also an easy target for birds of prey. And so farmers may shoot these birds, which is illegal but understandable, or they may {{poison}}[[36]] the birds, which again is illegal and can have negative effects on the ecosystem. So how else can farmers protect their chickens from birds of prey? Some people believe that to prevent the predators from settling near the area where the chickens are kept. It's best to keep this area free from vegetation, but in fact this is counterproductive, as it means the chickens have no cover to hide in. And they'll be easier for the birds to see. Another possibility would be to prevent the chickens from going outside at all, and to keep them safe from predators inside a {{building}}[[37]]. But this would cost far too much to be a practical solution. Nearly all the farmers reported that they spent a lot of time and effort trying to frighten off the birds of prey without actually harming them. Most of the farmers had at least one {{dog}}[[38]], and said this was a big help at scaring away the predators. Some of the farmers also reported that during the breeding season. When the chickens were particularly vulnerable, they encouraged their children to watch over the chickens, and to hit pans with a metal spoon, so that the resulting {{noise}}[[39]] would succeed in driving away birds that were trying to seize the young chicks. None of these methods was 100% effective, so as a result the village people told us that rather than just using one method. They were forced to use a {{combination}}[[40]] for them to have any effect. And even so, these birds of prey remain a major threat to the chickens' survival and cause considerable economic loss to farmers. So we looked at the possibility of a longer-term solution to...\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear part of an environmental science lecture about the impact of birds of prey on a farming community in Africa.",
+          "start": 0.31,
+          "end": 9.51
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 10.79,
+          "end": 14.79
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 80.34,
+          "end": 84.42
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We've been looking at different types of conflicts that may arise between wildlife and humans at the boundaries of protected areas, such as national parks and animal sanctuaries.",
+          "start": 88.44,
+          "end": 99.8
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I'd like to illustrate this by telling you about some research that I've been involved in recently, in the Central African country of Zambia, in the area around the Chembe Bird Sanctuary.",
+          "start": 100.75,
+          "end": 111.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Which contains over 300 of the listed birds of Zambia.",
+          "start": 112.29,
+          "end": 116.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These include a number of birds of prey such as eagles, hawks and owls that live by hunting and killing other birds and animals.",
+          "start": 116.85,
+          "end": 125.77
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Now, most of the people living in the local communities near to the bird sanctuary are small scale farmers, and these birds of prey provide important social and ecological benefits to them.",
+          "start": 126.92,
+          "end": 139.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For example, a lot of damage can be caused to farmers' crops by rodents such as rats, which would consume the crops as they grow in the fields, as well as after harvesting, if they weren't hunted and killed by the birds.",
+          "start": 140.53,
+          "end": 153.97,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And the predatory habits of these birds also protect farmers in other ways.",
+          "start": 154.93,
+          "end": 159.77
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "uh For example, a major danger to rural workers is snakes, whose bite may be dangerous or even fatal.",
+          "start": 160.61,
+          "end": 168.33,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And birds of prey have a major role in keeping their populations under control.",
+          "start": 168.83,
+          "end": 173.58
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Local people have always been aware of these benefits, and for years even before the sanctuary was opened in 1973, the birds played a key role in the culture of the region.",
+          "start": 174.82,
+          "end": 186.95
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, more recently the sanctuary and its birds have also become increasingly important to the community in economic terms, because at present, after a relatively slow start.",
+          "start": 188.03,
+          "end": 201.2
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Tourism has become an important source of revenue for them.",
+          "start": 202.08,
+          "end": 205.56,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, although these birds of prey are protected by the government, their numbers are falling.",
+          "start": 207.12,
+          "end": 212.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Some of these deaths are accidental.",
+          "start": 213.84,
+          "end": 215.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Fatalities occur when birds alight on roads to catch and eat their prey, and are hit by fast-moving traffic.",
+          "start": 216.44,
+          "end": 223.38,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Drivers in Zambia have to take special care at night, as birds may regard the quieter roads as safe places to sleep.",
+          "start": 224.3,
+          "end": 231.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Accidental deaths may also occur if these birds fly close to high voltage power lines, as they may be electrocuted.",
+          "start": 233.2,
+          "end": 240.88
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is a particular danger in the heavy rain which can occur in the region in the months from December to April.",
+          "start": 241.68,
+          "end": 248.69,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And local farmers also pose a threat to these birds.",
+          "start": 250.09,
+          "end": 253.29
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As well as growing crops, small scale farmers in the area also rear chickens.",
+          "start": 254.33,
+          "end": 259.57
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These provide food for the farmer's families, as well as being an important source of income.",
+          "start": 260.41,
+          "end": 265.85
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But they're also an easy target for birds of prey.",
+          "start": 266.65,
+          "end": 270.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And so farmers may shoot these birds, which is illegal but understandable, or they may poison the birds, which again is illegal and can have negative effects on the ecosystem.",
+          "start": 270.98,
+          "end": 282.74,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So how else can farmers protect their chickens from birds of prey?",
+          "start": 288.28,
+          "end": 292.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Some people believe that to prevent the predators from settling near the area where the chickens are kept.",
+          "start": 293.72,
+          "end": 299.16
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's best to keep this area free from vegetation, but in fact this is counterproductive, as it means the chickens have no cover to hide in.",
+          "start": 299.9,
+          "end": 309.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And they'll be easier for the birds to see.",
+          "start": 310.13,
+          "end": 312.12
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Another possibility would be to prevent the chickens from going outside at all, and to keep them safe from predators inside a building.",
+          "start": 313.44,
+          "end": 321.2,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But this would cost far too much to be a practical solution.",
+          "start": 322.18,
+          "end": 325.94
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Nearly all the farmers reported that they spent a lot of time and effort trying to frighten off the birds of prey without actually harming them.",
+          "start": 327.63,
+          "end": 336.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Most of the farmers had at least one dog, and said this was a big help at scaring away the predators.",
+          "start": 337.76,
+          "end": 344.08,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Some of the farmers also reported that during the breeding season.",
+          "start": 345.2,
+          "end": 349.0
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When the chickens were particularly vulnerable, they encouraged their children to watch over the chickens, and to hit pans with a metal spoon, so that the resulting noise would succeed in driving away birds that were trying to seize the young chicks.",
+          "start": 349.7,
+          "end": 364.58,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "None of these methods was 100% effective, so as a result the village people told us that rather than just using one method.",
+          "start": 365.82,
+          "end": 374.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They were forced to use a combination for them to have any effect. And even so, these birds of prey remain a major threat to the chickens' survival and cause considerable economic loss to farmers.",
+          "start": 375.39,
+          "end": 389.07,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So we looked at the possibility of a longer-term solution to...",
+          "start": 389.99,
+          "end": 396.841
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 396.841,
+          "end": 400.53
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 401.33,
+          "end": 405.01
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g8",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Research in the area around the Chembe Bird Sanctuary</h4>\n<p><strong>The importance of birds of prey to the local communities</strong></p>\n<ul>\n<li>They destroy [[31]] and other rodents.</li>\n<li>They help to prevent farmers from being bitten by [[32]].</li>\n<li>They have been an important part of the local culture for many years.</li>\n<li>They now support the economy by encouraging [[33]] in the area.</li>\n</ul>\n<p><strong>Falling numbers of birds of prey</strong></p>\n<ul>\n<li>by [[34]] when they are hunting or sleeping                                                       by electrocution from contact with power lines, especially at times when there is a lot of [[35]].</li>\n<li>Local farmers may illegally shoot them or [[36]] them.</li>\n</ul>\n<p><strong>Ways of protecting chickens from birds of prey</strong></p>\n<ul>\n<li>clearing away vegetation from the area (unhelpful)</li>\n<li>providing a [[37]] for chickens (expensive)</li>\n<li>keeping a [[38]]                         making a [[39]] - e.g. with metal objects</li>\n<li>A [[40]] of methods is usually most effective.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "rats",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "rats"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "snakes",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "snakes"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "tourism",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Tourism"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "traffic",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "traffic"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "rain",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "rain"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "poison",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "poison"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "building",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "building"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "dog",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "dog"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "noise",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "noise"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "combination",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "combination"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

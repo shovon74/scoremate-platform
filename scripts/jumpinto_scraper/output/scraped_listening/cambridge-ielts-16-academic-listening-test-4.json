@@ -1,0 +1,2354 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 4",
+  "slug": "cambridge-ielts-16-academic-listening-test-4",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 16",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-4-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t4l1.mp3",
+      "audio_duration": 385.201565,
+      "transcript": "Renting a Cottage: Details and Arrangements\n\nANNOUNCER: Part 1. You will hear a man phoning the owner of a holiday cottage. First, you have some time to look at questions 1 to 6. Now listen carefully and answer questions 1 to 6.\n\nSHIRLEY: Hello?\n\nTOM: Oh hello. I was hoping to speak to Jack Fitzgerald about renting a cottage.\n\nSHIRLEY: I'm his wife Shirley, and we own the cottages together, so I'm sure I can help you.\n\nTOM: Great, my name's Tom. Some friends of ours rented Granary Cottage from you last year, and they thought it was great. So my wife and I are hoping to come in May for a week.\n\nSHIRLEY: What date did you have in mind?\n\nTOM: The week beginning the 14th, if possible.\n\nSHIRLEY: I'll just check. I'm sorry, Tom. It's already booked that week. It's free the week beginning the {{28th}}[[1]] though, for seven nights. In fact, that's the only time you could have it in May.\n\nTOM: Oh, well, we could manage that, I think. We'd just need to change a couple of things. How much would it cost?\n\nSHIRLEY: That's the beginning of high season, so it'd be £{{550}}[[2]] for the week.\n\nTOM: Ah, that's a bit more than we wanted to pay, I'm afraid. We've budgeted up to £500 for accommodation.\n\nSHIRLEY: Well, we've just finished converting another building into a cottage, which we're calling {{Chervil}}[[3]] Cottage.\n\nTOM: Sorry? what was that again?\n\nSHIRLEY: Chervil. C H E R, V for Victor, I L.\n\nTOM: Oh, that's a herb, isn't it?\n\nSHIRLEY: That's right. It grows fairly wild around here. You could have that for the week you want for £480.\n\nTOM: OK, so could you tell me something about it, please?\n\nSHIRLEY: Of course. The building was built as a {{garage}}[[4]]. It's a little smaller than Granary Cottage.\n\nTOM: So that must sleep two people as well.\n\nSHIRLEY: That's right. There's a double bedroom.\n\nTOM: Does it have a garden?\n\nSHIRLEY: {{Yes, you get to it from the living room through French doors.}}[[5]] And we provide two deck chairs. We hope to build a patio in the near future, but I wouldn't like to guarantee it'll be finished by May.\n\nTOM: OK.\n\nSHIRLEY: The front door opens onto the old farmyard, and parking isn't a problem. {{There's plenty of room at the front for that.}}[[6]] There are some trees and potted plants there.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 7 to 10. Now listen and answer questions 7 to 10.\n\nTOM: What about facilities in the cottage? It has standard things like a cooker and fridge, I presume.\n\nSHIRLEY: In the kitchen area, there's a fridge freezer. And we've just put in an electric cooker.\n\nTOM: Is there a washing machine?\n\nSHIRLEY: Yes, there's also a TV in the living room which plays DVDs too. The bathroom is too small for a bath, so there's a shower instead. I think a lot of people prefer that nowadays anyway.\n\nTOM: It's more environmentally friendly, isn't it? Unless you spend half the day in it.\n\nSHIRLEY: Exactly.\n\nTOM: What about heating? It sometimes gets quite cool at that time of year.\n\nSHIRLEY: There's central heating, and if you want to light a fire, there's a stove. We can provide all the {{wood}}[[7]] you need for it. It smells so much nicer than coal, and it makes the room very cozy. We've got one in our own house.\n\nTOM: That sounds very pleasant. Perhaps we should come in the winter to make the most of it.\n\nSHIRLEY: Yes, we find we don't want to go out when we've got the fire burning. There are some attractive views from the cottage which I haven't mentioned. There's a famous stone {{bridge}}[[8]], it's one of the oldest in the region, and you can see it from the living room. It isn't far away. The bedroom window looks in the opposite direction, and has a lovely view of the hills, and the {{Monument}}[[9]] at the top.\n\nTOM: Well, uh, that all sounds perfect. I'd like to book it, please. Would you want a deposit?\n\nSHIRLEY: Yes, we ask for 30% to secure your booking. So that'll be, um, £144.\n\nTOM: And when would you like the rest of the money?\n\nSHIRLEY: You're coming in May, so the last day of {{March}}[[10]], please.\n\nTOM: Fine.\n\nSHIRLEY: Excellent. Could I just take your details so that I can...\n\nANNOUNCER: That is the end of part 1. You now have half a minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 0.85,
+          "end": 1.49
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a man phoning the owner of a holiday cottage.",
+          "start": 2.93,
+          "end": 6.01
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 6.",
+          "start": 6.93,
+          "end": 10.21
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 6.",
+          "start": 40.82,
+          "end": 44.46
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Hello?",
+          "start": 48.33,
+          "end": 48.903
+        },
+        {
+          "speaker": "TOM",
+          "text": "Oh hello.",
+          "start": 48.903,
+          "end": 50.05
+        },
+        {
+          "speaker": "TOM",
+          "text": "I was hoping to speak to Jack Fitzgerald about renting a cottage.",
+          "start": 50.15,
+          "end": 54.41
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "I'm his wife Shirley, and we own the cottages together, so I'm sure I can help you.",
+          "start": 54.51,
+          "end": 60.13
+        },
+        {
+          "speaker": "TOM",
+          "text": "Great, my name's Tom.",
+          "start": 60.23,
+          "end": 62.37
+        },
+        {
+          "speaker": "TOM",
+          "text": "Some friends of ours rented Granary Cottage from you last year, and they thought it was great.",
+          "start": 62.47,
+          "end": 68.01
+        },
+        {
+          "speaker": "TOM",
+          "text": "So my wife and I are hoping to come in May for a week.",
+          "start": 68.11,
+          "end": 71.77
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "What date did you have in mind?",
+          "start": 71.87,
+          "end": 74.35
+        },
+        {
+          "speaker": "TOM",
+          "text": "The week beginning the 14th, if possible.",
+          "start": 74.45,
+          "end": 77.59
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "I'll just check.",
+          "start": 77.69,
+          "end": 79.91
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "I'm sorry, Tom.",
+          "start": 80.01,
+          "end": 82.44
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "It's already booked that week.",
+          "start": 82.54,
+          "end": 84.16
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "It's free the week beginning the 28th though, for seven nights.",
+          "start": 84.26,
+          "end": 89.08,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "In fact, that's the only time you could have it in May.",
+          "start": 89.18,
+          "end": 93.0
+        },
+        {
+          "speaker": "TOM",
+          "text": "Oh, well, we could manage that, I think.",
+          "start": 93.1,
+          "end": 97.14
+        },
+        {
+          "speaker": "TOM",
+          "text": "We'd just need to change a couple of things.",
+          "start": 97.24,
+          "end": 100.26
+        },
+        {
+          "speaker": "TOM",
+          "text": "How much would it cost?",
+          "start": 100.36,
+          "end": 102.1
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "That's the beginning of high season, so it'd be £550 for the week.",
+          "start": 102.2,
+          "end": 108.74,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Ah, that's a bit more than we wanted to pay, I'm afraid.",
+          "start": 108.84,
+          "end": 113.28
+        },
+        {
+          "speaker": "TOM",
+          "text": "We've budgeted up to £500 for accommodation.",
+          "start": 113.38,
+          "end": 117.68
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Well, we've just finished converting another building into a cottage,",
+          "start": 117.78,
+          "end": 122.72
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "which we're calling Chervil Cottage.",
+          "start": 122.82,
+          "end": 125.61,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Sorry? what was that again?",
+          "start": 125.62,
+          "end": 128.03
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Chervil. C H E R, V for Victor, I L.",
+          "start": 128.04,
+          "end": 136.13
+        },
+        {
+          "speaker": "TOM",
+          "text": "Oh, that's a herb, isn't it?",
+          "start": 136.23,
+          "end": 138.69
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "That's right.",
+          "start": 138.79,
+          "end": 139.65
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "It grows fairly wild around here.",
+          "start": 139.75,
+          "end": 142.45
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "You could have that for the week you want for £480.",
+          "start": 142.55,
+          "end": 146.09
+        },
+        {
+          "speaker": "TOM",
+          "text": "OK, so could you tell me something about it, please?",
+          "start": 146.19,
+          "end": 151.24
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Of course.",
+          "start": 151.34,
+          "end": 152.04
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "The building was built as a garage.",
+          "start": 152.14,
+          "end": 155.68,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "It's a little smaller than Granary Cottage.",
+          "start": 155.78,
+          "end": 158.8
+        },
+        {
+          "speaker": "TOM",
+          "text": "So that must sleep two people as well.",
+          "start": 158.9,
+          "end": 161.47
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "That's right.",
+          "start": 161.57,
+          "end": 162.51
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "There's a double bedroom.",
+          "start": 162.61,
+          "end": 164.15
+        },
+        {
+          "speaker": "TOM",
+          "text": "Does it have a garden?",
+          "start": 164.25,
+          "end": 165.51
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Yes, you get to it from the living room through French doors.",
+          "start": 165.61,
+          "end": 169.95,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "And we provide two deck chairs.",
+          "start": 170.05,
+          "end": 172.67
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "We hope to build a patio in the near future, but I wouldn't like to guarantee it'll be finished by May.",
+          "start": 172.77,
+          "end": 179.39
+        },
+        {
+          "speaker": "TOM",
+          "text": "OK.",
+          "start": 179.49,
+          "end": 179.99
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "The front door opens onto the old farmyard, and parking isn't a problem.",
+          "start": 180.09,
+          "end": 186.58
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "There's plenty of room at the front for that.",
+          "start": 186.68,
+          "end": 189.18,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "There are some trees and potted plants there.",
+          "start": 189.28,
+          "end": 192.46
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+          "start": 196.2,
+          "end": 201.56
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 7 to 10.",
+          "start": 221.96,
+          "end": 224.84
+        },
+        {
+          "speaker": "TOM",
+          "text": "What about facilities in the cottage?",
+          "start": 228.54,
+          "end": 230.58
+        },
+        {
+          "speaker": "TOM",
+          "text": "It has standard things like a cooker and fridge, I presume.",
+          "start": 230.68,
+          "end": 235.06
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "In the kitchen area, there's a fridge freezer.",
+          "start": 235.16,
+          "end": 238.78
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "And we've just put in an electric cooker.",
+          "start": 238.88,
+          "end": 242.03
+        },
+        {
+          "speaker": "TOM",
+          "text": "Is there a washing machine?",
+          "start": 242.13,
+          "end": 244.19
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Yes, there's also a TV in the living room which plays DVDs too.",
+          "start": 244.29,
+          "end": 250.19
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "The bathroom is too small for a bath, so there's a shower instead.",
+          "start": 250.29,
+          "end": 255.55
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "I think a lot of people prefer that nowadays anyway.",
+          "start": 255.65,
+          "end": 259.27
+        },
+        {
+          "speaker": "TOM",
+          "text": "It's more environmentally friendly, isn't it?",
+          "start": 259.37,
+          "end": 261.99
+        },
+        {
+          "speaker": "TOM",
+          "text": "Unless you spend half the day in it.",
+          "start": 262.09,
+          "end": 264.481
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Exactly.",
+          "start": 264.481,
+          "end": 264.78
+        },
+        {
+          "speaker": "TOM",
+          "text": "What about heating?",
+          "start": 264.88,
+          "end": 266.62
+        },
+        {
+          "speaker": "TOM",
+          "text": "It sometimes gets quite cool at that time of year.",
+          "start": 266.72,
+          "end": 270.02
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "There's central heating, and if you want to light a fire, there's a stove.",
+          "start": 270.12,
+          "end": 275.24
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "We can provide all the wood you need for it.",
+          "start": 275.34,
+          "end": 278.52,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "It smells so much nicer than coal, and it makes the room very cozy.",
+          "start": 278.62,
+          "end": 283.44
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "We've got one in our own house.",
+          "start": 283.54,
+          "end": 285.54
+        },
+        {
+          "speaker": "TOM",
+          "text": "That sounds very pleasant.",
+          "start": 285.64,
+          "end": 287.34
+        },
+        {
+          "speaker": "TOM",
+          "text": "Perhaps we should come in the winter to make the most of it.",
+          "start": 287.44,
+          "end": 291.1
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Yes, we find we don't want to go out when we've got the fire burning.",
+          "start": 291.2,
+          "end": 295.02
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "There are some attractive views from the cottage which I haven't mentioned.",
+          "start": 295.12,
+          "end": 299.81
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "There's a famous stone bridge, it's one of the oldest in the region, and you can see it from the living room.",
+          "start": 299.91,
+          "end": 307.77,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "It isn't far away.",
+          "start": 307.87,
+          "end": 309.67
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "The bedroom window looks in the opposite direction, and has a lovely view of the hills, and the Monument at the top.",
+          "start": 309.77,
+          "end": 317.43,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Well, uh, that all sounds perfect.",
+          "start": 317.53,
+          "end": 319.99
+        },
+        {
+          "speaker": "TOM",
+          "text": "I'd like to book it, please.",
+          "start": 320.09,
+          "end": 321.95
+        },
+        {
+          "speaker": "TOM",
+          "text": "Would you want a deposit?",
+          "start": 322.05,
+          "end": 323.64
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Yes, we ask for 30% to secure your booking.",
+          "start": 323.74,
+          "end": 328.12
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "So that'll be, um, £144.",
+          "start": 328.22,
+          "end": 332.36
+        },
+        {
+          "speaker": "TOM",
+          "text": "And when would you like the rest of the money?",
+          "start": 332.46,
+          "end": 335.22
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "You're coming in May, so the last day of March, please.",
+          "start": 335.32,
+          "end": 340.14,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Fine.",
+          "start": 340.24,
+          "end": 341.06
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Excellent.",
+          "start": 341.16,
+          "end": 342.22
+        },
+        {
+          "speaker": "SHIRLEY",
+          "text": "Could I just take your details so that I can...",
+          "start": 342.32,
+          "end": 347.728
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 347.728,
+          "end": 350.8
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 1.",
+          "start": 351.56,
+          "end": 355.2
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Holiday rental</h4>\n<ul>\n<li>Owners' names: Jack Fitzgerald and Shirley Fitzgerald</li>\n<li>available for week beginning [[1]] Maycost for the week: £[[2]]         </li>\n<li>cost for the week: £480                           building was originally a [[3]]                 walk through doors from living room into a [[4]]several [[5]] spaces at the front               bathroom has a shower                             central heating and stove that burns [[6]]      views of old [[7]] from living room             view of hilltop [[8]] from the bedroom          </li>\n<li>deposit: £144                             deadline for final payment: end of [[9]]</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "28th",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "28th"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "550",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "550"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "Chervil",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Chervil"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "garage",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "garage"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "garden",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, you get to it from the living room through French doors."
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "parking",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "There's plenty of room at the front for that."
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "wood",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "wood"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "bridge",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "bridge"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "monument",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Monument"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "March",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "March"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-4-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t4l2.mp3",
+      "audio_duration": 384.411791,
+      "transcript": "Town Infrastructure Updates and Proposals\n\nANNOUNCER: Part 2, you will hear a town councilor reporting on the local transport network and a recreation facility. First, you have some time to look at questions 11 to 14. Now listen carefully and answer questions 11 to 14.\n\nCHAIRPERSON: Right, next on the agenda, we have traffic and highways. Councilor Thornton.\n\nCOUNCILLOR THORNTON: Thank you. Well, we now have the results of the survey carried out last month. About traffic and road transport in the town. People were generally satisfied with the state of the roads. There were one or two complaints about potholes which will be addressed. {{But a significant number of people complained about the increasing number of heavy vehicles using our local roads to avoid traffic elsewhere.}}[[11]] We'd expected more complaints by commuters about the reduction in the train service. But it doesn't seem to have affected people too much. The cycle path that runs alongside the river is very well used by both cyclists and pedestrians, since the surface was improved last year, but overtaking can be a problem. {{So we're going to add a bit on the side to make it wider.}}[[12]] At some stage, we'd like to extend the path, so that it goes all the way through the town, but that won't be happening in the immediate future. The plans to have a pedestrian crossing next to the Post Office have unfortunately had to be put on hold for the time being. We'd budgeted for this to be done this financial year. But then there were rumors that the Post Office was going to move, which would have meant there wasn't really a need for a crossing. Now they've confirmed that they're staying where they are. {{But the Highways Department have told us that it would be dangerous to have a pedestrian crossing where we'd originally planned it, as there's a bend in the road there, so that'll need some more thought.}}[[13]] {{On Station Road near the station and level crossing, drivers can face quite long waits if the level crossing's closed, and we've now got signs up requesting them not to leave their engines running at that time.}}[[14]] This means pedestrians waiting on the pavement to cross the railway line don't have to breathe in car fumes. We've had some problems with cyclists leaving their bikes chained to the railings outside the ticket office. But the station has agreed to provide bike racks there.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\n\nCHAIRPERSON: So next on the agenda is 'Proposals for improvements to the recreation ground'. Councilor Thornton again.\n\nCOUNCILLOR THORNTON: Well, since we managed to extend the recreation ground, we've spent some time talking to local people. About how it could be made a more attractive and useful space. If you have a look at the map up on the screen, you can see the river up in the north, and the Community Hall near the entrance from the road. At present, cars can park between the Community Hall and that line of trees to the east, but this is quite dangerous for pedestrians. {{So we're suggesting a new car park on the opposite side of the Community Hall right next to it.}}[[15]] {{We also have a new location for the cricket pitch, as we've now purchased additional space to the east of the recreation ground, beyond the trees.}}[[16]] We plan to move it away from its current location, which is rather near the road, into this new area beyond the line of trees. This means there's less danger of stray balls hitting cars or pedestrians. {{We've got plans for a children's playground, which will be accessible by a footpath from the Community Hall, and will be alongside the river.}}[[17]] We'd originally thought of having it close to the road. But we think this will be a more attractive location. The skateboard ramp is very popular with both younger and older children. {{We had considered moving this up towards the river, but in the end we decided to have it in the southeast corner near the road.}}[[18]] The pavilion is very well used at present by both football players and cricketers. {{It will stay where it is now, to the left of the line of trees and near to the river.}}[[19]] {{Handy for both the football and cricket pitches, and finally, we'll be getting a new notice board for local information, and that will be directly on people's right as they go from the road into the recreation ground.}}[[20]]\n\nANNOUNCER: That is the end of part 2. You now have half a minute to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear a town councilor reporting on the local transport network and a recreation facility.",
+          "start": 0.24,
+          "end": 7.04
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 14.",
+          "start": 8.69,
+          "end": 12.21
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 42.83,
+          "end": 46.79
+        },
+        {
+          "speaker": "CHAIRPERSON",
+          "text": "Right, next on the agenda, we have traffic and highways.",
+          "start": 50.6,
+          "end": 54.04
+        },
+        {
+          "speaker": "CHAIRPERSON",
+          "text": "Councilor Thornton.",
+          "start": 54.14,
+          "end": 55.88
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "Thank you.",
+          "start": 55.88,
+          "end": 56.84
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "Well, we now have the results of the survey carried out last month.",
+          "start": 56.94,
+          "end": 61.44
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "About traffic and road transport in the town.",
+          "start": 61.54,
+          "end": 64.24
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "People were generally satisfied with the state of the roads.",
+          "start": 64.34,
+          "end": 67.88
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "There were one or two complaints about potholes which will be addressed.",
+          "start": 67.98,
+          "end": 72.12
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "But a significant number of people complained about the increasing number of heavy vehicles using our local roads to avoid traffic elsewhere.",
+          "start": 72.22,
+          "end": 80.76,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We'd expected more complaints by commuters about the reduction in the train service.",
+          "start": 80.86,
+          "end": 86.4
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "But it doesn't seem to have affected people too much.",
+          "start": 86.5,
+          "end": 89.78
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "The cycle path that runs alongside the river is very well used by both cyclists and pedestrians, since the surface was improved last year, but overtaking can be a problem.",
+          "start": 89.88,
+          "end": 102.54
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "So we're going to add a bit on the side to make it wider.",
+          "start": 102.64,
+          "end": 105.9,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "At some stage, we'd like to extend the path, so that it goes all the way through the town, but that won't be happening in the immediate future.",
+          "start": 106.0,
+          "end": 114.82
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "The plans to have a pedestrian crossing next to the Post Office have unfortunately had to be put on hold for the time being.",
+          "start": 114.92,
+          "end": 123.86
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We'd budgeted for this to be done this financial year.",
+          "start": 123.96,
+          "end": 127.54
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "But then there were rumors that the Post Office was going to move, which would have meant there wasn't really a need for a crossing.",
+          "start": 127.64,
+          "end": 134.29
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "Now they've confirmed that they're staying where they are.",
+          "start": 134.39,
+          "end": 137.45
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "But the Highways Department have told us that it would be dangerous to have a pedestrian crossing where we'd originally planned it, as there's a bend in the road there, so that'll need some more thought.",
+          "start": 137.55,
+          "end": 148.61,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "On Station Road near the station and level crossing, drivers can face quite long waits if the level crossing's closed, and we've now got signs up requesting them not to leave their engines running at that time.",
+          "start": 148.71,
+          "end": 162.58,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "This means pedestrians waiting on the pavement to cross the railway line don't have to breathe in car fumes.",
+          "start": 162.68,
+          "end": 169.26
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We've had some problems with cyclists leaving their bikes chained to the railings outside the ticket office.",
+          "start": 169.36,
+          "end": 175.82
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "But the station has agreed to provide bike racks there.",
+          "start": 175.92,
+          "end": 179.35
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 183.21,
+          "end": 188.69
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15 to 20.",
+          "start": 219.4,
+          "end": 222.64
+        },
+        {
+          "speaker": "CHAIRPERSON",
+          "text": "So next on the agenda is 'Proposals for improvements to the recreation ground'. Councilor Thornton again.",
+          "start": 226.39,
+          "end": 233.67
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "Well, since we managed to extend the recreation ground, we've spent some time talking to local people.",
+          "start": 233.77,
+          "end": 240.31
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "About how it could be made a more attractive and useful space.",
+          "start": 240.41,
+          "end": 243.92
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "If you have a look at the map up on the screen, you can see the river up in the north, and the Community Hall near the entrance from the road.",
+          "start": 244.02,
+          "end": 252.52
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "At present, cars can park between the Community Hall and that line of trees to the east, but this is quite dangerous for pedestrians.",
+          "start": 252.62,
+          "end": 261.64
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "So we're suggesting a new car park on the opposite side of the Community Hall right next to it.",
+          "start": 261.74,
+          "end": 267.8,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We also have a new location for the cricket pitch, as we've now purchased additional space to the east of the recreation ground, beyond the trees.",
+          "start": 267.9,
+          "end": 277.68,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We plan to move it away from its current location, which is rather near the road, into this new area beyond the line of trees.",
+          "start": 277.78,
+          "end": 286.02
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "This means there's less danger of stray balls hitting cars or pedestrians.",
+          "start": 286.12,
+          "end": 291.18
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We've got plans for a children's playground, which will be accessible by a footpath from the Community Hall, and will be alongside the river.",
+          "start": 291.28,
+          "end": 299.81,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We'd originally thought of having it close to the road.",
+          "start": 299.91,
+          "end": 303.13
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "But we think this will be a more attractive location.",
+          "start": 303.23,
+          "end": 305.9
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "The skateboard ramp is very popular with both younger and older children.",
+          "start": 306.0,
+          "end": 312.02
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "We had considered moving this up towards the river, but in the end we decided to have it in the southeast corner near the road.",
+          "start": 312.12,
+          "end": 319.74,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "The pavilion is very well used at present by both football players and cricketers.",
+          "start": 319.84,
+          "end": 325.7
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "It will stay where it is now, to the left of the line of trees and near to the river.",
+          "start": 325.8,
+          "end": 330.58,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "COUNCILLOR THORNTON",
+          "text": "Handy for both the football and cricket pitches, and finally, we'll be getting a new notice board for local information, and that will be directly on people's right as they go from the road into the recreation ground.",
+          "start": 330.68,
+          "end": 344.23,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 348.09,
+          "end": 349.77
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 2.",
+          "start": 350.65,
+          "end": 354.41
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-14",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "A survey found people's main concern about traffic in the area was",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "cuts to public transport."
+                },
+                {
+                  "letter": "B",
+                  "text": "poor maintenance of roads."
+                },
+                {
+                  "letter": "C",
+                  "text": "changes in the type of traffic."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But a significant number of people complained about the increasing number of heavy vehicles using our local roads to avoid traffic elsewhere."
+            },
+            {
+              "number": 12,
+              "text": "Which change will shortly be made to the cycle path next to the river?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It will be widened."
+                },
+                {
+                  "letter": "B",
+                  "text": "It will be extended."
+                },
+                {
+                  "letter": "C",
+                  "text": "It will be resurfaced."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So we're going to add a bit on the side to make it wider."
+            },
+            {
+              "number": 13,
+              "text": "Plans for a pedestrian crossing have been postponed because",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the Post Office has moved."
+                },
+                {
+                  "letter": "B",
+                  "text": "the proposed location is unsafe."
+                },
+                {
+                  "letter": "C",
+                  "text": "funding is not available at present."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But the Highways Department have told us that it would be dangerous to have a pedestrian crossing where we'd originally planned it, as there's a bend in the road there, so that'll need some more thought."
+            },
+            {
+              "number": 14,
+              "text": "On Station Road, notices have been erected",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "telling cyclists not to leave their bikes outside the station ticket office."
+                },
+                {
+                  "letter": "B",
+                  "text": "asking motorists to switch off engines when waiting at the level crossing."
+                },
+                {
+                  "letter": "C",
+                  "text": "warning pedestrians to leave enough time when crossing the railway line."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "On Station Road near the station and level crossing, drivers can face quite long waits if the level crossing's closed, and we've now got signs up requesting them not to leave their engines running at that time."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "map_labelling",
+          "question_range": "15-20",
+          "instructions": "Label the map below.\nRecreation ground after proposed changes\nChoose the correct letter, A–I, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "option_range": [
+            "A",
+            "I"
+          ],
+          "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a16t4l2.jpg",
+          "questions": [
+            {
+              "number": 15,
+              "text": "New car park",
+              "answer": "C",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "So we're suggesting a new car park on the opposite side of the Community Hall right next to it."
+            },
+            {
+              "number": 16,
+              "text": "New cricket pitch",
+              "answer": "F",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We also have a new location for the cricket pitch, as we've now purchased additional space to the east of the recreation ground, beyond the trees."
+            },
+            {
+              "number": 17,
+              "text": "Children's playground",
+              "answer": "A",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We've got plans for a children's playground, which will be accessible by a footpath from the Community Hall, and will be alongside the river."
+            },
+            {
+              "number": 18,
+              "text": "Skateboard ramp",
+              "answer": "I",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We had considered moving this up towards the river, but in the end we decided to have it in the southeast corner near the road."
+            },
+            {
+              "number": 19,
+              "text": "Pavilion",
+              "answer": "E",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "It will stay where it is now, to the left of the line of trees and near to the river."
+            },
+            {
+              "number": 20,
+              "text": "Notice board",
+              "answer": "H",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Handy for both the football and cricket pitches, and finally, we'll be getting a new notice board for local information, and that will be directly on people's right as they go from the road into the recreation ground."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-4-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t4l3.mp3",
+      "audio_duration": 407.691905,
+      "transcript": "Analyzing and Discussing Bike-sharing Schemes\n\nANNOUNCER: Part 3, you will hear two urban planning students discussing bike-sharing schemes in different cities. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nJAKE: Now that we've done all the research into bike-sharing schemes in cities around the world, we need to think about how we're going to organize our report.\n\nAMY: Right. I think we should start by talking about the benefits. I mean it's great that so many cities have introduced these schemes where anyone can pick up a bike from dozens of different locations and hire it for a few hours. It makes riding a bike very convenient for people.\n\nJAKE: Yes, but the costs can add up, and that puts people on low incomes off in some places.\n\nAMY: Hmm, I suppose so. But if it means more people in general are cycling rather than driving, then because they're increasing the amount of physical activity they do, it's good for their health.\n\nJAKE: OK. But isn't that of less importance? {{I mean, doesn't the impact of reduced emissions on air pollution have a more significant effect on people's health?}}[[21]]\n\nAMY: {{Certainly in some cities, bike-sharing has made a big contribution to that, and also helped to cut the number of cars on the road significantly.}}[[22]]\n\nJAKE: Which is the main point.\n\nAMY: Exactly. But I'd say it's had less of an impact on noise pollution, because there are still loads of buses and lorries around.\n\nJAKE: Right.\n\nAMY: Shall we quickly discuss the recommendations we're going to make?\n\nJAKE: In order to ensure bike-sharing schemes are successful?\n\nAMY: Yes.\n\nJAKE: OK. Well, while I think it's nice to have really state-of-the-art bikes with things like GPS, I wouldn't say they're absolutely necessary.\n\nAMY: {{But some technical things are really important, like a fully functional app, so people can make payments and book bikes easily.}}[[23]] Places which haven't invested in that have really struggled.\n\nJAKE: Good point. Some people say there shouldn't be competing companies offering separate bike-sharing schemes. But in some really big cities, competition's beneficial. And anyway, one company might not be able to manage the whole thing.\n\nAMY: Right. Deciding how much to invest is a big question. Cities which have opened loads of new bike lanes at the same time as introducing bike-sharing schemes have generally been more successful, but there are examples of successful schemes where this hasn't happened. {{What does matter though, is having a big publicity campaign.}}[[24]]\n\nJAKE: Definitely. If people don't know how to use the scheme, or don't understand its benefits, they won't use it. People need a lot of persuasion to stop using their cars.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nAMY: Shall we look at some examples now, and say what we think is good or bad about them?\n\nJAKE: I suppose we should start with Amsterdam, as this was one of the first cities to have a bike-sharing scheme.\n\nAMY: Yes. There was already a strong culture of cycling here. {{In a way, it's strange that there was such a demand for bike-sharing, because you'd have thought most people would have used their own bikes.}}[[25]]\n\nJAKE: And yet it's one of the best used schemes. Dublin's an interesting example of a success story.\n\nAMY: It must be because the public transport system's quite limited.\n\nJAKE: Hmm. Not really. There's no underground, but there are trams and a good bus network. I'd say price has a lot to do with it. It's one of the cheapest schemes in Europe to join.\n\nAMY: {{But the buses are really slow.}}[[26]] Anyway, the weather certainly can't be a factor.\n\nJAKE: No, definitely not. The London scheme's been quite successful.\n\nAMY: Yes, it's been a really good thing for the city. The bikes are popular, and the whole system is well maintained, but it isn't expanding quickly enough.\n\nJAKE: {{Basically not enough's been spent on increasing the number of cycle lanes, hopefully that'll change.}}[[27]]\n\nAMY: Yes, now what about outside Europe?\n\nJAKE: Well, bike-sharing schemes have taken off in places like Buenos Aires.\n\nAMY: Hmm, they built a huge network of cycle lanes to support the introduction of the scheme there, didn't they? It attracted huge numbers of cyclists where previously there were hardly any.\n\nJAKE: {{An example of good planning.}}[[28]]\n\nAMY: Absolutely. New York is a good example of how not to introduce a scheme. {{When they launched it, it was more than 10 times the price of most other schemes.}}[[29]]\n\nJAKE: More than it costs to take a taxi, crazy. I think the organizers lacked vision and ambition there.\n\nAMY: I think so too. Sydney would be a good example to use. I would have expected it to have grown pretty quickly here.\n\nJAKE: {{Yes, I can't quite work out why it hasn't been an instant success like some of the others.}}[[30]] It's a shame really.\n\nAMY: I know. OK, so now we've thought about all those.\n\nANNOUNCER: That is the end of part 3. You now have half a minute to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two urban planning students discussing bike-sharing schemes in different cities.",
+          "start": 0.26,
+          "end": 7.1
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 8.22,
+          "end": 12.18
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 32.95,
+          "end": 36.95
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Now that we've done all the research into bike-sharing schemes in cities around the world, we need to think about how we're going to organize our report.",
+          "start": 40.9,
+          "end": 48.65
+        },
+        {
+          "speaker": "AMY",
+          "text": "Right.",
+          "start": 48.75,
+          "end": 49.49
+        },
+        {
+          "speaker": "AMY",
+          "text": "I think we should start by talking about the benefits.",
+          "start": 49.59,
+          "end": 53.37
+        },
+        {
+          "speaker": "AMY",
+          "text": "I mean it's great that so many cities have introduced these schemes where anyone can pick up a bike from dozens of different locations and hire it for a few hours.",
+          "start": 53.47,
+          "end": 63.56
+        },
+        {
+          "speaker": "AMY",
+          "text": "It makes riding a bike very convenient for people.",
+          "start": 63.66,
+          "end": 66.939
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Yes, but the costs can add up, and that puts people on low incomes off in some places.",
+          "start": 67.039,
+          "end": 72.739
+        },
+        {
+          "speaker": "AMY",
+          "text": "Hmm, I suppose so.",
+          "start": 72.839,
+          "end": 74.939
+        },
+        {
+          "speaker": "AMY",
+          "text": "But if it means more people in general are cycling rather than driving, then because they're increasing the amount of physical activity they do, it's good for their health.",
+          "start": 75.039,
+          "end": 85.15
+        },
+        {
+          "speaker": "JAKE",
+          "text": "OK.",
+          "start": 85.25,
+          "end": 85.83
+        },
+        {
+          "speaker": "JAKE",
+          "text": "But isn't that of less importance?",
+          "start": 85.93,
+          "end": 88.42
+        },
+        {
+          "speaker": "JAKE",
+          "text": "I mean, doesn't the impact of reduced emissions on air pollution have a more significant effect on people's health?",
+          "start": 88.52,
+          "end": 95.9,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "AMY",
+          "text": "Certainly in some cities, bike-sharing has made a big contribution to that, and also helped to cut the number of cars on the road significantly.",
+          "start": 96.0,
+          "end": 105.36,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Which is the main point.",
+          "start": 105.46,
+          "end": 106.8
+        },
+        {
+          "speaker": "AMY",
+          "text": "Exactly.",
+          "start": 106.9,
+          "end": 107.36
+        },
+        {
+          "speaker": "AMY",
+          "text": "But I'd say it's had less of an impact on noise pollution, because there are still loads of buses and lorries around.",
+          "start": 107.46,
+          "end": 115.09
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Right.",
+          "start": 115.19,
+          "end": 115.81
+        },
+        {
+          "speaker": "AMY",
+          "text": "Shall we quickly discuss the recommendations we're going to make?",
+          "start": 115.91,
+          "end": 119.85
+        },
+        {
+          "speaker": "JAKE",
+          "text": "In order to ensure bike-sharing schemes are successful?",
+          "start": 119.95,
+          "end": 123.28
+        },
+        {
+          "speaker": "AMY",
+          "text": "Yes.",
+          "start": 123.28,
+          "end": 123.635
+        },
+        {
+          "speaker": "JAKE",
+          "text": "OK.",
+          "start": 123.635,
+          "end": 123.99
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Well, while I think it's nice to have really state-of-the-art bikes with things like GPS,",
+          "start": 124.09,
+          "end": 130.11
+        },
+        {
+          "speaker": "JAKE",
+          "text": "I wouldn't say they're absolutely necessary.",
+          "start": 130.21,
+          "end": 132.932
+        },
+        {
+          "speaker": "AMY",
+          "text": "But some technical things are really important, like a fully functional app, so people can make payments and book bikes easily.",
+          "start": 132.932,
+          "end": 142.46,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "AMY",
+          "text": "Places which haven't invested in that have really struggled.",
+          "start": 142.56,
+          "end": 146.44
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Good point.",
+          "start": 146.54,
+          "end": 147.12
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Some people say there shouldn't be competing companies offering separate bike-sharing schemes.",
+          "start": 147.22,
+          "end": 152.76
+        },
+        {
+          "speaker": "JAKE",
+          "text": "But in some really big cities, competition's beneficial.",
+          "start": 152.86,
+          "end": 156.28
+        },
+        {
+          "speaker": "JAKE",
+          "text": "And anyway, one company might not be able to manage the whole thing.",
+          "start": 156.38,
+          "end": 160.505
+        },
+        {
+          "speaker": "AMY",
+          "text": "Right.",
+          "start": 160.505,
+          "end": 160.8
+        },
+        {
+          "speaker": "AMY",
+          "text": "Deciding how much to invest is a big question.",
+          "start": 160.9,
+          "end": 164.48
+        },
+        {
+          "speaker": "AMY",
+          "text": "Cities which have opened loads of new bike lanes at the same time as introducing bike-sharing schemes have generally been more successful, but there are examples of successful schemes where this hasn't happened.",
+          "start": 164.58,
+          "end": 177.78
+        },
+        {
+          "speaker": "AMY",
+          "text": "What does matter though, is having a big publicity campaign.",
+          "start": 177.88,
+          "end": 182.26,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Definitely.",
+          "start": 182.36,
+          "end": 183.22
+        },
+        {
+          "speaker": "JAKE",
+          "text": "If people don't know how to use the scheme, or don't understand its benefits, they won't use it.",
+          "start": 183.32,
+          "end": 188.54
+        },
+        {
+          "speaker": "JAKE",
+          "text": "People need a lot of persuasion to stop using their cars.",
+          "start": 188.64,
+          "end": 192.33
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 195.92,
+          "end": 201.8
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 232.43,
+          "end": 235.95
+        },
+        {
+          "speaker": "AMY",
+          "text": "Shall we look at some examples now, and say what we think is good or bad about them?",
+          "start": 239.91,
+          "end": 245.11
+        },
+        {
+          "speaker": "JAKE",
+          "text": "I suppose we should start with Amsterdam, as this was one of the first cities to have a bike-sharing scheme.",
+          "start": 245.21,
+          "end": 250.75
+        },
+        {
+          "speaker": "AMY",
+          "text": "Yes.",
+          "start": 250.85,
+          "end": 251.23
+        },
+        {
+          "speaker": "AMY",
+          "text": "There was already a strong culture of cycling here.",
+          "start": 251.33,
+          "end": 254.76
+        },
+        {
+          "speaker": "AMY",
+          "text": "In a way, it's strange that there was such a demand for bike-sharing, because you'd have thought most people would have used their own bikes.",
+          "start": 254.86,
+          "end": 262.96,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "And yet it's one of the best used schemes.",
+          "start": 263.06,
+          "end": 265.36
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Dublin's an interesting example of a success story.",
+          "start": 265.46,
+          "end": 268.75
+        },
+        {
+          "speaker": "AMY",
+          "text": "It must be because the public transport system's quite limited.",
+          "start": 268.85,
+          "end": 272.59
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Hmm. Not really.",
+          "start": 272.69,
+          "end": 273.63
+        },
+        {
+          "speaker": "JAKE",
+          "text": "There's no underground, but there are trams and a good bus network.",
+          "start": 273.73,
+          "end": 277.55
+        },
+        {
+          "speaker": "JAKE",
+          "text": "I'd say price has a lot to do with it.",
+          "start": 277.65,
+          "end": 280.66,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "It's one of the cheapest schemes in Europe to join.",
+          "start": 280.76,
+          "end": 283.34
+        },
+        {
+          "speaker": "AMY",
+          "text": "But the buses are really slow.",
+          "start": 283.44,
+          "end": 285.86,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "AMY",
+          "text": "Anyway, the weather certainly can't be a factor.",
+          "start": 285.96,
+          "end": 289.58
+        },
+        {
+          "speaker": "JAKE",
+          "text": "No, definitely not.",
+          "start": 289.68,
+          "end": 290.94
+        },
+        {
+          "speaker": "JAKE",
+          "text": "The London scheme's been quite successful.",
+          "start": 291.04,
+          "end": 293.86
+        },
+        {
+          "speaker": "AMY",
+          "text": "Yes, it's been a really good thing for the city.",
+          "start": 293.96,
+          "end": 296.74
+        },
+        {
+          "speaker": "AMY",
+          "text": "The bikes are popular, and the whole system is well maintained, but it isn't expanding quickly enough.",
+          "start": 296.84,
+          "end": 303.42,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Basically not enough's been spent on increasing the number of cycle lanes, hopefully that'll change.",
+          "start": 303.52,
+          "end": 308.99,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "AMY",
+          "text": "Yes, now what about outside Europe?",
+          "start": 309.09,
+          "end": 312.75
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Well, bike-sharing schemes have taken off in places like Buenos Aires.",
+          "start": 312.85,
+          "end": 317.35
+        },
+        {
+          "speaker": "AMY",
+          "text": "Hmm, they built a huge network of cycle lanes to support the introduction of the scheme there, didn't they?",
+          "start": 317.45,
+          "end": 323.27,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "AMY",
+          "text": "It attracted huge numbers of cyclists where previously there were hardly any.",
+          "start": 323.37,
+          "end": 328.19
+        },
+        {
+          "speaker": "JAKE",
+          "text": "An example of good planning.",
+          "start": 328.29,
+          "end": 330.39,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "AMY",
+          "text": "Absolutely.",
+          "start": 330.39,
+          "end": 330.75
+        },
+        {
+          "speaker": "AMY",
+          "text": "New York is a good example of how not to introduce a scheme.",
+          "start": 330.85,
+          "end": 335.35
+        },
+        {
+          "speaker": "AMY",
+          "text": "When they launched it, it was more than 10 times the price of most other schemes.",
+          "start": 335.45,
+          "end": 340.8,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "More than it costs to take a taxi, crazy.",
+          "start": 340.9,
+          "end": 343.96
+        },
+        {
+          "speaker": "JAKE",
+          "text": "I think the organizers lacked vision and ambition there.",
+          "start": 344.06,
+          "end": 347.76
+        },
+        {
+          "speaker": "AMY",
+          "text": "I think so too.",
+          "start": 347.86,
+          "end": 349.06
+        },
+        {
+          "speaker": "AMY",
+          "text": "Sydney would be a good example to use.",
+          "start": 349.16,
+          "end": 352.14
+        },
+        {
+          "speaker": "AMY",
+          "text": "I would have expected it to have grown pretty quickly here.",
+          "start": 352.24,
+          "end": 355.66
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Yes, I can't quite work out why it hasn't been an instant success like some of the others.",
+          "start": 355.76,
+          "end": 361.46,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "It's a shame really.",
+          "start": 361.56,
+          "end": 363.34
+        },
+        {
+          "speaker": "AMY",
+          "text": "I know.",
+          "start": 363.44,
+          "end": 364.14
+        },
+        {
+          "speaker": "AMY",
+          "text": "OK, so now we've thought about all those.",
+          "start": 364.24,
+          "end": 367.7
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 371.33,
+          "end": 373.01
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 3.",
+          "start": 373.89,
+          "end": 377.69
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO benefits of city bike-sharing schemes do the students agree are the most important?",
+              "answer": [
+                "B",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "reducing noise pollution"
+                },
+                {
+                  "letter": "B",
+                  "text": "reducing traffic congestion"
+                },
+                {
+                  "letter": "C",
+                  "text": "improving air quality"
+                },
+                {
+                  "letter": "D",
+                  "text": "encouraging health and fitness"
+                },
+                {
+                  "letter": "E",
+                  "text": "making cycling affordable"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I mean, doesn't the impact of reduced emissions on air pollution have a more significant effect on people's health?"
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO things do the students think are necessary for successful bike-sharing schemes?",
+              "answer": [
+                "B",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Bikes should have a GPS system."
+                },
+                {
+                  "letter": "B",
+                  "text": "The app should be easy to use."
+                },
+                {
+                  "letter": "C",
+                  "text": "Public awareness should be raised."
+                },
+                {
+                  "letter": "D",
+                  "text": "Only one scheme should be available."
+                },
+                {
+                  "letter": "E",
+                  "text": "There should be a large network of cycle lanes."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "But some technical things are really important, like a fully functional app, so people can make payments and book bikes easily."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "What is the speakers' opinion of the bike-sharing schemes in each of the following cities?\nOpinion of bike-sharing scheme\nChoose the correct letter, A–G, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "They agree it has been disappointing."
+            },
+            {
+              "letter": "B",
+              "text": "They think it should be cheaper."
+            },
+            {
+              "letter": "C",
+              "text": "They are surprised it has been so successful."
+            },
+            {
+              "letter": "D",
+              "text": "They agree that more investment is required."
+            },
+            {
+              "letter": "E",
+              "text": "They think the system has been well designed."
+            },
+            {
+              "letter": "F",
+              "text": "They disagree about the reasons for its success."
+            },
+            {
+              "letter": "G",
+              "text": "They think it has expanded too quickly."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Amsterdam",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In a way, it's strange that there was such a demand for bike-sharing, because you'd have thought most people would have used their own bikes."
+            },
+            {
+              "number": 26,
+              "text": "Dublin",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But the buses are really slow."
+            },
+            {
+              "number": 27,
+              "text": "London",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Basically not enough's been spent on increasing the number of cycle lanes, hopefully that'll change."
+            },
+            {
+              "number": 28,
+              "text": "Buenos Aires",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "An example of good planning."
+            },
+            {
+              "number": 29,
+              "text": "New York",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "When they launched it, it was more than 10 times the price of most other schemes."
+            },
+            {
+              "number": 30,
+              "text": "Sydney",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, I can't quite work out why it hasn't been an instant success like some of the others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-4-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t4l4.mp3",
+      "audio_duration": 539.111134,
+      "transcript": "The Dodo: From History to Extinction\n\nANNOUNCER: Part 4, you will hear part of an environmental science lecture about a large bird called the dodo, which is now extinct. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: One of the most famous cases of extinction is that of a bird known as the dodo. In fact, there's even a saying in English, as dead as the dodo. Used to refer to something which no longer exists. But for many centuries, the dodo was alive and well, although it could only be found in one place, the island of Mauritius in the Indian Ocean. It was a very large bird, about 1 meter tall, and over the centuries it had lost the ability to fly, but it survived happily under the trees that covered the island. Then, in the year 1507, the first Portuguese ships stopped at the island. The sailors were carrying {{spices}}[[31]] back to Europe. And found the island a convenient stopping place where they could stock up with food and water for the rest of the voyage, but they didn't settle on Mauritius. However, in 1638 the Dutch arrived and set up a {{colony}}[[32]] there. These first human inhabitants of the island found the dodo birds a convenient source of meat, although not everyone liked the taste. It's hard to get an accurate description of what the dodo actually looked like. We do have some written records from sailors, and a few pictures. But we don't know how reliable these are. The best known picture is a Dutch painting, in which the bird appears to be extremely {{fat}}[[33]], but this may not be accurate. An Indian painting done at the same time shows a much thinner bird. Although attempts were made to preserve the bodies of some of the birds, no complete specimen survives. In the early 17th century, four dried parts of a bird were known to exist. Of these, three have disappeared. So only one example of soft tissue from the dodo survives, a dodo {{head}}[[34]]. Bones have also been found, but there's only one complete skeleton in existence. This single dodo skeleton has recently been the subject of scientific research, which suggests that many of the earlier beliefs about dodos may have been incorrect. For example, early accounts of the birds mention how slow and clumsy it was, but scientists now believe the bird's strong knee joints would have made it capable of {{movement}}[[35]], which was not slow, but actually quite fast. In fact, one 17th century sailor wrote that he found the birds hard to catch. It's true that the dodo's small wings wouldn't have allowed it to leave the ground, but the scientists suggest that these were probably employed for {{balance}}[[36]], while going over uneven ground. Another group of scientists carried out analysis of the dodo's skull. They found that the reports of the lack of intelligence of the dodo were not borne out by their research, which suggested the bird's {{brain}}[[37]] was not small. But average in size. In fact, in relation to its body size, it was similar to that of the pigeon, which is known to be a highly intelligent bird. The researchers also found that the structure of the bird's skull suggested that one sense which was particularly well developed was that of {{smell}}[[38]]. So, the dodo may also have been particularly good at locating ripe fruit and other food in the island's thick vegetation. So it looks as if the dodo was better able to survive and defend itself than was originally believed, yet less than 200 years after Europeans first arrived on the island, they had become extinct. So what was the reason for this? For a long time, it was believed that the dodos were hunted to extinction, but scientists now believe the situation was more complicated than this. Another factor may have been the new species brought to the island by the sailors. These included dogs, which would have been a threat to the dodos, and also monkeys, which ate the fruit that was the main part of the dodo's diet. These were brought to the island deliberately. The ships also brought another type of creature, {{rats}}[[39]], which came to land from the ships and rapidly overran the island. These upset the ecology of the island, not just the dodos, but other species too. However, they were a particular danger to the dodos, because they consumed their eggs, and since each dodo only laid one at a time. This probably had a devastating effect on populations. However, we now think that probably the main cause of the bird's extinction was not the introduction of non-native species. But the introduction of agriculture. This meant that the {{forest}}[[40]] that had once covered all the island, and that had provided a perfect home for the dodo, was cut down. So that crops such as sugar could be grown. So, although the dodo had survived for thousands of years, suddenly it was gone.\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear part of an environmental science lecture about a large bird called the dodo, which is now extinct.",
+          "start": 0.28,
+          "end": 8.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 9.68,
+          "end": 13.52
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 64.35,
+          "end": 68.19
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One of the most famous cases of extinction is that of a bird known as the dodo.",
+          "start": 72.05,
+          "end": 77.53
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, there's even a saying in English, as dead as the dodo.",
+          "start": 77.63,
+          "end": 82.93
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Used to refer to something which no longer exists.",
+          "start": 83.03,
+          "end": 86.61
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But for many centuries, the dodo was alive and well, although it could only be found in one place, the island of Mauritius in the Indian Ocean.",
+          "start": 86.71,
+          "end": 97.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It was a very large bird, about 1 meter tall, and over the centuries it had lost the ability to fly, but it survived happily under the trees that covered the island.",
+          "start": 97.4,
+          "end": 110.24
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Then, in the year 1507, the first Portuguese ships stopped at the island.",
+          "start": 110.34,
+          "end": 118.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The sailors were carrying spices back to Europe.",
+          "start": 118.56,
+          "end": 123.02,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And found the island a convenient stopping place where they could stock up with food and water for the rest of the voyage, but they didn't settle on Mauritius.",
+          "start": 123.12,
+          "end": 134.26
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, in 1638 the Dutch arrived and set up a colony there.",
+          "start": 134.36,
+          "end": 143.09,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These first human inhabitants of the island found the dodo birds a convenient source of meat, although not everyone liked the taste.",
+          "start": 143.19,
+          "end": 154.39
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's hard to get an accurate description of what the dodo actually looked like.",
+          "start": 154.49,
+          "end": 161.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We do have some written records from sailors, and a few pictures.",
+          "start": 161.19,
+          "end": 166.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But we don't know how reliable these are.",
+          "start": 166.59,
+          "end": 169.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The best known picture is a Dutch painting, in which the bird appears to be extremely fat, but this may not be accurate.",
+          "start": 170.08,
+          "end": 180.08,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "An Indian painting done at the same time shows a much thinner bird.",
+          "start": 180.18,
+          "end": 185.36
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Although attempts were made to preserve the bodies of some of the birds, no complete specimen survives.",
+          "start": 185.46,
+          "end": 195.02
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In the early 17th century, four dried parts of a bird were known to exist.",
+          "start": 195.12,
+          "end": 202.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Of these, three have disappeared.",
+          "start": 202.47,
+          "end": 205.65
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So only one example of soft tissue from the dodo survives, a dodo head.",
+          "start": 205.75,
+          "end": 212.47,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Bones have also been found, but there's only one complete skeleton in existence.",
+          "start": 212.57,
+          "end": 220.12
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This single dodo skeleton has recently been the subject of scientific research, which suggests that many of the earlier beliefs about dodos may have been incorrect.",
+          "start": 220.22,
+          "end": 236.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For example, early accounts of the birds mention how slow and clumsy it was, but scientists now believe the bird's strong knee joints would have made it capable of movement, which was not slow, but actually quite fast.",
+          "start": 236.59,
+          "end": 256.35,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, one 17th century sailor wrote that he found the birds hard to catch.",
+          "start": 256.45,
+          "end": 264.91
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's true that the dodo's small wings wouldn't have allowed it to leave the ground, but the scientists suggest that these were probably employed for balance,",
+          "start": 265.01,
+          "end": 278.44,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "while going over uneven ground. Another group of scientists carried out analysis of the dodo's skull.",
+          "start": 278.54,
+          "end": 287.43
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They found that the reports of the lack of intelligence of the dodo were not borne out by their research, which suggested the bird's brain was not small.",
+          "start": 287.53,
+          "end": 300.91,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But average in size.",
+          "start": 301.01,
+          "end": 302.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, in relation to its body size, it was similar to that of the pigeon, which is known to be a highly intelligent bird.",
+          "start": 302.99,
+          "end": 313.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The researchers also found that the structure of the bird's skull suggested that one sense which was particularly well developed was that of smell.",
+          "start": 313.59,
+          "end": 325.29,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So, the dodo may also have been particularly good at locating ripe fruit and other food in the island's thick vegetation.",
+          "start": 325.39,
+          "end": 335.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So it looks as if the dodo was better able to survive and defend itself than was originally believed, yet less than 200 years after Europeans first arrived on the island, they had become extinct.",
+          "start": 335.56,
+          "end": 357.24
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So what was the reason for this?",
+          "start": 357.34,
+          "end": 360.31
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For a long time, it was believed that the dodos were hunted to extinction, but scientists now believe the situation was more complicated than this.",
+          "start": 360.41,
+          "end": 372.13
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Another factor may have been the new species brought to the island by the sailors.",
+          "start": 372.23,
+          "end": 379.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These included dogs, which would have been a threat to the dodos, and also monkeys, which ate the fruit that was the main part of the dodo's diet.",
+          "start": 379.15,
+          "end": 391.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These were brought to the island deliberately.",
+          "start": 391.19,
+          "end": 395.03
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The ships also brought another type of creature, rats, which came to land from the ships and rapidly overran the island.",
+          "start": 395.13,
+          "end": 405.73,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These upset the ecology of the island, not just the dodos, but other species too.",
+          "start": 405.83,
+          "end": 413.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, they were a particular danger to the dodos, because they consumed their eggs, and since each dodo only laid one at a time.",
+          "start": 413.99,
+          "end": 426.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This probably had a devastating effect on populations.",
+          "start": 426.66,
+          "end": 431.16
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, we now think that probably the main cause of the bird's extinction was not the introduction of non-native species.",
+          "start": 431.26,
+          "end": 442.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But the introduction of agriculture.",
+          "start": 442.94,
+          "end": 445.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This meant that the forest that had once covered all the island, and that had provided a perfect home for the dodo, was cut down.",
+          "start": 445.86,
+          "end": 457.65,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So that crops such as sugar could be grown.",
+          "start": 457.75,
+          "end": 460.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So, although the dodo had survived for thousands of years, suddenly it was gone.",
+          "start": 460.59,
+          "end": 468.95
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 472.92,
+          "end": 474.56
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 475.52,
+          "end": 479.11
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>THE EXTINCTION OF THE DODO BIRD</h4>\n<ul>\n<li>The dodo was a large flightless bird which used to inhabit the island of Mauritius.</li>\n<li>1507 - Portuguese ships transporting [[31]] stopped at the island to collect food and water.1638 - The Dutch established a [[32]] on the island.                                        They killed the dodo birds for their meat.                                                   The last one was killed in 1681.                                                             </li>\n<li>The only record we have is written descriptions and pictures (possibly unreliable).A Dutch painting suggests the dodo was very [[33]].                              The only remaining soft tissue is a dried [[34]].                                Recent studies of a dodo skeleton suggest the birds were capable of rapid [[35]].It's thought they were able to use their small wings to maintain [[36]].         Their [[37]] was of average size.                                                Their sense of [[38]] enabled them to find food.                                 </li>\n<li>Hunting was probably not the main cause.                     Sailors brought dogs and monkeys.                            [[39]] also escaped onto the island and ate the birds' eggs.The arrival of farming meant the [[40]] was destroyed.      </li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "spice",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "spices"
+              ],
+              "answer_location": "spices"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "colony",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "settlement"
+              ],
+              "answer_location": "colony"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "fat",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "fat"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "head",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "head"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "movement",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "movement"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "balance",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "balancing"
+              ],
+              "answer_location": "balance"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "brain",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "brain"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "smell",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "smell"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "rats",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "rats"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "forest",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "forest"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

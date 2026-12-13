@@ -1,0 +1,2408 @@
+{
+  "title": "Cambridge IELTS 18 Academic Listening Test 4",
+  "slug": "cambridge-ielts-18-academic-listening-test-4",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 18",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-4-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t4l1.mp3",
+      "audio_duration": 405.889229,
+      "transcript": "Job Details from Employment Agency\n\nANNOUNCER: Part 1, you will hear a man who works at an employment agency, phoning a woman who is looking for a job. First, you have some time to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.\n\nJULIE: Hello?\n\nGREG: Oh, hello. Is that Julie Davison?\n\nJULIE: Yes.\n\nGREG: This is Greg Preston from the Employment Agency. We met last week when you came in to enquire about office work.\n\nJULIE: Oh, that's right.\n\nGREG: Now we've just had some details come in of a job which might interest you. OK, so this is a position for a {{receptionist}}[[1]]. I believe you've done that sort of work before.\n\nJULIE: Yes, I have. I worked in a sports center for a couple of years before I got married and had the children.\n\nGREG: Right. Well, this job's in Fordham, so not too far away for you, and it's at the {{medical}}[[2]] center there.\n\nJULIE: OK, so where exactly is that?\n\nGREG: It's quite near the station on {{Chastons}}[[3]] Road.\n\nJULIE: Sorry?\n\nGREG: Chastons Road. That's CHASTONS.\n\nJULIE: OK, thanks. So what would the work involve? Dealing with enquiries from patients?\n\nGREG: Yes. And you'd also be involved in making {{appointments}}[[4]], whether face to face or on the phone, and rescheduling them if necessary.\n\nJULIE: Fine. That shouldn't be a problem.\n\nGREG: And another of your duties would be keeping the center's {{database}}[[5]] up-to-date. Then you might have other general administrative duties as well. But those would be the main ones.\n\nJULIE: OK.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 6 to 10. Now listen and answer questions 6 to 10.\n\nGREG: Now, when the details came in, I immediately thought of you, because one thing they do require is someone with {{experience}}[[6]]. And you did mention your work at the sports center when you came in to see us.\n\nJULIE: Yes, in fact, I enjoyed that job. Is there anything else they're looking for?\n\nGREG: Well, they say it's quite a high-pressure environment. They're always very busy, and patients are often under stress. So they want someone who can cope with that. And stay calm, and at the same time, be {{confident}}[[7]] when interacting with the public.\n\nJULIE: Well, after dealing with three children all under 5, I reckon I can cope with that.\n\nGREG: I'm sure you can. And then another thing they mention is that they're looking for someone with good IT skills...\n\nJULIE: Not a problem.\n\nGREG: So you'd be interested in following this up?\n\nJULIE: Sure. When would it start?\n\nGREG: Well, they're looking for someone from the beginning of next month. But I should tell you that this isn't a permanent job. It's {{temporary}}[[8]]. So the contract would be just to the end of September, but they do say that there could be further opportunities after that.\n\nJULIE: OK, and what would the hours be?\n\nGREG: Well, they want someone who can start at a quarter to eight in the morning. Could you manage that?\n\nJULIE: Yes, my husband would have to get the kids up and off to my mother's. She's going to be looking after them while I'm at work. What time would I finish?\n\nGREG: {{One fifteen.}}[[9]]\n\nJULIE: That should work out all right. I can pick the kids up on my way home, and then I'll have the afternoon with them. Oh, one thing. Is there {{parking}}[[10]] available for staff at the center?\n\nGREG: Yes, there is. And it's also on a bus route.\n\nJULIE: Right. Well, I expect I'll have the car, but it's good to know that. OK, so where do I go from here?\n\nGREG: Well, if you're happy for me to do so, I'll forward your CV and references. And then the best thing would probably be for you to phone them, so they can arrange for an interview.\n\nJULIE: Great. Well, thank you very much.\n\nGREG: You're welcome.\n\nJULIE: Bye now. Bye.\n\nANNOUNCER: That is the end of part 1. You now have one minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1, you will hear a man who works at an employment agency, phoning a woman who is looking for a job.",
+          "start": 0.59,
+          "end": 7.95
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 5.",
+          "start": 9.07,
+          "end": 12.55
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 5.",
+          "start": 38.03,
+          "end": 41.55
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Hello?",
+          "start": 44.56,
+          "end": 45.76
+        },
+        {
+          "speaker": "GREG",
+          "text": "Oh, hello. Is that Julie Davison?",
+          "start": 45.76,
+          "end": 48.24
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Yes.",
+          "start": 48.76,
+          "end": 49.235
+        },
+        {
+          "speaker": "GREG",
+          "text": "This is Greg Preston from the Employment Agency.",
+          "start": 49.235,
+          "end": 53.04
+        },
+        {
+          "speaker": "GREG",
+          "text": "We met last week when you came in to enquire about office work.",
+          "start": 53.56,
+          "end": 57.28
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Oh, that's right.",
+          "start": 57.68,
+          "end": 58.4
+        },
+        {
+          "speaker": "GREG",
+          "text": "Now we've just had some details come in of a job which might interest you.",
+          "start": 59.31,
+          "end": 64.03
+        },
+        {
+          "speaker": "GREG",
+          "text": "OK, so this is a position for a receptionist.",
+          "start": 64.35,
+          "end": 68.95,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "GREG",
+          "text": "I believe you've done that sort of work before.",
+          "start": 70.23,
+          "end": 72.63
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Yes, I have.",
+          "start": 73.03,
+          "end": 73.95
+        },
+        {
+          "speaker": "JULIE",
+          "text": "I worked in a sports center for a couple of years before I got married and had the children.",
+          "start": 74.43,
+          "end": 78.75
+        },
+        {
+          "speaker": "GREG",
+          "text": "Right.",
+          "start": 79.55,
+          "end": 79.79
+        },
+        {
+          "speaker": "GREG",
+          "text": "Well, this job's in Fordham, so not too far away for you, and it's at the medical center there.",
+          "start": 80.56,
+          "end": 87.36,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "JULIE",
+          "text": "OK, so where exactly is that?",
+          "start": 87.68,
+          "end": 90.24
+        },
+        {
+          "speaker": "GREG",
+          "text": "It's quite near the station on Chastons Road.",
+          "start": 90.7,
+          "end": 93.98,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Sorry?",
+          "start": 94.66,
+          "end": 95.353
+        },
+        {
+          "speaker": "GREG",
+          "text": "Chastons Road.",
+          "start": 95.353,
+          "end": 96.74,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "GREG",
+          "text": "That's CHASTONS.",
+          "start": 97.62,
+          "end": 105.96,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "JULIE",
+          "text": "OK, thanks.",
+          "start": 106.8,
+          "end": 107.4
+        },
+        {
+          "speaker": "JULIE",
+          "text": "So what would the work involve?",
+          "start": 108.2,
+          "end": 109.88
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Dealing with enquiries from patients?",
+          "start": 110.36,
+          "end": 112.08
+        },
+        {
+          "speaker": "GREG",
+          "text": "Yes.",
+          "start": 112.68,
+          "end": 112.88
+        },
+        {
+          "speaker": "GREG",
+          "text": "And you'd also be involved in making appointments, whether face to face or on the phone, and rescheduling them if necessary.",
+          "start": 113.7,
+          "end": 122.62,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Fine.",
+          "start": 123.38,
+          "end": 123.46
+        },
+        {
+          "speaker": "JULIE",
+          "text": "That shouldn't be a problem.",
+          "start": 123.82,
+          "end": 124.94
+        },
+        {
+          "speaker": "GREG",
+          "text": "And another of your duties would be keeping the center's database up-to-date.",
+          "start": 125.64,
+          "end": 130.63,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "GREG",
+          "text": "Then you might have other general administrative duties as well.",
+          "start": 131.71,
+          "end": 135.75
+        },
+        {
+          "speaker": "GREG",
+          "text": "But those would be the main ones.",
+          "start": 136.37,
+          "end": 138.21
+        },
+        {
+          "speaker": "JULIE",
+          "text": "OK.",
+          "start": 138.97,
+          "end": 139.13
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+          "start": 143.3,
+          "end": 148.98
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 6 to 10.",
+          "start": 189.51,
+          "end": 192.47
+        },
+        {
+          "speaker": "GREG",
+          "text": "Now, when the details came in, I immediately thought of you, because one thing they do require is someone with experience.",
+          "start": 196.11,
+          "end": 204.63,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "GREG",
+          "text": "And you did mention your work at the sports center when you came in to see us.",
+          "start": 206.0,
+          "end": 210.23
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Yes, in fact, I enjoyed that job.",
+          "start": 210.63,
+          "end": 212.79
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Is there anything else they're looking for?",
+          "start": 213.67,
+          "end": 215.39
+        },
+        {
+          "speaker": "GREG",
+          "text": "Well, they say it's quite a high-pressure environment.",
+          "start": 216.14,
+          "end": 219.5
+        },
+        {
+          "speaker": "GREG",
+          "text": "They're always very busy, and patients are often under stress.",
+          "start": 220.14,
+          "end": 224.42
+        },
+        {
+          "speaker": "GREG",
+          "text": "So they want someone who can cope with that.",
+          "start": 225.1,
+          "end": 227.94
+        },
+        {
+          "speaker": "GREG",
+          "text": "And stay calm, and at the same time, be confident when interacting with the public.",
+          "start": 228.37,
+          "end": 235.2,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Well, after dealing with three children all under 5, I reckon I can cope with that.",
+          "start": 236.0,
+          "end": 240.98
+        },
+        {
+          "speaker": "GREG",
+          "text": "I'm sure you can.",
+          "start": 241.26,
+          "end": 242.22
+        },
+        {
+          "speaker": "GREG",
+          "text": "And then another thing they mention is that they're looking for someone with good IT skills...",
+          "start": 242.94,
+          "end": 250.14
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Not a problem.",
+          "start": 250.66,
+          "end": 251.33
+        },
+        {
+          "speaker": "GREG",
+          "text": "So you'd be interested in following this up?",
+          "start": 251.81,
+          "end": 254.45
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Sure.",
+          "start": 254.93,
+          "end": 255.13
+        },
+        {
+          "speaker": "JULIE",
+          "text": "When would it start?",
+          "start": 255.81,
+          "end": 256.65
+        },
+        {
+          "speaker": "GREG",
+          "text": "Well, they're looking for someone from the beginning of next month.",
+          "start": 257.37,
+          "end": 260.61
+        },
+        {
+          "speaker": "GREG",
+          "text": "But I should tell you that this isn't a permanent job.",
+          "start": 261.5,
+          "end": 264.62
+        },
+        {
+          "speaker": "GREG",
+          "text": "It's temporary.",
+          "start": 265.34,
+          "end": 266.18,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "GREG",
+          "text": "So the contract would be just to the end of September, but they do say that there could be further opportunities after that.",
+          "start": 266.66,
+          "end": 274.9
+        },
+        {
+          "speaker": "JULIE",
+          "text": "OK, and what would the hours be?",
+          "start": 275.34,
+          "end": 277.86
+        },
+        {
+          "speaker": "GREG",
+          "text": "Well, they want someone who can start at a quarter to eight in the morning.",
+          "start": 278.26,
+          "end": 282.1
+        },
+        {
+          "speaker": "GREG",
+          "text": "Could you manage that?",
+          "start": 282.82,
+          "end": 284.02
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Yes, my husband would have to get the kids up and off to my mother's.",
+          "start": 284.62,
+          "end": 288.46
+        },
+        {
+          "speaker": "JULIE",
+          "text": "She's going to be looking after them while I'm at work.",
+          "start": 289.12,
+          "end": 291.44
+        },
+        {
+          "speaker": "JULIE",
+          "text": "What time would I finish?",
+          "start": 292.44,
+          "end": 293.64
+        },
+        {
+          "speaker": "GREG",
+          "text": "One fifteen.",
+          "start": 294.16,
+          "end": 294.4,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "JULIE",
+          "text": "That should work out all right.",
+          "start": 295.48,
+          "end": 296.76
+        },
+        {
+          "speaker": "JULIE",
+          "text": "I can pick the kids up on my way home, and then I'll have the afternoon with them.",
+          "start": 297.48,
+          "end": 301.44
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Oh, one thing.",
+          "start": 302.01,
+          "end": 303.17
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Is there parking available for staff at the center?",
+          "start": 303.77,
+          "end": 306.57,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "GREG",
+          "text": "Yes, there is.",
+          "start": 307.01,
+          "end": 307.97,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "GREG",
+          "text": "And it's also on a bus route.",
+          "start": 308.25,
+          "end": 310.17
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Right.",
+          "start": 310.65,
+          "end": 310.89
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Well, I expect I'll have the car, but it's good to know that.",
+          "start": 311.9,
+          "end": 314.53
+        },
+        {
+          "speaker": "JULIE",
+          "text": "OK, so where do I go from here?",
+          "start": 315.45,
+          "end": 317.69
+        },
+        {
+          "speaker": "GREG",
+          "text": "Well, if you're happy for me to do so, I'll forward your CV and references.",
+          "start": 318.41,
+          "end": 323.97
+        },
+        {
+          "speaker": "GREG",
+          "text": "And then the best thing would probably be for you to phone them, so they can arrange for an interview.",
+          "start": 324.63,
+          "end": 331.07
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Great.",
+          "start": 331.75,
+          "end": 331.87
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Well, thank you very much.",
+          "start": 332.51,
+          "end": 333.51
+        },
+        {
+          "speaker": "GREG",
+          "text": "You're welcome.",
+          "start": 333.87,
+          "end": 334.23
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Bye now.",
+          "start": 335.13,
+          "end": 335.53
+        },
+        {
+          "speaker": "JULIE",
+          "text": "Bye.",
+          "start": 335.89,
+          "end": 335.97
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 339.6,
+          "end": 341.2
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 1.",
+          "start": 342.46,
+          "end": 345.94
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Job details from employment agency</h4>\n<ul>\n<li>Role: [[1]]</li>\n<li>Fordham [[2]] Centre[[3]] Road, Fordham </li>\n<li>dealing with enquiries              making [[4]] and reorganising themmaintaining the internal [[5]]    general administration              </li>\n<li>[[6]] (essential)      a calm and [[7]] mannergood IT skills           </li>\n<li>a [[8]] job - further opportunities may be availablehours: 7.45 a.m. to [[9]] p.m. Monday to Friday      [[10]] is available onsite                           </li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "receptionist",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "receptionist"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "Medical",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "medical"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "Chastons",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Chastons"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "appointments",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "appointments"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "database",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "database"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "experience",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "experience"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "confident",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "confident"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "temporary",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "temporary"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "1.15",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "1:15"
+              ],
+              "answer_location": "One fifteen."
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "parking",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "parking"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-4-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t4l2.mp3",
+      "audio_duration": 435.659456,
+      "transcript": "The Museum Building\n\nANNOUNCER: Part 2, you will hear a guide at a farming museum talking to a group of visitors. First, you have some time to look at questions 11 to 14. Now listen carefully and answer questions 11 to 14.\n\nSPEAKER: Good morning everyone, and welcome to the Museum of Farming Life. I understand it's your first visit here, so I'd like to give you some background information about the museum. And then explain a little about what you can see during your visit. So, where we're standing at the moment is the entrance to a large building. {{That was constructed in 1880, as the home of a local businessman, Alfred Palmer, of the Palmer Biscuit Factory.}}[[11]] It was later sold, and became a hall of residence for students in 1911, and a museum in 1951. In 2005, a modern extension was built to accommodate the museum's collections. The museum's owned by the university, and apart from two rooms that are our offices, the university uses the main part of the building. {{You may see students going into the building for lessons, but it's not open to museum visitors, I'm afraid.}}[[12]] It's a shame, because the interior architectural features are outstanding. Especially the room that used to be the library. Luckily, we've managed to keep entry to the museum free. This includes access to all the galleries, outdoor areas, and the rooms for special exhibitions. We run activities for children and students, such as the Museum Club, for which there's no charge. {{We do have a donation box just over there, so feel free to give whatever amount you consider appropriate.}}[[13]] We do have a cloakroom. If you'd like to leave your coats and bags somewhere. Unlike other museums, photography is allowed here, so you might like to keep your cameras with you. {{You might be more comfortable not carrying around heavy rucksacks.}}[[14]] Though keep your coats and jackets on, as it's quite cold in the museum garden today.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\n\nSPEAKER: I'd like to tell you about the different areas of the museum. Just inside and outside the main gallery, we have an area called Four Seasons. Here, you can watch a four-minute animation of a woodland scene. {{It was designed especially for the museum by a group of young people on a film studies course, and it's beautiful.}}[[15]] Children absolutely love it, but then so do adults. The main gallery's called Town and Country. It includes a photographic collection of prize-winning sheep and shepherds. Leaving Town and Country, you enter Farmhouse Kitchen, which is... well, self-explanatory. Here we have the oldest collection of equipment for making butter and cheese in the country. {{And this morning, a specialist cheesemaker will be giving demonstrations of how it's produced.}}[[16]] You may even get to try some. After that, you can go in two directions. To the right is a staircase that takes you up to a landing, from where you can look down on the galleries. To the left is a room called A Year on the Farm. There is lots of seating here, as sometimes we use the room for school visits, so it's a good place to stop for a rest. {{If you're feeling competitive, you can take our memory test, in which you answer questions about things you've seen in the museum.}}[[17]] The next area is called Wagon Walk. This contains farm carts from nearly every part of the country. It's surprising how much regional variation there was. Beside the carts are display boards with information about each one. {{The carts are old and fragile, so we ask you to keep your children close to you, and ensure they don't climb on the carts.}}[[18]] From Wagon Walk, you can either make your way back to reception, or go out into the garden, or even go back to take another look in the galleries. {{In the far corner of the garden is Bees are Magic, but we're redeveloping this area, so you can't visit that at the moment.}}[[19]] You can still buy our honey in the shop though. Finally, there is the pond, which contains all kinds of interesting wildlife. {{There are baby ducks that are only a few days old, as well as tiny frogs.}}[[20]] The pond isn't deep, and there is a fence around it, so it's perfectly safe for children.\n\nANNOUNCER: That is the end of part 2. You now have 30 seconds to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear a guide at a farming museum talking to a group of visitors.",
+          "start": 0.37,
+          "end": 6.21
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 14.",
+          "start": 7.33,
+          "end": 11.25
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 41.94,
+          "end": 45.94
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Good morning everyone, and welcome to the Museum of Farming Life.",
+          "start": 49.95,
+          "end": 54.47
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I understand it's your first visit here, so I'd like to give you some background information about the museum.",
+          "start": 55.15,
+          "end": 62.19
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And then explain a little about what you can see during your visit.",
+          "start": 62.64,
+          "end": 66.12
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So, where we're standing at the moment is the entrance to a large building.",
+          "start": 67.36,
+          "end": 72.28
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That was constructed in 1880, as the home of a local businessman, Alfred Palmer, of the Palmer Biscuit Factory.",
+          "start": 73.01,
+          "end": 81.8,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It was later sold, and became a hall of residence for students in 1911, and a museum in 1951.",
+          "start": 83.02,
+          "end": 91.06
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In 2005, a modern extension was built to accommodate the museum's collections.",
+          "start": 93.0,
+          "end": 99.2
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The museum's owned by the university, and apart from two rooms that are our offices, the university uses the main part of the building.",
+          "start": 100.88,
+          "end": 110.88
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You may see students going into the building for lessons, but it's not open to museum visitors, I'm afraid.",
+          "start": 111.87,
+          "end": 118.31,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's a shame, because the interior architectural features are outstanding.",
+          "start": 119.27,
+          "end": 124.07
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Especially the room that used to be the library.",
+          "start": 125.23,
+          "end": 127.51
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Luckily, we've managed to keep entry to the museum free.",
+          "start": 129.13,
+          "end": 132.89,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This includes access to all the galleries, outdoor areas, and the rooms for special exhibitions.",
+          "start": 134.05,
+          "end": 140.77
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We run activities for children and students, such as the Museum Club, for which there's no charge.",
+          "start": 142.17,
+          "end": 149.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We do have a donation box just over there, so feel free to give whatever amount you consider appropriate.",
+          "start": 150.81,
+          "end": 158.49,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We do have a cloakroom.",
+          "start": 159.77,
+          "end": 161.53
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "If you'd like to leave your coats and bags somewhere.",
+          "start": 161.95,
+          "end": 164.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Unlike other museums, photography is allowed here, so you might like to keep your cameras with you.",
+          "start": 166.24,
+          "end": 173.52
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You might be more comfortable not carrying around heavy rucksacks.",
+          "start": 174.56,
+          "end": 178.92,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Though keep your coats and jackets on, as it's quite cold in the museum garden today.",
+          "start": 179.59,
+          "end": 183.99
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 187.85,
+          "end": 193.29
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15 to 20.",
+          "start": 224.0,
+          "end": 227.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I'd like to tell you about the different areas of the museum.",
+          "start": 231.3,
+          "end": 234.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Just inside and outside the main gallery, we have an area called Four Seasons.",
+          "start": 235.98,
+          "end": 242.02
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Here, you can watch a four-minute animation of a woodland scene.",
+          "start": 243.07,
+          "end": 246.99
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It was designed especially for the museum by a group of young people on a film studies course, and it's beautiful.",
+          "start": 247.95,
+          "end": 254.51,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Children absolutely love it, but then so do adults.",
+          "start": 255.79,
+          "end": 259.07
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The main gallery's called Town and Country. It includes a photographic collection of prize-winning sheep and shepherds.",
+          "start": 260.07,
+          "end": 268.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Leaving Town and Country, you enter Farmhouse Kitchen, which is... well, self-explanatory.",
+          "start": 270.09,
+          "end": 276.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Here we have the oldest collection of equipment for making butter and cheese in the country.",
+          "start": 277.37,
+          "end": 282.97
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And this morning, a specialist cheesemaker will be giving demonstrations of how it's produced.",
+          "start": 283.98,
+          "end": 289.82,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You may even get to try some.",
+          "start": 290.54,
+          "end": 291.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "After that, you can go in two directions.",
+          "start": 293.35,
+          "end": 296.51
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "To the right is a staircase that takes you up to a landing, from where you can look down on the galleries.",
+          "start": 297.31,
+          "end": 304.27
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "To the left is a room called A Year on the Farm.",
+          "start": 305.19,
+          "end": 308.91
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There is lots of seating here, as sometimes we use the room for school visits, so it's a good place to stop for a rest.",
+          "start": 309.75,
+          "end": 316.47
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "If you're feeling competitive, you can take our memory test, in which you answer questions about things you've seen in the museum.",
+          "start": 317.98,
+          "end": 325.94,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The next area is called Wagon Walk.",
+          "start": 327.06,
+          "end": 329.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This contains farm carts from nearly every part of the country.",
+          "start": 330.26,
+          "end": 334.38
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's surprising how much regional variation there was.",
+          "start": 335.54,
+          "end": 338.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Beside the carts are display boards with information about each one.",
+          "start": 340.3,
+          "end": 344.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The carts are old and fragile, so we ask you to keep your children close to you, and ensure they don't climb on the carts.",
+          "start": 345.22,
+          "end": 353.7,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "From Wagon Walk, you can either make your way back to reception, or go out into the garden, or even go back to take another look in the galleries.",
+          "start": 355.05,
+          "end": 364.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In the far corner of the garden is Bees are Magic, but we're redeveloping this area, so you can't visit that at the moment.",
+          "start": 366.21,
+          "end": 374.05,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You can still buy our honey in the shop though.",
+          "start": 374.89,
+          "end": 377.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Finally, there is the pond, which contains all kinds of interesting wildlife.",
+          "start": 378.78,
+          "end": 384.06
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There are baby ducks that are only a few days old, as well as tiny frogs.",
+          "start": 385.02,
+          "end": 389.74,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The pond isn't deep, and there is a fence around it, so it's perfectly safe for children.",
+          "start": 390.8,
+          "end": 396.15
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 399.87,
+          "end": 401.39
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 2.",
+          "start": 401.99,
+          "end": 405.71
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-14",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "The museum building was originally",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a factory."
+                },
+                {
+                  "letter": "B",
+                  "text": "a private home."
+                },
+                {
+                  "letter": "C",
+                  "text": "a hall of residence."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "That was constructed in 1880, as the home of a local businessman, Alfred Palmer, of the Palmer Biscuit Factory."
+            },
+            {
+              "number": 12,
+              "text": "The university uses part of the museum building as",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "teaching rooms."
+                },
+                {
+                  "letter": "B",
+                  "text": "a research library."
+                },
+                {
+                  "letter": "C",
+                  "text": "administration offices."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "You may see students going into the building for lessons, but it's not open to museum visitors, I'm afraid."
+            },
+            {
+              "number": 13,
+              "text": "What does the guide say about the entrance fee?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Visitors decide whether or not they wish to pay."
+                },
+                {
+                  "letter": "B",
+                  "text": "Only children and students receive a discount."
+                },
+                {
+                  "letter": "C",
+                  "text": "The museum charges extra for special exhibitions."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We do have a donation box just over there, so feel free to give whatever amount you consider appropriate."
+            },
+            {
+              "number": 14,
+              "text": "What are visitors advised to leave in the cloakroom?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "cameras"
+                },
+                {
+                  "letter": "B",
+                  "text": "coats"
+                },
+                {
+                  "letter": "C",
+                  "text": "bags"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "You might be more comfortable not carrying around heavy rucksacks."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "matching_information",
+          "question_range": "15-20",
+          "instructions": "What information does the speaker give about each of the following areas of the museum?\nInformation\nChoose the correct letter, A–H, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Parents must supervise their children."
+            },
+            {
+              "letter": "B",
+              "text": "There are new things to see."
+            },
+            {
+              "letter": "C",
+              "text": "It is closed today."
+            },
+            {
+              "letter": "D",
+              "text": "This is only for school groups."
+            },
+            {
+              "letter": "E",
+              "text": "There is a quiz for visitors."
+            },
+            {
+              "letter": "F",
+              "text": "It features something created by students."
+            },
+            {
+              "letter": "G",
+              "text": "An expert is here today."
+            },
+            {
+              "letter": "H",
+              "text": "There is a one-way system."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "Four Seasons",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It was designed especially for the museum by a group of young people on a film studies course, and it's beautiful."
+            },
+            {
+              "number": 16,
+              "text": "Farmhouse Kitchen",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And this morning, a specialist cheesemaker will be giving demonstrations of how it's produced."
+            },
+            {
+              "number": 17,
+              "text": "A Year on the Farm",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "If you're feeling competitive, you can take our memory test, in which you answer questions about things you've seen in the museum."
+            },
+            {
+              "number": 18,
+              "text": "Wagon Walk",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The carts are old and fragile, so we ask you to keep your children close to you, and ensure they don't climb on the carts."
+            },
+            {
+              "number": 19,
+              "text": "Bees are Magic",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In the far corner of the garden is Bees are Magic, but we're redeveloping this area, so you can't visit that at the moment."
+            },
+            {
+              "number": 20,
+              "text": "The Pond",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "There are baby ducks that are only a few days old, as well as tiny frogs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-4-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t4l3.mp3",
+      "audio_duration": 417.608957,
+      "transcript": "Children Doing Origami\n\nANNOUNCER: Part 3, following instructions from their tutor, you will hear two trainee teachers discussing the use of origami, a paper folding activity in the classroom. First, you have some time to look at questions 21 to 27. Now listen carefully and answer questions 21 to 27.\n\nTUTOR: So now I want you to discuss the lesson we've just been watching on the video, and think about the ways in which origami can be a useful educational tool. Can you all work with the person sitting next to you?\n\nSEB: I had no idea that such a simple thing like folding squares of paper to make the shape of something like a bird could be such an amazing tool. It's made me see origami in a whole new light.\n\nLIA: I know. It was interesting to see the educational skills the children were developing by doing origami. {{On the video you could see them really listening hard to make sure they did all the steps in the right order to make the bird.}}[[21]]\n\nSEB: That's right. In this lesson, they were working individually, but it would also be interesting to see if the children could work out how to make something simple, uh, without being given any direction. That would help with building teamwork as well.\n\nLIA: Yes, but much more of a challenge. {{One thing that really stood out for me was that the children were all having fun while being taught something new.}}[[22]]\n\nSEB: Which is a key aim of any lesson with this age group. And although these kids had no problems with folding the paper, with younger children you could do origami to help practice fine motor skills.\n\nLIA: Absolutely. Shall we talk about the individual children we saw on the video? I wrote all their names down and took some notes.\n\nSEB: Yes, I did too.\n\nLIA: OK, good. Let's start with Sid.\n\nSEB: He was interesting, because before they started doing the origami, he was being quite disruptive.\n\nLIA: Yes, he really benefited from having to use his hands. {{It helped him to settle down and start concentrating.}}[[23]]\n\nSEB: Yes, I noticed that too. What about Jack? {{I noticed he seemed to want to work things out for himself.}}[[24]]\n\nLIA: Hmm. You could see him trying out different things rather than asking the teacher for help. What did you make of Naomi?\n\nSEB: {{She seemed to be losing interest at one point, but then she decided she wanted her mouse to be the best.}}[[25]] And that motivated her to try harder.\n\nLIA: She didn't seem satisfied with hers in the end, though.\n\nSEB: No.\n\nLIA: Anya was such a star. {{She listened so carefully, and then produced the perfect bird with very little effort.}}[[26]]\n\nSEB: Hmm, I think the teacher could have increased the level of difficulty for her.\n\nLIA: Hmm, maybe. I think it was the first time Zara had come across origami.\n\nSEB: {{She looked as if she didn't really get what was going on.}}[[27]]\n\nLIA: She seemed unsure about what she was supposed to do. But in the end, hers didn't turn out too badly.\n\nSEB: Yeah, I'm sure it was a positive learning experience for her.\n\nLIA: Hmm.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 28 to 30. Now listen and answer questions 28 to 30.\n\nLIA: I think one reason why the origami activity worked so well in this class was that the teacher was well prepared.\n\nSEB: Right. {{I think it would have taken me ages to prepare examples showing each of the steps involved in making the bird.}}[[28]] But that was a really good idea. The children could see what they were aiming for, and much better for them to be able to hold something, rather than just looking at pictures.\n\nLIA: Hmm, those physical examples supported her verbal explanations really well.\n\nSEB: It's strange that origami isn't used more widely. Why do you think that is?\n\nLIA: Well, teachers may just feel it's not that appealing to children who are used to doing everything on computers, especially boys. Even if they're aware of the benefits.\n\nSEB: Oh, I don't know. It's no different to any other craft activity. {{I bet it's because so many teachers are clumsy like me.}}[[29]]\n\nLIA: That's true. Too much effort required if you're not good with your hands.\n\nSEB: Well, anyway, I think we should try it out in our maths teaching practice with Year 3. I can see using origami is a really engaging way of reinforcing children's knowledge of geometric shapes, like they were doing in the video. {{But I think it would also work really well for presenting fractions, which is coming up soon.}}[[30]]\n\nLIA: Good idea. That's something most of the kids in that class might struggle with. Origami would also be good practice for using symmetry, but I think they did that last term.\n\nSEB: OK. Well, let's try and get some ideas together, and plan the lesson next week.\n\nTUTOR: OK, if you could all stop...\n\nANNOUNCER: That is the end of part 3. You now have 30 seconds to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, following instructions from their tutor, you will hear two trainee teachers discussing the use of origami, a paper folding activity in the classroom.",
+          "start": 0.39,
+          "end": 12.15
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 27.",
+          "start": 13.55,
+          "end": 17.39
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 27.",
+          "start": 53.13,
+          "end": 57.25
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "So now I want you to discuss the lesson we've just been watching on the video, and think about the ways in which origami can be a useful educational tool.",
+          "start": 61.49,
+          "end": 71.05
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Can you all work with the person sitting next to you?",
+          "start": 72.15,
+          "end": 74.83
+        },
+        {
+          "speaker": "SEB",
+          "text": "I had no idea that such a simple thing like folding squares of paper to make the shape of something like a bird could be such an amazing tool.",
+          "start": 76.11,
+          "end": 84.19
+        },
+        {
+          "speaker": "SEB",
+          "text": "It's made me see origami in a whole new light.",
+          "start": 84.79,
+          "end": 87.19
+        },
+        {
+          "speaker": "LIA",
+          "text": "I know.",
+          "start": 87.59,
+          "end": 88.15
+        },
+        {
+          "speaker": "LIA",
+          "text": "It was interesting to see the educational skills the children were developing by doing origami.",
+          "start": 88.81,
+          "end": 93.97
+        },
+        {
+          "speaker": "LIA",
+          "text": "On the video you could see them really listening hard to make sure they did all the steps in the right order to make the bird.",
+          "start": 94.65,
+          "end": 101.53,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "SEB",
+          "text": "That's right.",
+          "start": 101.89,
+          "end": 102.33
+        },
+        {
+          "speaker": "SEB",
+          "text": "In this lesson, they were working individually, but it would also be interesting to see if the children could work out how to make something simple, uh, without being given any direction.",
+          "start": 103.11,
+          "end": 113.55
+        },
+        {
+          "speaker": "SEB",
+          "text": "That would help with building teamwork as well.",
+          "start": 114.55,
+          "end": 116.83
+        },
+        {
+          "speaker": "LIA",
+          "text": "Yes, but much more of a challenge.",
+          "start": 117.31,
+          "end": 119.63
+        },
+        {
+          "speaker": "LIA",
+          "text": "One thing that really stood out for me was that the children were all having fun while being taught something new.",
+          "start": 120.51,
+          "end": 126.186,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "SEB",
+          "text": "Which is a key aim of any lesson with this age group.",
+          "start": 126.186,
+          "end": 129.43
+        },
+        {
+          "speaker": "SEB",
+          "text": "And although these kids had no problems with folding the paper, with younger children you could do origami to help practice fine motor skills.",
+          "start": 130.09,
+          "end": 138.81
+        },
+        {
+          "speaker": "LIA",
+          "text": "Absolutely.",
+          "start": 139.41,
+          "end": 139.45
+        },
+        {
+          "speaker": "LIA",
+          "text": "Shall we talk about the individual children we saw on the video?",
+          "start": 141.04,
+          "end": 144.68
+        },
+        {
+          "speaker": "LIA",
+          "text": "I wrote all their names down and took some notes.",
+          "start": 145.48,
+          "end": 148.56
+        },
+        {
+          "speaker": "SEB",
+          "text": "Yes, I did too.",
+          "start": 148.84,
+          "end": 149.8
+        },
+        {
+          "speaker": "LIA",
+          "text": "OK, good.",
+          "start": 150.24,
+          "end": 151.12
+        },
+        {
+          "speaker": "LIA",
+          "text": "Let's start with Sid.",
+          "start": 152.09,
+          "end": 153.57
+        },
+        {
+          "speaker": "SEB",
+          "text": "He was interesting, because before they started doing the origami, he was being quite disruptive.",
+          "start": 153.97,
+          "end": 160.01
+        },
+        {
+          "speaker": "LIA",
+          "text": "Yes, he really benefited from having to use his hands.",
+          "start": 160.57,
+          "end": 164.17
+        },
+        {
+          "speaker": "LIA",
+          "text": "It helped him to settle down and start concentrating.",
+          "start": 165.03,
+          "end": 168.43,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "SEB",
+          "text": "Yes, I noticed that too.",
+          "start": 168.75,
+          "end": 170.27
+        },
+        {
+          "speaker": "SEB",
+          "text": "What about Jack?",
+          "start": 171.11,
+          "end": 172.19
+        },
+        {
+          "speaker": "SEB",
+          "text": "I noticed he seemed to want to work things out for himself.",
+          "start": 173.07,
+          "end": 176.75,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "LIA",
+          "text": "Hmm.",
+          "start": 177.07,
+          "end": 177.27
+        },
+        {
+          "speaker": "LIA",
+          "text": "You could see him trying out different things rather than asking the teacher for help.",
+          "start": 177.86,
+          "end": 182.26
+        },
+        {
+          "speaker": "LIA",
+          "text": "What did you make of Naomi?",
+          "start": 183.38,
+          "end": 185.1
+        },
+        {
+          "speaker": "SEB",
+          "text": "She seemed to be losing interest at one point, but then she decided she wanted her mouse to be the best.",
+          "start": 185.9,
+          "end": 192.14,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "SEB",
+          "text": "And that motivated her to try harder.",
+          "start": 192.69,
+          "end": 194.85
+        },
+        {
+          "speaker": "LIA",
+          "text": "She didn't seem satisfied with hers in the end, though.",
+          "start": 195.29,
+          "end": 198.29
+        },
+        {
+          "speaker": "SEB",
+          "text": "No.",
+          "start": 198.69,
+          "end": 199.01
+        },
+        {
+          "speaker": "LIA",
+          "text": "Anya was such a star.",
+          "start": 200.29,
+          "end": 201.93
+        },
+        {
+          "speaker": "LIA",
+          "text": "She listened so carefully, and then produced the perfect bird with very little effort.",
+          "start": 202.95,
+          "end": 209.11,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "SEB",
+          "text": "Hmm, I think the teacher could have increased the level of difficulty for her.",
+          "start": 209.67,
+          "end": 213.95
+        },
+        {
+          "speaker": "LIA",
+          "text": "Hmm, maybe.",
+          "start": 214.39,
+          "end": 214.87
+        },
+        {
+          "speaker": "LIA",
+          "text": "I think it was the first time Zara had come across origami.",
+          "start": 216.19,
+          "end": 219.99
+        },
+        {
+          "speaker": "SEB",
+          "text": "She looked as if she didn't really get what was going on.",
+          "start": 220.43,
+          "end": 223.03,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "LIA",
+          "text": "She seemed unsure about what she was supposed to do.",
+          "start": 223.51,
+          "end": 226.47
+        },
+        {
+          "speaker": "LIA",
+          "text": "But in the end, hers didn't turn out too badly.",
+          "start": 227.13,
+          "end": 229.73
+        },
+        {
+          "speaker": "SEB",
+          "text": "Yeah, I'm sure it was a positive learning experience for her.",
+          "start": 230.21,
+          "end": 233.53
+        },
+        {
+          "speaker": "LIA",
+          "text": "Hmm.",
+          "start": 233.77,
+          "end": 233.97
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 28 to 30.",
+          "start": 237.75,
+          "end": 243.71
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 28 to 30.",
+          "start": 269.3,
+          "end": 272.66
+        },
+        {
+          "speaker": "LIA",
+          "text": "I think one reason why the origami activity worked so well in this class was that the teacher was well prepared.",
+          "start": 276.38,
+          "end": 283.5
+        },
+        {
+          "speaker": "SEB",
+          "text": "Right.",
+          "start": 284.14,
+          "end": 284.3
+        },
+        {
+          "speaker": "SEB",
+          "text": "I think it would have taken me ages to prepare examples showing each of the steps involved in making the bird.",
+          "start": 284.9,
+          "end": 291.18,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "SEB",
+          "text": "But that was a really good idea.",
+          "start": 291.83,
+          "end": 293.71
+        },
+        {
+          "speaker": "SEB",
+          "text": "The children could see what they were aiming for, and much better for them to be able to hold something, rather than just looking at pictures.",
+          "start": 294.27,
+          "end": 301.87
+        },
+        {
+          "speaker": "LIA",
+          "text": "Hmm, those physical examples supported her verbal explanations really well.",
+          "start": 302.03,
+          "end": 307.15
+        },
+        {
+          "speaker": "SEB",
+          "text": "It's strange that origami isn't used more widely.",
+          "start": 307.75,
+          "end": 310.59
+        },
+        {
+          "speaker": "SEB",
+          "text": "Why do you think that is?",
+          "start": 311.39,
+          "end": 312.63
+        },
+        {
+          "speaker": "LIA",
+          "text": "Well, teachers may just feel it's not that appealing to children who are used to doing everything on computers, especially boys.",
+          "start": 313.47,
+          "end": 320.19
+        },
+        {
+          "speaker": "LIA",
+          "text": "Even if they're aware of the benefits.",
+          "start": 321.03,
+          "end": 322.83
+        },
+        {
+          "speaker": "SEB",
+          "text": "Oh, I don't know.",
+          "start": 323.15,
+          "end": 323.91
+        },
+        {
+          "speaker": "SEB",
+          "text": "It's no different to any other craft activity.",
+          "start": 324.11,
+          "end": 326.75
+        },
+        {
+          "speaker": "SEB",
+          "text": "I bet it's because so many teachers are clumsy like me.",
+          "start": 327.47,
+          "end": 331.31,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "LIA",
+          "text": "That's true.",
+          "start": 332.04,
+          "end": 332.6
+        },
+        {
+          "speaker": "LIA",
+          "text": "Too much effort required if you're not good with your hands.",
+          "start": 333.12,
+          "end": 335.68
+        },
+        {
+          "speaker": "SEB",
+          "text": "Well, anyway, I think we should try it out in our maths teaching practice with Year 3.",
+          "start": 336.32,
+          "end": 342.16
+        },
+        {
+          "speaker": "SEB",
+          "text": "I can see using origami is a really engaging way of reinforcing children's knowledge of geometric shapes, like they were doing in the video.",
+          "start": 342.81,
+          "end": 351.49
+        },
+        {
+          "speaker": "SEB",
+          "text": "But I think it would also work really well for presenting fractions, which is coming up soon.",
+          "start": 352.21,
+          "end": 358.41,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "LIA",
+          "text": "Good idea.",
+          "start": 358.95,
+          "end": 359.31
+        },
+        {
+          "speaker": "LIA",
+          "text": "That's something most of the kids in that class might struggle with.",
+          "start": 360.11,
+          "end": 363.43
+        },
+        {
+          "speaker": "LIA",
+          "text": "Origami would also be good practice for using symmetry, but I think they did that last term.",
+          "start": 364.07,
+          "end": 369.79
+        },
+        {
+          "speaker": "SEB",
+          "text": "OK.",
+          "start": 370.11,
+          "end": 370.27
+        },
+        {
+          "speaker": "SEB",
+          "text": "Well, let's try and get some ideas together, and plan the lesson next week.",
+          "start": 370.87,
+          "end": 375.31
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "OK, if you could all stop...",
+          "start": 376.23,
+          "end": 379.363
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 379.363,
+          "end": 383.02
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 3.",
+          "start": 383.78,
+          "end": 387.66
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO educational skills were shown in the video of children doing origami?",
+              "answer": [
+                "B",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "solving problems"
+                },
+                {
+                  "letter": "B",
+                  "text": "following instructions"
+                },
+                {
+                  "letter": "C",
+                  "text": "working cooperatively"
+                },
+                {
+                  "letter": "D",
+                  "text": "learning through play"
+                },
+                {
+                  "letter": "E",
+                  "text": "developing hand-eye coordination"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "On the video you could see them really listening hard to make sure they did all the steps in the right order to make the bird."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g5",
+          "type": "matching_information",
+          "question_range": "23-27",
+          "instructions": "Which comment do the students make about each of the following children in the video?\nComments\nChoose the correct letter, A–G, next to Questions 23–27.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "demonstrated independence"
+            },
+            {
+              "letter": "B",
+              "text": "asked for teacher support"
+            },
+            {
+              "letter": "C",
+              "text": "developed a competitive attitude"
+            },
+            {
+              "letter": "D",
+              "text": "seemed to find the activity calming"
+            },
+            {
+              "letter": "E",
+              "text": "seemed pleased with the results"
+            },
+            {
+              "letter": "F",
+              "text": "seemed confused"
+            },
+            {
+              "letter": "G",
+              "text": "seemed to find the activity easy"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "text": "Sid",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It helped him to settle down and start concentrating."
+            },
+            {
+              "number": 24,
+              "text": "Jack",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I noticed he seemed to want to work things out for himself."
+            },
+            {
+              "number": 25,
+              "text": "Naomi",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "She seemed to be losing interest at one point, but then she decided she wanted her mouse to be the best."
+            },
+            {
+              "number": 26,
+              "text": "Anya",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "She listened so carefully, and then produced the perfect bird with very little effort."
+            },
+            {
+              "number": 27,
+              "text": "Zara",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "She looked as if she didn't really get what was going on."
+            }
+          ]
+        },
+        {
+          "group_id": "g6",
+          "type": "mcq_single",
+          "question_range": "28-30",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Before starting an origami activity in class, the students think it is important for the teacher to",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "make models that demonstrate the different stages."
+                },
+                {
+                  "letter": "B",
+                  "text": "check children understand the terminology involved."
+                },
+                {
+                  "letter": "C",
+                  "text": "tell children not to worry if they find the activity difficult."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I think it would have taken me ages to prepare examples showing each of the steps involved in making the bird."
+            },
+            {
+              "number": 29,
+              "text": "The students agree that some teachers might be unwilling to use origami inclass because",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "they may not think that crafts are important."
+                },
+                {
+                  "letter": "B",
+                  "text": "they may not have the necessary skills."
+                },
+                {
+                  "letter": "C",
+                  "text": "they may worry that it will take up too much time."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I bet it's because so many teachers are clumsy like me."
+            },
+            {
+              "number": 30,
+              "text": "Why do the students decide to use origami in their maths teaching practice?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "to correct a particular misunderstanding"
+                },
+                {
+                  "letter": "B",
+                  "text": "to set a challenge"
+                },
+                {
+                  "letter": "C",
+                  "text": "to introduce a new concept"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But I think it would also work really well for presenting fractions, which is coming up soon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-4-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t4l4.mp3",
+      "audio_duration": 481.789501,
+      "transcript": "Victor Hugo\n\nANNOUNCER: Part 4, you will hear a literature student giving a talk about Victor Hugo, a famous 19th century French writer. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: The person I've chosen to talk about is the French writer Victor Hugo. Many people have heard of him because his novel, Les Miserables, which he wrote in 1862, is famous around the world. It became a stage musical in the 1980s, and a film version was also released in 2012. So some of us, I'm sure, have a pretty general idea of the {{plot}}[[31]], but we know much less about the author. Today, I'm going to provide a little more insight into this talented man. And I'm going to talk particularly about the home he had on the island of Guernsey in the British Channel Islands, but first, his early career. As I've said, he was a writer. He was at the height of his career in Paris, and he was very highly regarded by his colleagues. As far as literature was concerned, he was the leading figure of the Romantic movement. However, as well as being a literary genius, he also gave many speeches about issues like the level of {{poverty}}[[32]] in his society. He felt very strongly about this, and about other areas where change was needed, like education. This kind of outspoken criticism was not well liked by the rulers of France. And eventually the emperor - Napoleon III - told Victor Hugo to leave Paris and not return. In other words, he sent him into exile. So Victor Hugo was forced to reside in other parts of {{Europe}}[[33]]. Guernsey was actually his third place of exile. And he landed there in 1855. He produced a lot while on Guernsey, including Les Miserables. And to do this, he had to spend a great deal of time in the home that he had there. This was a property that he bought using the money he'd made in France, from the publication of a collection of his {{poetry}}[[34]]. It was the only property he ever owned, and he was very proud of it. The property Victor Hugo bought on Guernsey was a large five-storey house in the capital town of St Peter Port, and he lived there for 15 years. Returning to France in 1870 when Napoleon's empire collapsed. He decorated and furnished each level or floor of the house in unique and wonderful ways, and many people consider the inside of the house to be a work of art. Today, it's a museum that attracts 200,000 visitors a year. He lived in the house with his family, and portraits of its members still hang in rooms on the ground floor, along with {{drawings}}[[35]] that he did during his travels. That he felt were important to him. In other ground floor rooms, there are huge tapestries that he would have designed and loved. The walls are covered in dark wood panelling that Victor Hugo created himself using wooden {{furniture}}[[36]] that he bought in the market. The items were relatively inexpensive, and he used them to create intricate carvings. They gave an atmosphere on the lower level that was shadowy, and rather solemn. On the next level of the house, there are two impressive lounges where he entertained his guests. One lounge has entirely red furnishings. Such as sofas and wall coverings, and the other blue. There's a strong Chinese influence in these areas, in things like the wallpaper pattern. And the {{lamps}}[[37]], which he would have made himself by copying original versions. His library, where he left many of his favorite books, forms the hallway to the third floor, and was a comfortable area where he could relax and enjoy his afternoons. And then, at the very top of the house, there's a room called the Lookout, called that because it looks out over the {{harbor}}[[38]]. In contrast to the rather dark lower levels, it's full of light, and was like a glass office where he would write until lunchtime. Often at his desk. So Victor Hugo was a man of many talents, but he was also true to his values. While living in his house on Guernsey. He entertained many other famous writers, but he also invited a large group of local {{children}}[[39]] from the deprived areas of the island to dinner once a week. What's more, he served them their food, which was an extraordinary gesture for the time period. In 1927, the house was owned by his {{relatives}}[[40]], and they decided to donate it to the city of Paris. It has since been restored using photographs from the period, and as I mentioned earlier, is now a museum that is open to the public.\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear a literature student giving a talk about Victor Hugo, a famous 19th century French writer.",
+          "start": 0.36,
+          "end": 8.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 9.8,
+          "end": 13.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 64.449,
+          "end": 68.529
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The person I've chosen to talk about is the French writer Victor Hugo.",
+          "start": 72.46,
+          "end": 77.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Many people have heard of him because his novel, Les Miserables,",
+          "start": 78.46,
+          "end": 82.42
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "which he wrote in 1862, is famous around the world.",
+          "start": 82.83,
+          "end": 86.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It became a stage musical in the 1980s, and a film version was also released in 2012.",
+          "start": 88.14,
+          "end": 94.58
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So some of us, I'm sure, have a pretty general idea of the plot, but we know much less about the author.",
+          "start": 96.15,
+          "end": 103.23,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Today, I'm going to provide a little more insight into this talented man.",
+          "start": 104.99,
+          "end": 109.15
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And I'm going to talk particularly about the home he had on the island of Guernsey in the British Channel Islands, but first, his early career.",
+          "start": 109.65,
+          "end": 120.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As I've said, he was a writer.",
+          "start": 120.66,
+          "end": 122.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He was at the height of his career in Paris, and he was very highly regarded by his colleagues.",
+          "start": 123.26,
+          "end": 128.86
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As far as literature was concerned, he was the leading figure of the Romantic movement.",
+          "start": 129.78,
+          "end": 134.64
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, as well as being a literary genius, he also gave many speeches about issues like the level of poverty in his society.",
+          "start": 136.16,
+          "end": 144.72,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He felt very strongly about this, and about other areas where change was needed, like education.",
+          "start": 146.35,
+          "end": 152.95
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This kind of outspoken criticism was not well liked by the rulers of France.",
+          "start": 154.59,
+          "end": 159.19
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And eventually the emperor - Napoleon III - told Victor Hugo to leave Paris and not return.",
+          "start": 160.03,
+          "end": 167.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In other words, he sent him into exile.",
+          "start": 168.67,
+          "end": 171.63
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So Victor Hugo was forced to reside in other parts of Europe.",
+          "start": 172.79,
+          "end": 177.07,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Guernsey was actually his third place of exile.",
+          "start": 178.71,
+          "end": 181.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And he landed there in 1855.",
+          "start": 182.01,
+          "end": 183.64
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He produced a lot while on Guernsey, including Les Miserables.",
+          "start": 186.09,
+          "end": 190.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And to do this, he had to spend a great deal of time in the home that he had there.",
+          "start": 190.89,
+          "end": 196.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This was a property that he bought using the money he'd made in France, from the publication of a collection of his poetry.",
+          "start": 197.2,
+          "end": 203.84,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It was the only property he ever owned, and he was very proud of it.",
+          "start": 204.84,
+          "end": 209.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The property Victor Hugo bought on Guernsey was a large five-storey house in the capital town of St Peter Port, and he lived there for 15 years.",
+          "start": 214.65,
+          "end": 224.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Returning to France in 1870 when Napoleon's empire collapsed.",
+          "start": 225.5,
+          "end": 230.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He decorated and furnished each level or floor of the house in unique and wonderful ways, and many people consider the inside of the house to be a work of art.",
+          "start": 231.44,
+          "end": 243.08
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Today, it's a museum that attracts 200,000 visitors a year.",
+          "start": 244.78,
+          "end": 249.94
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He lived in the house with his family, and portraits of its members still hang in rooms on the ground floor, along with drawings that he did during his travels.",
+          "start": 251.65,
+          "end": 262.17,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That he felt were important to him.",
+          "start": 262.63,
+          "end": 264.5
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In other ground floor rooms, there are huge tapestries that he would have designed and loved.",
+          "start": 266.37,
+          "end": 272.13
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The walls are covered in dark wood panelling that Victor Hugo created himself using wooden furniture that he bought in the market.",
+          "start": 273.25,
+          "end": 281.89,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The items were relatively inexpensive, and he used them to create intricate carvings.",
+          "start": 282.7,
+          "end": 288.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They gave an atmosphere on the lower level that was shadowy,",
+          "start": 290.06,
+          "end": 293.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "and rather solemn.",
+          "start": 294.22,
+          "end": 295.21
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "On the next level of the house, there are two impressive lounges where he entertained his guests.",
+          "start": 296.74,
+          "end": 303.14
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One lounge has entirely red furnishings.",
+          "start": 304.3,
+          "end": 307.54
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Such as sofas and wall coverings, and the other blue.",
+          "start": 308.45,
+          "end": 312.57
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There's a strong Chinese influence in these areas, in things like the wallpaper pattern.",
+          "start": 313.89,
+          "end": 319.49,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And the lamps, which he would have made himself by copying original versions.",
+          "start": 319.99,
+          "end": 325.02,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "His library, where he left many of his favorite books, forms the hallway to the third floor, and was a comfortable area where he could relax and enjoy his afternoons.",
+          "start": 327.45,
+          "end": 338.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And then, at the very top of the house, there's a room called the Lookout,",
+          "start": 340.07,
+          "end": 345.23,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "called that because it looks out over the harbor.",
+          "start": 346.23,
+          "end": 348.79,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In contrast to the rather dark lower levels, it's full of light, and was like a glass office where he would write until lunchtime.",
+          "start": 350.14,
+          "end": 359.5
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Often at his desk.",
+          "start": 360.22,
+          "end": 361.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So Victor Hugo was a man of many talents, but he was also true to his values.",
+          "start": 362.45,
+          "end": 369.29
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "While living in his house on Guernsey.",
+          "start": 370.33,
+          "end": 372.25
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He entertained many other famous writers, but he also invited a large group of local children from the deprived areas of the island to dinner once a week.",
+          "start": 372.73,
+          "end": 383.41,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "What's more, he served them their food, which was an extraordinary gesture for the time period.",
+          "start": 384.74,
+          "end": 390.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In 1927, the house was owned by his relatives, and they decided to donate it to the city of Paris.",
+          "start": 392.83,
+          "end": 400.47,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It has since been restored using photographs from the period, and as I mentioned earlier, is now a museum that is open to the public.",
+          "start": 402.49,
+          "end": 412.21
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 416.12,
+          "end": 417.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 418.24,
+          "end": 421.84
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Victor Hugo</h4>\n<p><strong>His novel, Les Miserables</strong></p>\n<ul>\n<li>It has been adapted for theatre and cinema.</li>\n<li>We know more about its overall [[31]] than about its author.</li>\n</ul>\n<p><strong>His early career</strong></p>\n<ul>\n<li>In Paris, his career was successful and he led the Romantic movement.</li>\n<li>He spoke publicly about social issues, such as [[32]] and education.</li>\n<li>Napoleon III disliked his views and exiled him.</li>\n</ul>\n<p><strong>His exile from France</strong></p>\n<ul>\n<li>Victor Hugo had to live elsewhere in [[33]].</li>\n<li>He used his income from the sale of some [[34]] he had written to buy a house on Guernsey.</li>\n</ul>\n<p><strong>His house on Guernsey</strong></p>\n<ul>\n<li>Victor Hugo lived in this house until the end of the Empire in France.</li>\n<li>The ground floor contains portraits, [[35]] and tapestries that he valued.</li>\n<li>He bought cheap [[36]] made of wood and turned this into beautiful wall carvings.</li>\n<li>The first floor consists of furnished areas with wallpaper and [[37]] that have a Chinese design.</li>\n<li>The library still contains many of his favourite books.</li>\n<li>He wrote in a room at the top of the house that had a view of the [[38]].</li>\n<li>He entertained other writers as well as poor [[39]] in his house.</li>\n<li>Victor Hugo's [[40]] gave ownership of the house to the city of Parisin 1927.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "plot",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "plot"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "poverty",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "poverty"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "Europe",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Europe"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "poetry",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "poetry"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "drawings",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "drawings"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "furniture",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "furniture"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "lamps",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "lamps"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "harbour",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "harbor"
+              ],
+              "answer_location": "harbor"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "children",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "children"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "relatives",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "relatives"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2357 @@
+{
+  "title": "Cambridge IELTS 20 Academic Listening Test 3",
+  "slug": "cambridge-ielts-20-academic-listening-test-3",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 20",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-3-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t3l1.mp3",
+      "audio_duration": 406.091417,
+      "transcript": "Furniture Rental Company Consultation\n\nANNOUNCER: Part 1. You will hear a woman phoning the owner of a house she is going to rent about companies that she could rent furniture from. First, you have some time to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.\n\nMAN: Good morning.\n\nSHELLEY MAYER: Hi, this is Shelley Mayer. I'm renting your house on Archwood Avenue. I'm due to move in next week.\n\nMAN: Oh yes, hello, Ms Mayer. What can I do for you?\n\nSHELLEY MAYER: When I viewed the house, I told you I'll most probably need to rent some furniture - at least until I know whether my temporary work contract is going to be made permanent.\n\nMAN: Yes, of course. I remember. And I said I could give you some information about furniture rental companies in the city.\n\nSHELLEY MAYER: That's right.\n\nMAN: Well, the biggest company is called Peak Rentals. I've recommended them to other people, and I've always heard positive reports about them.\n\nSHELLEY MAYER: Could you give me an idea of their costs?\n\nMAN: Sure, I actually have one of their brochures here. It says the monthly price per room starts at $105 and goes up to ${{239}}[[1]]. That depends on which rooms you need furniture for, of course.\n\nSHELLEY MAYER: Sure. It's just to get a general idea of how much it's gonna cost. And you said you had some positive feedback about this company.\n\nMAN: Yes. People have mentioned that the furniture from Peak Rentals is more {{modern}}[[2]] than any of the other companies. And also, once you place an order, the furniture will be delivered to you in just 1 or 2 days.\n\nSHELLEY MAYER: That would be really helpful.\n\nMAN: Oh, and the brochure says that there's a special offer at the moment, if you rent living room furniture. I believe that's a set of chairs and a TV table. You'll also get a {{lamp}}[[3]] at no extra cost.\n\nSHELLEY MAYER: Ok, but you know that price range you gave is more than I was hoping to pay.\n\nMAN: Then you could try {{Aaron}}[[4]] and Oliver.\n\nSHELLEY MAYER: Sorry, what and Oliver?\n\nMAN: Aaron, double A R O N.\n\nSHELLEY MAYER: Ok, are they cheaper?\n\nMAN: I'd say they're a mid price company, but if you chose them, you need to be aware that they charge an extra 12% every month in case of {{damage}}[[5]].\n\nSHELLEY MAYER: I see. I'd have to do the math carefully then.\n\nMAN: Right. But one helpful thing is that they also do cleaning for customers.\n\nSHELLEY MAYER: For the furniture?\n\nMAN: For the house.\n\nSHELLEY MAYER: Oh, I see. I probably won't need that.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 6 to 10. Now listen and answer questions 6 to 10.\n\nMAN: There's another company called Larch Furniture. It's quite new, and it has the lowest prices in town. That's for both furniture and also {{electronic}}[[6]] equipment.\n\nSHELLEY MAYER: Well, that would be good. I'm not bringing much with me, and I won't have much time to go shopping after I start my job.\n\nMAN: There are two things you need to know about Larch Furniture. First of all, you have to take out {{insurance}}[[7]] on the furniture, and you need to organize that yourself.\n\nSHELLEY MAYER: That wouldn't be too hard.\n\nMAN: Also, you can't take out a contract for less than 6 months. But I figure that might not be a problem for you. You're renting the house for 12 months after all, aren't you?\n\nSHELLEY MAYER: Yes. OK. Well, I...\n\nMAN: Sorry to interrupt. I just thought of another furniture rental company. It's called {{Space}}[[8]] Rentals, and it's located very near to the house.\n\nSHELLEY MAYER: OK.\n\nMAN: I don't have any information about their charges. So it's best to use their {{app}}[[9]] to find out what it would cost you to use them.\n\nSHELLEY MAYER: OK, thanks. I'll do that.\n\nMAN: One good thing about that company is that if you don't like the furniture once it's delivered, you can request {{exchanges}}[[10]], as long as you do that within a week of receiving it.\n\nSHELLEY MAYER: That sounds really great. Ok, well thanks very much, that's so helpful.\n\nANNOUNCER: That is the end of part 1. You now have one minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 0.34,
+          "end": 0.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a woman phoning the owner of a house she is going to rent about companies that she could rent furniture from.",
+          "start": 2.57,
+          "end": 9.89
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 5.",
+          "start": 11.18,
+          "end": 14.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 5.",
+          "start": 45.54,
+          "end": 52.249
+        },
+        {
+          "speaker": "MAN",
+          "text": "Good morning.",
+          "start": 52.249,
+          "end": 53.74
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Hi, this is Shelley Mayer.",
+          "start": 54.78,
+          "end": 56.66
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "I'm renting your house on Archwood Avenue.",
+          "start": 57.14,
+          "end": 59.42
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "I'm due to move in next week.",
+          "start": 59.9,
+          "end": 61.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh yes, hello, Ms Mayer.",
+          "start": 62.18,
+          "end": 63.82
+        },
+        {
+          "speaker": "MAN",
+          "text": "What can I do for you?",
+          "start": 64.24,
+          "end": 65.4
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "When I viewed the house, I told you I'll most probably need to rent some furniture - at least until I know whether my temporary work contract is going to be made permanent.",
+          "start": 65.92,
+          "end": 75.48
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, of course.",
+          "start": 76.31,
+          "end": 76.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "I remember.",
+          "start": 77.07,
+          "end": 77.55
+        },
+        {
+          "speaker": "MAN",
+          "text": "And I said I could give you some information about furniture rental companies in the city.",
+          "start": 78.15,
+          "end": 82.79
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "That's right.",
+          "start": 83.51,
+          "end": 84.11
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, the biggest company is called Peak Rentals.",
+          "start": 84.99,
+          "end": 87.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "I've recommended them to other people, and I've always heard positive reports about them.",
+          "start": 88.68,
+          "end": 92.72
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Could you give me an idea of their costs?",
+          "start": 93.12,
+          "end": 95.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sure, I actually have one of their brochures here.",
+          "start": 96.64,
+          "end": 99.56
+        },
+        {
+          "speaker": "MAN",
+          "text": "It says the monthly price per room starts at $105 and goes up to $239.",
+          "start": 100.28,
+          "end": 106.32,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "That depends on which rooms you need furniture for, of course.",
+          "start": 108.36,
+          "end": 111.8
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Sure. It's just to get a general idea of how much it's gonna cost.",
+          "start": 112.57,
+          "end": 116.45
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "And you said you had some positive feedback about this company.",
+          "start": 117.49,
+          "end": 121.17
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes. People have mentioned that the furniture from Peak Rentals is more modern than any of the other companies.",
+          "start": 122.13,
+          "end": 128.79,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "And also, once you place an order, the furniture will be delivered to you in just 1 or 2 days.",
+          "start": 129.59,
+          "end": 135.87
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "That would be really helpful.",
+          "start": 136.67,
+          "end": 138.19
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, and the brochure says that there's a special offer at the moment, if you rent living room furniture.",
+          "start": 139.03,
+          "end": 145.83
+        },
+        {
+          "speaker": "MAN",
+          "text": "I believe that's a set of chairs and a TV table.",
+          "start": 146.48,
+          "end": 149.35
+        },
+        {
+          "speaker": "MAN",
+          "text": "You'll also get a lamp at no extra cost.",
+          "start": 150.07,
+          "end": 152.67,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Ok, but you know that price range you gave is more than I was hoping to pay.",
+          "start": 153.75,
+          "end": 158.99
+        },
+        {
+          "speaker": "MAN",
+          "text": "Then you could try Aaron and Oliver.",
+          "start": 159.95,
+          "end": 162.34,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Sorry, what and Oliver?",
+          "start": 162.82,
+          "end": 165.54
+        },
+        {
+          "speaker": "MAN",
+          "text": "Aaron, double A R O N.",
+          "start": 166.26,
+          "end": 168.74
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Ok, are they cheaper?",
+          "start": 169.98,
+          "end": 171.98
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'd say they're a mid price company, but if you chose them, you need to be aware that they charge an extra 12% every month in case of damage.",
+          "start": 172.58,
+          "end": 181.74,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "I see.",
+          "start": 183.29,
+          "end": 183.73
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "I'd have to do the math carefully then.",
+          "start": 184.57,
+          "end": 186.65
+        },
+        {
+          "speaker": "MAN",
+          "text": "Right.",
+          "start": 187.13,
+          "end": 187.33
+        },
+        {
+          "speaker": "MAN",
+          "text": "But one helpful thing is that they also do cleaning for customers.",
+          "start": 187.89,
+          "end": 192.178
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "For the furniture?",
+          "start": 192.178,
+          "end": 193.25
+        },
+        {
+          "speaker": "MAN",
+          "text": "For the house.",
+          "start": 193.91,
+          "end": 194.51
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Oh, I see.",
+          "start": 195.11,
+          "end": 195.87
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "I probably won't need that.",
+          "start": 196.27,
+          "end": 197.99
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+          "start": 201.58,
+          "end": 207.42
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 6 to 10.",
+          "start": 242.8,
+          "end": 245.96
+        },
+        {
+          "speaker": "MAN",
+          "text": "There's another company called Larch Furniture.",
+          "start": 249.73,
+          "end": 252.57
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's quite new, and it has the lowest prices in town.",
+          "start": 253.21,
+          "end": 256.41
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's for both furniture and also electronic equipment.",
+          "start": 257.13,
+          "end": 260.73,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Well, that would be good.",
+          "start": 261.389,
+          "end": 262.629
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "I'm not bringing much with me, and I won't have much time to go shopping after I start my job.",
+          "start": 263.469,
+          "end": 269.429
+        },
+        {
+          "speaker": "MAN",
+          "text": "There are two things you need to know about Larch Furniture.",
+          "start": 270.469,
+          "end": 273.789
+        },
+        {
+          "speaker": "MAN",
+          "text": "First of all, you have to take out insurance on the furniture, and you need to organize that yourself.",
+          "start": 274.83,
+          "end": 280.03,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "That wouldn't be too hard.",
+          "start": 280.51,
+          "end": 281.71
+        },
+        {
+          "speaker": "MAN",
+          "text": "Also, you can't take out a contract for less than 6 months.",
+          "start": 282.71,
+          "end": 286.19
+        },
+        {
+          "speaker": "MAN",
+          "text": "But I figure that might not be a problem for you.",
+          "start": 286.94,
+          "end": 289.74
+        },
+        {
+          "speaker": "MAN",
+          "text": "You're renting the house for 12 months after all, aren't you?",
+          "start": 290.26,
+          "end": 293.54
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Yes. OK. Well, I...",
+          "start": 294.02,
+          "end": 296.724
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sorry to interrupt.",
+          "start": 296.724,
+          "end": 297.66
+        },
+        {
+          "speaker": "MAN",
+          "text": "I just thought of another furniture rental company.",
+          "start": 298.46,
+          "end": 300.53
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's called Space Rentals, and it's located very near to the house.",
+          "start": 301.09,
+          "end": 305.61,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "OK.",
+          "start": 306.33,
+          "end": 306.818
+        },
+        {
+          "speaker": "MAN",
+          "text": "I don't have any information about their charges.",
+          "start": 306.818,
+          "end": 310.73
+        },
+        {
+          "speaker": "MAN",
+          "text": "So it's best to use their app to find out what it would cost you to use them.",
+          "start": 311.65,
+          "end": 315.53,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "OK, thanks.",
+          "start": 315.93,
+          "end": 316.61
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "I'll do that.",
+          "start": 317.17,
+          "end": 317.93
+        },
+        {
+          "speaker": "MAN",
+          "text": "One good thing about that company is that if you don't like the furniture once it's delivered, you can request exchanges, as long as you do that within a week of receiving it.",
+          "start": 318.61,
+          "end": 328.67,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "That sounds really great.",
+          "start": 329.19,
+          "end": 330.83
+        },
+        {
+          "speaker": "SHELLEY MAYER",
+          "text": "Ok, well thanks very much, that's so helpful.",
+          "start": 331.87,
+          "end": 335.83
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 339.67,
+          "end": 341.55
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 1.",
+          "start": 342.19,
+          "end": 346.31
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "form_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the table below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Furniture Rental Companies</h4>\n<table class=\"completion-table\">\n<tr><th>Name of company        </th><th>Information about costs</th><th>Additional notes       </th></tr>\n<tr><td>Peak Rentals                                         </td><td>Prices range from $105 to $[[1]] per room per month</td><td><ul><li>The furniture is very [[2]]                         </li><li>Delivers in 1-2 days                                  </li><li>Special offer: free [[3]] with every living room set</li></ul></td></tr>\n<tr><td>[[4]] and Oliver                          </td><td>Mid-range prices 12% monthly fee for [[5]]</td><td>Also offers a cleaning service              </td></tr>\n<tr><td>Larch Furniture                                               </td><td>Offers cheapest prices for renting furniture and [[6]] items</td><td><ul><li>Must have own [[7]]              </li><li>Minimum contract length: six months</li></ul></td></tr>\n<tr><td>[[8]] Rentals                               </td><td>See the [[9]] for the most up-to-date prices</td><td>[[10]] are allowed within 7 days of delivery </td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "two hundred thirty-nine",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "two hundred and thirty-nine",
+                "239"
+              ],
+              "answer_location": "239"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "modern",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "modern"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "lamp",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "lamp"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "Aaron",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Aaron"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "damage",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "damage"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "electronic",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "electronic"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "insurance",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "insurance"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "Space",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Space"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "app",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "app"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "Exchanges",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "exchanges"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-3-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t3l2.mp3",
+      "audio_duration": 467.278367,
+      "transcript": "Archaeological Excavation of an Ancient Village\n\nANNOUNCER: Part 2. You will hear an archaeologist who is part of a community project to excavate an ancient village, talking to members of the public who are visiting the site. First, you have some time to look at questions 11 to 16. Now listen carefully and answer questions 11 to 16.\n\nHAYDEN: Hello, I'm Hayden. I'm one of the archaeologists investigating the site here at Bidcaster. This is the third summer for this community project. And most of the people digging here are volunteers. I'm a full-time archaeologist for the town council, but I was asked to join the project by NHA, {{a charity which sets up projects like this up and down the country.}}[[11]] As you can see, we're next to Bidcaster Castle, which is great, because the owners let us use their facilities. So, how did we get to where we are today? Many archaeology projects happen when an ancient object is found, and in our case that object was a gold coin. Coins are often found by people using metal detectors to look for things buried in the ground, or coins are uncovered when wild animals like rabbits have been digging tunnels. {{Here, a walker found it on the ground after a rainstorm washed away some of the earth and sand.}}[[12]] When the story of the gold coin hit the news, Peter Swift, an amateur historian, contacted me to say he believed there had been a village on this site. Centuries before the castle was built. {{Just by chance, the team found some old maps and documents in our library, which showed 500-year-old drawings of ruined buildings on the grassy area between the outer stone walls of the castle and the river.}}[[13]] We knew then we were onto something. Over the three summers the team has been here, we found the remains of several buildings, and more broken pots than you can count. Normally you'd expect to find brooches and other jewelry. {{But we're still waiting to uncover any such items.}}[[14]] The people who once lived here were skilled at making tools from animal bones, as you'll see when you visit the exhibition. Besides the discovery of the village, we've also found evidence of human activity on the other side of the river. No other houses or huts so far. {{But we can see the borders of an ancient field system.}}[[15]] At one point we found a long wall and thought it was an ancient palace, but it turned out to be a modern wall. This summer's work will end soon, but we'll be back next summer. {{In the meantime, we're putting on a series of guided tours for school groups this autumn.}}[[16]] Oh, and um maybe you saw the TV documentary about our project. That suggested the objects we found are going to the town's museum, but we don't know that for sure yet.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 17 to 20. Now listen and answer questions 17 to 20.\n\nHAYDEN: When you enter the site, please make sure you keep to the paths at all times. There are a few other things, um the highlights of the site if you like that I want to mention. Take a look at the map. Our present location is marked at the bottom. This year, we've identified the foundations of an ancient bridge, and it's really exciting today because a team of divers are in the river searching for lost objects. To reach the bridge, take the main path ahead of you, go straight on, and keep going till the path bends to the left. {{You'll see a smaller track leading off to the right.}}[[17]] Follow that to take you to the river where the divers are. You might be interested to see the rubbish pit. {{This is very near the castle walls in the northwest corner of the site.}}[[18]] It actually dates to the time of the castle and not the ancient village. We found oyster shells and fish bones, and we assumed they were thrown from the castle kitchen above. One area we excavated in the first summer uncovered the site of a meeting hall. We knew it was an important building, because it had two rows of post holes. Deep enough to support a large roof. {{It's the largest structure in the central area of the site, next to the current excavation area.}}[[19]] Last year we discovered a fish pond in the ancient village. Normally these were beside a river. The pond here is further away, but it's possible the river has moved slightly. Anyway, to get there from here, you turn right at the first information board you come to, and follow the path into the trees. {{Before you come out of the trees, you'll see it on your right.}}[[20]] If you reach the river, you've gone too far. So does anyone have an...\n\nANNOUNCER: That is the end of part 2. You now have 30 seconds to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2.",
+          "start": 0.3,
+          "end": 0.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear an archaeologist who is part of a community project to excavate an ancient village, talking to members of the public who are visiting the site.",
+          "start": 2.52,
+          "end": 11.92
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 16.",
+          "start": 12.8,
+          "end": 16.84
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 16.",
+          "start": 67.51,
+          "end": 71.71
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Hello, I'm Hayden.",
+          "start": 75.57,
+          "end": 76.69
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "I'm one of the archaeologists investigating the site here at Bidcaster.",
+          "start": 77.33,
+          "end": 81.25
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "This is the third summer for this community project.",
+          "start": 82.21,
+          "end": 85.01
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "And most of the people digging here are volunteers.",
+          "start": 85.88,
+          "end": 88.43
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "I'm a full-time archaeologist for the town council, but I was asked to join the project by NHA,",
+          "start": 89.31,
+          "end": 95.43,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "a charity which sets up projects like this up and down the country.",
+          "start": 96.36,
+          "end": 99.83,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "As you can see, we're next to Bidcaster Castle, which is great, because the owners let us use their facilities.",
+          "start": 101.25,
+          "end": 107.72
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "So, how did we get to where we are today?",
+          "start": 109.12,
+          "end": 111.88
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Many archaeology projects happen when an ancient object is found, and in our case that object was a gold coin.",
+          "start": 112.92,
+          "end": 121.04
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Coins are often found by people using metal detectors to look for things buried in the ground, or coins are uncovered when wild animals like rabbits have been digging tunnels.",
+          "start": 122.26,
+          "end": 134.02
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Here, a walker found it on the ground after a rainstorm washed away some of the earth and sand.",
+          "start": 135.42,
+          "end": 141.45,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "When the story of the gold coin hit the news, Peter Swift, an amateur historian, contacted me to say he believed there had been a village on this site.",
+          "start": 143.04,
+          "end": 153.24
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Centuries before the castle was built.",
+          "start": 153.87,
+          "end": 155.91
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Just by chance, the team found some old maps and documents in our library, which showed 500-year-old drawings of ruined buildings on the grassy area between the outer stone walls of the castle and the river.",
+          "start": 157.19,
+          "end": 171.95,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "We knew then we were onto something.",
+          "start": 172.99,
+          "end": 175.07
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Over the three summers the team has been here, we found the remains of several buildings, and more broken pots than you can count.",
+          "start": 176.94,
+          "end": 184.82
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Normally you'd expect to find brooches and other jewelry.",
+          "start": 186.14,
+          "end": 189.62
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "But we're still waiting to uncover any such items.",
+          "start": 190.14,
+          "end": 192.86,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "The people who once lived here were skilled at making tools from animal bones, as you'll see when you visit the exhibition.",
+          "start": 194.24,
+          "end": 201.52
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Besides the discovery of the village, we've also found evidence of human activity on the other side of the river.",
+          "start": 203.35,
+          "end": 209.79
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "No other houses or huts so far.",
+          "start": 210.63,
+          "end": 213.11
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "But we can see the borders of an ancient field system.",
+          "start": 213.81,
+          "end": 216.77,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "At one point we found a long wall and thought it was an ancient palace, but it turned out to be a modern wall.",
+          "start": 217.81,
+          "end": 224.17
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "This summer's work will end soon, but we'll be back next summer.",
+          "start": 226.12,
+          "end": 230.0
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "In the meantime, we're putting on a series of guided tours for school groups this autumn.",
+          "start": 230.96,
+          "end": 236.8,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Oh, and um maybe you saw the TV documentary about our project.",
+          "start": 237.87,
+          "end": 241.87
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "That suggested the objects we found are going to the town's museum, but we don't know that for sure yet.",
+          "start": 242.71,
+          "end": 249.63
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
+          "start": 253.42,
+          "end": 259.18
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 17 to 20.",
+          "start": 289.89,
+          "end": 293.49
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "When you enter the site, please make sure you keep to the paths at all times.",
+          "start": 297.19,
+          "end": 302.03
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "There are a few other things, um the highlights of the site if you like that I want to mention.",
+          "start": 303.11,
+          "end": 308.31
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Take a look at the map.",
+          "start": 309.52,
+          "end": 310.64
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Our present location is marked at the bottom.",
+          "start": 311.16,
+          "end": 314.0
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "This year, we've identified the foundations of an ancient bridge, and it's really exciting today because a team of divers are in the river searching for lost objects.",
+          "start": 315.77,
+          "end": 326.93,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "To reach the bridge, take the main path ahead of you, go straight on, and keep going till the path bends to the left.",
+          "start": 328.29,
+          "end": 336.81,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "You'll see a smaller track leading off to the right.",
+          "start": 337.89,
+          "end": 340.97,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Follow that to take you to the river where the divers are.",
+          "start": 342.06,
+          "end": 345.14
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "You might be interested to see the rubbish pit.",
+          "start": 347.0,
+          "end": 349.36
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "This is very near the castle walls in the northwest corner of the site.",
+          "start": 349.92,
+          "end": 354.84,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "It actually dates to the time of the castle and not the ancient village.",
+          "start": 355.72,
+          "end": 359.88
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "We found oyster shells and fish bones, and we assumed they were thrown from the castle kitchen above.",
+          "start": 361.02,
+          "end": 367.54
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "One area we excavated in the first summer uncovered the site of a meeting hall.",
+          "start": 369.61,
+          "end": 374.53
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "We knew it was an important building, because it had two rows of post holes.",
+          "start": 375.49,
+          "end": 380.45
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Deep enough to support a large roof.",
+          "start": 381.15,
+          "end": 382.95
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "It's the largest structure in the central area of the site, next to the current excavation area.",
+          "start": 383.95,
+          "end": 390.31,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Last year we discovered a fish pond in the ancient village.",
+          "start": 391.91,
+          "end": 394.79
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Normally these were beside a river.",
+          "start": 395.99,
+          "end": 397.79
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "The pond here is further away, but it's possible the river has moved slightly.",
+          "start": 398.51,
+          "end": 404.07
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Anyway, to get there from here, you turn right at the first information board you come to, and follow the path into the trees.",
+          "start": 405.13,
+          "end": 414.21,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "Before you come out of the trees, you'll see it on your right.",
+          "start": 415.72,
+          "end": 418.84,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "If you reach the river, you've gone too far.",
+          "start": 419.76,
+          "end": 422.68
+        },
+        {
+          "speaker": "HAYDEN",
+          "text": "So does anyone have an...",
+          "start": 424.11,
+          "end": 427.151
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 427.151,
+          "end": 431.41
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 2.",
+          "start": 432.25,
+          "end": 436.73
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-16",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "Who was responsible for starting the community project?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the castle owners"
+                },
+                {
+                  "letter": "B",
+                  "text": "a national charity"
+                },
+                {
+                  "letter": "C",
+                  "text": "the local council"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "a charity which sets up projects like this up and down the country."
+            },
+            {
+              "number": 12,
+              "text": "How was the gold coin found?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Heavy rain had removed some of the soil."
+                },
+                {
+                  "letter": "B",
+                  "text": "The ground was dug up by wild rabbits."
+                },
+                {
+                  "letter": "C",
+                  "text": "A person with a metal detector searched the area."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Here, a walker found it on the ground after a rainstorm washed away some of the earth and sand."
+            },
+            {
+              "number": 13,
+              "text": "What led the archaeologists to believe there was an ancient village on this site?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the lucky discovery of old records"
+                },
+                {
+                  "letter": "B",
+                  "text": "the bases of several structures visible in the grass"
+                },
+                {
+                  "letter": "C",
+                  "text": "the unusual stones found near the castle"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Just by chance, the team found some old maps and documents in our library, which showed 500-year-old drawings of ruined buildings on the grassy area between the outer stone walls of the castle and the river."
+            },
+            {
+              "number": 14,
+              "text": "What are the team still hoping to find?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "everyday pottery"
+                },
+                {
+                  "letter": "B",
+                  "text": "animal bones"
+                },
+                {
+                  "letter": "C",
+                  "text": "pieces of jewellery"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But we're still waiting to uncover any such items."
+            },
+            {
+              "number": 15,
+              "text": "What was found on the other side of the river to the castle?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the remains of a large palace"
+                },
+                {
+                  "letter": "B",
+                  "text": "the outline of fields"
+                },
+                {
+                  "letter": "C",
+                  "text": "a number of small huts"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But we can see the borders of an ancient field system."
+            },
+            {
+              "number": 16,
+              "text": "What do the team plan to do after work ends this summer?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "prepare a display for a museum"
+                },
+                {
+                  "letter": "B",
+                  "text": "take part in a television programme"
+                },
+                {
+                  "letter": "C",
+                  "text": "start to organise school visits"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In the meantime, we're putting on a series of guided tours for school groups this autumn."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "map_labelling",
+          "question_range": "17-20",
+          "instructions": "Label the map below.\nChoose the correct letter, A–G, next to Questions 17–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "option_range": [
+            "A",
+            "G"
+          ],
+          "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a20t3l2.jpg",
+          "questions": [
+            {
+              "number": 17,
+              "text": "bridge foundations",
+              "answer": "B",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "You'll see a smaller track leading off to the right."
+            },
+            {
+              "number": 18,
+              "text": "rubbish pit",
+              "answer": "A",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "This is very near the castle walls in the northwest corner of the site."
+            },
+            {
+              "number": 19,
+              "text": "meeting hall",
+              "answer": "G",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "It's the largest structure in the central area of the site, next to the current excavation area."
+            },
+            {
+              "number": 20,
+              "text": "fish pond",
+              "answer": "E",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Before you come out of the trees, you'll see it on your right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-3-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t3l3.mp3",
+      "audio_duration": 448.914286,
+      "transcript": "Theater Studies Students' Discussion on Theater Programs\n\nANNOUNCER: Part 3. You will hear two theater studies students, Maya and Finn, discussing their project on theater programs. First, you have some time to look at questions 21 to 26. Now listen carefully and answer questions 21 to 26.\n\nMAYA: So Finn, I've done as much as I can for our project on theater programs. How's your research coming along?\n\nFINN: Ok, Maya. I didn't know theater programs are called playbills in the USA, till I started looking into the topic. Even though I struggled to find many useful websites, I'm glad we picked this subject. {{No one else on the course is doing the same as us, although it is one of the research areas of the module convenor.}}[[21]]\n\nMAYA: That might actually put some people off.\n\nFINN: Huh, I suppose so. Anyway, I hadn't realized there are actually companies specializing in creating theater programs.\n\nMAYA: Yes, they're quite common nowadays. Contrary to what many people think, theatres don't hire people to do the programs. {{In fact companies buy the rights to publish programs on the theatre's behalf.}}[[22]] And then make their money selling advertising space within the program booklet.\n\nFINN: It must be easier for theaters to do it that way.\n\nMAYA: Yes.\n\nFINN: I remember reading something about programs in early British theater. It said that the cast was always very important.\n\nMAYA: Yeah, audiences were very familiar with leading actors, and big names would draw huge crowds.\n\nFINN: {{But I hadn't realized that if the program named a famous actor, that's who the public expected to perform, and if that didn't happen, people accused the theater of breaking their agreement with the audience.}}[[23]] They would demand refunds, and if they didn't get them, there were riots.\n\nMAYA: Outrageous. That'd never happen now.\n\nFINN: No, people are too polite, even when they're disappointed if the star of the show misses a performance.\n\nMAYA: We should definitely include that information about early audiences in our project. I also think it's important to mention that lots of ordinary people at that time were illiterate, so theater programs were of limited value in advertising plays. {{When a company of actors arrived in a town, they'd parade around the streets in their costumes, beating drums and announcing their upcoming performances.}}[[24]]\n\nFINN: Interesting. I couldn't imagine that happening now either. Hmm.\n\nMAYA: There's also an interesting comparison to make between 18th and 19th century programs.\n\nFINN: Wasn't it in the 19th century that theater programs started to resemble programs today?\n\nMAYA: Yes. And unlike programs from the 18th century, they always used color.\n\nFINN: And there was a greater variety of designs. But personally, I think 18th-century programs were superior, because they told the theater goers so many things, including about the actors.\n\nMAYA: {{And about the writer, the plot, and sometimes the history of the play.}}[[25]]\n\nFINN: That's right. What should we say about theater programs in the 20th century?\n\nMAYA: I reckon the most important thing is the dramatic change they underwent during World War 2.\n\nFINN: When the government imposed restrictions on the use of paper.\n\nMAYA: Yeah, but that was only in the UK, in the USA, programs or rather playbills continued to be published in the same format.\n\nFINN: Well, here in the UK, programs became merely a single sheet of paper folded to create 4 pages for text. Hmm.\n\nMAYA: {{What I don't really get is that after the war, they didn't go back to being more than one sheet, or change in any way for over 25 years.}}[[26]] I know there were paper shortages after the war, but only for 5 or 10 years.\n\nFINN: Hmm, strange.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 27 to 30. Now listen and answer questions 27 to 30.\n\nMAYA: I've got some pictures of programs we could include on the slides for our presentation.\n\nFINN: I found a couple too, Maya. Let's go through and see what we think.\n\nMAYA: um Oh, this is an old one, for a play called Ruy Blas.\n\nFINN: Hmm, never heard of that, but the program looks very decorative.\n\nMAYA: Good enough to put in a frame on the wall. {{The images are just beautiful.}}[[27]] Finn, what did you find?\n\nFINN: I've got some pages from a program for Man of La Mancha. I thought this was a good program to show, not because of the pictures. {{But because it contains articles written by members of the theater company, so we can learn how the production was created, and the thoughts and feelings of the cast.}}[[28]]\n\nMAYA: Good. I've got a copy of a program that's now in a museum. {{It's for The Tragedy of Jane Shore, and it's said to be the earliest surviving document to have been printed on Australia's first printing press.}}[[29]]\n\nFINN: Fantastic.\n\nMAYA: Another program to talk about is for the Sailors Festival. {{It comes from the British Library's digitized collection of programs that was started a few years ago.}}[[30]] It already comprises over 200,000 programs, which is amazing.\n\nFINN: Huh, wish I'd known about it while I was doing my research.\n\nANNOUNCER: That is the end of part 3. You now have 30 seconds to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3.",
+          "start": 0.32,
+          "end": 0.92
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear two theater studies students, Maya and Finn, discussing their project on theater programs.",
+          "start": 2.64,
+          "end": 9.6
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 26.",
+          "start": 10.76,
+          "end": 15.2
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 26.",
+          "start": 61.18,
+          "end": 65.5
+        },
+        {
+          "speaker": "MAYA",
+          "text": "So Finn, I've done as much as I can for our project on theater programs.",
+          "start": 69.73,
+          "end": 74.45
+        },
+        {
+          "speaker": "MAYA",
+          "text": "How's your research coming along?",
+          "start": 75.09,
+          "end": 76.69
+        },
+        {
+          "speaker": "FINN",
+          "text": "Ok, Maya.",
+          "start": 77.21,
+          "end": 77.97
+        },
+        {
+          "speaker": "FINN",
+          "text": "I didn't know theater programs are called playbills in the USA, till I started looking into the topic.",
+          "start": 78.57,
+          "end": 84.73
+        },
+        {
+          "speaker": "FINN",
+          "text": "Even though I struggled to find many useful websites, I'm glad we picked this subject.",
+          "start": 85.57,
+          "end": 90.37
+        },
+        {
+          "speaker": "FINN",
+          "text": "No one else on the course is doing the same as us, although it is one of the research areas of the module convenor.",
+          "start": 91.41,
+          "end": 97.57,
+          "q_refs": [
+            21
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "That might actually put some people off.",
+          "start": 98.05,
+          "end": 100.17
+        },
+        {
+          "speaker": "FINN",
+          "text": "Huh, I suppose so.",
+          "start": 100.49,
+          "end": 101.53
+        },
+        {
+          "speaker": "FINN",
+          "text": "Anyway, I hadn't realized there are actually companies specializing in creating theater programs.",
+          "start": 102.29,
+          "end": 107.77
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Yes, they're quite common nowadays.",
+          "start": 108.17,
+          "end": 110.13
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Contrary to what many people think, theatres don't hire people to do the programs.",
+          "start": 111.13,
+          "end": 115.73,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "In fact companies buy the rights to publish programs on the theatre's behalf.",
+          "start": 116.25,
+          "end": 120.53,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "And then make their money selling advertising space within the program booklet.",
+          "start": 121.25,
+          "end": 125.53
+        },
+        {
+          "speaker": "FINN",
+          "text": "It must be easier for theaters to do it that way.",
+          "start": 126.05,
+          "end": 128.53
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Yes.",
+          "start": 128.81,
+          "end": 129.246
+        },
+        {
+          "speaker": "FINN",
+          "text": "I remember reading something about programs in early British theater.",
+          "start": 129.246,
+          "end": 133.61
+        },
+        {
+          "speaker": "FINN",
+          "text": "It said that the cast was always very important.",
+          "start": 134.34,
+          "end": 136.94
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Yeah, audiences were very familiar with leading actors, and big names would draw huge crowds.",
+          "start": 137.66,
+          "end": 144.06
+        },
+        {
+          "speaker": "FINN",
+          "text": "But I hadn't realized that if the program named a famous actor, that's who the public expected to perform, and if that didn't happen, people accused the theater of breaking their agreement with the audience.",
+          "start": 144.38,
+          "end": 156.45,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "FINN",
+          "text": "They would demand refunds, and if they didn't get them, there were riots.",
+          "start": 157.17,
+          "end": 161.49
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Outrageous. That'd never happen now.",
+          "start": 162.25,
+          "end": 165.01
+        },
+        {
+          "speaker": "FINN",
+          "text": "No, people are too polite, even when they're disappointed if the star of the show misses a performance.",
+          "start": 165.37,
+          "end": 171.21
+        },
+        {
+          "speaker": "MAYA",
+          "text": "We should definitely include that information about early audiences in our project.",
+          "start": 171.73,
+          "end": 176.01
+        },
+        {
+          "speaker": "MAYA",
+          "text": "I also think it's important to mention that lots of ordinary people at that time were illiterate, so theater programs were of limited value in advertising plays.",
+          "start": 176.95,
+          "end": 187.11,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "When a company of actors arrived in a town, they'd parade around the streets in their costumes, beating drums and announcing their upcoming performances.",
+          "start": 187.92,
+          "end": 196.64,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "FINN",
+          "text": "Interesting.",
+          "start": 197.36,
+          "end": 197.44
+        },
+        {
+          "speaker": "FINN",
+          "text": "I couldn't imagine that happening now either.",
+          "start": 198.44,
+          "end": 200.31
+        },
+        {
+          "speaker": "FINN",
+          "text": "Hmm.",
+          "start": 200.83,
+          "end": 201.07
+        },
+        {
+          "speaker": "MAYA",
+          "text": "There's also an interesting comparison to make between 18th and 19th century programs.",
+          "start": 201.95,
+          "end": 207.51
+        },
+        {
+          "speaker": "FINN",
+          "text": "Wasn't it in the 19th century that theater programs started to resemble programs today?",
+          "start": 208.19,
+          "end": 213.27
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Yes.",
+          "start": 213.67,
+          "end": 213.91
+        },
+        {
+          "speaker": "MAYA",
+          "text": "And unlike programs from the 18th century, they always used color.",
+          "start": 214.47,
+          "end": 219.15
+        },
+        {
+          "speaker": "FINN",
+          "text": "And there was a greater variety of designs. But personally, I think 18th-century programs were superior, because they told the theater goers so many things, including about the actors.",
+          "start": 219.67,
+          "end": 233.15,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "And about the writer, the plot, and sometimes the history of the play.",
+          "start": 233.15,
+          "end": 238.17,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "FINN",
+          "text": "That's right.",
+          "start": 238.49,
+          "end": 238.97
+        },
+        {
+          "speaker": "FINN",
+          "text": "What should we say about theater programs in the 20th century?",
+          "start": 239.97,
+          "end": 243.69
+        },
+        {
+          "speaker": "MAYA",
+          "text": "I reckon the most important thing is the dramatic change they underwent during World War 2.",
+          "start": 244.17,
+          "end": 249.81
+        },
+        {
+          "speaker": "FINN",
+          "text": "When the government imposed restrictions on the use of paper.",
+          "start": 250.44,
+          "end": 253.16
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Yeah, but that was only in the UK, in the USA, programs or rather playbills continued to be published in the same format.",
+          "start": 253.92,
+          "end": 263.6
+        },
+        {
+          "speaker": "FINN",
+          "text": "Well, here in the UK, programs became merely a single sheet of paper folded to create 4 pages for text.",
+          "start": 264.28,
+          "end": 271.56
+        },
+        {
+          "speaker": "FINN",
+          "text": "Hmm.",
+          "start": 271.72,
+          "end": 271.92
+        },
+        {
+          "speaker": "MAYA",
+          "text": "What I don't really get is that after the war, they didn't go back to being more than one sheet, or change in any way for over 25 years.",
+          "start": 272.68,
+          "end": 282.0,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "I know there were paper shortages after the war, but only for 5 or 10 years.",
+          "start": 282.86,
+          "end": 287.94
+        },
+        {
+          "speaker": "FINN",
+          "text": "Hmm, strange.",
+          "start": 288.34,
+          "end": 288.9
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+          "start": 292.91,
+          "end": 298.51
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 27 to 30.",
+          "start": 318.96,
+          "end": 322.32
+        },
+        {
+          "speaker": "MAYA",
+          "text": "I've got some pictures of programs we could include on the slides for our presentation.",
+          "start": 326.03,
+          "end": 330.35
+        },
+        {
+          "speaker": "FINN",
+          "text": "I found a couple too, Maya.",
+          "start": 330.87,
+          "end": 332.55
+        },
+        {
+          "speaker": "FINN",
+          "text": "Let's go through and see what we think.",
+          "start": 333.19,
+          "end": 335.03
+        },
+        {
+          "speaker": "MAYA",
+          "text": "um Oh, this is an old one, for a play called Ruy Blas.",
+          "start": 335.59,
+          "end": 340.78
+        },
+        {
+          "speaker": "FINN",
+          "text": "Hmm, never heard of that, but the program looks very decorative.",
+          "start": 341.3,
+          "end": 345.3
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Good enough to put in a frame on the wall.",
+          "start": 345.82,
+          "end": 347.78,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "The images are just beautiful.",
+          "start": 348.46,
+          "end": 349.62,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Finn, what did you find?",
+          "start": 351.14,
+          "end": 352.46
+        },
+        {
+          "speaker": "FINN",
+          "text": "I've got some pages from a program for Man of La Mancha.",
+          "start": 353.06,
+          "end": 356.62
+        },
+        {
+          "speaker": "FINN",
+          "text": "I thought this was a good program to show, not because of the pictures.",
+          "start": 357.3,
+          "end": 360.94
+        },
+        {
+          "speaker": "FINN",
+          "text": "But because it contains articles written by members of the theater company, so we can learn how the production was created, and the thoughts and feelings of the cast.",
+          "start": 361.76,
+          "end": 371.67,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Good.",
+          "start": 372.37,
+          "end": 372.61
+        },
+        {
+          "speaker": "MAYA",
+          "text": "I've got a copy of a program that's now in a museum.",
+          "start": 373.25,
+          "end": 376.41
+        },
+        {
+          "speaker": "MAYA",
+          "text": "It's for The Tragedy of Jane Shore, and it's said to be the earliest surviving document to have been printed on Australia's first printing press.",
+          "start": 376.97,
+          "end": 386.01,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "FINN",
+          "text": "Fantastic.",
+          "start": 386.73,
+          "end": 387.33
+        },
+        {
+          "speaker": "MAYA",
+          "text": "Another program to talk about is for the Sailors Festival.",
+          "start": 388.51,
+          "end": 392.15
+        },
+        {
+          "speaker": "MAYA",
+          "text": "It comes from the British Library's digitized collection of programs that was started a few years ago.",
+          "start": 392.75,
+          "end": 398.39,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "MAYA",
+          "text": "It already comprises over 200,000 programs, which is amazing.",
+          "start": 398.98,
+          "end": 404.46
+        },
+        {
+          "speaker": "FINN",
+          "text": "Huh, wish I'd known about it while I was doing my research.",
+          "start": 404.94,
+          "end": 408.02
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 411.88,
+          "end": 413.52
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 3.",
+          "start": 414.32,
+          "end": 418.36
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g4",
+          "type": "mcq_single",
+          "question_range": "21-26",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "Finn was pleased to discover that their topic",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "was not familiar to their module leader."
+                },
+                {
+                  "letter": "B",
+                  "text": "had not been chosen by other students."
+                },
+                {
+                  "letter": "C",
+                  "text": "did not prove to be difficult to research."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "No one else on the course is doing the same as us, although it is one of the research areas of the module convenor."
+            },
+            {
+              "number": 22,
+              "text": "Maya says a mistaken belief about theatre programmes is that",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "theatres pay companies to produce them."
+                },
+                {
+                  "letter": "B",
+                  "text": "few theatre-goers buy them nowadays."
+                },
+                {
+                  "letter": "C",
+                  "text": "they contain far more adverts than previously."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In fact companies buy the rights to publish programs on the theatre's behalf."
+            },
+            {
+              "number": 23,
+              "text": "Finn was surprised that, in early British theatre, programmes",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "were difficult for audiences to obtain."
+                },
+                {
+                  "letter": "B",
+                  "text": "were given out free of charge."
+                },
+                {
+                  "letter": "C",
+                  "text": "were seen as a kind of contract."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But I hadn't realized that if the program named a famous actor, that's who the public expected to perform, and if that didn't happen, people accused the theater of breaking their agreement with the audience."
+            },
+            {
+              "number": 24,
+              "text": "Maya feels their project should include an explanation of why companies of actors",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "promoted their own plays."
+                },
+                {
+                  "letter": "B",
+                  "text": "performed plays outdoors."
+                },
+                {
+                  "letter": "C",
+                  "text": "had to tour with their plays."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "When a company of actors arrived in a town, they'd parade around the streets in their costumes, beating drums and announcing their upcoming performances."
+            },
+            {
+              "number": 25,
+              "text": "Finn and Maya both think that, compared to nineteenth-century programmes,those from the eighteenth century",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "were more original."
+                },
+                {
+                  "letter": "B",
+                  "text": "were more colourful."
+                },
+                {
+                  "letter": "C",
+                  "text": "were more informative."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And about the writer, the plot, and sometimes the history of the play."
+            },
+            {
+              "number": 26,
+              "text": "Maya doesn't fully understand why, in the twentieth century,",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "very few theatre programmes were printed in the USA."
+                },
+                {
+                  "letter": "B",
+                  "text": "British theatre programmes failed to develop for so long."
+                },
+                {
+                  "letter": "C",
+                  "text": "theatre programmes in Britain copied fashions from the USA."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "What I don't really get is that after the war, they didn't go back to being more than one sheet, or change in any way for over 25 years."
+            }
+          ]
+        },
+        {
+          "group_id": "g5",
+          "type": "matching_information",
+          "question_range": "27-30",
+          "instructions": "What comment is made about the programme for each of the following shows?\nComments about programme\nChoose the correct letter, A–F, next to Questions 27–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Its origin is somewhat controversial."
+            },
+            {
+              "letter": "B",
+              "text": "It is historically signifi cant for a country."
+            },
+            {
+              "letter": "C",
+              "text": "It was effective at attracting audiences."
+            },
+            {
+              "letter": "D",
+              "text": "It is included in a recent project."
+            },
+            {
+              "letter": "E",
+              "text": "It contains insights into the show."
+            },
+            {
+              "letter": "F",
+              "text": "It resembles an artwork."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 27,
+              "text": "Ruy Blas",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The images are just beautiful."
+            },
+            {
+              "number": 28,
+              "text": "Man of La Mancha",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But because it contains articles written by members of the theater company, so we can learn how the production was created, and the thoughts and feelings of the cast."
+            },
+            {
+              "number": 29,
+              "text": "The Tragedy of Jane Shore",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It's for The Tragedy of Jane Shore, and it's said to be the earliest surviving document to have been printed on Australia's first printing press."
+            },
+            {
+              "number": 30,
+              "text": "The Sailors' Festival",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It comes from the British Library's digitized collection of programs that was started a few years ago."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-3-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t3l4.mp3",
+      "audio_duration": 482.451247,
+      "transcript": "Inclusive Design: Concepts, Examples and Consequences\n\nANNOUNCER: Part 4. You will hear a design and technology lecturer talking about inclusive design. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: It's only relatively recently that designers have become aware of the need to be inclusive when designing products, but what does that mean exactly? Well, it simply means designing products that span economic, social and cultural barriers. It means making sure products are accessible. So that as many different types of people as possible can use them without any type of {{adaptation}}[[31]] having to be made to the original design. Inclusive design is often linked with universal design, although they are not quite the same thing. Universal design aims to make products that work for everyone. And that includes considering the needs of people who have {{cognitive}}[[32]] difficulties, which can present quite a challenge. Today, examples of successful inclusive design can be seen all around us. In workplaces, it is common to see {{desks}}[[33]] which can be adjusted to suit people of different heights, or for wheelchair users. This still isn't always the case, however, and is one reason why office workers often suffer from back or neck problems. You'll find another example in the public toilets of countless hotels, airports and offices. {{Taps}}[[34]] that you activate by sensor require no pressing or twisting movements. These are not only more hygienic, they're also easier for people with dexterity or mobility issues. The tech industry has been criticized in the past for focusing too much on young consumers, but this is changing. Many products are now designed with the elderly in mind. For example, it's well known that vision declines with age, and that we also become worse at distinguishing between similar colors. In particular shades of {{blue}}[[35]], which is why software designers rarely create interfaces with this color. Motor skills also decline with age. And some people have difficulty doing everyday things, like picking up a cup or opening a door. This can also affect their ability to use a mouse or keyboard. So {{voice}}[[36]] access is now a routine way of making commands. It's worth looking at the problems non-inclusive designs cause when not enough consideration is given to a range of users, as it can have a serious impact on people's lives. Access is one obvious example, because it has such a huge impact on disabled people's independence. Not being able to access public transport because buses or trains are not wheelchair-friendly means many disabled people can't go out, unless someone goes with them. Safety is another issue, inexplicably, most cars are still crash tested using a dummy based on an average sized male. This has safety implications for all women, particularly those who are {{pregnant}}[[37]], as the seat belts worn by the dummy are not adapted to accommodate them. Over the past 100 years, workplaces in the UK have on the whole become considerably safer. Employers are legally required to provide well maintained personal protective equipment or PPE. Anything from goggles to full body suits, to workers who need it free of charge. But most PPE is designed to fit men. A recent report found that employers often think that when it comes to female workers, all they need to do to comply with this legal requirement is to buy jackets for example designed for a small man. The problem with this is that women can be tall and still have much smaller {{shoulders}}[[38]] than the average man. Ill-fitting PPE such as hi-vis jackets vests and body armor can put women at risk. The report found that 95% of women said that their PPE often hampered their work. And that this problem was worst in the emergency services, particularly the {{police}}[[39]]. Another problem is related to comfort at work. A very common scenario in offices in summertime is to see women wrapped in blankets or wearing sweaters while the air conditioning is on high. Meanwhile the men are in shorts and t-shirts. This is due to differences in metabolic rates for men and women. There is a standard setting for air conditioning to be at a {{temperature}}[[40]] of 21 degrees. Designed to suit men, and in most modern offices, it's not possible to turn the air conditioning up or down. This means that many offices which mainly employ women are wasting energy by having the air conditioning set too high. As you can see from the examples I've just mentioned, there are serious consequences for designs which don't consider the needs of all users.\n\nANNOUNCER: This is that is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4.",
+          "start": 0.11,
+          "end": 0.67
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a design and technology lecturer talking about inclusive design.",
+          "start": 1.88,
+          "end": 6.51
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 7.63,
+          "end": 11.63
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 62.38,
+          "end": 66.42
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's only relatively recently that designers have become aware of the need to be inclusive when designing products, but what does that mean exactly?",
+          "start": 70.2,
+          "end": 79.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, it simply means designing products that span economic, social and cultural barriers.",
+          "start": 80.69,
+          "end": 86.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It means making sure products are accessible.",
+          "start": 87.85,
+          "end": 91.13
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So that as many different types of people as possible can use them without any type of adaptation having to be made to the original design.",
+          "start": 91.7,
+          "end": 100.18,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Inclusive design is often linked with universal design, although they are not quite the same thing.",
+          "start": 101.74,
+          "end": 107.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Universal design aims to make products that work for everyone.",
+          "start": 108.66,
+          "end": 112.38
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And that includes considering the needs of people who have cognitive difficulties, which can present quite a challenge.",
+          "start": 112.83,
+          "end": 120.1,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Today, examples of successful inclusive design can be seen all around us.",
+          "start": 121.46,
+          "end": 126.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In workplaces, it is common to see desks which can be adjusted to suit people of different heights, or for wheelchair users.",
+          "start": 127.4,
+          "end": 136.04,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This still isn't always the case, however, and is one reason why office workers often suffer from back or neck problems.",
+          "start": 137.4,
+          "end": 144.76,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You'll find another example in the public toilets of countless hotels, airports and offices.",
+          "start": 145.96,
+          "end": 152.48
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Taps that you activate by sensor require no pressing or twisting movements.",
+          "start": 154.55,
+          "end": 159.47,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These are not only more hygienic, they're also easier for people with dexterity or mobility issues.",
+          "start": 160.27,
+          "end": 167.15,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The tech industry has been criticized in the past for focusing too much on young consumers, but this is changing.",
+          "start": 168.25,
+          "end": 176.65
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Many products are now designed with the elderly in mind.",
+          "start": 177.65,
+          "end": 180.97
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For example, it's well known that vision declines with age, and that we also become worse at distinguishing between similar colors.",
+          "start": 182.11,
+          "end": 191.31
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In particular shades of blue, which is why software designers rarely create interfaces with this color.",
+          "start": 192.17,
+          "end": 199.73,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Motor skills also decline with age.",
+          "start": 201.33,
+          "end": 203.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And some people have difficulty doing everyday things, like picking up a cup or opening a door.",
+          "start": 204.13,
+          "end": 210.08
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This can also affect their ability to use a mouse or keyboard.",
+          "start": 211.28,
+          "end": 215.44
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So voice access is now a routine way of making commands.",
+          "start": 216.47,
+          "end": 221.35,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's worth looking at the problems non-inclusive designs cause when not enough consideration is given to a range of users, as it can have a serious impact on people's lives.",
+          "start": 226.7,
+          "end": 238.5
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Access is one obvious example, because it has such a huge impact on disabled people's independence.",
+          "start": 240.33,
+          "end": 247.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Not being able to access public transport because buses or trains are not wheelchair-friendly means many disabled people can't go out, unless someone goes with them.",
+          "start": 248.65,
+          "end": 260.11
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Safety is another issue, inexplicably, most cars are still crash tested using a dummy based on an average sized male.",
+          "start": 261.9,
+          "end": 271.1
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This has safety implications for all women, particularly those who are pregnant, as the seat belts worn by the dummy are not adapted to accommodate them.",
+          "start": 272.47,
+          "end": 282.79,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Over the past 100 years, workplaces in the UK have on the whole become considerably safer.",
+          "start": 284.16,
+          "end": 291.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Employers are legally required to provide well maintained personal protective equipment or PPE.",
+          "start": 292.92,
+          "end": 299.2
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Anything from goggles to full body suits, to workers who need it free of charge.",
+          "start": 299.86,
+          "end": 305.06
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But most PPE is designed to fit men.",
+          "start": 305.98,
+          "end": 309.02
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A recent report found that employers often think that when it comes to female workers, all they need to do to comply with this legal requirement is to buy jackets for example designed for a small man.",
+          "start": 310.34,
+          "end": 323.18
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The problem with this is that women can be tall and still have much smaller shoulders than the average man.",
+          "start": 324.48,
+          "end": 331.56,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Ill-fitting PPE such as hi-vis jackets vests and body armor can put women at risk.",
+          "start": 332.84,
+          "end": 340.04
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The report found that 95% of women said that their PPE often hampered their work.",
+          "start": 341.04,
+          "end": 347.24
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And that this problem was worst in the emergency services, particularly the police.",
+          "start": 348.0,
+          "end": 353.68,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Another problem is related to comfort at work.",
+          "start": 355.46,
+          "end": 358.14
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A very common scenario in offices in summertime is to see women wrapped in blankets or wearing sweaters while the air conditioning is on high.",
+          "start": 358.86,
+          "end": 368.78
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Meanwhile the men are in shorts and t-shirts.",
+          "start": 370.08,
+          "end": 372.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is due to differences in metabolic rates for men and women.",
+          "start": 373.76,
+          "end": 377.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There is a standard setting for air conditioning to be at a temperature of 21 degrees.",
+          "start": 378.64,
+          "end": 384.0,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Designed to suit men, and in most modern offices, it's not possible to turn the air conditioning up or down.",
+          "start": 384.68,
+          "end": 392.04,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This means that many offices which mainly employ women are wasting energy by having the air conditioning set too high.",
+          "start": 393.2,
+          "end": 401.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As you can see from the examples I've just mentioned, there are serious consequences for designs which don't consider the needs of all users.",
+          "start": 402.69,
+          "end": 411.05
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "This is that is the end of part 4.",
+          "start": 412.33,
+          "end": 418.01
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 418.77,
+          "end": 422.45
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g6",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Inclusive design</h4>\n<p><strong>Definition</strong></p>\n<ul>\n<li>Designing products that can be accessed by a diverse range of people without the need for any [[31]].</li>\n<li>Not the same as universal design: that is design for everyone, including catering for people with [[32]] problems.</li>\n</ul>\n<p><strong>Examples of inclusive design</strong></p>\n<ul>\n<li>[[33]] which are adjustable, avoiding back or neck problems</li>\n<li>[[34]] in public toilets which are easier to use</li>\n<li>designers avoid using [[35]] in interfaces                       people can make commands using a mouse, keyboard or their [[36]].</li>\n</ul>\n<p><strong>Impact of non-inclusive designs</strong></p>\n<ul>\n<li>Loss of independence for disabled people.</li>\n<li>Seatbelts are especially problematic for [[37]] women.                 PPE jackets are often unsuitable because of the size of women's [[38]].PPE for female [[39]] officers dealing with emergencies is the worst.  </li>\n<li>The [[40]] in offices is often too low for women.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "adaptation",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "adaptation"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "cognitive",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "cognitive"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "Desks",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "desks"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "Taps",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Taps"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "blue",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "blue"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "voice",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "voice"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "pregnant",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "pregnant"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "shoulders",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "shoulders"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "police",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "police"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "temperature",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "temperature"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

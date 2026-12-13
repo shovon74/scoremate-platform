@@ -1,0 +1,2360 @@
+{
+  "title": "Cambridge IELTS 21 Academic Listening Test 4",
+  "slug": "cambridge-ielts-21-academic-listening-test-4",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 21",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-4-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t4l1.mp3",
+      "audio_duration": 383.346938,
+      "transcript": "Broadbeach Shopping Survey\n\nANNOUNCER: Part one. You will hear an interviewer who is doing a survey, asking a man some questions about shopping. First, you have some time to look at questions 1~6. Now listen carefully and answer questions 1~6.\n\nWOMAN: Good morning. I'm doing a survey of shoppers in Broadbeach. Would you have a few minutes to spare to answer some questions?\n\nMAN: Oh, um, yes, I guess that would be OK.\n\nWOMAN: Thank you very much. Everybody seems so busy today.\n\nMAN: Well, actually, I don't have loads of time, so.\n\nWOMAN: Oh, yes, of course. It really won't take long. Could I start by taking your name please?\n\nMAN: Martyn Leigh. Martyn's with a Y.\n\nWOMAN: And is your family name spelled L double E?\n\nMAN: It's {{LEIGH}}[[1]].\n\nWOMAN: Thank you. We don't actually publish your name or details. It just makes it easier for me to identify people when I look at all the results at the end.\n\nMAN: I see.\n\nWOMAN: And can I ask how did you get into town today?\n\nMAN: Well, normally I catch the bus, but I'm on my {{motorbike}}[[2]] today because I'm going to work later.\n\nWOMAN: And could you tell me what you're doing this morning? I mean the reason for your trip into town.\n\nMAN: Well, I've just been to the {{hairdresser}}[[3]]. You see, I have a job interview at the council in a few days.\n\nWOMAN: Oh, really? Well, good luck with that.\n\nMAN: Thanks a lot, and now I'm on my way to buy a {{suit}}[[4]] that I can wear to the interview. I don't actually own one at the moment.\n\nWOMAN: OK, is that everything you're planning to do in town?\n\nMAN: Yeah, well, I've got to go and pick up my {{laptop}}[[5]]. It broke a couple of days ago, so I took it to the shop to get it fixed. They had to order a spare part, but apparently it's ready for collection now. I can't wait to get it back. I'm sure.\n\nWOMAN: I hate it when my technology breaks down. One more thing, it's Saturday today, is that when you like to do your shopping?\n\nMAN: Well, it's more of a question of when I'm free. If I'm free on a {{Monday}}[[6]], that's when I choose to come into town. The shops are less busy then, which I always prefer.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 7~10. Now listen and answer questions 7~10.\n\nWOMAN: So, I'd like to ask you a few more questions to get your views about shopping in Broadbeach, if that's OK?\n\nMAN: Sure, what would you like to know specifically?\n\nWOMAN: What would you say you like best about the shops here?\n\nMAN: I'd probably say it's the service you get wherever you go.\n\nWOMAN: OK, and what do you think about the range of shops in Broadbeach?\n\nMAN: Oh, you can get almost anything you want here.\n\nWOMAN: And what about recent changes? What do you like and dislike about them? For example, there are a lot of new {{coffee}}[[7]] shops now. Are you enjoying them?\n\nMAN: No, there are too many of them. It's a shame as those places could be occupied by other kinds of shops.\n\nWOMAN: What would you like to see instead?\n\nMAN: Well I think we have enough clothing shops, but there's only one place that sells {{books}}[[8]] at the moment. It'd be nice to have a choice, you know?\n\nWOMAN: Right, and have you been to the new shopping centre outside Broadbeach yet, Martyn?\n\nMAN: Yes, once or twice. It's not that far from where I live.\n\nWOMAN: It's a very modern looking building, isn't it?\n\nMAN: Yes, yeah, and it's lovely. The glass roof is certainly impressive, but my favorite thing is the {{plants}}[[9]] they've put around the building. They're amazing and so big already.\n\nWOMAN: And what about the entertainment facilities? Have you used any of them yet, like the new cinema? No.\n\nMAN: Not yet. {{I can't see any advantage in having it there, because the one in town is actually bigger.}}[[10]]\n\nWOMAN: OK, well, thank you so much for your...\n\nANNOUNCER: That is the end of part one. You now have one minute to check your answers to part one.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part one.",
+          "start": 1.35,
+          "end": 2.03
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear an interviewer who is doing a survey, asking a man some questions about shopping.",
+          "start": 3.27,
+          "end": 8.91
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1~6.",
+          "start": 10.44,
+          "end": 14.84
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1~6.",
+          "start": 50.29,
+          "end": 54.53
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Good morning.",
+          "start": 58.24,
+          "end": 58.76
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'm doing a survey of shoppers in Broadbeach.",
+          "start": 59.04,
+          "end": 61.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Would you have a few minutes to spare to answer some questions?",
+          "start": 62.08,
+          "end": 65.08
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, um, yes, I guess that would be OK.",
+          "start": 65.64,
+          "end": 68.84
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Thank you very much.",
+          "start": 69.18,
+          "end": 70.34
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Everybody seems so busy today.",
+          "start": 70.46,
+          "end": 72.78
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, actually, I don't have loads of time, so.",
+          "start": 72.98,
+          "end": 75.74
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, yes, of course.",
+          "start": 75.94,
+          "end": 77.06
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It really won't take long.",
+          "start": 77.66,
+          "end": 78.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Could I start by taking your name please?",
+          "start": 79.65,
+          "end": 81.77
+        },
+        {
+          "speaker": "MAN",
+          "text": "Martyn Leigh. Martyn's with a Y.",
+          "start": 82.33,
+          "end": 84.81
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And is your family name spelled L double E?",
+          "start": 85.13,
+          "end": 89.09
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's LEIGH.",
+          "start": 89.45,
+          "end": 93.15,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Thank you.",
+          "start": 93.19,
+          "end": 93.79
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "We don't actually publish your name or details.",
+          "start": 94.51,
+          "end": 96.91
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It just makes it easier for me to identify people when I look at all the results at the end.",
+          "start": 97.55,
+          "end": 102.75
+        },
+        {
+          "speaker": "MAN",
+          "text": "I see.",
+          "start": 102.99,
+          "end": 103.59
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And can I ask how did you get into town today?",
+          "start": 104.27,
+          "end": 108.07
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, normally I catch the bus, but I'm on my motorbike today because I'm going to work later.",
+          "start": 108.27,
+          "end": 114.79,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And could you tell me what you're doing this morning?",
+          "start": 115.4,
+          "end": 118.0
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I mean the reason for your trip into town.",
+          "start": 118.56,
+          "end": 121.0
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, I've just been to the hairdresser.",
+          "start": 121.16,
+          "end": 123.08,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "You see, I have a job interview at the council in a few days.",
+          "start": 123.76,
+          "end": 126.6
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, really?",
+          "start": 126.8,
+          "end": 127.44
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Well, good luck with that.",
+          "start": 127.76,
+          "end": 129.2
+        },
+        {
+          "speaker": "MAN",
+          "text": "Thanks a lot, and now I'm on my way to buy a suit that I can wear to the interview.",
+          "start": 129.799,
+          "end": 134.439,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "I don't actually own one at the moment.",
+          "start": 134.919,
+          "end": 136.319
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, is that everything you're planning to do in town?",
+          "start": 136.519,
+          "end": 139.999
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah, well, I've got to go and pick up my laptop.",
+          "start": 140.61,
+          "end": 143.65,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It broke a couple of days ago, so I took it to the shop to get it fixed.",
+          "start": 143.97,
+          "end": 147.81
+        },
+        {
+          "speaker": "MAN",
+          "text": "They had to order a spare part, but apparently it's ready for collection now.",
+          "start": 148.69,
+          "end": 152.29
+        },
+        {
+          "speaker": "MAN",
+          "text": "I can't wait to get it back.",
+          "start": 153.07,
+          "end": 154.11
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'm sure.",
+          "start": 154.23,
+          "end": 154.99
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I hate it when my technology breaks down.",
+          "start": 155.71,
+          "end": 157.95
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "One more thing, it's Saturday today, is that when you like to do your shopping?",
+          "start": 158.87,
+          "end": 163.67
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, it's more of a question of when I'm free.",
+          "start": 164.26,
+          "end": 166.46
+        },
+        {
+          "speaker": "MAN",
+          "text": "If I'm free on a Monday, that's when I choose to come into town.",
+          "start": 166.82,
+          "end": 170.34,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The shops are less busy then, which I always prefer.",
+          "start": 170.74,
+          "end": 173.5
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 7~10.",
+          "start": 177.51,
+          "end": 184.35
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 7~10.",
+          "start": 215.01,
+          "end": 218.41
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So, I'd like to ask you a few more questions to get your views about shopping in Broadbeach, if that's OK?",
+          "start": 222.04,
+          "end": 228.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sure, what would you like to know specifically?",
+          "start": 228.76,
+          "end": 231.0
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "What would you say you like best about the shops here?",
+          "start": 232.0,
+          "end": 234.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'd probably say it's the service you get wherever you go.",
+          "start": 235.6,
+          "end": 239.22
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, and what do you think about the range of shops in Broadbeach?",
+          "start": 239.62,
+          "end": 244.18
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, you can get almost anything you want here.",
+          "start": 244.46,
+          "end": 246.74
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And what about recent changes?",
+          "start": 247.31,
+          "end": 248.83
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "What do you like and dislike about them?",
+          "start": 249.71,
+          "end": 252.47
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "For example, there are a lot of new coffee shops now.",
+          "start": 253.07,
+          "end": 256.43,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Are you enjoying them?",
+          "start": 256.75,
+          "end": 257.83
+        },
+        {
+          "speaker": "MAN",
+          "text": "No, there are too many of them.",
+          "start": 258.21,
+          "end": 260.37,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's a shame as those places could be occupied by other kinds of shops.",
+          "start": 261.01,
+          "end": 264.33
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "What would you like to see instead?",
+          "start": 264.57,
+          "end": 266.49
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well I think we have enough clothing shops, but there's only one place that sells books at the moment.",
+          "start": 266.81,
+          "end": 273.25,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It'd be nice to have a choice, you know?",
+          "start": 274.21,
+          "end": 275.77,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right, and have you been to the new shopping centre outside Broadbeach yet, Martyn?",
+          "start": 275.89,
+          "end": 281.41
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, once or twice.",
+          "start": 281.9,
+          "end": 282.98
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's not that far from where I live.",
+          "start": 282.98,
+          "end": 284.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's a very modern looking building, isn't it?",
+          "start": 285.06,
+          "end": 287.38
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, yeah, and it's lovely.",
+          "start": 287.46,
+          "end": 288.86
+        },
+        {
+          "speaker": "MAN",
+          "text": "The glass roof is certainly impressive, but my favorite thing is the plants they've put around the building.",
+          "start": 289.14,
+          "end": 295.02,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "They're amazing and so big already.",
+          "start": 295.78,
+          "end": 297.7
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And what about the entertainment facilities?",
+          "start": 297.94,
+          "end": 300.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Have you used any of them yet, like the new cinema?",
+          "start": 301.1,
+          "end": 304.86
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "No.",
+          "start": 305.02,
+          "end": 305.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "Not yet.",
+          "start": 306.02,
+          "end": 306.34
+        },
+        {
+          "speaker": "MAN",
+          "text": "I can't see any advantage in having it there, because the one in town is actually bigger.",
+          "start": 306.9,
+          "end": 310.82,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, well, thank you so much for your...",
+          "start": 311.02,
+          "end": 315.174
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part one.",
+          "start": 315.174,
+          "end": 318.81
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part one.",
+          "start": 319.61,
+          "end": 322.97
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Survey about shopping in Broadbeach</h4>\n<ul>\n<li>Name: Martyn [[1]]</li>\n<li>Today's journey to Broadbeach town centre: used his [[2]]</li>\n<li>has visited the [[3]]looking for a new [[4]]collecting [[5]] (after repair)</li>\n<li>Preferred day for shopping: [[6]]</li>\n<li>Finds the service in shops is excellentThinks there are too many places selling [[7]]Would like more places to buy [[8]]</li>\n<li>Likes the [[9]] bestBelieves the [[10]] is unnecessary</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "Leigh",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "LEIGH"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "motorbike",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "motorbike"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "hairdresser",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "hairdresser"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "suit",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "suit"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "laptop",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "laptop"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "Monday",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Monday"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "coffee",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "coffee"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "books",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "books"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "plants",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "plants"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "cinema",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I can't see any advantage in having it there, because the one in town is actually bigger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-4-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t4l2.mp3",
+      "audio_duration": 432.960979,
+      "transcript": "Annual Business Exhibition\n\nANNOUNCER: Part two. You will hear a podcast about a large business exhibition which is held every year in London. First, you have some time to look at questions 11~14. Now listen carefully and answer questions 11~14.\n\nWOMAN: Hello, and welcome to this podcast telling you about our annual business exhibition. This year, as always, it will be full of the very best speakers, features and innovations. Let me start by reading some feedback from James Craig, who's exhibited with us for the past two years. James says, I'm director of a company called TalkCon. Which is an office phone system. The first year we exhibited, we had a stand in the business village where we made a lot of useful contacts. {{We also used the breakout area, where people could sit down and relax and try out our products.}}[[11]] And due to popular request, we used that again last year. {{Last year, we also sponsored the innovative Business Connections Zone, where people could leave their contact details on a board to contact other companies.}}[[12]] And that also effectively raised our corporate profile. We're hoping that in the coming exhibition, we'll also have a presence in the Digital Marketing centre, which is clearly a key area for our company, and also Maybe have our own TalkCon Zone at some stage. The exhibition's open from 8 a.m. to 11 p.m. And there's a range of special events for you to enjoy in the evening, as well as a unique chance to publicize your company. Businesses who exhibit with us can claim discounts on a number of popular brands, including major high street fashion and jewelry outlets. {{As well as grocery chains, discounts available range from 3.5% up to an amazing 15%.}}[[14]] So you can save a lot of money. In fact, the average saving made by each exhibitor came to over £400. {{The scheme is available to every member of your organization.}}[[13]] So this is a benefit that really does have something for you all.\n\nANNOUNCER: Before you hear the rest of the podcast, you have some time to look at questions 15 to 20. Now listen, and answer questions 15~20.\n\nWOMAN: Now let me tell you about some of our keynote speakers for this year's exhibition. Jim Clowrie started off selling vegetables from a small plot. Then opened a small cafe. {{Rather to his surprise, this became a bit of a sensation, and in a remarkably short time, he had opened an amazing 76 restaurants worldwide.}}[[15]] He'll be telling you how it all happened and how it changed his life. David France will be giving an inspirational talk about how as a business-minded teenager, he managed to set up his own company, and even to be the first person under 18. To get a business bank account. David's company has gone from strength to strength, but he isn't just interested in making money. He also makes regular donations to organizations. {{Helping those in need both in the UK and elsewhere in the world.}}[[16]] Oliver Stanton was born and educated in the UK, and then went to Malaysia where he set up a rubber-wood furniture business. He then built log houses in the mountains in Japan. Before moving to Hong Kong to set up a digital marketing business. After that, he moved back to the UK with his wife Saiphin, and together they opened a Thai cafe. {{He'll be telling you about what he discovered during his travels around the world, about business practices in different cultures.}}[[17]] Francesca Heptonstall is a broadcaster and businesswoman. Who's known for her down-to-earth attitude. After winning a top job in a TV contest, she launched a number of online deal sites. Her main business interest is in technology, but she's also passionate about helping people gain employment and organises an annual jobs fair. {{So she'll be concentrating on this in her talk.}}[[18]] Salman Khan is the chief executive of QBF Enterprises, and has turned around this business from a major publishing business. to one of the UK's largest digital marketing service providers. {{He'll be talking about the need for flexibility to cope with new directions in today's business world.}}[[19]] Finally, Annie Craven is a consultant and coach who works with people to create lasting changes in their business and life. Her session will offer an interactive look at different obstacles in people's own lives, not just in business. {{She also looks at how you can overcome them.}}[[20]] Whether you're starting out in business or at the top of your game. Now, let me turn to the next.\n\nANNOUNCER: That is the end of part two. You now have 30 seconds to check your answers to part two.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part two.",
+          "start": 0.04,
+          "end": 0.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a podcast about a large business exhibition which is held every year in London.",
+          "start": 1.8,
+          "end": 7.88
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11~14.",
+          "start": 9.38,
+          "end": 14.06
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11~14.",
+          "start": 34.58,
+          "end": 39.26
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Hello, and welcome to this podcast telling you about our annual business exhibition.",
+          "start": 42.93,
+          "end": 48.01
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "This year, as always, it will be full of the very best speakers, features and innovations.",
+          "start": 48.73,
+          "end": 55.09
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Let me start by reading some feedback from James Craig, who's exhibited with us for the past two years.",
+          "start": 56.76,
+          "end": 63.4
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "James says, I'm director of a company called TalkCon.",
+          "start": 63.48,
+          "end": 68.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Which is an office phone system.",
+          "start": 69.0,
+          "end": 70.68
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The first year we exhibited, we had a stand in the business village where we made a lot of useful contacts.",
+          "start": 71.68,
+          "end": 78.24
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "We also used the breakout area, where people could sit down and relax and try out our products.",
+          "start": 79.31,
+          "end": 85.35,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And due to popular request, we used that again last year.",
+          "start": 85.67,
+          "end": 89.79,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Last year, we also sponsored the innovative Business Connections Zone, where people could leave their contact details on a board to contact other companies.",
+          "start": 91.54,
+          "end": 100.3,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And that also effectively raised our corporate profile.",
+          "start": 100.38,
+          "end": 104.1
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "We're hoping that in the coming exhibition, we'll also have a presence in the Digital Marketing centre, which is clearly a key area for our company, and also Maybe have our own TalkCon Zone at some stage.",
+          "start": 105.54,
+          "end": 118.62
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The exhibition's open from 8 a.m.",
+          "start": 120.62,
+          "end": 123.26
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "to 11 p.m.",
+          "start": 123.58,
+          "end": 124.74
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And there's a range of special events for you to enjoy in the evening, as well as a unique chance to publicize your company.",
+          "start": 125.22,
+          "end": 132.7
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Businesses who exhibit with us can claim discounts on a number of popular brands, including major high street fashion and jewelry outlets.",
+          "start": 133.58,
+          "end": 143.38,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "As well as grocery chains, discounts available range from 3.5% up to an amazing 15%.",
+          "start": 144.19,
+          "end": 152.87,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So you can save a lot of money.",
+          "start": 153.35,
+          "end": 155.23
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "In fact, the average saving made by each exhibitor came to over £400.",
+          "start": 156.23,
+          "end": 162.07
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The scheme is available to every member of your organization.",
+          "start": 163.07,
+          "end": 166.23,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So this is a benefit that really does have something for you all.",
+          "start": 166.89,
+          "end": 170.53
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the podcast, you have some time to look at questions 15 to 20.",
+          "start": 174.35,
+          "end": 180.83
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen, and answer questions 15~20.",
+          "start": 211.59,
+          "end": 215.51
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Now let me tell you about some of our keynote speakers for this year's exhibition.",
+          "start": 219.48,
+          "end": 223.8
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Jim Clowrie started off selling vegetables from a small plot.",
+          "start": 225.32,
+          "end": 229.04
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Then opened a small cafe.",
+          "start": 229.78,
+          "end": 231.14
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Rather to his surprise, this became a bit of a sensation, and in a remarkably short time, he had opened an amazing 76 restaurants worldwide.",
+          "start": 231.14,
+          "end": 242.78,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "He'll be telling you how it all happened and how it changed his life.",
+          "start": 243.9,
+          "end": 247.78
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "David France will be giving an inspirational talk about how as a business-minded teenager, he managed to set up his own company, and even to be the first person under 18.",
+          "start": 249.54,
+          "end": 261.14
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "To get a business bank account.",
+          "start": 261.579,
+          "end": 263.099
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "David's company has gone from strength to strength, but he isn't just interested in making money.",
+          "start": 263.299,
+          "end": 269.659
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "He also makes regular donations to organizations.",
+          "start": 269.859,
+          "end": 273.219,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Helping those in need both in the UK and elsewhere in the world.",
+          "start": 273.83,
+          "end": 278.19,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oliver Stanton was born and educated in the UK, and then went to Malaysia where he set up a rubber-wood furniture business.",
+          "start": 279.77,
+          "end": 287.89
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "He then built log houses in the mountains in Japan.",
+          "start": 289.01,
+          "end": 291.73
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Before moving to Hong Kong to set up a digital marketing business.",
+          "start": 292.57,
+          "end": 296.05
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "After that, he moved back to the UK with his wife Saiphin, and together they opened a Thai cafe.",
+          "start": 297.72,
+          "end": 304.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "He'll be telling you about what he discovered during his travels around the world, about business practices in different cultures.",
+          "start": 305.97,
+          "end": 312.57,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Francesca Heptonstall is a broadcaster and businesswoman.",
+          "start": 312.85,
+          "end": 317.45
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Who's known for her down-to-earth attitude.",
+          "start": 318.03,
+          "end": 319.87
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "After winning a top job in a TV contest, she launched a number of online deal sites.",
+          "start": 320.59,
+          "end": 326.91
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Her main business interest is in technology, but she's also passionate about helping people gain employment and organises an annual jobs fair.",
+          "start": 328.09,
+          "end": 337.37,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So she'll be concentrating on this in her talk.",
+          "start": 338.04,
+          "end": 340.56,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Salman Khan is the chief executive of QBF Enterprises, and has turned around this business from a major publishing business.",
+          "start": 340.72,
+          "end": 350.16
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "to one of the UK's largest digital marketing service providers.",
+          "start": 350.79,
+          "end": 354.23
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "He'll be talking about the need for flexibility to cope with new directions in today's business world.",
+          "start": 355.63,
+          "end": 361.15,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Finally, Annie Craven is a consultant and coach who works with people to create lasting changes in their business and life.",
+          "start": 363.43,
+          "end": 372.67
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Her session will offer an interactive look at different obstacles in people's own lives, not just in business.",
+          "start": 374.13,
+          "end": 380.65,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "She also looks at how you can overcome them.",
+          "start": 381.17,
+          "end": 384.29,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Whether you're starting out in business or at the top of your game.",
+          "start": 384.94,
+          "end": 388.5
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Now, let me turn to the next.",
+          "start": 390.12,
+          "end": 391.4
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part two.",
+          "start": 395.18,
+          "end": 396.9
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part two.",
+          "start": 398.15,
+          "end": 402.39
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_multiple",
+          "question_range": "11-12",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "numbers": [
+                11,
+                12
+              ],
+              "text": "In which TWO areas of the business exhibition did James Craig promote his company last year?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the Digital Marketing Centre"
+                },
+                {
+                  "letter": "B",
+                  "text": "the TalkCon Zone"
+                },
+                {
+                  "letter": "C",
+                  "text": "the Breakout area"
+                },
+                {
+                  "letter": "D",
+                  "text": "the Business Village"
+                },
+                {
+                  "letter": "E",
+                  "text": "the Business Connections Zone"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We also used the breakout area, where people could sit down and relax and try out our products."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_multiple",
+          "question_range": "13-14",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 13,
+              "numbers": [
+                13,
+                14
+              ],
+              "text": "Which TWO facts are given about discounts on popular brands available to exhibitors?",
+              "answer": [
+                "A",
+                "B"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "They are available to all members of exhibiting companies."
+                },
+                {
+                  "letter": "B",
+                  "text": "They can be used for both food and clothing."
+                },
+                {
+                  "letter": "C",
+                  "text": "They only apply if people spend at least £400."
+                },
+                {
+                  "letter": "D",
+                  "text": "They can be used by family members."
+                },
+                {
+                  "letter": "E",
+                  "text": "The percentage saved is always the same."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "The scheme is available to every member of your organization."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g4",
+          "type": "matching_information",
+          "question_range": "15-20",
+          "instructions": "Which topic will each of the following speakers focus on?\nTopics\nChoose the correct letter, A–G, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Supporting job seekers"
+            },
+            {
+              "letter": "B",
+              "text": "Dealing with personal problems"
+            },
+            {
+              "letter": "C",
+              "text": "Effects of an unexpectedly rapid expansion"
+            },
+            {
+              "letter": "D",
+              "text": "A global range of business experiences"
+            },
+            {
+              "letter": "E",
+              "text": "Coping with financial set-backs"
+            },
+            {
+              "letter": "F",
+              "text": "Developing a company in response to changing markets"
+            },
+            {
+              "letter": "G",
+              "text": "Combining business success with contributions to charities"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "Jim Clowrie",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Rather to his surprise, this became a bit of a sensation, and in a remarkably short time, he had opened an amazing 76 restaurants worldwide."
+            },
+            {
+              "number": 16,
+              "text": "David France",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Helping those in need both in the UK and elsewhere in the world."
+            },
+            {
+              "number": 17,
+              "text": "Oliver Stanton",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "He'll be telling you about what he discovered during his travels around the world, about business practices in different cultures."
+            },
+            {
+              "number": 18,
+              "text": "Francesca Heptonstall",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So she'll be concentrating on this in her talk."
+            },
+            {
+              "number": 19,
+              "text": "Salman Khan",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "He'll be talking about the need for flexibility to cope with new directions in today's business world."
+            },
+            {
+              "number": 20,
+              "text": "Annie Craven",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "She also looks at how you can overcome them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-4-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t4l3.mp3",
+      "audio_duration": 390.2955,
+      "transcript": "Houses of the Future Presentation\n\nANNOUNCER: Part three. You will hear two architecture students called Mia and Leo discussing their presentation on houses of the future. First, you have some time to look at questions 21~23. Now listen carefully, and answer questions 21~23.\n\nMIA: You know that joint presentation we've got to do this semester, Leo?\n\nLEO: On houses of the future. That's right.\n\nMIA: I'm a bit concerned. Are we meant to come up with creative new suggestions for these houses?\n\nLEO: I don't think so. It's more a matter of reporting and evaluating possible developments. But we mustn't be too general. {{We've got to support our points by referring to specific cases.}}[[21]] So, that'll need a lot of work.\n\nMIA: hmm, I'm afraid so. When's it got to be done by?\n\nLEO: In about 6 weeks, so that's not too much of a rush. Good.\n\nMIA: We'd better decide now what type of housing we're going to focus on.\n\nLEO: How about housing for different generations living together?\n\nMIA: Hm, we could do. Or accommodation for one person?\n\nLEO: I think someone else is doing that. uh, I was wondering about housing for the elderly. That's likely to become more important.\n\nMIA: Yeah, that's true. But I think your suggestion about intergenerational living might be more interesting. {{Let's go with that.}}[[22]]\n\nLEO: OK, now I think the future demand is mainly going to be for accommodation in urban areas. So, one way of meeting that demand might be to use existing commercial buildings, and adapt them to form accommodation.\n\nMIA: hmm, or come up with original ways of organizing space. So that people can live in smaller homes. But I think the solution is to design multi-storey apartment blocks.\n\nLEO: {{Building up rather than out, yes.}}[[23]]\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 24 to 30. Now listen and answer questions 24~30.\n\nMIA: Let's think of some specific developments for houses of the future.\n\nLEO: OK, how about increased use of roof space on high-rise buildings for gardens?\n\nMIA: Yes. In fact, it doesn't have to be high-rise. You can do it on a one-story building in a suburb. {{But it would greatly improve how you feel if you live in an urban high-rise.}}[[24]]\n\nLEO: Especially if you don't have a balcony.\n\nMIA: Yes, I think homes of the future will all need access to a shared working space, somewhere in the same building or a group of houses where people can go and work instead of just having a laptop on the kitchen table.\n\nLEO: Yes, so they aren't having to travel to an office, but can still interact with others. {{That's often how new ideas get generated by chatting to someone from a different profession.}}[[25]]\n\nMIA: Yeah, I read about a type of design where the internal walls of an apartment are movable. So the space can be adapted over time as people's needs change.\n\nLEO: Like when children leave school and start working, but still continue to live with their parents for many years. {{Or when an elderly relative moves in with the family, it would mean they could still have their own space specially designed for their needs.}}[[26]]\n\nMIA: Yes, have you heard about those smart bathroom mirrors which can monitor people's health? They recognize signs of illness, and contact a doctor automatically.\n\nLEO: hmm, not so sure they're a good idea.\n\nMIA: nor am I. {{People might worry about conditions which aren't serious at all.}}[[27]]\n\nLEO: What about transport? Wouldn't it be good if there were bike sheds with charging points, so people could store their electric bikes securely and charge them up at the same time? Yes.\n\nMIA: That would encourage more people to cycle instead of using their car. {{Much better for the planet.}}[[28]]\n\nLEO: hmm. I read about one housing development where cars had to be left just outside it. So the center was all a pedestrianized area. Great for families with children.\n\nMIA: Maybe, but what if you're disabled or elderly and can't walk far? {{It wouldn't be so good for people like that.}}[[29]] No. I saw a scheme for communal vegetable plots where neighbours could decide what to grow together. {{That'd be a great way for older people to get to know one another.}}[[30]] Especially if they're no longer going out to work.\n\nLEO: Yes, doing something together is always more enjoyable, isn't it? Do you think we might be able to look into...\n\nANNOUNCER: That is the end of part three. You now have 30 seconds to check your answers to part three.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part three.",
+          "start": 0.04,
+          "end": 0.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear two architecture students called Mia and Leo discussing their presentation on houses of the future.",
+          "start": 2.03,
+          "end": 9.79
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21~23.",
+          "start": 11.1,
+          "end": 16.22
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 21~23.",
+          "start": 41.76,
+          "end": 46.64
+        },
+        {
+          "speaker": "MIA",
+          "text": "You know that joint presentation we've got to do this semester, Leo?",
+          "start": 50.3,
+          "end": 53.78
+        },
+        {
+          "speaker": "LEO",
+          "text": "On houses of the future.",
+          "start": 53.86,
+          "end": 55.42
+        },
+        {
+          "speaker": "LEO",
+          "text": "That's right.",
+          "start": 55.78,
+          "end": 56.54
+        },
+        {
+          "speaker": "MIA",
+          "text": "I'm a bit concerned.",
+          "start": 56.94,
+          "end": 58.26
+        },
+        {
+          "speaker": "MIA",
+          "text": "Are we meant to come up with creative new suggestions for these houses?",
+          "start": 58.98,
+          "end": 62.18
+        },
+        {
+          "speaker": "LEO",
+          "text": "I don't think so.",
+          "start": 62.97,
+          "end": 64.01
+        },
+        {
+          "speaker": "LEO",
+          "text": "It's more a matter of reporting and evaluating possible developments.",
+          "start": 64.45,
+          "end": 68.37
+        },
+        {
+          "speaker": "LEO",
+          "text": "But we mustn't be too general.",
+          "start": 69.05,
+          "end": 70.53
+        },
+        {
+          "speaker": "LEO",
+          "text": "We've got to support our points by referring to specific cases.",
+          "start": 71.09,
+          "end": 74.73,
+          "q_refs": [
+            21
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "So, that'll need a lot of work.",
+          "start": 75.54,
+          "end": 77.34
+        },
+        {
+          "speaker": "MIA",
+          "text": "hmm, I'm afraid so.",
+          "start": 77.78,
+          "end": 79.26
+        },
+        {
+          "speaker": "MIA",
+          "text": "When's it got to be done by?",
+          "start": 79.54,
+          "end": 81.54
+        },
+        {
+          "speaker": "LEO",
+          "text": "In about 6 weeks, so that's not too much of a rush.",
+          "start": 81.94,
+          "end": 85.62
+        },
+        {
+          "speaker": "LEO",
+          "text": "Good.",
+          "start": 85.86,
+          "end": 86.26
+        },
+        {
+          "speaker": "MIA",
+          "text": "We'd better decide now what type of housing we're going to focus on.",
+          "start": 87.14,
+          "end": 90.82
+        },
+        {
+          "speaker": "LEO",
+          "text": "How about housing for different generations living together?",
+          "start": 91.18,
+          "end": 94.94,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "Hm, we could do.",
+          "start": 95.14,
+          "end": 96.54
+        },
+        {
+          "speaker": "MIA",
+          "text": "Or accommodation for one person?",
+          "start": 97.17,
+          "end": 98.97
+        },
+        {
+          "speaker": "LEO",
+          "text": "I think someone else is doing that.",
+          "start": 99.61,
+          "end": 101.37
+        },
+        {
+          "speaker": "LEO",
+          "text": "uh, I was wondering about housing for the elderly.",
+          "start": 101.69,
+          "end": 104.89
+        },
+        {
+          "speaker": "LEO",
+          "text": "That's likely to become more important.",
+          "start": 104.97,
+          "end": 107.33
+        },
+        {
+          "speaker": "MIA",
+          "text": "Yeah, that's true.",
+          "start": 107.77,
+          "end": 109.13
+        },
+        {
+          "speaker": "MIA",
+          "text": "But I think your suggestion about intergenerational living might be more interesting.",
+          "start": 110.01,
+          "end": 113.81
+        },
+        {
+          "speaker": "MIA",
+          "text": "Let's go with that.",
+          "start": 114.45,
+          "end": 115.25,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "OK, now I think the future demand is mainly going to be for accommodation in urban areas.",
+          "start": 115.41,
+          "end": 122.13
+        },
+        {
+          "speaker": "LEO",
+          "text": "So, one way of meeting that demand might be to use existing commercial buildings, and adapt them to form accommodation.",
+          "start": 122.67,
+          "end": 130.39
+        },
+        {
+          "speaker": "MIA",
+          "text": "hmm, or come up with original ways of organizing space.",
+          "start": 130.99,
+          "end": 134.39
+        },
+        {
+          "speaker": "MIA",
+          "text": "So that people can live in smaller homes.",
+          "start": 134.95,
+          "end": 136.83
+        },
+        {
+          "speaker": "MIA",
+          "text": "But I think the solution is to design multi-storey apartment blocks.",
+          "start": 136.95,
+          "end": 141.47,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "Building up rather than out, yes.",
+          "start": 141.75,
+          "end": 144.23,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 24 to 30.",
+          "start": 148.2,
+          "end": 154.64
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 24~30.",
+          "start": 190.18,
+          "end": 194.14
+        },
+        {
+          "speaker": "MIA",
+          "text": "Let's think of some specific developments for houses of the future.",
+          "start": 197.91,
+          "end": 201.63
+        },
+        {
+          "speaker": "LEO",
+          "text": "OK, how about increased use of roof space on high-rise buildings for gardens?",
+          "start": 202.23,
+          "end": 207.71,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "Yes.",
+          "start": 207.95,
+          "end": 208.39
+        },
+        {
+          "speaker": "MIA",
+          "text": "In fact, it doesn't have to be high-rise.",
+          "start": 209.27,
+          "end": 211.35
+        },
+        {
+          "speaker": "MIA",
+          "text": "You can do it on a one-story building in a suburb.",
+          "start": 212.15,
+          "end": 215.03
+        },
+        {
+          "speaker": "MIA",
+          "text": "But it would greatly improve how you feel if you live in an urban high-rise.",
+          "start": 215.07,
+          "end": 219.47,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "Especially if you don't have a balcony.",
+          "start": 219.79,
+          "end": 221.83
+        },
+        {
+          "speaker": "MIA",
+          "text": "Yes, I think homes of the future will all need access to a shared working space, somewhere in the same building or a group of houses where people can go and work instead of just having a laptop on the kitchen table.",
+          "start": 222.52,
+          "end": 236.36,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "Yes, so they aren't having to travel to an office, but can still interact with others.",
+          "start": 236.56,
+          "end": 241.32
+        },
+        {
+          "speaker": "LEO",
+          "text": "That's often how new ideas get generated by chatting to someone from a different profession.",
+          "start": 242.08,
+          "end": 246.96,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "Yeah, I read about a type of design where the internal walls of an apartment are movable.",
+          "start": 247.6,
+          "end": 253.84,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "So the space can be adapted over time as people's needs change.",
+          "start": 254.4,
+          "end": 258.08
+        },
+        {
+          "speaker": "LEO",
+          "text": "Like when children leave school and start working, but still continue to live with their parents for many years.",
+          "start": 258.32,
+          "end": 264.08
+        },
+        {
+          "speaker": "LEO",
+          "text": "Or when an elderly relative moves in with the family, it would mean they could still have their own space specially designed for their needs.",
+          "start": 264.62,
+          "end": 272.14,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "Yes, have you heard about those smart bathroom mirrors which can monitor people's health?",
+          "start": 272.42,
+          "end": 278.3,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "They recognize signs of illness, and contact a doctor automatically.",
+          "start": 279.3,
+          "end": 283.1
+        },
+        {
+          "speaker": "LEO",
+          "text": "hmm, not so sure they're a good idea.",
+          "start": 283.7,
+          "end": 286.14
+        },
+        {
+          "speaker": "MIA",
+          "text": "nor am I.",
+          "start": 286.9,
+          "end": 287.46
+        },
+        {
+          "speaker": "MIA",
+          "text": "People might worry about conditions which aren't serious at all.",
+          "start": 287.66,
+          "end": 291.06,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "What about transport?",
+          "start": 291.82,
+          "end": 293.1
+        },
+        {
+          "speaker": "LEO",
+          "text": "Wouldn't it be good if there were bike sheds with charging points, so people could store their electric bikes securely and charge them up at the same time?",
+          "start": 293.42,
+          "end": 302.7,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "Yes.",
+          "start": 302.86,
+          "end": 303.3
+        },
+        {
+          "speaker": "MIA",
+          "text": "That would encourage more people to cycle instead of using their car.",
+          "start": 304.35,
+          "end": 307.91
+        },
+        {
+          "speaker": "MIA",
+          "text": "Much better for the planet.",
+          "start": 308.11,
+          "end": 309.87,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "hmm.",
+          "start": 310.19,
+          "end": 310.39
+        },
+        {
+          "speaker": "LEO",
+          "text": "I read about one housing development where cars had to be left just outside it.",
+          "start": 310.79,
+          "end": 315.39,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "LEO",
+          "text": "So the center was all a pedestrianized area.",
+          "start": 315.71,
+          "end": 318.43
+        },
+        {
+          "speaker": "LEO",
+          "text": "Great for families with children.",
+          "start": 318.71,
+          "end": 320.39
+        },
+        {
+          "speaker": "MIA",
+          "text": "Maybe, but what if you're disabled or elderly and can't walk far?",
+          "start": 320.83,
+          "end": 325.43
+        },
+        {
+          "speaker": "MIA",
+          "text": "It wouldn't be so good for people like that.",
+          "start": 326.07,
+          "end": 327.95,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "No.",
+          "start": 328.15,
+          "end": 328.63
+        },
+        {
+          "speaker": "MIA",
+          "text": "I saw a scheme for communal vegetable plots where neighbours could decide what to grow together.",
+          "start": 329.31,
+          "end": 334.59,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "That'd be a great way for older people to get to know one another.",
+          "start": 334.83,
+          "end": 338.55,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "MIA",
+          "text": "Especially if they're no longer going out to work.",
+          "start": 339.24,
+          "end": 341.48
+        },
+        {
+          "speaker": "LEO",
+          "text": "Yes, doing something together is always more enjoyable, isn't it?",
+          "start": 341.88,
+          "end": 345.88
+        },
+        {
+          "speaker": "LEO",
+          "text": "Do you think we might be able to look into...",
+          "start": 346.4,
+          "end": 350.717
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part three.",
+          "start": 350.717,
+          "end": 353.74
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part three.",
+          "start": 355.62,
+          "end": 359.74
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_single",
+          "question_range": "21-23",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "Which aspect of their presentation are Mia and Leo both concerned about?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "meeting the deadline"
+                },
+                {
+                  "letter": "B",
+                  "text": "finding suitable examples"
+                },
+                {
+                  "letter": "C",
+                  "text": "including original ideas"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We've got to support our points by referring to specific cases."
+            },
+            {
+              "number": 22,
+              "text": "The students decide to focus their assignment on housing for",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "family groups."
+                },
+                {
+                  "letter": "B",
+                  "text": "old people."
+                },
+                {
+                  "letter": "C",
+                  "text": "single people."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Let's go with that."
+            },
+            {
+              "number": 23,
+              "text": "The students agree that demand for accommodation in urban areas should be met by",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "repurposing offices and factories."
+                },
+                {
+                  "letter": "B",
+                  "text": "constructing tall buildings."
+                },
+                {
+                  "letter": "C",
+                  "text": "developing creative ideas for smaller homes."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Building up rather than out, yes."
+            }
+          ]
+        },
+        {
+          "group_id": "g6",
+          "type": "matching_information",
+          "question_range": "24-30",
+          "instructions": "What opinion is given about each of the following developments?\nOpinions\nChoose the correct letter, A–I, next to Questions 24–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "This could cause unnecessary anxiety."
+            },
+            {
+              "letter": "B",
+              "text": "This would be especially beneficial for city residents."
+            },
+            {
+              "letter": "C",
+              "text": "This would be challenging for young people."
+            },
+            {
+              "letter": "D",
+              "text": "This would have environmental benefits."
+            },
+            {
+              "letter": "E",
+              "text": "This could encourage creativity."
+            },
+            {
+              "letter": "F",
+              "text": "This could lead to social problems."
+            },
+            {
+              "letter": "G",
+              "text": "This could enable retired people to share a project."
+            },
+            {
+              "letter": "H",
+              "text": "This would help some people but cause problems for others."
+            },
+            {
+              "letter": "I",
+              "text": "This would suit both existing and new members of a household."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 24,
+              "text": "use of roof space for gardens",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But it would greatly improve how you feel if you live in an urban high-rise."
+            },
+            {
+              "number": 25,
+              "text": "shared working spaces",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "That's often how new ideas get generated by chatting to someone from a different profession."
+            },
+            {
+              "number": 26,
+              "text": "moveable internal walls",
+              "answer": "I",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Or when an elderly relative moves in with the family, it would mean they could still have their own space specially designed for their needs."
+            },
+            {
+              "number": 27,
+              "text": "smart mirrors in bathrooms",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "People might worry about conditions which aren't serious at all."
+            },
+            {
+              "number": 28,
+              "text": "bike sheds with charging points",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Much better for the planet."
+            },
+            {
+              "number": 29,
+              "text": "restriction of cars to certain areas",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It wouldn't be so good for people like that."
+            },
+            {
+              "number": 30,
+              "text": "communal vegetable plots",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "That'd be a great way for older people to get to know one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-4-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t4l4.mp3",
+      "audio_duration": 429.720113,
+      "transcript": "Music in Surgical Recovery\n\nANNOUNCER: Part four. You will hear part of a lecture to medical students about playing music to patients who are in hospital for surgery. First, you have some time to look at questions 31~40. Now listen carefully and answer questions 31~40.\n\nMAN: Today's lecture is about studies that look at how music therapy can be used to help patients who undergo surgery. Now, most people undergo a surgical procedure at some point in their lives. And more than fifty-one million operations are performed annually in the USA. But there's no escaping the fact that most patients feel uncomfortable following surgery. They may have difficulty mobilizing, and even sitting up in bed can feel too much. They may also be negatively affected by having their {{routine}}[[31]] disturbed. You know Like if they can't do the things they normally do, or have to devote a lot of time to appointments, such as physiotherapy to aid their recovery. Currently, the main strategy for improving recovery is medication to control pain. And this can be administered to patients in the short, medium or longer term. Depending on the extent of their surgery. But music is still not an everyday part of the post-surgical phase despite a wealth of relevant studies supporting its potential in recovery. Earlier this year, a research team set out to assess all the available evidence so that they could highlight the potential for music in surgical recovery. They identified nearly a hundred {{trials}}[[32]] involving a total of seven thousand patients who were played recorded music as part of their post-operative care. The researchers then looked at what impact the music had on the patients. They discovered that patients who had been played music reported feeling happier and more satisfied. In the post-operative phase, and the length of their stay was shorter than for patients who had not listened to any music. The researchers also explored the patients' choice of music, and their findings showed that a wide variety of music styles was evident. However, a common factor was that the chosen music had a {{calming}}[[33]] quality. Some of the patients listened to music with headphones, but it was quiet enough not to prevent them from being able to communicate with nurses and other staff. More often though, the mode of delivery was by what are known as music {{pillows}}[[34]]. These broadcast sound that is only audible to the person lying on them. The research involved testing music before, during, or after operations, or a combination. Some patients listened to the music just once a day. While others had several episodes a day. When asked to report their experience of listening to music, surgical patients said that either they had no feelings of {{anxiety}}[[35]] at any point, or those feelings were only slight. Patients who hadn't listened to music on the other hand reported higher levels of dissatisfaction. This feedback from all of the patients was then cross-checked against their medical notes. And in every case, those who were given music to listen to didn't need as much {{medication}}[[36]] to ease their pain as those patients who weren't played music. The type of music, patient choice and timing before, during or after the surgery. Didn't make much difference, and it even worked when patients were played music under general anesthetic, although the positive effects were greater when patients were {{awake}}[[37]]. All the evidence suggests that music has a positive effect on post-operative patients. But it's not entirely clear how or why this is the case. A lot of people listen to music in daily life as a way to relax and forget their problems. But the researchers came to the conclusion that it worked on patients by {{distraction}}[[38]]. I suppose it was something familiar, and gave them something they could control. The researchers say there is now sufficient research to demonstrate that music should be available to all patients undergoing operations. They say patients should be able to choose what they'd like to listen to. And if they prefer, recordings taken from {{nature}}[[39]] can be just as good as music. Surgical teams may prefer patients to listen to music before the procedure or as soon as they arrive back onto the ward. Clearly, there's more to learn about this area, and the team now plan to focus their next research on the most appropriate {{volume}}[[40]] to play the music at. And I look forward to reading the results of their study. It will be interesting to see that if it's...\n\nANNOUNCER: That is the end of part four. You now have one minute to check your answers to part four.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part four.",
+          "start": 0.04,
+          "end": 0.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear part of a lecture to medical students about playing music to patients who are in hospital for surgery.",
+          "start": 1.84,
+          "end": 9.36
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31~40.",
+          "start": 10.92,
+          "end": 16.16
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31~40.",
+          "start": 66.95,
+          "end": 71.67
+        },
+        {
+          "speaker": "MAN",
+          "text": "Today's lecture is about studies that look at how music therapy can be used to help patients who undergo surgery.",
+          "start": 75.36,
+          "end": 82.2
+        },
+        {
+          "speaker": "MAN",
+          "text": "Now, most people undergo a surgical procedure at some point in their lives.",
+          "start": 83.48,
+          "end": 87.44
+        },
+        {
+          "speaker": "MAN",
+          "text": "And more than fifty-one million operations are performed annually in the USA.",
+          "start": 88.21,
+          "end": 93.09
+        },
+        {
+          "speaker": "MAN",
+          "text": "But there's no escaping the fact that most patients feel uncomfortable following surgery.",
+          "start": 93.45,
+          "end": 98.41
+        },
+        {
+          "speaker": "MAN",
+          "text": "They may have difficulty mobilizing, and even sitting up in bed can feel too much.",
+          "start": 99.22,
+          "end": 103.78
+        },
+        {
+          "speaker": "MAN",
+          "text": "They may also be negatively affected by having their routine disturbed.",
+          "start": 104.14,
+          "end": 108.1,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "You know Like if they can't do the things they normally do, or have to devote a lot of time to appointments, such as physiotherapy to aid their recovery.",
+          "start": 108.74,
+          "end": 118.13
+        },
+        {
+          "speaker": "MAN",
+          "text": "Currently, the main strategy for improving recovery is medication to control pain.",
+          "start": 119.54,
+          "end": 124.7
+        },
+        {
+          "speaker": "MAN",
+          "text": "And this can be administered to patients in the short, medium or longer term.",
+          "start": 125.06,
+          "end": 129.66
+        },
+        {
+          "speaker": "MAN",
+          "text": "Depending on the extent of their surgery.",
+          "start": 129.95,
+          "end": 131.87
+        },
+        {
+          "speaker": "MAN",
+          "text": "But music is still not an everyday part of the post-surgical phase despite a wealth of relevant studies supporting its potential in recovery.",
+          "start": 132.55,
+          "end": 141.39
+        },
+        {
+          "speaker": "MAN",
+          "text": "Earlier this year, a research team set out to assess all the available evidence so that they could highlight the potential for music in surgical recovery.",
+          "start": 142.65,
+          "end": 151.33
+        },
+        {
+          "speaker": "MAN",
+          "text": "They identified nearly a hundred trials involving a total of seven thousand patients who were played recorded music as part of their post-operative care.",
+          "start": 152.29,
+          "end": 161.84,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The researchers then looked at what impact the music had on the patients.",
+          "start": 162.9,
+          "end": 166.46
+        },
+        {
+          "speaker": "MAN",
+          "text": "They discovered that patients who had been played music reported feeling happier and more satisfied.",
+          "start": 167.66,
+          "end": 173.02
+        },
+        {
+          "speaker": "MAN",
+          "text": "In the post-operative phase, and the length of their stay was shorter than for patients who had not listened to any music.",
+          "start": 173.98,
+          "end": 180.58
+        },
+        {
+          "speaker": "MAN",
+          "text": "The researchers also explored the patients' choice of music, and their findings showed that a wide variety of music styles was evident.",
+          "start": 182.4,
+          "end": 190.4
+        },
+        {
+          "speaker": "MAN",
+          "text": "However, a common factor was that the chosen music had a calming quality.",
+          "start": 190.88,
+          "end": 196.28,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Some of the patients listened to music with headphones, but it was quiet enough not to prevent them from being able to communicate with nurses and other staff.",
+          "start": 196.52,
+          "end": 205.28
+        },
+        {
+          "speaker": "MAN",
+          "text": "More often though, the mode of delivery was by what are known as music pillows.",
+          "start": 206.8,
+          "end": 211.64,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "These broadcast sound that is only audible to the person lying on them.",
+          "start": 211.76,
+          "end": 217.32
+        },
+        {
+          "speaker": "MAN",
+          "text": "The research involved testing music before, during, or after operations, or a combination.",
+          "start": 218.16,
+          "end": 224.4
+        },
+        {
+          "speaker": "MAN",
+          "text": "Some patients listened to the music just once a day.",
+          "start": 224.64,
+          "end": 228.16
+        },
+        {
+          "speaker": "MAN",
+          "text": "While others had several episodes a day.",
+          "start": 228.77,
+          "end": 230.69
+        },
+        {
+          "speaker": "MAN",
+          "text": "When asked to report their experience of listening to music, surgical patients said that either they had no feelings of anxiety at any point, or those feelings were only slight.",
+          "start": 236.12,
+          "end": 246.56,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Patients who hadn't listened to music on the other hand reported higher levels of dissatisfaction.",
+          "start": 247.83,
+          "end": 253.47
+        },
+        {
+          "speaker": "MAN",
+          "text": "This feedback from all of the patients was then cross-checked against their medical notes.",
+          "start": 255.14,
+          "end": 259.9
+        },
+        {
+          "speaker": "MAN",
+          "text": "And in every case, those who were given music to listen to didn't need as much medication to ease their pain as those patients who weren't played music.",
+          "start": 259.9,
+          "end": 270.46,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The type of music, patient choice and timing before, during or after the surgery.",
+          "start": 271.5,
+          "end": 277.26
+        },
+        {
+          "speaker": "MAN",
+          "text": "Didn't make much difference, and it even worked when patients were played music under general anesthetic, although the positive effects were greater when patients were awake.",
+          "start": 277.87,
+          "end": 287.43,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "All the evidence suggests that music has a positive effect on post-operative patients.",
+          "start": 288.7,
+          "end": 293.62
+        },
+        {
+          "speaker": "MAN",
+          "text": "But it's not entirely clear how or why this is the case.",
+          "start": 294.14,
+          "end": 297.58
+        },
+        {
+          "speaker": "MAN",
+          "text": "A lot of people listen to music in daily life as a way to relax and forget their problems.",
+          "start": 298.7,
+          "end": 303.26
+        },
+        {
+          "speaker": "MAN",
+          "text": "But the researchers came to the conclusion that it worked on patients by distraction.",
+          "start": 303.74,
+          "end": 308.62,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "I suppose it was something familiar, and gave them something they could control.",
+          "start": 309.84,
+          "end": 313.6
+        },
+        {
+          "speaker": "MAN",
+          "text": "The researchers say there is now sufficient research to demonstrate that music should be available to all patients undergoing operations.",
+          "start": 315.04,
+          "end": 322.6
+        },
+        {
+          "speaker": "MAN",
+          "text": "They say patients should be able to choose what they'd like to listen to.",
+          "start": 323.52,
+          "end": 327.69
+        },
+        {
+          "speaker": "MAN",
+          "text": "And if they prefer, recordings taken from nature can be just as good as music.",
+          "start": 328.21,
+          "end": 333.77,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Surgical teams may prefer patients to listen to music before the procedure or as soon as they arrive back onto the ward.",
+          "start": 334.99,
+          "end": 341.83
+        },
+        {
+          "speaker": "MAN",
+          "text": "Clearly, there's more to learn about this area, and the team now plan to focus their next research on the most appropriate volume to play the music at.",
+          "start": 343.14,
+          "end": 352.7,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "And I look forward to reading the results of their study.",
+          "start": 353.43,
+          "end": 355.71
+        },
+        {
+          "speaker": "MAN",
+          "text": "It will be interesting to see that if it's...",
+          "start": 356.71,
+          "end": 361.03
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part four.",
+          "start": 361.03,
+          "end": 364.39
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part four.",
+          "start": 365.8,
+          "end": 369.72
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Music therapy for surgical patients</h4>\n<p><strong>Background</strong></p>\n<ul>\n<li>Surgery impacts patients because they may experience discomfort or unwelcome changes to their [[31]].</li>\n<li>Current post-surgical strategies focus mainly on pain relief.</li>\n</ul>\n<p><strong>Recent research</strong></p>\n<ul>\n<li>improved hospital patients’ sense of wellbeing.reduced the length of their stay.</li>\n<li>The patients in the study all listened to music with a [[32]] effect.</li>\n<li>The music was mostly played through music [[33]].</li>\n<li>Patients reported an absence or low levels of [[34]].</li>\n<li>Medical records confirmed that patients who were played music in hospital needed less [[35]] than those who weren’t played music.</li>\n<li>The best results were achieved when patients were played music while they were [[36]].</li>\n<li>The study concluded that playing music was effective because it served as a [[37]].</li>\n<li>The researchers recommend playing either music or sounds from [[38]] to all surgical patients.</li>\n<li>A future study will investigate the best [[39]] for the music.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "routine",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "routine"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "trials",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "trials"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "calming",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "calming"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "pillows",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "pillows"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "anxiety",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "anxiety"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "medication",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "medication"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "awake",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "awake"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "distraction",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "distraction"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "nature",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "nature"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "volume",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "volume"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

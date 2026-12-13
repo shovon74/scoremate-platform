@@ -1,0 +1,2350 @@
+{
+  "title": "Cambridge IELTS 18 Academic Listening Test 3",
+  "slug": "cambridge-ielts-18-academic-listening-test-3",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 18",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-3-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t3l1.mp3",
+      "audio_duration": 433.249592,
+      "transcript": "Wayside Camera Club\n\nANNOUNCER: Part 1, you will hear a man talking to the coordinator of a photography club. First, you have some time to look at questions 1 to 4. Now listen carefully and answer questions 1 to 4.\n\nBREDA: Hello, Wayside Camera Club, Breda speaking.\n\nDAN: Oh, hello. Um. My name is Dan, and I'd like to join your club.\n\nBREDA: That's great, Dan. We have an application form. Would you like to complete it over the phone? Then you can ask any questions you might have.\n\nDAN: Oh, yes, thanks.\n\nBREDA: OK, so what's your family name?\n\nDAN: It's Green, Dan Green.\n\nBREDA: So, can I take your email address?\n\nDAN: Yes, it's dan1068@market.com.\n\nBREDA: Thanks, and what about your home address?\n\nDAN: Well, I'm about 10 miles away from your club in Peacetown. I live in a house there.\n\nBREDA: OK, so what's the house number and street?\n\nDAN: It's 52 {{Marrowfield}}[[1]] Street.\n\nBREDA: Is that MARROWFIELD?\n\nDAN: That's right.\n\nBREDA: And that's Peacetown, you said?\n\nDAN: Uh huh.\n\nBREDA: So, how did you hear about our club? Did you look on the internet?\n\nDAN: I usually do that, but this time well, I was talking to a {{relative}}[[2]] the other day, and he suggested it.\n\nBREDA: Oh, is he a member too?\n\nDAN: He belongs to another club, but he'd heard good things about yours.\n\nBREDA: OK, so what do you hope to get from joining?\n\nDAN: Well, one thing that really interests me is the competitions that you have. I enjoy entering those.\n\nBREDA: Right, anything else?\n\nDAN: Well, I also like to {{socialize}}[[3]] with other photographers.\n\nBREDA: That's great. So, what type of membership would you like?\n\nDAN: What are the options?\n\nBREDA: It's £30 a year for full membership, or £20 a year if you're an associate.\n\nDAN: I think I'll go for the {{full}}[[4]] membership then.\n\nBREDA: That's a good idea, because you can't vote in meetings with an associate membership.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 5 to 10. Now listen and answer questions 5 to 10.\n\nBREDA: If I could just find out a bit more about you.\n\nDAN: OK.\n\nBREDA: So, you said you wanted to compete. Have you ever won any photography competitions?\n\nDAN: Not yet, but I have entered 3 in the past.\n\nBREDA: Oh, that's interesting. So why don't you tell me something about those? Let's start with the first one.\n\nDAN: Well, the theme was entitled \"{{Domestic life}}[[5]]\".\n\nBREDA: I see, so it had to be something related to the home.\n\nDAN: Yeah, I chose to take a photo of a family sitting around the dinner table having a meal. And I didn't win, but I did get some feedback.\n\nBREDA: Oh, what did the judges say?\n\nDAN: That it was too busy as a picture.\n\nBREDA: Aha - so it was the composition of the picture that they criticized?\n\nDAN: That's right. And once they told me that, I could see my mistake.\n\nBREDA: So what was the theme of the second competition?\n\nDAN: Well, my university was on the coast, and that area gets a lot of beautiful sunsets. So that was the theme.\n\nBREDA: Oh sunsets, that's a great theme.\n\nDAN: Yes, the instructions were to capture the {{clouds}}[[6]] as well. Uh. It couldn't just be blue sky and a setting sun.\n\nBREDA: Sure, cause they give you all those amazing pinks and purples.\n\nDAN: Yeah, and I thought I'd done that well, but the feedback was that I should have waited a bit longer to get the shot.\n\nBREDA: I see. So the {{timing}}[[7]] wasn't right.\n\nDAN: Yes, I took it too soon, basically. And then the third competition I entered was called {{Animal Magic}}[[8]].\n\nBREDA: Well, that's a difficult subject.\n\nDAN: Ha, I know. I had to take hundreds of shots.\n\nBREDA: I'm sure, because animals move all the time.\n\nDAN: That's what we had to show. There had to be some {{movement}}[[9]] in the scene. I got a great shot of a fox in the end, but I took it at night, and well, I suspected that it was a bit {{dark}}[[10]], which is what I was told.\n\nBREDA: Well, Dan, you seem to be really keen, and we'd be delighted to have you in our club. I'm sure we can help with all those areas that you've outlined.\n\nDAN: Thanks, that's great.\n\nANNOUNCER: That is the end of part 1. You now have one minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1, you will hear a man talking to the coordinator of a photography club.",
+          "start": 0.54,
+          "end": 6.46
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 4.",
+          "start": 7.34,
+          "end": 10.62
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 4.",
+          "start": 31.09,
+          "end": 34.69
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Hello, Wayside Camera Club, Breda speaking.",
+          "start": 38.81,
+          "end": 41.33
+        },
+        {
+          "speaker": "DAN",
+          "text": "Oh, hello.",
+          "start": 42.21,
+          "end": 42.77
+        },
+        {
+          "speaker": "DAN",
+          "text": "Um. My name is Dan, and I'd like to join your club.",
+          "start": 43.05,
+          "end": 46.29
+        },
+        {
+          "speaker": "BREDA",
+          "text": "That's great, Dan.",
+          "start": 46.61,
+          "end": 47.45
+        },
+        {
+          "speaker": "BREDA",
+          "text": "We have an application form.",
+          "start": 48.17,
+          "end": 49.65
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Would you like to complete it over the phone?",
+          "start": 50.17,
+          "end": 52.21
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Then you can ask any questions you might have.",
+          "start": 52.88,
+          "end": 55.32
+        },
+        {
+          "speaker": "DAN",
+          "text": "Oh, yes, thanks.",
+          "start": 55.52,
+          "end": 56.24
+        },
+        {
+          "speaker": "BREDA",
+          "text": "OK, so what's your family name?",
+          "start": 56.84,
+          "end": 59.84
+        },
+        {
+          "speaker": "DAN",
+          "text": "It's Green, Dan Green.",
+          "start": 60.32,
+          "end": 61.96
+        },
+        {
+          "speaker": "BREDA",
+          "text": "So, can I take your email address?",
+          "start": 62.86,
+          "end": 65.1
+        },
+        {
+          "speaker": "DAN",
+          "text": "Yes, it's dan1068@market.com.",
+          "start": 65.62,
+          "end": 72.54
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Thanks, and what about your home address?",
+          "start": 73.21,
+          "end": 76.13
+        },
+        {
+          "speaker": "DAN",
+          "text": "Well, I'm about 10 miles away from your club in Peacetown.",
+          "start": 76.89,
+          "end": 81.41
+        },
+        {
+          "speaker": "DAN",
+          "text": "I live in a house there.",
+          "start": 82.09,
+          "end": 83.41
+        },
+        {
+          "speaker": "BREDA",
+          "text": "OK, so what's the house number and street?",
+          "start": 83.87,
+          "end": 86.79
+        },
+        {
+          "speaker": "DAN",
+          "text": "It's 52 Marrowfield Street.",
+          "start": 87.55,
+          "end": 90.67,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Is that MARROWFIELD?",
+          "start": 91.47,
+          "end": 102.05
+        },
+        {
+          "speaker": "DAN",
+          "text": "That's right.",
+          "start": 102.65,
+          "end": 103.09
+        },
+        {
+          "speaker": "BREDA",
+          "text": "And that's Peacetown, you said?",
+          "start": 104.08,
+          "end": 105.994
+        },
+        {
+          "speaker": "DAN",
+          "text": "Uh huh.",
+          "start": 105.994,
+          "end": 106.76
+        },
+        {
+          "speaker": "BREDA",
+          "text": "So, how did you hear about our club?",
+          "start": 107.44,
+          "end": 109.88
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Did you look on the internet?",
+          "start": 110.28,
+          "end": 111.6
+        },
+        {
+          "speaker": "DAN",
+          "text": "I usually do that, but this time well, I was talking to a relative the other day, and he suggested it.",
+          "start": 112.08,
+          "end": 120.26,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Oh, is he a member too?",
+          "start": 120.58,
+          "end": 122.42
+        },
+        {
+          "speaker": "DAN",
+          "text": "He belongs to another club, but he'd heard good things about yours.",
+          "start": 123.02,
+          "end": 127.14
+        },
+        {
+          "speaker": "BREDA",
+          "text": "OK, so what do you hope to get from joining?",
+          "start": 127.92,
+          "end": 131.6
+        },
+        {
+          "speaker": "DAN",
+          "text": "Well, one thing that really interests me is the competitions that you have.",
+          "start": 132.28,
+          "end": 137.64
+        },
+        {
+          "speaker": "DAN",
+          "text": "I enjoy entering those.",
+          "start": 138.07,
+          "end": 139.51
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Right, anything else?",
+          "start": 139.99,
+          "end": 141.59
+        },
+        {
+          "speaker": "DAN",
+          "text": "Well, I also like to socialize with other photographers.",
+          "start": 142.27,
+          "end": 145.71,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "BREDA",
+          "text": "That's great.",
+          "start": 146.23,
+          "end": 146.95
+        },
+        {
+          "speaker": "BREDA",
+          "text": "So, what type of membership would you like?",
+          "start": 148.02,
+          "end": 150.25
+        },
+        {
+          "speaker": "DAN",
+          "text": "What are the options?",
+          "start": 150.85,
+          "end": 151.77
+        },
+        {
+          "speaker": "BREDA",
+          "text": "It's £30 a year for full membership, or £20 a year if you're an associate.",
+          "start": 152.49,
+          "end": 158.61
+        },
+        {
+          "speaker": "DAN",
+          "text": "I think I'll go for the full membership then.",
+          "start": 159.15,
+          "end": 162.39,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "BREDA",
+          "text": "That's a good idea, because you can't vote in meetings with an associate membership.",
+          "start": 162.87,
+          "end": 168.23
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 5 to 10.",
+          "start": 172.05,
+          "end": 177.69
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 5 to 10.",
+          "start": 208.24,
+          "end": 211.44
+        },
+        {
+          "speaker": "BREDA",
+          "text": "If I could just find out a bit more about you.",
+          "start": 215.07,
+          "end": 217.87
+        },
+        {
+          "speaker": "DAN",
+          "text": "OK.",
+          "start": 218.19,
+          "end": 218.39
+        },
+        {
+          "speaker": "BREDA",
+          "text": "So, you said you wanted to compete.",
+          "start": 218.99,
+          "end": 221.55
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Have you ever won any photography competitions?",
+          "start": 222.15,
+          "end": 224.71
+        },
+        {
+          "speaker": "DAN",
+          "text": "Not yet, but I have entered 3 in the past.",
+          "start": 225.6,
+          "end": 229.2
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Oh, that's interesting.",
+          "start": 229.92,
+          "end": 231.12
+        },
+        {
+          "speaker": "BREDA",
+          "text": "So why don't you tell me something about those?",
+          "start": 231.88,
+          "end": 234.52
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Let's start with the first one.",
+          "start": 235.24,
+          "end": 236.84
+        },
+        {
+          "speaker": "DAN",
+          "text": "Well, the theme was entitled \"Domestic life\".",
+          "start": 237.39,
+          "end": 241.19,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "BREDA",
+          "text": "I see, so it had to be something related to the home.",
+          "start": 241.67,
+          "end": 245.83
+        },
+        {
+          "speaker": "DAN",
+          "text": "Yeah, I chose to take a photo of a family sitting around the dinner table having a meal.",
+          "start": 246.23,
+          "end": 252.47
+        },
+        {
+          "speaker": "DAN",
+          "text": "And I didn't win, but I did get some feedback.",
+          "start": 253.12,
+          "end": 258.2
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Oh, what did the judges say?",
+          "start": 258.64,
+          "end": 260.52
+        },
+        {
+          "speaker": "DAN",
+          "text": "That it was too busy as a picture.",
+          "start": 260.92,
+          "end": 263.24
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Aha - so it was the composition of the picture that they criticized?",
+          "start": 263.84,
+          "end": 268.89
+        },
+        {
+          "speaker": "DAN",
+          "text": "That's right.",
+          "start": 269.41,
+          "end": 269.97
+        },
+        {
+          "speaker": "DAN",
+          "text": "And once they told me that, I could see my mistake.",
+          "start": 270.65,
+          "end": 274.29
+        },
+        {
+          "speaker": "BREDA",
+          "text": "So what was the theme of the second competition?",
+          "start": 275.25,
+          "end": 277.81
+        },
+        {
+          "speaker": "DAN",
+          "text": "Well, my university was on the coast, and that area gets a lot of beautiful sunsets.",
+          "start": 278.77,
+          "end": 285.17
+        },
+        {
+          "speaker": "DAN",
+          "text": "So that was the theme.",
+          "start": 285.85,
+          "end": 287.53
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Oh sunsets, that's a great theme.",
+          "start": 287.85,
+          "end": 290.81
+        },
+        {
+          "speaker": "DAN",
+          "text": "Yes, the instructions were to capture the clouds as well.",
+          "start": 291.29,
+          "end": 295.61,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "Uh. It couldn't just be blue sky and a setting sun.",
+          "start": 296.15,
+          "end": 299.27
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Sure, cause they give you all those amazing pinks and purples.",
+          "start": 299.79,
+          "end": 303.51
+        },
+        {
+          "speaker": "DAN",
+          "text": "Yeah, and I thought I'd done that well, but the feedback was that I should have waited a bit longer to get the shot.",
+          "start": 304.07,
+          "end": 311.91
+        },
+        {
+          "speaker": "BREDA",
+          "text": "I see.",
+          "start": 312.43,
+          "end": 312.95
+        },
+        {
+          "speaker": "BREDA",
+          "text": "So the timing wasn't right.",
+          "start": 313.76,
+          "end": 315.76,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "Yes, I took it too soon, basically.",
+          "start": 316.16,
+          "end": 318.68
+        },
+        {
+          "speaker": "DAN",
+          "text": "And then the third competition I entered was called Animal Magic.",
+          "start": 319.24,
+          "end": 324.28,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Well, that's a difficult subject.",
+          "start": 324.87,
+          "end": 326.71
+        },
+        {
+          "speaker": "DAN",
+          "text": "Ha, I know.",
+          "start": 326.87,
+          "end": 328.39
+        },
+        {
+          "speaker": "DAN",
+          "text": "I had to take hundreds of shots.",
+          "start": 328.75,
+          "end": 331.03
+        },
+        {
+          "speaker": "BREDA",
+          "text": "I'm sure, because animals move all the time.",
+          "start": 331.31,
+          "end": 334.35
+        },
+        {
+          "speaker": "DAN",
+          "text": "That's what we had to show.",
+          "start": 334.95,
+          "end": 336.39
+        },
+        {
+          "speaker": "DAN",
+          "text": "There had to be some movement in the scene.",
+          "start": 336.91,
+          "end": 339.43,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "I got a great shot of a fox in the end, but I took it at night, and well, I suspected that it was a bit dark, which is what I was told.",
+          "start": 340.11,
+          "end": 351.18,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "BREDA",
+          "text": "Well, Dan, you seem to be really keen, and we'd be delighted to have you in our club.",
+          "start": 352.1,
+          "end": 357.62
+        },
+        {
+          "speaker": "BREDA",
+          "text": "I'm sure we can help with all those areas that you've outlined.",
+          "start": 358.22,
+          "end": 361.74
+        },
+        {
+          "speaker": "DAN",
+          "text": "Thanks, that's great.",
+          "start": 362.34,
+          "end": 363.3
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 366.95,
+          "end": 368.55
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 1.",
+          "start": 369.78,
+          "end": 373.3
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "form_completion",
+          "question_range": "1-4",
+          "instructions": "Complete the form below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Wayside Camera Club membership form</h4>\n<table class=\"completion-table form-table\">\n<tr><th>Name:</th><td>Dan Green</td></tr>\n<tr><th>Email address:</th><td>dan1068@market.com</td></tr>\n<tr><th>Home address:</th><td>52 [[1]] Street, Peacetown</td></tr>\n<tr><th>Heard about us:</th><td>from a [[2]]</td></tr>\n<tr><th>Reason for joining:</th><td>to enter competitions<br>to [[3]]</td></tr>\n<tr><th>Type of membership:</th><td>[[4]] membership (£30)</td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "answer": "Marrowfield",
+              "acceptable_answers": [],
+              "text": "",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Marrowfield"
+            },
+            {
+              "number": 2,
+              "answer": "relative",
+              "acceptable_answers": [],
+              "text": "",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "relative"
+            },
+            {
+              "number": 3,
+              "answer": "socialise",
+              "acceptable_answers": [
+                "socialize"
+              ],
+              "text": "",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "socialize"
+            },
+            {
+              "number": 4,
+              "answer": "full",
+              "acceptable_answers": [],
+              "text": "",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "full"
+            }
+          ]
+        },
+        {
+          "group_id": "g2",
+          "type": "form_completion",
+          "question_range": "5-10",
+          "instructions": "Complete the table below.",
+          "constraint": "Write NO MORE THAN TWO WORDS for each answer.",
+          "context_html": "<h4>Photography competitions</h4>\n<table class=\"completion-table\">\n<tr><th>Title of competition</th><th>Instructions        </th><th>Feedback to Dan     </th></tr>\n<tr><td>'[[5]]'                              </td><td>A scene in the home                    </td><td>The picture's composition was not good.</td></tr>\n<tr><td>'Beautiful Sunsets'         </td><td>Scene must show some [[6]]</td><td>The [[7]] was wrong.      </td></tr>\n<tr><td>'[[8]]'                     </td><td>Scene must show [[9]]       </td><td>The photograph was too [[10]]</td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 5,
+              "text": "",
+              "answer": "Domestic Life",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Domestic life"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "clouds",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "clouds"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "timing",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "timing"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "Animal Magic",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Animal Magic"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "movement",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "animal movement"
+              ],
+              "answer_location": "movement"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "dark",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "dark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-3-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t3l2.mp3",
+      "audio_duration": 466.959138,
+      "transcript": "Picking Mushrooms\n\nANNOUNCER: Part 2, you will hear an expert on picking wild mushrooms called Dan talking on the radio. First, you have some time to look at questions 11 to 14. Now listen carefully and answer questions 11 to 14.\n\nPRESENTER: This evening, we're delighted to welcome Dan Beagle, who's just written a book on looking for and finding food in the wild. He's going to tell us everything we need to know about picking wild mushrooms.\n\nDAN: Thank you very much. Well, I need to start by talking about safety. You really need to know what you're doing because some mushrooms are extremely poisonous. Having said that, once you know what to look for it's really worth doing for the amazing variety of mushrooms available, which you can't get in the shops. But of course you have to be very careful. {{And that's why I always say you should never consume mushrooms picked by friends or neighbors.}}[[11]] Always remember that some poisonous mushrooms look very similar to edible ones. And it's easy for people to get confused. {{The other thing to avoid is mushrooms growing beside busy roads for obvious reasons, but nothing beats the taste of freshly picked mushrooms.}}[[12]] Don't forget that the ones in the shops are often several days old and past their best. There are certain ideas about wild mushrooms that it's important to be aware of. Don't listen to people who tell you that it's only OK to eat mushrooms that are pale. Or dull. This is completely untrue. {{Some edible mushrooms are bright red for example.}}[[13]] Personally I prefer mushrooms cooked, but it won't do you any harm to eat them uncooked in salads. It's not necessary to peel them. Another thing you should remember is that you can't tell if a mushroom is safe to eat by its smell. Some of the most deadly mushrooms have no smell. And taste quite nice, apparently. {{Finally, just because deer or squirrels eat a particular mushroom, doesn't mean that you can.}}[[14]]\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\n\nDAN: Of course, mushroom picking is associated with the countryside, but if you haven't got a car, your local park can be a great place to start. {{There are usually a range of habitats where mushrooms grow, such as playing fields and wooded areas, but you need to be there first thing in the morning.}}[[15]] As there's likely to be a lot of competition, not just from people, but wildlife too. The deer often get the best mushrooms in my local park. If you're a complete beginner, I wouldn't recommend going alone or relying on photos in a book, even the one I've written. There are some really good phone apps for identifying mushrooms, but you can't always rely on getting a good signal in the middle of a wood. {{If possible, you should go with a group led by an expert.}}[[16]] You'll stay safe, and learn a lot that way. Conservation is a really important consideration, and you must follow a few basic rules. You should never pick all the mushrooms in one area. {{Collect only enough for your own needs.}}[[17]] Be very careful that you don't trample on young mushrooms or other plants. And make sure you don't pick any mushrooms that are endangered and protected by law. There's been a decline in some varieties of wild mushrooms in this part of the country. Restaurants are becoming more interested in locally sourced food like wild mushrooms. {{But the biggest problem is that so many new houses have been built in this area in the last 10 years, and more water is being taken from rivers and reservoirs.}}[[18]] Because of this, mushroom habitats have been destroyed. Anyway, a word of advice on storing mushrooms. Collect them in a brown paper bag, and as soon as you get home, put them in the fridge. {{They'll be fine for a couple of days, but it's best to cook them as soon as possible.}}[[19]] After washing them really carefully first, of course. So, everybody knows what a mushroom tastes like, right? Well, you'll be surprised by the huge variety of wild mushrooms there are. Be adventurous. They're great in so many dishes, stir fries, risottos, pasta. {{Just be aware that some people can react badly to certain varieties, so it's a good idea not to eat huge quantities to begin with.}}[[20]] OK, so now I'm going to show you a few examples of poisonous...\n\nANNOUNCER: That is the end of part 2. You now have 30 seconds to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear an expert on picking wild mushrooms called Dan talking on the radio.",
+          "start": 0.37,
+          "end": 7.29
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 14.",
+          "start": 8.21,
+          "end": 12.13
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 32.669,
+          "end": 36.669
+        },
+        {
+          "speaker": "PRESENTER",
+          "text": "This evening, we're delighted to welcome Dan Beagle, who's just written a book on looking for and finding food in the wild.",
+          "start": 40.61,
+          "end": 49.61
+        },
+        {
+          "speaker": "PRESENTER",
+          "text": "He's going to tell us everything we need to know about picking wild mushrooms.",
+          "start": 50.82,
+          "end": 56.02
+        },
+        {
+          "speaker": "DAN",
+          "text": "Thank you very much.",
+          "start": 57.02,
+          "end": 57.94
+        },
+        {
+          "speaker": "DAN",
+          "text": "Well, I need to start by talking about safety.",
+          "start": 58.7,
+          "end": 62.18
+        },
+        {
+          "speaker": "DAN",
+          "text": "You really need to know what you're doing because some mushrooms are extremely poisonous.",
+          "start": 63.25,
+          "end": 68.65
+        },
+        {
+          "speaker": "DAN",
+          "text": "Having said that, once you know what to look for it's really worth doing for the amazing variety of mushrooms available, which you can't get in the shops.",
+          "start": 70.05,
+          "end": 80.82
+        },
+        {
+          "speaker": "DAN",
+          "text": "But of course you have to be very careful.",
+          "start": 81.82,
+          "end": 84.02
+        },
+        {
+          "speaker": "DAN",
+          "text": "And that's why I always say you should never consume mushrooms picked by friends or neighbors.",
+          "start": 84.82,
+          "end": 91.18,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "Always remember that some poisonous mushrooms look very similar to edible ones.",
+          "start": 92.3,
+          "end": 98.46
+        },
+        {
+          "speaker": "DAN",
+          "text": "And it's easy for people to get confused.",
+          "start": 99.28,
+          "end": 101.92
+        },
+        {
+          "speaker": "DAN",
+          "text": "The other thing to avoid is mushrooms growing beside busy roads for obvious reasons, but nothing beats the taste of freshly picked mushrooms.",
+          "start": 103.55,
+          "end": 114.15,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "Don't forget that the ones in the shops are often several days old and past their best.",
+          "start": 115.06,
+          "end": 121.42
+        },
+        {
+          "speaker": "DAN",
+          "text": "There are certain ideas about wild mushrooms that it's important to be aware of.",
+          "start": 122.92,
+          "end": 128.56
+        },
+        {
+          "speaker": "DAN",
+          "text": "Don't listen to people who tell you that it's only OK to eat mushrooms that are pale.",
+          "start": 129.52,
+          "end": 135.76
+        },
+        {
+          "speaker": "DAN",
+          "text": "Or dull.",
+          "start": 136.53,
+          "end": 137.09
+        },
+        {
+          "speaker": "DAN",
+          "text": "This is completely untrue.",
+          "start": 138.05,
+          "end": 140.09
+        },
+        {
+          "speaker": "DAN",
+          "text": "Some edible mushrooms are bright red for example.",
+          "start": 141.37,
+          "end": 144.53,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "Personally I prefer mushrooms cooked, but it won't do you any harm to eat them uncooked in salads.",
+          "start": 145.89,
+          "end": 153.4
+        },
+        {
+          "speaker": "DAN",
+          "text": "It's not necessary to peel them.",
+          "start": 154.48,
+          "end": 156.36
+        },
+        {
+          "speaker": "DAN",
+          "text": "Another thing you should remember is that you can't tell if a mushroom is safe to eat by its smell.",
+          "start": 157.53,
+          "end": 163.57
+        },
+        {
+          "speaker": "DAN",
+          "text": "Some of the most deadly mushrooms have no smell.",
+          "start": 164.69,
+          "end": 167.81
+        },
+        {
+          "speaker": "DAN",
+          "text": "And taste quite nice, apparently.",
+          "start": 168.41,
+          "end": 170.32
+        },
+        {
+          "speaker": "DAN",
+          "text": "Finally, just because deer or squirrels eat a particular mushroom, doesn't mean that you can.",
+          "start": 172.33,
+          "end": 179.49,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 183.22,
+          "end": 188.7
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15 to 20.",
+          "start": 234.46,
+          "end": 237.86
+        },
+        {
+          "speaker": "DAN",
+          "text": "Of course, mushroom picking is associated with the countryside, but if you haven't got a car, your local park can be a great place to start.",
+          "start": 241.86,
+          "end": 251.86
+        },
+        {
+          "speaker": "DAN",
+          "text": "There are usually a range of habitats where mushrooms grow, such as playing fields and wooded areas, but you need to be there first thing in the morning.",
+          "start": 253.37,
+          "end": 264.33,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "As there's likely to be a lot of competition, not just from people, but wildlife too.",
+          "start": 265.07,
+          "end": 271.47
+        },
+        {
+          "speaker": "DAN",
+          "text": "The deer often get the best mushrooms in my local park.",
+          "start": 272.23,
+          "end": 276.47
+        },
+        {
+          "speaker": "DAN",
+          "text": "If you're a complete beginner, I wouldn't recommend going alone or relying on photos in a book, even the one I've written.",
+          "start": 278.15,
+          "end": 287.79
+        },
+        {
+          "speaker": "DAN",
+          "text": "There are some really good phone apps for identifying mushrooms, but you can't always rely on getting a good signal in the middle of a wood.",
+          "start": 289.22,
+          "end": 297.82
+        },
+        {
+          "speaker": "DAN",
+          "text": "If possible, you should go with a group led by an expert.",
+          "start": 299.25,
+          "end": 303.29,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "You'll stay safe, and learn a lot that way.",
+          "start": 303.81,
+          "end": 306.93
+        },
+        {
+          "speaker": "DAN",
+          "text": "Conservation is a really important consideration, and you must follow a few basic rules.",
+          "start": 308.48,
+          "end": 314.6
+        },
+        {
+          "speaker": "DAN",
+          "text": "You should never pick all the mushrooms in one area.",
+          "start": 315.44,
+          "end": 318.72
+        },
+        {
+          "speaker": "DAN",
+          "text": "Collect only enough for your own needs.",
+          "start": 319.59,
+          "end": 322.23,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "Be very careful that you don't trample on young mushrooms or other plants.",
+          "start": 323.51,
+          "end": 328.87
+        },
+        {
+          "speaker": "DAN",
+          "text": "And make sure you don't pick any mushrooms that are endangered and protected by law.",
+          "start": 329.92,
+          "end": 336.44
+        },
+        {
+          "speaker": "DAN",
+          "text": "There's been a decline in some varieties of wild mushrooms in this part of the country.",
+          "start": 338.38,
+          "end": 343.62
+        },
+        {
+          "speaker": "DAN",
+          "text": "Restaurants are becoming more interested in locally sourced food like wild mushrooms.",
+          "start": 344.9,
+          "end": 350.7
+        },
+        {
+          "speaker": "DAN",
+          "text": "But the biggest problem is that so many new houses have been built in this area in the last 10 years, and more water is being taken from rivers and reservoirs.",
+          "start": 351.52,
+          "end": 363.4,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "Because of this, mushroom habitats have been destroyed.",
+          "start": 364.01,
+          "end": 367.65
+        },
+        {
+          "speaker": "DAN",
+          "text": "Anyway, a word of advice on storing mushrooms.",
+          "start": 368.89,
+          "end": 373.05
+        },
+        {
+          "speaker": "DAN",
+          "text": "Collect them in a brown paper bag, and as soon as you get home, put them in the fridge.",
+          "start": 373.91,
+          "end": 379.35,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "They'll be fine for a couple of days, but it's best to cook them as soon as possible.",
+          "start": 380.47,
+          "end": 385.19,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "After washing them really carefully first, of course.",
+          "start": 386.37,
+          "end": 389.01
+        },
+        {
+          "speaker": "DAN",
+          "text": "So, everybody knows what a mushroom tastes like, right?",
+          "start": 390.48,
+          "end": 394.44
+        },
+        {
+          "speaker": "DAN",
+          "text": "Well, you'll be surprised by the huge variety of wild mushrooms there are.",
+          "start": 395.16,
+          "end": 400.24
+        },
+        {
+          "speaker": "DAN",
+          "text": "Be adventurous.",
+          "start": 401.18,
+          "end": 402.06
+        },
+        {
+          "speaker": "DAN",
+          "text": "They're great in so many dishes, stir fries, risottos, pasta.",
+          "start": 403.26,
+          "end": 408.34
+        },
+        {
+          "speaker": "DAN",
+          "text": "Just be aware that some people can react badly to certain varieties, so it's a good idea not to eat huge quantities to begin with.",
+          "start": 410.1,
+          "end": 420.14,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "DAN",
+          "text": "OK, so now I'm going to show you a few examples of poisonous...",
+          "start": 421.34,
+          "end": 427.34
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 431.17,
+          "end": 432.69
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 2.",
+          "start": 433.33,
+          "end": 437.01
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g3",
+          "type": "mcq_multiple",
+          "question_range": "11-12",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "numbers": [
+                11,
+                12
+              ],
+              "text": "Which TWO warnings does Dan give about picking mushrooms?",
+              "answer": [
+                "B",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Don't pick more than one variety of mushroom at a time."
+                },
+                {
+                  "letter": "B",
+                  "text": "Don't pick mushrooms near busy roads."
+                },
+                {
+                  "letter": "C",
+                  "text": "Don't eat mushrooms given to you."
+                },
+                {
+                  "letter": "D",
+                  "text": "Don't eat mushrooms while picking them."
+                },
+                {
+                  "letter": "E",
+                  "text": "Don't pick old mushrooms."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "And that's why I always say you should never consume mushrooms picked by friends or neighbors."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "13-14",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 13,
+              "numbers": [
+                13,
+                14
+              ],
+              "text": "Which TWO ideas about wild mushrooms does Dan say are correct?",
+              "answer": [
+                "B",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Mushrooms should always be peeled before eating."
+                },
+                {
+                  "letter": "B",
+                  "text": "Mushrooms eaten by animals may be unsafe."
+                },
+                {
+                  "letter": "C",
+                  "text": "Cooking destroys toxins in mushrooms."
+                },
+                {
+                  "letter": "D",
+                  "text": "Brightly coloured mushrooms can be edible."
+                },
+                {
+                  "letter": "E",
+                  "text": "All poisonous mushrooms have a bad smell."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Some edible mushrooms are bright red for example."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g5",
+          "type": "mcq_single",
+          "question_range": "15-20",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "What advice does Dan give about picking mushrooms in parks?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Choose wooded areas."
+                },
+                {
+                  "letter": "B",
+                  "text": "Don't disturb wildlife."
+                },
+                {
+                  "letter": "C",
+                  "text": "Get there early."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "There are usually a range of habitats where mushrooms grow, such as playing fields and wooded areas, but you need to be there first thing in the morning."
+            },
+            {
+              "number": 16,
+              "text": "Dan says it is a good idea for beginners to",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "use a mushroom app."
+                },
+                {
+                  "letter": "B",
+                  "text": "join a group."
+                },
+                {
+                  "letter": "C",
+                  "text": "take a reference book."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "If possible, you should go with a group led by an expert."
+            },
+            {
+              "number": 17,
+              "text": "What does Dan say is important for conservation?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "selecting only fully grown mushrooms"
+                },
+                {
+                  "letter": "B",
+                  "text": "picking a limited amount of mushrooms"
+                },
+                {
+                  "letter": "C",
+                  "text": "avoiding areas where rare mushroom species grow"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Collect only enough for your own needs."
+            },
+            {
+              "number": 18,
+              "text": "According to Dan, some varieties of wild mushrooms are in decline because there is",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a huge demand for them from restaurants."
+                },
+                {
+                  "letter": "B",
+                  "text": "a lack of rain in this part of the country."
+                },
+                {
+                  "letter": "C",
+                  "text": "a rise in building developments locally."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But the biggest problem is that so many new houses have been built in this area in the last 10 years, and more water is being taken from rivers and reservoirs."
+            },
+            {
+              "number": 19,
+              "text": "Dan says that when storing mushrooms, people should",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "keep them in the fridge for no more than two days."
+                },
+                {
+                  "letter": "B",
+                  "text": "keep them in a brown bag in a dark room."
+                },
+                {
+                  "letter": "C",
+                  "text": "leave them for a period after washing them."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They'll be fine for a couple of days, but it's best to cook them as soon as possible."
+            },
+            {
+              "number": 20,
+              "text": "What does Dan say about trying new varieties of mushrooms?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Experiment with different recipes."
+                },
+                {
+                  "letter": "B",
+                  "text": "Expect some to have a strong taste."
+                },
+                {
+                  "letter": "C",
+                  "text": "Cook them for a long time."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Just be aware that some people can react badly to certain varieties, so it's a good idea not to eat huge quantities to begin with."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-3-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t3l3.mp3",
+      "audio_duration": 354.758889,
+      "transcript": "Luddites\n\nANNOUNCER: Part 3, you will hear two business students discussing automation and the future of work. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nYOUNG MAN: That seminar yesterday on automation and the future of work was really good, wasn't it? Looking at the first industrial revolution in Britain in the 19th century. And seeing how people reacted to massive change was a real eye-opener.\n\nYOUNG WOMAN: Yes, it was interesting to hear how people felt about automation then, and what challenges they faced. I didn't know that first started with workers in the textile industry.\n\nYOUNG MAN: With those protesting workers called the Luddites, destroying their knitting machines because they were so worried about losing their jobs.\n\nYOUNG WOMAN: Yes. {{And ultimately, they didn't achieve anything.}}[[21]] And anyway, industrialization created more jobs than it destroyed.\n\nYOUNG MAN: Yes, that's true. But it probably didn't seem a positive thing at the time. {{I can see why the Luddites felt so threatened.}}[[22]]\n\nYOUNG WOMAN: I know, I'm sure I would have felt the same. The discussion about the future of work was really optimistic for a change. I like the idea that work won't involve doing boring repetitive tasks, as robots will do all that. Normally, you only hear negative stuff about the future.\n\nYOUNG MAN: Bit too optimistic, don't you think? {{For example, I can't see how people are about to have more leisure time, when all the evidence shows people are spending longer than ever at work.}}[[23]]\n\nYOUNG WOMAN: No, that's true. {{And what about lower unemployment?}}[[24]] I'm not so sure about that.\n\nYOUNG MAN: Perhaps in the long term, but not in the foreseeable future.\n\nYOUNG WOMAN: Mmm. And I expect most people will be expected to work until they're much older. As everyone's living much longer.\n\nYOUNG MAN: That's already happening.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nYOUNG WOMAN: I enjoyed all that stuff on how technology has changed some jobs, and how they're likely to change in the near future.\n\nYOUNG MAN: Yeah, incredible, like accountants. You might think all the technological innovations would have put them out of a job, but in fact there are more of them than ever. {{They're still really in demand and have become far more efficient.}}[[25]]\n\nYOUNG WOMAN: Right. That was amazing. 20 times more accountants in this country compared to the 19th century.\n\nYOUNG MAN: I know. I'd never have thought the demand for hairdressing would have gone up so much in the last hundred years. One hairdresser for every 287 people now, compared to one for over 1,500.\n\nYOUNG WOMAN: {{Yeah, because people's earning power has gone up, so they can afford to spend more on personal services like that.}}[[26]]\n\nYOUNG MAN: But technology hasn't changed the actual job that much.\n\nYOUNG WOMAN: No, they've got hair dryers et cetera, but it's one job where you don't depend on a computer. The kind of work that administrative staff do has changed enormously, thanks to technology. Even 20 years ago, there were secretaries doing dictation and typing.\n\nYOUNG MAN: {{Yes, really boring compared to these days, when they're given much more responsibility and higher status.}}[[27]]\n\nYOUNG WOMAN: Mmm. A lot of graduates go in for this kind of work now... I'd expected there to be a much bigger change in the number of agricultural workers in the 19th century, but the 1871 census showed that roughly 25% of the population worked on the land.\n\nYOUNG MAN: Yeah, I'd have assumed it would be more than 50%. {{Now it's less than 0.2% (nought point two percent).}}[[28]]\n\nYOUNG WOMAN: Hmm, what about care workers?\n\nYOUNG MAN: {{They barely existed in the 19th century, as people's lifespan was so much shorter, but now of course this sector will see huge growth.}}[[29]]\n\nYOUNG WOMAN: Yeah, and it's hard enough to meet current demand. The future looks quite bleak for bank clerks.\n\nYOUNG MAN: {{They've been in decline since ATMs were introduced in the 80s, and technology will certainly make most of the jobs they do now redundant, I think.}}[[30]]\n\nYOUNG WOMAN: I agree. Although the situation may change, it's very hard to predict what will happen.\n\nANNOUNCER: That is the end of part 3. You now have 30 seconds to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two business students discussing automation and the future of work.",
+          "start": 0.39,
+          "end": 7.07
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 8.07,
+          "end": 11.87
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 32.59,
+          "end": 36.67
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "That seminar yesterday on automation and the future of work was really good, wasn't it?",
+          "start": 40.87,
+          "end": 46.83
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Looking at the first industrial revolution in Britain in the 19th century.",
+          "start": 47.67,
+          "end": 51.59
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "And seeing how people reacted to massive change was a real eye-opener.",
+          "start": 52.07,
+          "end": 56.43
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Yes, it was interesting to hear how people felt about automation then, and what challenges they faced.",
+          "start": 56.87,
+          "end": 63.31
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "I didn't know that first started with workers in the textile industry.",
+          "start": 64.03,
+          "end": 68.47
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "With those protesting workers called the Luddites, destroying their knitting machines because they were so worried about losing their jobs.",
+          "start": 68.47,
+          "end": 75.87
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Yes.",
+          "start": 76.23,
+          "end": 76.47
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "And ultimately, they didn't achieve anything.",
+          "start": 77.05,
+          "end": 79.16,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "And anyway, industrialization created more jobs than it destroyed.",
+          "start": 79.72,
+          "end": 83.64
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Yes, that's true.",
+          "start": 84.0,
+          "end": 84.92
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "But it probably didn't seem a positive thing at the time.",
+          "start": 85.52,
+          "end": 88.76
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "I can see why the Luddites felt so threatened.",
+          "start": 89.32,
+          "end": 91.4,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "I know, I'm sure I would have felt the same.",
+          "start": 91.76,
+          "end": 94.4
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "The discussion about the future of work was really optimistic for a change.",
+          "start": 95.32,
+          "end": 99.24
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "I like the idea that work won't involve doing boring repetitive tasks, as robots will do all that.",
+          "start": 100.24,
+          "end": 106.28
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Normally, you only hear negative stuff about the future.",
+          "start": 107.36,
+          "end": 109.92
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Bit too optimistic, don't you think?",
+          "start": 110.44,
+          "end": 112.28
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "For example, I can't see how people are about to have more leisure time, when all the evidence shows people are spending longer than ever at work.",
+          "start": 112.78,
+          "end": 121.1,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "No, that's true.",
+          "start": 121.7,
+          "end": 122.94
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "And what about lower unemployment?",
+          "start": 123.7,
+          "end": 125.42,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "I'm not so sure about that.",
+          "start": 125.9,
+          "end": 127.26
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Perhaps in the long term, but not in the foreseeable future.",
+          "start": 127.82,
+          "end": 131.3
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Mmm.",
+          "start": 131.82,
+          "end": 132.02
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "And I expect most people will be expected to work until they're much older.",
+          "start": 132.46,
+          "end": 136.06
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "As everyone's living much longer.",
+          "start": 136.69,
+          "end": 137.96
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "That's already happening.",
+          "start": 138.6,
+          "end": 139.84
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 143.57,
+          "end": 149.17
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 179.83,
+          "end": 183.23
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "I enjoyed all that stuff on how technology has changed some jobs, and how they're likely to change in the near future.",
+          "start": 186.93,
+          "end": 192.89
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Yeah, incredible, like accountants.",
+          "start": 193.41,
+          "end": 196.45
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "You might think all the technological innovations would have put them out of a job, but in fact there are more of them than ever.",
+          "start": 197.66,
+          "end": 203.5,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "They're still really in demand and have become far more efficient.",
+          "start": 204.26,
+          "end": 207.54,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Right.",
+          "start": 208.02,
+          "end": 208.22
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "That was amazing.",
+          "start": 208.66,
+          "end": 209.58
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "20 times more accountants in this country compared to the 19th century.",
+          "start": 210.34,
+          "end": 214.42
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "I know.",
+          "start": 214.66,
+          "end": 215.22
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "I'd never have thought the demand for hairdressing would have gone up so much in the last hundred years.",
+          "start": 215.94,
+          "end": 220.34
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "One hairdresser for every 287 people now, compared to one for over 1,500.",
+          "start": 221.11,
+          "end": 226.91
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Yeah, because people's earning power has gone up, so they can afford to spend more on personal services like that.",
+          "start": 228.31,
+          "end": 234.35,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "But technology hasn't changed the actual job that much.",
+          "start": 234.73,
+          "end": 237.93
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "No, they've got hair dryers et cetera, but it's one job where you don't depend on a computer.",
+          "start": 238.33,
+          "end": 243.49
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "The kind of work that administrative staff do has changed enormously,",
+          "start": 244.13,
+          "end": 247.73
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "thanks to technology. Even 20 years ago, there were secretaries doing dictation and typing.",
+          "start": 248.23,
+          "end": 253.83
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Yes, really boring compared to these days, when they're given much more responsibility and higher status.",
+          "start": 254.23,
+          "end": 260.63,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Mmm.",
+          "start": 260.99,
+          "end": 261.19
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "A lot of graduates go in for this kind of work now...",
+          "start": 261.98,
+          "end": 264.58
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "I'd expected there to be a much bigger change in the number of agricultural workers in the 19th century, but the 1871 census showed that roughly 25% of the population worked on the land.",
+          "start": 264.94,
+          "end": 276.94
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Yeah, I'd have assumed it would be more than 50%.",
+          "start": 277.34,
+          "end": 279.38
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "Now it's less than 0.2% (nought point two percent).",
+          "start": 280.54,
+          "end": 282.62,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Hmm, what about care workers?",
+          "start": 283.1,
+          "end": 284.78
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "They barely existed in the 19th century, as people's lifespan was so much shorter, but now of course this sector will see huge growth.",
+          "start": 285.37,
+          "end": 293.97,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Yeah, and it's hard enough to meet current demand.",
+          "start": 294.41,
+          "end": 296.83
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "The future looks quite bleak for bank clerks.",
+          "start": 298.58,
+          "end": 300.93
+        },
+        {
+          "speaker": "YOUNG MAN",
+          "text": "They've been in decline since ATMs were introduced in the 80s, and technology will certainly make most of the jobs they do now redundant, I think.",
+          "start": 301.45,
+          "end": 309.53,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "I agree.",
+          "start": 309.69,
+          "end": 310.25
+        },
+        {
+          "speaker": "YOUNG WOMAN",
+          "text": "Although the situation may change, it's very hard to predict what will happen.",
+          "start": 311.04,
+          "end": 314.8
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 318.61,
+          "end": 320.17
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 3.",
+          "start": 320.93,
+          "end": 324.81
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g6",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO opinions about the Luddites do the students express?",
+              "answer": [
+                "A",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Their actions were ineffective."
+                },
+                {
+                  "letter": "B",
+                  "text": "They are still influential today."
+                },
+                {
+                  "letter": "C",
+                  "text": "They have received unfair criticism."
+                },
+                {
+                  "letter": "D",
+                  "text": "They were proved right."
+                },
+                {
+                  "letter": "E",
+                  "text": "Their attitude is understandable."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "And ultimately, they didn't achieve anything."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g7",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO predictions about the future of work are the students doubtful about?",
+              "answer": [
+                "B",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Work will be more rewarding."
+                },
+                {
+                  "letter": "B",
+                  "text": "Unemployment will fall."
+                },
+                {
+                  "letter": "C",
+                  "text": "People will want to delay retiring."
+                },
+                {
+                  "letter": "D",
+                  "text": "Working hours will be shorter."
+                },
+                {
+                  "letter": "E",
+                  "text": "People will change jobs more frequently."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "For example, I can't see how people are about to have more leisure time, when all the evidence shows people are spending longer than ever at work."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g8",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "What comment do the students make about each of the following jobs?\nComments\nChoose the correct letter, A–G, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "These jobs are likely to be at risk."
+            },
+            {
+              "letter": "B",
+              "text": "Their role has become more interesting in recent years."
+            },
+            {
+              "letter": "C",
+              "text": "The number of people working in this sector has fallen dramatically."
+            },
+            {
+              "letter": "D",
+              "text": "This job will require more qualifications."
+            },
+            {
+              "letter": "E",
+              "text": "Higher disposable income has led to a huge increase in jobs."
+            },
+            {
+              "letter": "F",
+              "text": "There is likely to be a significant rise in demand for this service."
+            },
+            {
+              "letter": "G",
+              "text": "Both employment and productivity have risen."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Accountants",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They're still really in demand and have become far more efficient."
+            },
+            {
+              "number": 26,
+              "text": "Hairdressers",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yeah, because people's earning power has gone up, so they can afford to spend more on personal services like that."
+            },
+            {
+              "number": 27,
+              "text": "Administrative staff",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, really boring compared to these days, when they're given much more responsibility and higher status."
+            },
+            {
+              "number": 28,
+              "text": "Agricultural workers",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Now it's less than 0.2% (nought point two percent)."
+            },
+            {
+              "number": 29,
+              "text": "Care workers",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They barely existed in the 19th century, as people's lifespan was so much shorter, but now of course this sector will see huge growth."
+            },
+            {
+              "number": 30,
+              "text": "Bank clerks",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They've been in decline since ATMs were introduced in the 80s, and technology will certainly make most of the jobs they do now redundant, I think."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-18-academic-listening-test-3-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a18/a18t3l4.mp3",
+      "audio_duration": 444.079478,
+      "transcript": "Space Traffic Management\n\nANNOUNCER: Part 4, you will hear part of a lecture for astronomy students about the need for a system to manage satellites and other objects orbiting the Earth. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: In today's astronomy lecture, I'm going to talk about the need for a system to manage the movement of satellites and other objects in orbit around the Earth. In other words, a Space Traffic Management system. We already have effective Air Traffic Control systems that are used internationally to ensure that planes navigate our skies safely. Well, Space Traffic Management is a similar concept, but focusing on the control of satellites. The aim of such a system would be to prevent the danger of collisions in space, between the objects in orbit around the Earth. In order to do this, we'd need to have a set of legal measures. And we'd also have to develop the {{technical}}[[31]] systems to enable us to prevent such accidents, but unfortunately, at present, we don't actually have a Space Traffic Management system that works. So why not? What are the problems in developing such a system? Well, for one thing, satellites are relatively {{cheap}}[[32]] these days. Compared with how they were in the past, meaning that more people can afford to put them into space. So there's a lot more of them out there, and people aren't just launching single satellites. But whole constellations consisting of {{thousands}}[[33]] of them designed to work together, so space is getting more crowded every day. But in spite of this, one thing you may be surprised to learn is that you can launch a satellite into space, and once it's out there, it doesn't have to send back any information to Earth to allow its {{identification}}[[34]]. So while we have international systems for ensuring we know where the planes in our skies are, and to prevent them from colliding with one another. When it comes to the safety of satellites, at present we don't have anything like enough proper ways of {{tracking}}[[35]] them. And it isn't just entire satellites that we need to consider. A greater threat is the huge amount of space debris in orbit around the Earth, broken bits of satellite and junk from space stations and so on. And some of these are so small that they can be very hard to identify, but they can still be very dangerous. In addition, some operators may be unwilling to share information about the satellites they've launched. For example, a satellite may be designed for {{military}}[[36]] purposes. Or it may have been launched for commercial reasons, and the operators don't want competitors to have information about it, and even if the operators are willing to provide it. The information isn't easy to collect. Details are needed about the object itself, as well as about its {{location}}[[37]] at a particular time. And remember that a satellite isn't very big, and it's likely to be moving at thousands of kilometers an hour. We don't have any sensors. That can constantly follow something moving so fast, so all that the scientists can do is to put forward a {{prediction}}[[38]] concerning where the satellite is heading next. So those are some of the problems that we're facing. Let's consider now some of the solutions that have been suggested. One key issue is the way in which information is dealt with. We need more information, but it also needs to be accessible at a global level. So we need to establish shared standards that we can all agree on for the way in which this information is presented. We already do this in other areas of science. So although this is a challenge, it's not an impossible task. Then as all this information's collected, it needs to be put together so it can be used. And that will involve creating a single {{database}}[[39]] on which it can be entered, as we continue to push forward new developments, congestion of the space environment is only going to increase. To cope with this, we need to develop a system like the one I've described to coordinate the work of the numerous spacecraft operators. But it's also essential that this system is one that establishes {{trust}}[[40]] in the people that use it, both nationally and at a global level. One interesting development that I'll mention...\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear part of a lecture for astronomy students about the need for a system to manage satellites and other objects orbiting the Earth.",
+          "start": 0.36,
+          "end": 10.36
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 11.73,
+          "end": 15.53
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 66.32,
+          "end": 70.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In today's astronomy lecture, I'm going to talk about the need for a system to manage the movement of satellites and other objects in orbit around the Earth.",
+          "start": 74.33,
+          "end": 84.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In other words, a Space Traffic Management system.",
+          "start": 85.93,
+          "end": 89.33
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We already have effective Air Traffic Control systems that are used internationally to ensure that planes navigate our skies safely.",
+          "start": 90.13,
+          "end": 99.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, Space Traffic Management is a similar concept, but focusing on the control of satellites.",
+          "start": 100.02,
+          "end": 106.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The aim of such a system would be to prevent the danger of collisions in space, between the objects in orbit around the Earth.",
+          "start": 107.64,
+          "end": 115.92
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In order to do this, we'd need to have a set of legal measures.",
+          "start": 116.96,
+          "end": 121.16
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And we'd also have to develop the technical systems to enable us to prevent such accidents, but unfortunately, at present, we don't actually have a Space Traffic Management system that works.",
+          "start": 121.77,
+          "end": 135.89,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So why not?",
+          "start": 136.97,
+          "end": 138.33
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "What are the problems in developing such a system?",
+          "start": 139.01,
+          "end": 141.97
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, for one thing, satellites are relatively cheap these days.",
+          "start": 142.97,
+          "end": 147.33,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Compared with how they were in the past, meaning that more people can afford to put them into space.",
+          "start": 148.2,
+          "end": 153.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So there's a lot more of them out there, and people aren't just launching single satellites.",
+          "start": 154.56,
+          "end": 160.48
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But whole constellations consisting of thousands of them designed to work together, so space is getting more crowded every day.",
+          "start": 160.86,
+          "end": 170.58,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But in spite of this, one thing you may be surprised to learn is that you can launch a satellite into space, and once it's out there, it doesn't have to send back any information to Earth to allow its identification.",
+          "start": 172.12,
+          "end": 187.28,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So while we have international systems for ensuring we know where the planes in our skies are, and to prevent them from colliding with one another.",
+          "start": 188.22,
+          "end": 197.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When it comes to the safety of satellites, at present we don't have anything like enough proper ways of tracking them.",
+          "start": 198.05,
+          "end": 205.77,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And it isn't just entire satellites that we need to consider.",
+          "start": 206.69,
+          "end": 210.21
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A greater threat is the huge amount of space debris in orbit around the Earth, broken bits of satellite and junk from space stations and so on.",
+          "start": 211.05,
+          "end": 221.53
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And some of these are so small that they can be very hard to identify, but they can still be very dangerous.",
+          "start": 222.11,
+          "end": 229.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In addition, some operators may be unwilling to share information about the satellites they've launched.",
+          "start": 230.91,
+          "end": 237.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For example, a satellite may be designed for military purposes.",
+          "start": 238.45,
+          "end": 242.93,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Or it may have been launched for commercial reasons, and the operators don't want competitors to have information about it, and even if the operators are willing to provide it.",
+          "start": 243.48,
+          "end": 254.88
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The information isn't easy to collect.",
+          "start": 255.4,
+          "end": 257.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Details are needed about the object itself, as well as about its location at a particular time.",
+          "start": 258.92,
+          "end": 265.4,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And remember that a satellite isn't very big, and it's likely to be moving at thousands of kilometers an hour.",
+          "start": 266.05,
+          "end": 273.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We don't have any sensors.",
+          "start": 274.37,
+          "end": 276.13
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That can constantly follow something moving so fast, so all that the scientists can do is to put forward a prediction concerning where the satellite is heading next.",
+          "start": 276.76,
+          "end": 288.03,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So those are some of the problems that we're facing.",
+          "start": 293.72,
+          "end": 297.08
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Let's consider now some of the solutions that have been suggested.",
+          "start": 297.84,
+          "end": 301.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One key issue is the way in which information is dealt with.",
+          "start": 302.92,
+          "end": 307.35
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We need more information, but it also needs to be accessible at a global level.",
+          "start": 307.83,
+          "end": 313.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So we need to establish shared standards that we can all agree on for the way in which this information is presented.",
+          "start": 314.62,
+          "end": 321.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We already do this in other areas of science.",
+          "start": 323.05,
+          "end": 325.85
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So although this is a challenge, it's not an impossible task.",
+          "start": 326.61,
+          "end": 330.61
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Then as all this information's collected, it needs to be put together so it can be used.",
+          "start": 331.81,
+          "end": 337.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And that will involve creating a single database on which it can be entered, as we continue to push forward new developments, congestion of the space environment is only going to increase.",
+          "start": 338.42,
+          "end": 352.12,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "To cope with this, we need to develop a system like the one I've described to coordinate the work of the numerous spacecraft operators.",
+          "start": 352.72,
+          "end": 361.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But it's also essential that this system is one that establishes trust in the people that use it, both nationally and at a global level.",
+          "start": 362.2,
+          "end": 371.2,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One interesting development that I'll mention...",
+          "start": 372.36,
+          "end": 375.08
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 378.41,
+          "end": 379.97
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 380.53,
+          "end": 384.13
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g9",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Space Traffic Management</h4>\n<p><strong>A Space Traffic Management system</strong></p>\n<ul>\n<li>is a concept similar to Air Traffic Control, but for satellites rather than planes.</li>\n<li>would aim to set up legal and [[31]] ways of improving safety.</li>\n<li>does not actually exist at present.</li>\n</ul>\n<p><strong>Problems in developing effective Space Traffic Management</strong></p>\n<ul>\n<li>Satellites are now quite [[32]] and therefore more widespread (e.g. there are constellations made up of [[33]] of satellites).</li>\n<li>At present, satellites are not required to transmit information to help with their [[34]].</li>\n<li>There are few systems for [[35]] satellites.</li>\n<li>Small pieces of debris may be difficult to identify.</li>\n<li>Operators may be unwilling to share details of satellites used for [[36]] or commercial reasons.</li>\n<li>It may be hard to collect details of the object's [[37]] at a given time.</li>\n<li>Scientists can only make a [[38]] about where the satellite will go.</li>\n</ul>\n<p><strong>Solutions</strong></p>\n<ul>\n<li>Common standards should be agreed on for the presentation of information.</li>\n<li>The information should be combined in one [[39]].</li>\n<li>A coordinated system must be designed to create [[40]] in its users.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "technical",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "technical"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "cheap",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "cheap"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "thousands",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "thousands"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "identification",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "identification"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "tracking",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "tracking"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "military",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "military"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "location",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "location"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "prediction",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "prediction"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "database",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "database"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "trust",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "trust"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

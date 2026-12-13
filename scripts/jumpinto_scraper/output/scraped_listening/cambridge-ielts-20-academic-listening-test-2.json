@@ -1,0 +1,2279 @@
+{
+  "title": "Cambridge IELTS 20 Academic Listening Test 2",
+  "slug": "cambridge-ielts-20-academic-listening-test-2",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 20",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-2-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t2l1.mp3",
+      "audio_duration": 352.51625,
+      "transcript": "Conversation about Caring for Elderly Mother and Council Support\n\nANNOUNCER: Part 1. You will hear a woman who is caring for her elderly mother talking to a friend. First, you have some time to look at questions 1 to 4. Now listen carefully and answer questions 1 to 4.\n\nCAROL: It's really good to see you, Tom. Since I had to give up work, I feel I'm losing touch with my friends and colleagues.\n\nTOM: We really miss you in the office. We were all so sorry you had to leave. But you must be relieved to have more time to look after your mother. How is she?\n\nCAROL: Well, she's very cheerful, but she needs a lot of help.\n\nTOM: Have you tried to get any support from the local council?\n\nCAROL: No, I didn't know I could.\n\nTOM: Yes, they offer different kinds of practical support. They realize that carers sometimes need time for all the other responsibilities they have apart from the person they're caring for, and also that they sometimes need a {{break}}[[1]].\n\nCAROL: uh Absolutely. Ok, so tell me more. How do I go about getting this support?\n\nTOM: Well, you'd have to have an assessment of your mother's needs. That means someone would come round and talk to you about the situation and what you need. So for a start, they'd want to know the amount of {{time}}[[2]] you spend looking after your mother every day.\n\nCAROL: OK.\n\nTOM: Then they'll probably ask you what sorts of tasks you do for your mother during the day. Things like if she needs help with getting dressed, for example.\n\nCAROL: Right, I help her with that, and also I help her get into the {{shower}}[[3]] in the morning.\n\nTOM: Yes, that sort of thing. They'll probably ask you if you do the shopping for her, and help her at meal times, and whether she can cope using {{money}}[[4]].\n\nCAROL: Yes, that's becoming a bit of a problem. She used to be very good at it, but uh not anymore.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 5 to 10. Now listen and answer questions 5 to 10.\n\nTOM: And be ready to tell them about anything you find particularly difficult about caring for your mother.\n\nCAROL: So recently, I've noticed she started to have quite bad problems with her {{memory}}[[5]]. If I wasn't there, I think she'd forget to eat for example, and often she doesn't seem quite sure what day it is.\n\nTOM: Yes, tell them about that. And are there any physical difficulties you have caring for her? {{Lifting}}[[6]] her for example?\n\nCAROL: Yes, she's quite heavy, and I'm afraid of hurting my back. I'd be in real trouble if that happened.\n\nTOM: They can give you advice about that, and also about how to avoid the possibility of your mom having a {{fall}}[[7]].\n\nCAROL: Great. So once they've done this assessment, if I'm eligible, uh what happens next?\n\nTOM: Well, they might support you financially, so they might help you with transport costs, like if you have to get a {{taxi}}[[8]] to take your mother for an appointment for example.\n\nCAROL: I usually drive her myself, actually. So could I claim for the petrol?\n\nTOM: You could, and you can claim for the {{insurance}}[[9]] too.\n\nCAROL: Oh, right.\n\nTOM: And if you need help with the housework, they can arrange for someone to come along once or twice a week. And one other thing, I hope you don't mind me saying this, but it's important you look after yourself, and it seems to me you're under quite a bit of {{stress}}[[10]].\n\nCAROL: I am, yes.\n\nTOM: Well tell the council, because they may be able to give you some advice on how to minimize it.\n\nCAROL: Really? Though, actually, I feel so much better having talked to you. I'll get in touch with the council straight away. Now, shall we go for coffee or some?\n\nANNOUNCER: That is the end of part 1. You now have one minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 1.37,
+          "end": 1.97
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a woman who is caring for her elderly mother talking to a friend.",
+          "start": 3.65,
+          "end": 8.53
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 4.",
+          "start": 10.47,
+          "end": 14.23
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 4.",
+          "start": 34.67,
+          "end": 38.47
+        },
+        {
+          "speaker": "CAROL",
+          "text": "It's really good to see you, Tom.",
+          "start": 42.14,
+          "end": 43.82
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Since I had to give up work, I feel I'm losing touch with my friends and colleagues.",
+          "start": 44.62,
+          "end": 48.94
+        },
+        {
+          "speaker": "TOM",
+          "text": "We really miss you in the office.",
+          "start": 49.34,
+          "end": 50.58
+        },
+        {
+          "speaker": "TOM",
+          "text": "We were all so sorry you had to leave.",
+          "start": 51.46,
+          "end": 53.26
+        },
+        {
+          "speaker": "TOM",
+          "text": "But you must be relieved to have more time to look after your mother.",
+          "start": 54.15,
+          "end": 56.7
+        },
+        {
+          "speaker": "TOM",
+          "text": "How is she?",
+          "start": 57.38,
+          "end": 58.02
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Well, she's very cheerful, but she needs a lot of help.",
+          "start": 58.54,
+          "end": 62.1
+        },
+        {
+          "speaker": "TOM",
+          "text": "Have you tried to get any support from the local council?",
+          "start": 62.62,
+          "end": 65.3
+        },
+        {
+          "speaker": "CAROL",
+          "text": "No, I didn't know I could.",
+          "start": 65.87,
+          "end": 67.75
+        },
+        {
+          "speaker": "TOM",
+          "text": "Yes, they offer different kinds of practical support.",
+          "start": 68.27,
+          "end": 71.19
+        },
+        {
+          "speaker": "TOM",
+          "text": "They realize that carers sometimes need time for all the other responsibilities they have apart from the person they're caring for, and also that they sometimes need a break.",
+          "start": 71.83,
+          "end": 80.73,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "uh Absolutely.",
+          "start": 81.41,
+          "end": 82.17
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Ok, so tell me more.",
+          "start": 83.85,
+          "end": 86.05
+        },
+        {
+          "speaker": "CAROL",
+          "text": "How do I go about getting this support?",
+          "start": 86.72,
+          "end": 88.8
+        },
+        {
+          "speaker": "TOM",
+          "text": "Well, you'd have to have an assessment of your mother's needs.",
+          "start": 89.6,
+          "end": 92.2
+        },
+        {
+          "speaker": "TOM",
+          "text": "That means someone would come round and talk to you about the situation and what you need.",
+          "start": 92.72,
+          "end": 96.68
+        },
+        {
+          "speaker": "TOM",
+          "text": "So for a start, they'd want to know the amount of time you spend looking after your mother every day.",
+          "start": 97.34,
+          "end": 101.86,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "OK.",
+          "start": 102.1,
+          "end": 102.26
+        },
+        {
+          "speaker": "TOM",
+          "text": "Then they'll probably ask you what sorts of tasks you do for your mother during the day.",
+          "start": 103.14,
+          "end": 107.34
+        },
+        {
+          "speaker": "TOM",
+          "text": "Things like if she needs help with getting dressed, for example.",
+          "start": 108.0,
+          "end": 110.68
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Right, I help her with that, and also I help her get into the shower in the morning.",
+          "start": 111.2,
+          "end": 116.4,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Yes, that sort of thing.",
+          "start": 116.8,
+          "end": 117.96
+        },
+        {
+          "speaker": "TOM",
+          "text": "They'll probably ask you if you do the shopping for her, and help her at meal times, and whether she can cope using money.",
+          "start": 118.78,
+          "end": 125.18,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Yes, that's becoming a bit of a problem.",
+          "start": 126.18,
+          "end": 128.42
+        },
+        {
+          "speaker": "CAROL",
+          "text": "She used to be very good at it, but uh not anymore.",
+          "start": 129.08,
+          "end": 132.4
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 5 to 10.",
+          "start": 136.07,
+          "end": 142.03
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 5 to 10.",
+          "start": 172.52,
+          "end": 175.8
+        },
+        {
+          "speaker": "TOM",
+          "text": "And be ready to tell them about anything you find particularly difficult about caring for your mother.",
+          "start": 179.35,
+          "end": 184.15
+        },
+        {
+          "speaker": "CAROL",
+          "text": "So recently, I've noticed she started to have quite bad problems with her memory.",
+          "start": 185.11,
+          "end": 190.39,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "If I wasn't there, I think she'd forget to eat for example, and often she doesn't seem quite sure what day it is.",
+          "start": 191.51,
+          "end": 199.19
+        },
+        {
+          "speaker": "TOM",
+          "text": "Yes, tell them about that.",
+          "start": 199.71,
+          "end": 201.11
+        },
+        {
+          "speaker": "TOM",
+          "text": "And are there any physical difficulties you have caring for her?",
+          "start": 201.91,
+          "end": 204.94
+        },
+        {
+          "speaker": "TOM",
+          "text": "Lifting her for example?",
+          "start": 205.66,
+          "end": 206.7,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Yes, she's quite heavy, and I'm afraid of hurting my back.",
+          "start": 207.7,
+          "end": 212.38
+        },
+        {
+          "speaker": "CAROL",
+          "text": "I'd be in real trouble if that happened.",
+          "start": 213.15,
+          "end": 214.83
+        },
+        {
+          "speaker": "TOM",
+          "text": "They can give you advice about that, and also about how to avoid the possibility of your mom having a fall.",
+          "start": 215.71,
+          "end": 221.11,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Great.",
+          "start": 221.75,
+          "end": 221.99
+        },
+        {
+          "speaker": "CAROL",
+          "text": "So once they've done this assessment, if I'm eligible, uh what happens next?",
+          "start": 223.11,
+          "end": 228.79
+        },
+        {
+          "speaker": "TOM",
+          "text": "Well, they might support you financially, so they might help you with transport costs, like if you have to get a taxi to take your mother for an appointment for example.",
+          "start": 229.59,
+          "end": 238.31,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "I usually drive her myself, actually.",
+          "start": 238.86,
+          "end": 240.9
+        },
+        {
+          "speaker": "CAROL",
+          "text": "So could I claim for the petrol?",
+          "start": 241.78,
+          "end": 244.22
+        },
+        {
+          "speaker": "TOM",
+          "text": "You could, and you can claim for the insurance too.",
+          "start": 244.38,
+          "end": 247.3,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Oh, right.",
+          "start": 247.66,
+          "end": 248.3
+        },
+        {
+          "speaker": "TOM",
+          "text": "And if you need help with the housework, they can arrange for someone to come along once or twice a week.",
+          "start": 248.7,
+          "end": 253.66
+        },
+        {
+          "speaker": "TOM",
+          "text": "And one other thing, I hope you don't mind me saying this, but it's important you look after yourself, and it seems to me you're under quite a bit of stress.",
+          "start": 254.24,
+          "end": 262.4,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "CAROL",
+          "text": "I am, yes.",
+          "start": 263.0,
+          "end": 264.04
+        },
+        {
+          "speaker": "TOM",
+          "text": "Well tell the council, because they may be able to give you some advice on how to minimize it.",
+          "start": 264.48,
+          "end": 269.66
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Really?",
+          "start": 270.3,
+          "end": 270.5
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Though, actually, I feel so much better having talked to you.",
+          "start": 272.1,
+          "end": 276.42
+        },
+        {
+          "speaker": "CAROL",
+          "text": "I'll get in touch with the council straight away.",
+          "start": 277.21,
+          "end": 279.65
+        },
+        {
+          "speaker": "CAROL",
+          "text": "Now, shall we go for coffee or some?",
+          "start": 280.53,
+          "end": 282.69
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 286.05,
+          "end": 287.81
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 1.",
+          "start": 288.65,
+          "end": 292.65
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Help for carers</h4>\n<ul>\n<li>Local councils can arrange practical support to help those caring for elderly people at home.</li>\n<li>time for other responsibilitiesa [[1]]                      </li>\n</ul>\n<p><strong>Assessment of mother's needs</strong></p>\n<ul>\n<li>how much [[2]] the caring involveshelp with dressing        helping her have a [[3]]shopping                  helping with meals        dealing with [[4]]      loss of [[5]]     [[6]] her         preventing a [[7]]</li>\n</ul>\n<p><strong>Types of support that may be offered to carers</strong></p>\n<ul>\n<li>transport costs, e.g. cost of a [[8]]</li>\n<li>car-related costs, e.g. fuel and [[9]]</li>\n<li>help with housework</li>\n<li>help to reduce [[10]]</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "break",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "break"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "time",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "time"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "shower",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "shower"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "money",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "money"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "memory",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "memory"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "lifting",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Lifting"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "fall",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "fall"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "taxi",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "taxi"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "insurance",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "insurance"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "stress",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "stress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-2-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t2l2.mp3",
+      "audio_duration": 426.161633,
+      "transcript": "Elmleigh Town Council Volunteer Scheme Introduction\n\nANNOUNCER: Part 2. You will hear a man who works for Elmleigh Town Council talking to some people who want to join the small town's volunteer scheme. First, you have some time to look at questions 11 to 16. Now listen carefully and answer questions 11 to 16.\n\nSTEVE WAINWRIGHT: Good morning everyone. I'm Steve Wainwright from Elmleigh Town Council, and I organize the town's volunteer scheme. I'm delighted you're all interested in joining the scheme. Our volunteers help to create a sense of community among the many people who live in our historic town of Elmleigh, and make residents and visitors feel welcome at local events. At first, I'll mention just a few of the activities that volunteers carry out. One is to walk around the town center streets wearing our volunteer T-shirt. {{Tourists often ask how to get to a particular shop, and they might also be grateful for recommendations about what to visit.}}[[11]] The town holds a large number of concerts each year, and part of the volunteers' role is to get everyone in the audience to the right place as smoothly as possible. {{You'd be surprised how many people buy tickets then don't check them, and head for the wrong section of the hall.}}[[12]] Volunteers may get involved with community groups. {{Such as sports clubs or gardeners' associations, here the volunteers talk about how groups can help each other.}}[[13]] For instance, a writing group might want to travel to another town to hear a talk by a well known author, but may not know that another club has a coach they could travel in. The town produces a monthly magazine, and anyone who lives in the town can send in articles. It's free to residents, and is paid for by local businesses. That's the responsibility of the council's advertising department. {{We depend on volunteers though, to find out what people think of events they've attended, and any suggestions they have for the future.}}[[14]] The volunteers then send a summary to the editors. There are a number of clubs for retired people, and every year, the council arranges lunch for all the members. The volunteers welcome the guests. {{And when everyone's sitting down and relaxing after the meal, some volunteers put on a show, usually around half an hour of songs and short plays.}}[[15]] The club members really welcome the chance to chat to the volunteers at these events. {{The town council has a website of course, and volunteers are asked to help by making sure residents know about it.}}[[16]] It's updated every day with information about future activities. And we want as many people as possible to use it.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 17 to 20. Now listen and answer questions 17 to 20.\n\nSTEVE WAINWRIGHT: Ok, now you know some of the things our volunteers do. I'll go on to some practical matters. As you probably know, the town arranges three major festivals every year, and they all depend on a large number of volunteers. The Book Festival lasts three days. And uses several venues, which all need volunteers. More are needed for the music festival, because that lasts a whole week, and even more help is required for the science festival. {{Even though it's only two days long, it involves quite a lot of venues though.}}[[17]] It's a good idea to help at the festival you're most interested in, because you can attend most of the events for free. We try to use volunteers who are flexible though, because some festival events are held outdoors, and the weather may affect the size of the audience, and even whether the event can take place. So there can be changes at short notice. {{What's essential though, is being able to get on well with other people, and also to deal with someone who's behaving badly.}}[[18]] As occasionally happens. Our plan is to get you all working in September, after a week's training starting on the 2nd. {{So we'll be timetabling you for duties the following week from the 9th onward.}}[[19]] Later, in the week beginning September 23rd, uh we have a chat with each of you to find out how you feel about being a volunteer, and what extra support you need. As a thank you to the volunteers, we arrange an annual event. In recent years, we've had a party in the town hall, and last year, a barbecue in Chamber Park. {{Our forthcoming event is a trip along the canal from here to Dewhurst and back.}}[[20]] It's on Saturday, September the 28th, and if you'd like to attend, you can sign up once you start work. Now, this is the volunteers' T-shirt...\n\nANNOUNCER: That is the end of part 2. You now have 30 seconds to check your answers to part two.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2.",
+          "start": 0.3,
+          "end": 0.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a man who works for Elmleigh Town Council talking to some people who want to join the small town's volunteer scheme.",
+          "start": 2.54,
+          "end": 11.66
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 16.",
+          "start": 13.02,
+          "end": 17.02
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 16.",
+          "start": 47.64,
+          "end": 51.72
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Good morning everyone.",
+          "start": 55.51,
+          "end": 56.71
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "I'm Steve Wainwright from Elmleigh Town Council, and I organize the town's volunteer scheme.",
+          "start": 57.23,
+          "end": 63.51
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "I'm delighted you're all interested in joining the scheme.",
+          "start": 64.31,
+          "end": 67.43
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Our volunteers help to create a sense of community among the many people who live in our historic town of Elmleigh, and make residents and visitors feel welcome at local events.",
+          "start": 68.36,
+          "end": 79.36
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "At first, I'll mention just a few of the activities that volunteers carry out.",
+          "start": 80.73,
+          "end": 85.61
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "One is to walk around the town center streets wearing our volunteer T-shirt.",
+          "start": 86.37,
+          "end": 91.53
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Tourists often ask how to get to a particular shop, and they might also be grateful for recommendations about what to visit.",
+          "start": 92.58,
+          "end": 99.66,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "The town holds a large number of concerts each year, and part of the volunteers' role is to get everyone in the audience to the right place as smoothly as possible.",
+          "start": 101.12,
+          "end": 111.27,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "You'd be surprised how many people buy tickets then don't check them, and head for the wrong section of the hall.",
+          "start": 112.36,
+          "end": 118.48,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Volunteers may get involved with community groups.",
+          "start": 119.64,
+          "end": 123.2
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Such as sports clubs or gardeners' associations, here the volunteers talk about how groups can help each other.",
+          "start": 123.67,
+          "end": 132.058,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "For instance, a writing group might want to travel to another town to hear a talk by a well known author, but may not know that another club has a coach they could travel in.",
+          "start": 132.058,
+          "end": 143.39
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "The town produces a monthly magazine, and anyone who lives in the town can send in articles.",
+          "start": 145.0,
+          "end": 150.87
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "It's free to residents, and is paid for by local businesses.",
+          "start": 151.63,
+          "end": 155.35
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "That's the responsibility of the council's advertising department.",
+          "start": 156.06,
+          "end": 159.1
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "We depend on volunteers though, to find out what people think of events they've attended, and any suggestions they have for the future.",
+          "start": 160.83,
+          "end": 168.71,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "The volunteers then send a summary to the editors.",
+          "start": 169.47,
+          "end": 172.39
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "There are a number of clubs for retired people, and every year, the council arranges lunch for all the members.",
+          "start": 174.11,
+          "end": 181.47
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "The volunteers welcome the guests.",
+          "start": 182.39,
+          "end": 184.15
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "And when everyone's sitting down and relaxing after the meal, some volunteers put on a show, usually around half an hour of songs and short plays.",
+          "start": 184.59,
+          "end": 193.9,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "The club members really welcome the chance to chat to the volunteers at these events.",
+          "start": 194.71,
+          "end": 199.02
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "The town council has a website of course, and volunteers are asked to help by making sure residents know about it.",
+          "start": 200.65,
+          "end": 207.72,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "It's updated every day with information about future activities.",
+          "start": 208.32,
+          "end": 211.96
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "And we want as many people as possible to use it.",
+          "start": 212.59,
+          "end": 215.59
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
+          "start": 219.34,
+          "end": 225.06
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 17 to 20.",
+          "start": 255.81,
+          "end": 259.25
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Ok, now you know some of the things our volunteers do.",
+          "start": 263.15,
+          "end": 266.91
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "I'll go on to some practical matters.",
+          "start": 267.39,
+          "end": 269.27
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "As you probably know, the town arranges three major festivals every year, and they all depend on a large number of volunteers.",
+          "start": 270.99,
+          "end": 278.86
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "The Book Festival lasts three days.",
+          "start": 279.54,
+          "end": 281.62
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "And uses several venues, which all need volunteers.",
+          "start": 282.41,
+          "end": 285.16
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "More are needed for the music festival, because that lasts a whole week, and even more help is required for the science festival.",
+          "start": 285.96,
+          "end": 292.68,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Even though it's only two days long, it involves quite a lot of venues though.",
+          "start": 293.25,
+          "end": 297.69,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "It's a good idea to help at the festival you're most interested in, because you can attend most of the events for free.",
+          "start": 299.18,
+          "end": 305.62
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "We try to use volunteers who are flexible though, because some festival events are held outdoors, and the weather may affect the size of the audience, and even whether the event can take place.",
+          "start": 307.17,
+          "end": 317.61
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "So there can be changes at short notice.",
+          "start": 318.18,
+          "end": 320.42
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "What's essential though, is being able to get on well with other people, and also to deal with someone who's behaving badly.",
+          "start": 321.66,
+          "end": 329.62,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "As occasionally happens.",
+          "start": 330.44,
+          "end": 332.0
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Our plan is to get you all working in September, after a week's training starting on the 2nd.",
+          "start": 333.64,
+          "end": 339.44
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "So we'll be timetabling you for duties the following week from the 9th onward.",
+          "start": 340.24,
+          "end": 344.8,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Later, in the week beginning September 23rd, uh we have a chat with each of you to find out how you feel about being a volunteer, and what extra support you need.",
+          "start": 345.92,
+          "end": 355.72
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "As a thank you to the volunteers, we arrange an annual event.",
+          "start": 357.16,
+          "end": 360.56
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "In recent years, we've had a party in the town hall, and last year, a barbecue in Chamber Park.",
+          "start": 362.37,
+          "end": 368.89
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Our forthcoming event is a trip along the canal from here to Dewhurst and back.",
+          "start": 369.73,
+          "end": 374.37,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "It's on Saturday, September the 28th, and if you'd like to attend, you can sign up once you start work.",
+          "start": 375.02,
+          "end": 380.86
+        },
+        {
+          "speaker": "STEVE WAINWRIGHT",
+          "text": "Now, this is the volunteers' T-shirt...",
+          "start": 381.78,
+          "end": 385.38
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 389.08,
+          "end": 390.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part two.",
+          "start": 391.52,
+          "end": 395.6
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "matching_information",
+          "question_range": "11-16",
+          "instructions": "What is the role of the volunteers in each of the following activities?\nRole of volunteers\nChoose the correct letter, A–I, next to Questions 11–16.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "providing entertainment"
+            },
+            {
+              "letter": "B",
+              "text": "providing publicity about a council service"
+            },
+            {
+              "letter": "C",
+              "text": "contacting local businesses"
+            },
+            {
+              "letter": "D",
+              "text": "giving advice to visitors"
+            },
+            {
+              "letter": "E",
+              "text": "collecting feedback on events"
+            },
+            {
+              "letter": "F",
+              "text": "selling tickets"
+            },
+            {
+              "letter": "G",
+              "text": "introducing guest speakers at an event"
+            },
+            {
+              "letter": "H",
+              "text": "encouraging cooperation between local organisations"
+            },
+            {
+              "letter": "I",
+              "text": "helping people find their seats"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "walking around the town centre",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Tourists often ask how to get to a particular shop, and they might also be grateful for recommendations about what to visit."
+            },
+            {
+              "number": 12,
+              "text": "helping at concerts",
+              "answer": "I",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "You'd be surprised how many people buy tickets then don't check them, and head for the wrong section of the hall."
+            },
+            {
+              "number": 13,
+              "text": "getting involved with community groups",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Such as sports clubs or gardeners' associations, here the volunteers talk about how groups can help each other."
+            },
+            {
+              "number": 14,
+              "text": "helping with a magazine",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We depend on volunteers though, to find out what people think of events they've attended, and any suggestions they have for the future."
+            },
+            {
+              "number": 15,
+              "text": "participating at lunches for retired people",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And when everyone's sitting down and relaxing after the meal, some volunteers put on a show, usually around half an hour of songs and short plays."
+            },
+            {
+              "number": 16,
+              "text": "helping with the website",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The town council has a website of course, and volunteers are asked to help by making sure residents know about it."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_single",
+          "question_range": "17-20",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 17,
+              "text": "Which event requires the largest number of volunteers?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the music festival"
+                },
+                {
+                  "letter": "B",
+                  "text": "the science festival"
+                },
+                {
+                  "letter": "C",
+                  "text": "the book festival"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Even though it's only two days long, it involves quite a lot of venues though."
+            },
+            {
+              "number": 18,
+              "text": "What is the most important requirement for volunteers at the festivals?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "interpersonal skills"
+                },
+                {
+                  "letter": "B",
+                  "text": "personal interest in the event"
+                },
+                {
+                  "letter": "C",
+                  "text": "flexibility"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "What's essential though, is being able to get on well with other people, and also to deal with someone who's behaving badly."
+            },
+            {
+              "number": 19,
+              "text": "New volunteers will start working in the week beginning",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "2 September."
+                },
+                {
+                  "letter": "B",
+                  "text": "9 September."
+                },
+                {
+                  "letter": "C",
+                  "text": "23 September."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So we'll be timetabling you for duties the following week from the 9th onward."
+            },
+            {
+              "number": 20,
+              "text": "What is the next annual event for volunteers?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a boat trip"
+                },
+                {
+                  "letter": "B",
+                  "text": "a barbecue"
+                },
+                {
+                  "letter": "C",
+                  "text": "a party"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Our forthcoming event is a trip along the canal from here to Dewhurst and back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-2-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t2l3.mp3",
+      "audio_duration": 391.88898,
+      "transcript": "Rosie and Colin's Discussion on Human Geography Assignment\n\nANNOUNCER: Part 3. You will hear two students called Rosie and Colin discussing their human Geography assignment. First, you have some time to look at questions 21 to 25. Now listen carefully and answer questions 21 to 25.\n\nROSIE: Colin, I'm really struggling to think of a topic for our human geography assignment.\n\nCOLIN: Me too, Rosie. I'll tell you what, let's think about the different aspects of human geography, and see if we can narrow the topic down a bit to help us decide.\n\nROSIE: OK. So one aspect is population. That would be all about population density and migration and so on, lots of facts and statistics, maybe a bit boring.\n\nCOLIN: {{Yeah, but quite straightforward to find on the internet.}}[[21]]\n\nROSIE: Suppose so, how about health? I'd never thought about the links between that and geography until Professor Lee gave us that lecture on cholera. How in the 19th century, a physician used street plans and plans of water supplies to find the source of a cholera epidemic.\n\nCOLIN: {{Yes, fascinating, wasn't it?}}[[22]] Or we could do something more general like economies.\n\nROSIE: So how financial and commercial factors are linked to the physical environment?\n\nCOLIN: Yeah.\n\nROSIE: I thought that had been taken off the syllabus for this year.\n\nCOLIN: Has it?\n\nROSIE: {{I'm not sure, but it might be best to avoid it.}}[[23]]\n\nCOLIN: Ok, maybe we could do something on culture. We had that lecture about culture and geography last week.\n\nROSIE: I didn't get much out of that. {{It was all so general, and the lecturer didn't give any useful examples.}}[[24]]\n\nCOLIN: Yeah, I hardly took any notes. It didn't seem worth it.\n\nROSIE: Me neither.\n\nCOLIN: We could focus on poverty, that's something that's a global problem.\n\nROSIE: {{The trouble is, Doctor Lee was saying, that you have to be careful with some of the figures relating to poverty - they're sometimes deliberately manipulated.}}[[25]]\n\nCOLIN: You mean the information gets changed for political reasons?\n\nROSIE: That sort of thing, yes.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 26 to 30. Now listen and answer questions 26 to 30.\n\nROSIE: So what are we gonna do our assignment on? I'll tell you what, one of the possibilities we haven't discussed is urbanization, and now over half the world's population lives in cities. That's really important.\n\nCOLIN: Ok, good idea, rosie. Let's do that.\n\nROSIE: I love living in a big city, but of course there are problems.\n\nCOLIN: Things like theft and robbery.\n\nROSIE: {{Yes, but where I come from that's linked to another more serious issue, which is that a lot of people don't have jobs.}}[[26]] That's getting worse and worse, and we also still have quite a lot of people who are homeless, though that's not quite so bad as it was.\n\nCOLIN: It'd be nice to talk about some positive developments, uh like some of the new developments on the outskirts of cities.\n\nROSIE: Yeah, they've opened some massive new shopping centers outside my city.\n\nCOLIN: Yeah, the same with mine. But it's meant a lot of the shops in the city center are closing down, but the outskirts are ideal for buildings that need a lot of space, like for conferences. {{They've opened a couple of big ones.}}[[27]]\n\nROSIE: Yes, we've got some too. It'd be nicer to have more facilities for things like football too, but that's not happening where I live.\n\nCOLIN: Same in my area.\n\nROSIE: We could include something about developing disused industrial sites. It seems like a good idea, because you're not doing any harm to the natural environment.\n\nCOLIN: Yeah, but aren't the buildings architecturally significant?\n\nROSIE: Not really. And what people forget is that they often used quite dangerous materials, chemicals and things, which haven't been properly cleared away, so the whole site has to be made safe.\n\nCOLIN: Hmm, that can't be cheap. {{And I bet it's often not budgeted for.}}[[28]]\n\nROSIE: You're right.\n\nCOLIN: Have you read about Masdar City?\n\nROSIE: In Abu Dhabi? Yes, it was designed to be a green city, wasn't it? {{That might be a good example of a city which set out to depend entirely on renewable energy.}}[[29]]\n\nCOLIN: Yes, we should say something about that. It was designed to be totally pedestrianized too, wasn't it? With the transport underground.\n\nROSIE: Yes, and they had big plans for recycling to reduce waste to the lowest possible level. But let's stick to talking about power sources.\n\nCOLIN: Then there's that ecotown in England, Greenhill Abbots. It set out to conform to the usual principles, sustainability and so on. A lot of people were against it at first. They said the plans were unrealistic. {{I'm not sure how far they've got with it.}}[[30]] um I'll check.\n\nROSIE: Right, so it looks as if we have a sort of plan, and we can work from that.\n\nANNOUNCER: That is the end of part 3. You now have 30 seconds to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3.",
+          "start": 0.32,
+          "end": 0.96
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear two students called Rosie and Colin discussing their human Geography assignment.",
+          "start": 2.62,
+          "end": 9.02
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 25.",
+          "start": 10.32,
+          "end": 14.64
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 25.",
+          "start": 40.5,
+          "end": 44.9
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Colin, I'm really struggling to think of a topic for our human geography assignment.",
+          "start": 49.06,
+          "end": 53.46
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Me too, Rosie.",
+          "start": 53.74,
+          "end": 54.66
+        },
+        {
+          "speaker": "COLIN",
+          "text": "I'll tell you what, let's think about the different aspects of human geography, and see if we can narrow the topic down a bit to help us decide.",
+          "start": 55.1,
+          "end": 63.26
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "OK.",
+          "start": 63.58,
+          "end": 63.78
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "So one aspect is population. That would be all about population density and migration and so on, lots of facts and statistics, maybe a bit boring.",
+          "start": 64.44,
+          "end": 73.4,
+          "q_refs": [
+            21
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yeah, but quite straightforward to find on the internet.",
+          "start": 73.84,
+          "end": 76.92,
+          "q_refs": [
+            21
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Suppose so, how about health?",
+          "start": 77.61,
+          "end": 79.53
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I'd never thought about the links between that and geography until Professor Lee gave us that lecture on cholera.",
+          "start": 80.41,
+          "end": 85.61,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "How in the 19th century, a physician used street plans and plans of water supplies to find the source of a cholera epidemic.",
+          "start": 86.09,
+          "end": 93.17,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yes, fascinating, wasn't it?",
+          "start": 93.49,
+          "end": 95.21,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Or we could do something more general like economies.",
+          "start": 96.03,
+          "end": 99.63
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "So how financial and commercial factors are linked to the physical environment?",
+          "start": 100.07,
+          "end": 103.873
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yeah.",
+          "start": 103.873,
+          "end": 104.19
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I thought that had been taken off the syllabus for this year.",
+          "start": 104.71,
+          "end": 106.95,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Has it?",
+          "start": 107.39,
+          "end": 107.79
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I'm not sure, but it might be best to avoid it.",
+          "start": 108.11,
+          "end": 110.71,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Ok, maybe we could do something on culture.",
+          "start": 110.99,
+          "end": 114.55
+        },
+        {
+          "speaker": "COLIN",
+          "text": "We had that lecture about culture and geography last week.",
+          "start": 115.07,
+          "end": 118.71
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I didn't get much out of that.",
+          "start": 119.07,
+          "end": 120.47,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "It was all so general, and the lecturer didn't give any useful examples.",
+          "start": 120.93,
+          "end": 124.69,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yeah, I hardly took any notes.",
+          "start": 125.13,
+          "end": 127.09
+        },
+        {
+          "speaker": "COLIN",
+          "text": "It didn't seem worth it.",
+          "start": 127.41,
+          "end": 128.53
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Me neither.",
+          "start": 128.77,
+          "end": 129.13
+        },
+        {
+          "speaker": "COLIN",
+          "text": "We could focus on poverty, that's something that's a global problem.",
+          "start": 129.77,
+          "end": 134.01
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "The trouble is, Doctor Lee was saying, that you have to be careful with some of the figures relating to poverty - they're sometimes deliberately manipulated.",
+          "start": 134.13,
+          "end": 141.5,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "You mean the information gets changed for political reasons?",
+          "start": 142.1,
+          "end": 145.54
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "That sort of thing, yes.",
+          "start": 145.9,
+          "end": 146.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+          "start": 150.79,
+          "end": 156.83
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 26 to 30.",
+          "start": 192.29,
+          "end": 195.81
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "So what are we gonna do our assignment on?",
+          "start": 199.49,
+          "end": 201.45
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I'll tell you what, one of the possibilities we haven't discussed is urbanization, and now over half the world's population lives in cities.",
+          "start": 202.09,
+          "end": 209.97
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "That's really important.",
+          "start": 210.61,
+          "end": 211.29
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Ok, good idea, rosie.",
+          "start": 212.17,
+          "end": 213.61
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Let's do that.",
+          "start": 214.01,
+          "end": 214.73
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I love living in a big city, but of course there are problems.",
+          "start": 214.97,
+          "end": 217.89
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Things like theft and robbery.",
+          "start": 218.37,
+          "end": 220.21
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Yes, but where I come from that's linked to another more serious issue, which is that a lot of people don't have jobs.",
+          "start": 220.61,
+          "end": 227.06,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "That's getting worse and worse, and we also still have quite a lot of people who are homeless, though that's not quite so bad as it was.",
+          "start": 227.66,
+          "end": 234.58
+        },
+        {
+          "speaker": "COLIN",
+          "text": "It'd be nice to talk about some positive developments, uh like some of the new developments on the outskirts of cities.",
+          "start": 235.08,
+          "end": 242.04
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Yeah, they've opened some massive new shopping centers outside my city.",
+          "start": 242.48,
+          "end": 245.8
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yeah, the same with mine.",
+          "start": 246.36,
+          "end": 247.4
+        },
+        {
+          "speaker": "COLIN",
+          "text": "But it's meant a lot of the shops in the city center are closing down, but the outskirts are ideal for buildings that need a lot of space, like for conferences.",
+          "start": 247.96,
+          "end": 257.68,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "They've opened a couple of big ones.",
+          "start": 258.35,
+          "end": 259.71,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Yes, we've got some too.",
+          "start": 260.11,
+          "end": 261.47
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "It'd be nicer to have more facilities for things like football too, but that's not happening where I live.",
+          "start": 262.23,
+          "end": 267.59
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Same in my area.",
+          "start": 267.99,
+          "end": 268.91
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "We could include something about developing disused industrial sites.",
+          "start": 269.57,
+          "end": 273.09
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "It seems like a good idea, because you're not doing any harm to the natural environment.",
+          "start": 273.61,
+          "end": 277.89
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yeah, but aren't the buildings architecturally significant?",
+          "start": 278.33,
+          "end": 281.85
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Not really.",
+          "start": 282.41,
+          "end": 282.85
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "And what people forget is that they often used quite dangerous materials, chemicals and things, which haven't been properly cleared away, so the whole site has to be made safe.",
+          "start": 283.62,
+          "end": 292.9,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Hmm, that can't be cheap.",
+          "start": 293.46,
+          "end": 295.1,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "And I bet it's often not budgeted for.",
+          "start": 295.39,
+          "end": 297.26,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "You're right.",
+          "start": 297.5,
+          "end": 297.9
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Have you read about Masdar City?",
+          "start": 298.54,
+          "end": 300.513
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "In Abu Dhabi?",
+          "start": 300.513,
+          "end": 301.5
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Yes, it was designed to be a green city, wasn't it?",
+          "start": 301.98,
+          "end": 305.1
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "That might be a good example of a city which set out to depend entirely on renewable energy.",
+          "start": 305.95,
+          "end": 310.55,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Yes, we should say something about that.",
+          "start": 310.99,
+          "end": 313.27
+        },
+        {
+          "speaker": "COLIN",
+          "text": "It was designed to be totally pedestrianized too, wasn't it?",
+          "start": 313.87,
+          "end": 317.79
+        },
+        {
+          "speaker": "COLIN",
+          "text": "With the transport underground.",
+          "start": 318.26,
+          "end": 319.66
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Yes, and they had big plans for recycling to reduce waste to the lowest possible level.",
+          "start": 320.22,
+          "end": 324.9
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "But let's stick to talking about power sources.",
+          "start": 325.7,
+          "end": 327.74
+        },
+        {
+          "speaker": "COLIN",
+          "text": "Then there's that ecotown in England, Greenhill Abbots.",
+          "start": 328.52,
+          "end": 332.16
+        },
+        {
+          "speaker": "COLIN",
+          "text": "It set out to conform to the usual principles, sustainability and so on.",
+          "start": 332.68,
+          "end": 337.6
+        },
+        {
+          "speaker": "COLIN",
+          "text": "A lot of people were against it at first.",
+          "start": 338.08,
+          "end": 340.4
+        },
+        {
+          "speaker": "COLIN",
+          "text": "They said the plans were unrealistic.",
+          "start": 340.88,
+          "end": 342.76
+        },
+        {
+          "speaker": "COLIN",
+          "text": "I'm not sure how far they've got with it.",
+          "start": 343.51,
+          "end": 346.03,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "COLIN",
+          "text": "um I'll check.",
+          "start": 346.43,
+          "end": 347.39
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Right, so it looks as if we have a sort of plan, and we can work from that.",
+          "start": 347.71,
+          "end": 351.55
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 354.91,
+          "end": 356.51
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 3.",
+          "start": 357.43,
+          "end": 361.39
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g4",
+          "type": "matching_information",
+          "question_range": "21-25",
+          "instructions": "What is Rosie and Colin's opinion about each of the following aspects of human geography?\nOpinions\nChoose the correct letter, A–G, next to Questions 21–25.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "The information given about this was too vague."
+            },
+            {
+              "letter": "B",
+              "text": "This may not be relevant to their course."
+            },
+            {
+              "letter": "C",
+              "text": "This will involve only a small number of statistics."
+            },
+            {
+              "letter": "D",
+              "text": "It will be easy to find facts about this."
+            },
+            {
+              "letter": "E",
+              "text": "The facts about this may not be reliable."
+            },
+            {
+              "letter": "F",
+              "text": "No useful research has been done on this."
+            },
+            {
+              "letter": "G",
+              "text": "The information provided about this was interesting."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "Population",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yeah, but quite straightforward to find on the internet."
+            },
+            {
+              "number": 22,
+              "text": "Health",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, fascinating, wasn't it?"
+            },
+            {
+              "number": 23,
+              "text": "Economies",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I'm not sure, but it might be best to avoid it."
+            },
+            {
+              "number": 24,
+              "text": "Culture",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It was all so general, and the lecturer didn't give any useful examples."
+            },
+            {
+              "number": 25,
+              "text": "Poverty",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The trouble is, Doctor Lee was saying, that you have to be careful with some of the figures relating to poverty - they're sometimes deliberately manipulated."
+            }
+          ]
+        },
+        {
+          "group_id": "g5",
+          "type": "mcq_single",
+          "question_range": "26-30",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 26,
+              "text": "Rosie says that in her own city the main problem is",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "crime."
+                },
+                {
+                  "letter": "B",
+                  "text": "housing."
+                },
+                {
+                  "letter": "C",
+                  "text": "unemployment."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, but where I come from that's linked to another more serious issue, which is that a lot of people don't have jobs."
+            },
+            {
+              "number": 27,
+              "text": "What recent additions to the outskirts of their cities are both students happy about?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "conference centres"
+                },
+                {
+                  "letter": "B",
+                  "text": "sports centres"
+                },
+                {
+                  "letter": "C",
+                  "text": "retail centres"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They've opened a couple of big ones."
+            },
+            {
+              "number": 28,
+              "text": "The students agree that developing disused industrial sites may",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "have unexpected costs."
+                },
+                {
+                  "letter": "B",
+                  "text": "damage the urban environment."
+                },
+                {
+                  "letter": "C",
+                  "text": "destroy valuable historical buildings."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And I bet it's often not budgeted for."
+            },
+            {
+              "number": 29,
+              "text": "The students will mention Masdar City as an example of an attempt to achieve",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "daily collections for waste recycling."
+                },
+                {
+                  "letter": "B",
+                  "text": "sustainable energy use."
+                },
+                {
+                  "letter": "C",
+                  "text": "free transport for everyone."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "That might be a good example of a city which set out to depend entirely on renewable energy."
+            },
+            {
+              "number": 30,
+              "text": "When discussing the ecotown of Greenhill Abbots, Colin is uncertain about",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "what its objectives were."
+                },
+                {
+                  "letter": "B",
+                  "text": "why there was opposition to it."
+                },
+                {
+                  "letter": "C",
+                  "text": "how much of it has actually been built."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I'm not sure how far they've got with it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-2-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t2l4.mp3",
+      "audio_duration": 531.351746,
+      "transcript": "Food Fashions and Marketing Campaigns\n\nANNOUNCER: Part 4. You will hear part of a food science lecture on fashions in food. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: There are trends in food, much as there are trends in clothing. Interest in food fashions has risen rapidly since the birth of the smartphone when people first began taking {{photos}}[[31]] of their food and instantly sharing them with their friends. The food industry in the UK in particular is obsessed with finding and exploiting the next big food trend. Marketers aim to create a huge demand for a food item which was previously unknown or not needed. One of the most effective ways of promoting a new food product is by using social media influencers as brand ambassadors. In return for free samples, many influencers will post content about a product. Although there are influencers with hundreds of thousands of followers who can command large fees for their services. Companies which sell {{vegan}}[[32]] produce were pioneers in being able to increase sales really quickly in this way. For a food item to become really popular, it has to be readily available. So supermarkets have a role to play in creating a new food trend. They have dedicated teams closely following which new products or ingredients are trending on social media, and are particularly interested in what well known {{chefs}}[[33]] are putting on their menus. I'd like to look at a few examples of marketing campaigns which were really successful in launching a new fashion trend. Starting in the 1990s with the avocado. A British PR company was hired to raise its profile and stimulate demand. They paid for a group of {{journalists}}[[34]] to travel out to South Africa to meet avocado farmers. Articles written following this visit helped to educate the British public about the avocado. Which at this time was certainly not the daily staple it's since become. Advertisements were designed to promote the avocado as a superfood, rich in nutrients, and therefore beneficial for {{health}}[[35]]. Avocados became hugely fashionable, and within a few years, UK avocado sales had grown from 13 million pounds annually. To around 150 million, making it one of the most successful fresh produce campaigns in UK history. Oat milk is a recent example of a new product which became fashionable very quickly. Now, there are many brands available. But one company which had early success was the Swedish brand Oatly. They attracted a lot of attention with a media campaign which used provocation. As a way of getting their message across effectively. The fact that this campaign aggravated competitors producing milk from dairy cows was seen as a plus. As it helped to make oat milk seem cool. In the USA, the brand decided against a big retail launch, in favor of getting the product into {{coffee}}[[36]] chains, which removed the need for a big advertising budget. This proved far more effective than offering samples in supermarkets. Oat milk had an advantage over other alternative milk products such as almond milk. Many consumers prefer it, because it has less of an impact on the {{environment}}[[37]]. It requires significantly less water to produce than other alternative milk products, and it also has a relatively low carbon footprint. Norwegian skrei, a rarely available seasonal fish delicacy, otherwise known as Arctic cod, is now found on the menus of Michelin starred restaurants throughout Europe. The demand for skrei has been used by a food marketing agency to build the {{reputation}}[[38]] of Norway's fisheries in general. Marketing surveys have shown that a significant number of shoppers now associate Norway with excellent seafood. Food trends can be considered a good thing in some ways, as they can benefit farmers and food producers enormously. The public can also be encouraged to buy things which are more sustainably produced, but ethical concerns have been raised about the effects a surge in demand can cause. Quinoa is a classic example. This plant is native to Peru, and when demand peaked some years ago, the {{price}}[[39]] soared. Making it unaffordable for local people. While the popularity of quinoa has benefited farmers financially, there have been other negative consequences. As demand grew, farmers began working the land all year round, in order to produce more quinoa. One issue has been that the fertility of the {{soil}}[[40]] decreased dramatically, which could potentially lead to desertification in some areas. Another example would be the case of...\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4.",
+          "start": 0.29,
+          "end": 0.89
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear part of a food science lecture on fashions in food.",
+          "start": 2.52,
+          "end": 6.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 8.08,
+          "end": 12.44
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 78.12,
+          "end": 82.24
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There are trends in food, much as there are trends in clothing.",
+          "start": 86.16,
+          "end": 90.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Interest in food fashions has risen rapidly since the birth of the smartphone when people first began taking photos of their food and instantly sharing them with their friends.",
+          "start": 92.08,
+          "end": 106.248,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The food industry in the UK in particular is obsessed with finding and exploiting the next big food trend.",
+          "start": 106.248,
+          "end": 115.9
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Marketers aim to create a huge demand for a food item which was previously unknown or not needed.",
+          "start": 116.82,
+          "end": 124.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One of the most effective ways of promoting a new food product is by using social media influencers as brand ambassadors.",
+          "start": 126.37,
+          "end": 135.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In return for free samples, many influencers will post content about a product.",
+          "start": 136.55,
+          "end": 142.43
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Although there are influencers with hundreds of thousands of followers who can command large fees for their services.",
+          "start": 143.15,
+          "end": 150.51
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Companies which sell vegan produce were pioneers in being able to increase sales really quickly in this way.",
+          "start": 151.87,
+          "end": 159.79,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For a food item to become really popular, it has to be readily available.",
+          "start": 161.67,
+          "end": 166.71
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So supermarkets have a role to play in creating a new food trend.",
+          "start": 167.27,
+          "end": 172.27
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They have dedicated teams closely following which new products or ingredients are trending on social media, and are particularly interested in what well known chefs are putting on their menus.",
+          "start": 173.3,
+          "end": 187.26,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I'd like to look at a few examples of marketing campaigns which were really successful in launching a new fashion trend.",
+          "start": 192.76,
+          "end": 201.48
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Starting in the 1990s with the avocado.",
+          "start": 202.75,
+          "end": 206.03
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A British PR company was hired to raise its profile and stimulate demand.",
+          "start": 206.91,
+          "end": 212.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They paid for a group of journalists to travel out to South Africa to meet avocado farmers.",
+          "start": 213.7,
+          "end": 221.22,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Articles written following this visit helped to educate the British public about the avocado.",
+          "start": 222.54,
+          "end": 229.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Which at this time was certainly not the daily staple it's since become.",
+          "start": 229.75,
+          "end": 234.91
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Advertisements were designed to promote the avocado as a superfood, rich in nutrients, and therefore beneficial for health.",
+          "start": 236.68,
+          "end": 246.24,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Avocados became hugely fashionable, and within a few years, UK avocado sales had grown from 13 million pounds annually.",
+          "start": 247.62,
+          "end": 258.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "To around 150 million, making it one of the most successful fresh produce campaigns in UK history.",
+          "start": 258.959,
+          "end": 268.229
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Oat milk is a recent example of a new product which became fashionable very quickly.",
+          "start": 270.23,
+          "end": 276.19
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Now, there are many brands available.",
+          "start": 277.47,
+          "end": 279.99
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But one company which had early success was the Swedish brand Oatly.",
+          "start": 280.39,
+          "end": 285.94
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They attracted a lot of attention with a media campaign which used provocation.",
+          "start": 287.22,
+          "end": 292.58
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As a way of getting their message across effectively.",
+          "start": 293.29,
+          "end": 296.25
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The fact that this campaign aggravated competitors producing milk from dairy cows was seen as a plus.",
+          "start": 297.13,
+          "end": 306.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As it helped to make oat milk seem cool.",
+          "start": 306.56,
+          "end": 309.24
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In the USA, the brand decided against a big retail launch, in favor of getting the product into coffee chains, which removed the need for a big advertising budget.",
+          "start": 310.95,
+          "end": 324.03,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This proved far more effective than offering samples in supermarkets.",
+          "start": 325.02,
+          "end": 329.62
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Oat milk had an advantage over other alternative milk products such as almond milk.",
+          "start": 331.21,
+          "end": 337.41
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Many consumers prefer it, because it has less of an impact on the environment.",
+          "start": 338.41,
+          "end": 343.65,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It requires significantly less water to produce than other alternative milk products, and it also has a relatively low carbon footprint.",
+          "start": 344.74,
+          "end": 355.06
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Norwegian skrei, a rarely available seasonal fish delicacy, otherwise known as Arctic cod, is now found on the menus of Michelin starred restaurants throughout Europe.",
+          "start": 357.52,
+          "end": 370.695
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The demand for skrei has been used by a food marketing agency to build the reputation of Norway's fisheries in general.",
+          "start": 370.695,
+          "end": 380.41,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Marketing surveys have shown that a significant number of shoppers now associate Norway with excellent seafood.",
+          "start": 381.91,
+          "end": 389.67
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Food trends can be considered a good thing in some ways, as they can benefit farmers and food producers enormously.",
+          "start": 391.45,
+          "end": 400.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The public can also be encouraged to buy things which are more sustainably produced, but ethical concerns have been raised about the effects a surge in demand can cause.",
+          "start": 402.02,
+          "end": 414.42
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Quinoa is a classic example.",
+          "start": 415.79,
+          "end": 417.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This plant is native to Peru, and when demand peaked some years ago, the price soared.",
+          "start": 418.55,
+          "end": 425.87,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Making it unaffordable for local people.",
+          "start": 426.51,
+          "end": 428.79
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "While the popularity of quinoa has benefited farmers financially, there have been other negative consequences.",
+          "start": 430.38,
+          "end": 437.58
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As demand grew, farmers began working the land all year round, in order to produce more quinoa.",
+          "start": 438.66,
+          "end": 445.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One issue has been that the fertility of the soil decreased dramatically, which could potentially lead to desertification in some areas.",
+          "start": 447.29,
+          "end": 457.57,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Another example would be the case of...",
+          "start": 459.15,
+          "end": 463.15
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 463.15,
+          "end": 467.15
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 467.75,
+          "end": 471.35
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g6",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Developing food trends</h4>\n<ul>\n<li>The growth in interest in food fashions started with [[31]] of food being shared on social media.</li>\n<li>The UK food industry is constantly developing products which are new or different.</li>\n<li>Sales of [[32]] food brands have grown rapidly this way.</li>\n<li>Famous [[33]] are influential.</li>\n</ul>\n<p><strong>Marketing campaigns</strong></p>\n<ul>\n<li>[[34]] were invited to visit growers in South Africa.Advertising focused on its [[35]] benefits.          </li>\n<li>A Swedish brand's media campaign received publicity by upsetting competitors.Promotion in the USA through [[36]] shops reduced the need for advertising. It appealed to consumers who are concerned about the [[37]].                </li>\n<li>has helped strengthen the [[38]] of Norwegian seafood.</li>\n</ul>\n<p><strong>Ethical concerns</strong></p>\n<ul>\n<li>Its success led to an increase in its [[39]].        Overuse of resources resulted in poor quality [[40]].</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "photographs",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "photos",
+                "pictures"
+              ],
+              "answer_location": "photos"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "vegan",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "vegan"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "cooks",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "chefs"
+              ],
+              "answer_location": "chefs"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "Reporters",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "Journalists"
+              ],
+              "answer_location": "journalists"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "health",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "health"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "coffee",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "coffee"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "environment",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "environment"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "reputation",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "reputation"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "price",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "cost"
+              ],
+              "answer_location": "price"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "soil",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "soil"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

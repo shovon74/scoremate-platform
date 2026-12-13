@@ -1,0 +1,2431 @@
+{
+  "title": "Cambridge IELTS 21 Academic Listening Test 1",
+  "slug": "cambridge-ielts-21-academic-listening-test-1",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 21",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-1-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t1l1.mp3",
+      "audio_duration": 413.257125,
+      "transcript": "Sailing Club Course Enquiry\n\nANNOUNCER: Part one. You will hear a man phoning a sailing club to ask about learning to sail. First, you have some time to look at questions 1~6. Now listen carefully and answer questions 1~6.\n\nWOMAN: Hello, Oyster Bay Sailing Club. How can I help you?\n\nMAN: Oh, hi. I'd like to find out about sailing courses for beginners.\n\nWOMAN: No problem. Is it for yourself?\n\nMAN: Yes. I had a look online, but I'm not sure which course would be best.\n\nWOMAN: OK, well you might be interested in our taster days.\n\nMAN: Possibly.\n\nWOMAN: So these are for people who've never sailed before. It's basically an introduction to sailing, to find out whether you enjoy it and want to carry on with it.\n\nMAN: And how much is that?\n\nWOMAN: It's £120 for the day, but it's reduced to £110 each, if there are two of you.\n\nMAN: No, it would just be me.\n\nWOMAN: Oh, that's fine. You'd be in a small group, usually about eight people, but no more than {{ten}}[[1]], and everyone's always very friendly.\n\nMAN: And are there any other suitable courses?\n\nWOMAN: uh, The other option is the Level 1 course. These are two day weekend courses, and we run those all year round.\n\nMAN: OK, and what do you learn on that course?\n\nWOMAN: This is a mix of theory and practical skills, so you learn about things like the {{weather}}[[2]], which is obviously really important. And also the tides, as well as learning basic sailing skills. You go out into the harbour in special training dinghies for beginners. Two people in each dinghy, and an instructor. He or she will make sure you understand everything you need to know about {{safety}}[[3]].\n\nMAN: Sounds like hard work.\n\nWOMAN: Yes, but you'll have a lot of fun too.\n\nMAN: And the cost of that one is?\n\nWOMAN: £200, but it's a bit cheaper if you decide to join the club. There's a {{discount}}[[4]] for members.\n\nMAN: Well, I'm not sure about that yet.\n\nWOMAN: You've got plenty of time to decide.\n\nMAN: And Does the cost include everything?\n\nWOMAN: Yes, everything's included. And you also get a really good {{dictionary}}[[5]] explaining all the sailing terminology. A lot of people struggle with this at first. It's got lots of pictures, so I'm sure you'd find it really helpful. And on completion of the course You get a {{certificate}}[[6]]. Then you're ready to move on to the Level 2 course.\n\nMAN: Sounds good.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 7~10. Now listen and answer questions 7~10.\n\nWOMAN: I think that's all the info you need for now, just a couple of general things. For example, it's really important that you know how to swim.\n\nMAN: Yes, I'm pretty confident in the water.\n\nWOMAN: Great. The other thing I should tell you is that we provide wet suits and life jackets, but you need to bring swimming trunks and some old trainers.\n\nMAN: and a {{towel}}[[7]].\n\nWOMAN: yes, definitely. and you might want to bring your own toiletries, things like shampoo.\n\nMAN: ok. What about food and drink? Do I need to bring that? Or is there a {{cafe}}[[8]] at the club?\n\nWOMAN: Yes, you can get sandwiches, cakes and snacks there. Food's pretty reasonable.\n\nMAN: OK, good. Well, I think I'm interested in the Level 1 course, but I know absolutely nothing about sailing. So, is there anything I can do to prepare myself a bit?\n\nWOMAN: I recommend you watch some {{videos}}[[9]] we use for training. They're available online. I can send you the link. They'll give you an idea of what to expect.\n\nMAN: Perfect, thanks. That would be very helpful. Oh, and just one other thing. I'll be cycling to the club, and will need somewhere to put valuables. I'm just wondering if there are lockers for people to use.\n\nWOMAN: {{Yes, there are plenty in the changing rooms.}}[[10]]\n\nMAN: Great, OK, well, could you book me onto the...\n\nANNOUNCER: That is the end of part one. You now have one minute to check your answers to part one.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part one.",
+          "start": 1.92,
+          "end": 2.64
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a man phoning a sailing club to ask about learning to sail.",
+          "start": 3.68,
+          "end": 9.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1~6.",
+          "start": 10.68,
+          "end": 15.08
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1~6.",
+          "start": 55.62,
+          "end": 59.9
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Hello, Oyster Bay Sailing Club.",
+          "start": 63.78,
+          "end": 65.74
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "How can I help you?",
+          "start": 65.86,
+          "end": 66.86
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, hi.",
+          "start": 67.62,
+          "end": 68.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'd like to find out about sailing courses for beginners.",
+          "start": 68.1,
+          "end": 71.9
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "No problem.",
+          "start": 72.54,
+          "end": 73.14
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Is it for yourself?",
+          "start": 73.58,
+          "end": 74.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes.",
+          "start": 74.7,
+          "end": 75.3
+        },
+        {
+          "speaker": "MAN",
+          "text": "I had a look online, but I'm not sure which course would be best.",
+          "start": 76.02,
+          "end": 79.66
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, well you might be interested in our taster days.",
+          "start": 80.02,
+          "end": 84.42
+        },
+        {
+          "speaker": "MAN",
+          "text": "Possibly.",
+          "start": 84.86,
+          "end": 85.5
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So these are for people who've never sailed before.",
+          "start": 86.23,
+          "end": 88.99
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's basically an introduction to sailing, to find out whether you enjoy it and want to carry on with it.",
+          "start": 89.55,
+          "end": 95.83
+        },
+        {
+          "speaker": "MAN",
+          "text": "And how much is that?",
+          "start": 96.79,
+          "end": 97.71
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's £120 for the day, but it's reduced to £110 each, if there are two of you.",
+          "start": 98.31,
+          "end": 105.23
+        },
+        {
+          "speaker": "MAN",
+          "text": "No, it would just be me.",
+          "start": 105.51,
+          "end": 107.19
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, that's fine.",
+          "start": 107.67,
+          "end": 108.31
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "You'd be in a small group, usually about eight people, but no more than ten, and everyone's always very friendly.",
+          "start": 109.11,
+          "end": 116.75,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "And are there any other suitable courses?",
+          "start": 118.7,
+          "end": 120.86
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "uh, The other option is the Level 1 course.",
+          "start": 121.78,
+          "end": 124.7
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "These are two day weekend courses, and we run those all year round.",
+          "start": 125.22,
+          "end": 129.98
+        },
+        {
+          "speaker": "MAN",
+          "text": "OK, and what do you learn on that course?",
+          "start": 131.05,
+          "end": 133.77
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "This is a mix of theory and practical skills, so you learn about things like the weather, which is obviously really important.",
+          "start": 134.09,
+          "end": 143.37,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And also the tides, as well as learning basic sailing skills.",
+          "start": 144.47,
+          "end": 148.75
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "You go out into the harbour in special training dinghies for beginners.",
+          "start": 149.75,
+          "end": 154.71
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Two people in each dinghy, and an instructor.",
+          "start": 155.66,
+          "end": 158.5
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "He or she will make sure you understand everything you need to know about safety.",
+          "start": 159.42,
+          "end": 164.5,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sounds like hard work.",
+          "start": 165.5,
+          "end": 166.42
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yes, but you'll have a lot of fun too.",
+          "start": 166.74,
+          "end": 169.58
+        },
+        {
+          "speaker": "MAN",
+          "text": "And the cost of that one is?",
+          "start": 170.02,
+          "end": 172.22
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "£200, but it's a bit cheaper if you decide to join the club.",
+          "start": 172.94,
+          "end": 177.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "There's a discount for members.",
+          "start": 178.57,
+          "end": 179.85,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, I'm not sure about that yet.",
+          "start": 180.01,
+          "end": 182.49
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "You've got plenty of time to decide.",
+          "start": 183.13,
+          "end": 185.13
+        },
+        {
+          "speaker": "MAN",
+          "text": "And Does the cost include everything?",
+          "start": 185.37,
+          "end": 188.04
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yes, everything's included.",
+          "start": 188.4,
+          "end": 190.36
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And you also get a really good dictionary explaining all the sailing terminology.",
+          "start": 190.92,
+          "end": 197.16,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "A lot of people struggle with this at first.",
+          "start": 197.85,
+          "end": 200.29
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's got lots of pictures, so I'm sure you'd find it really helpful.",
+          "start": 201.01,
+          "end": 205.25
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And on completion of the course You get a certificate.",
+          "start": 205.85,
+          "end": 209.31,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Then you're ready to move on to the Level 2 course.",
+          "start": 209.87,
+          "end": 212.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sounds good.",
+          "start": 213.59,
+          "end": 214.07
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 7~10.",
+          "start": 217.8,
+          "end": 224.64
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 7~10.",
+          "start": 250.19,
+          "end": 253.59
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I think that's all the info you need for now, just a couple of general things.",
+          "start": 257.3,
+          "end": 262.54
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "For example, it's really important that you know how to swim.",
+          "start": 262.62,
+          "end": 267.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, I'm pretty confident in the water.",
+          "start": 268.39,
+          "end": 270.11
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Great.",
+          "start": 270.75,
+          "end": 270.87
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The other thing I should tell you is that we provide wet suits and life jackets, but you need to bring swimming trunks and some old trainers.",
+          "start": 271.55,
+          "end": 280.55
+        },
+        {
+          "speaker": "MAN",
+          "text": "and a towel.",
+          "start": 281.66,
+          "end": 282.1,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "yes, definitely.",
+          "start": 282.5,
+          "end": 283.22
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "and you might want to bring your own toiletries, things like shampoo.",
+          "start": 283.86,
+          "end": 288.02
+        },
+        {
+          "speaker": "MAN",
+          "text": "ok.",
+          "start": 288.66,
+          "end": 288.82
+        },
+        {
+          "speaker": "MAN",
+          "text": "What about food and drink?",
+          "start": 289.93,
+          "end": 291.25
+        },
+        {
+          "speaker": "MAN",
+          "text": "Do I need to bring that?",
+          "start": 291.69,
+          "end": 292.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "Or is there a cafe at the club?",
+          "start": 292.97,
+          "end": 294.89,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yes, you can get sandwiches, cakes and snacks there.",
+          "start": 295.53,
+          "end": 299.05
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Food's pretty reasonable.",
+          "start": 299.77,
+          "end": 300.89
+        },
+        {
+          "speaker": "MAN",
+          "text": "OK, good.",
+          "start": 301.69,
+          "end": 302.33
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, I think I'm interested in the Level 1 course, but I know absolutely nothing about sailing.",
+          "start": 302.61,
+          "end": 308.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "So, is there anything I can do to prepare myself a bit?",
+          "start": 309.37,
+          "end": 313.05
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I recommend you watch some videos we use for training.",
+          "start": 313.57,
+          "end": 316.69,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "They're available online.",
+          "start": 317.61,
+          "end": 318.89
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I can send you the link.",
+          "start": 319.53,
+          "end": 320.77
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "They'll give you an idea of what to expect.",
+          "start": 321.29,
+          "end": 323.29
+        },
+        {
+          "speaker": "MAN",
+          "text": "Perfect, thanks.",
+          "start": 324.0,
+          "end": 324.8
+        },
+        {
+          "speaker": "MAN",
+          "text": "That would be very helpful.",
+          "start": 325.12,
+          "end": 326.08
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, and just one other thing.",
+          "start": 326.48,
+          "end": 328.32
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'll be cycling to the club, and will need somewhere to put valuables.",
+          "start": 328.84,
+          "end": 332.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'm just wondering if there are lockers for people to use.",
+          "start": 332.76,
+          "end": 336.48
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yes, there are plenty in the changing rooms.",
+          "start": 337.18,
+          "end": 339.5,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Great, OK, well, could you book me onto the...",
+          "start": 339.58,
+          "end": 344.715
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part one.",
+          "start": 344.715,
+          "end": 348.71
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part one.",
+          "start": 349.51,
+          "end": 352.91
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "form_completion",
+          "question_range": "1-6",
+          "instructions": "Complete the table below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Oyster Bay Sailing Club Courses</h4>\n<table class=\"completion-table\">\n<tr><th>Name of course</th><th>What you learn</th><th>Cost</th><th>Other information</th></tr>\n<tr><td>Taster day</td><td>introduction to sailing</td><td>£120 if booking one place</td><td>small groups (max [[1]] people)</td></tr>\n<tr><td>Level 1</td><td><ul><li>basic theory e.g. understanding the [[2]] and tides</li><li>basic sailing skills including [[3]] information</li></ul></td><td><ul><li>£200</li><li>[[4]] available for club members</li><li>all inclusive (plus a useful [[5]])</li></ul></td><td>a [[6]] at the end of the course for all participants</td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "10",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "ten"
+              ],
+              "answer_location": "ten"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "weather",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "weather"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "safety",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "safety"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "discount",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "discount"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "dictionary",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "dictionary"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "certificate",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "certificate"
+            }
+          ]
+        },
+        {
+          "group_id": "g2",
+          "type": "note_completion",
+          "question_range": "7-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<p><strong>General information</strong></p>\n<ul>\n<li>Participants must be able to swim.</li>\n<li>Bring suitable clothing, a [[7]] and toiletries (e.g. shampoo).</li>\n<li>There is a [[8]] at the club.</li>\n<li>Online training [[9]] are recommended.</li>\n<li>[[10]] are available for course participants.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 7,
+              "text": "",
+              "answer": "towel",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "towel"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "cafe",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "café"
+              ],
+              "answer_location": "cafe"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "videos",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "videos"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "Lockers",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, there are plenty in the changing rooms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-1-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t1l2.mp3",
+      "audio_duration": 445.518313,
+      "transcript": "Becoming a Film Makeup Artist\n\nANNOUNCER: Part two. You will hear a woman giving advice on a podcast about how to become a makeup artist in the film industry. First, you have some time to look at questions 11~16. Now listen carefully, and answer questions 11~16.\n\nIan: Hello and welcome to the film making podcast. In this week's episode, Claire Lemarre talks to us about how to become a makeup artist. Claire's been working as a makeup artist in the industry for over 20 years, and has lots of useful advice about how to get started.\n\nClaire: Thanks, Ian. Well, before you can become a makeup artist on films, you have to spend about two years working as a makeup trainee. A good place to get your first job. Would be on a low budget short film. Of course, this means that you'll be working for free, but it's often worth it for the experience. {{Make sure your transport costs are covered.}}[[11]] And remember, there's very unlikely to be any catering provided, so bring plenty of food. If you're lucky, you might start out on a big budget film, where you'll get the most useful experience. On productions like this, makeup and hairstyling are separate departments. So you won't need to bring your curling tongs. {{But you're likely to get the opportunity to work with a range of age groups as well as different ethnicities.}}[[12]] Doing makeup for special effects is highly specialized, so don't expect to be offered any practical experience in that. One problem with working in the makeup department is that it's a high pressure environment. There are very few times when you'll be bored or have nothing to do. {{It can be stressful, but you'll see that the top makeup artists are very professional, even when they're having to work with directors who are impatient or unhappy with the makeup artist's work.}}[[13]] Follow your supervisor's lead, and try to remain calm at all times. I've worked with many very famous actors over the years. {{At first, I found it overwhelming and could hardly speak.}}[[14]] I was so in awe. That's preferable by the way. To becoming too excited and asking for selfies. Now meeting the talent is just a normal part of the job, and to be honest, most actors don't look that special without all the makeup. Every makeup trainee will need a makeup kit, which they'll be expected to have with them at all times. {{Just the essentials will do for the kinds of tasks you'll be given.}}[[15]] It won't be anything complicated. It's worth looking at what the other makeup artists have in their kits, but whatever you do, don't borrow anything without asking first. It's very important to build your portfolio. You should take photos of all the work you do, and ideally show the different stages of makeup application if you can. {{But remember you'll need to get approval from the makeup designer in charge of the department.}}[[16]] As you'll be sending your portfolio digitally, you won't need to get photos printed.\n\nANNOUNCER: Before you hear the rest of the podcast, you have some time to look at questions 17 to 20. Now listen and answer questions 17~20.\n\nClaire: So what does a makeup trainee actually do? You need to think about whether you're the right kind of person to do the job, and whether you'd enjoy it. So to give you some idea, here are some of the things you might be required to do. You may be asked to help prep an actor ready for makeup. Some actors will arrive having already cleansed and moisturized their skin. {{But sometimes you'll need to step in and get this done without wasting any time.}}[[17]] Otherwise the makeup artist will get behind schedule. Trainees play a useful role in continuity. It will be your responsibility to take photos, log them digitally, and print out a hard copy to put in each actor's file. {{This information needs to be kept in good order, as a reshoot can mean replicating makeup months later.}}[[18]] General duties mean doing anything from getting the teas and coffees to putting on a wash. {{Having a positive attitude and being willing to do whatever is asked of you will help you get your next film job.}}[[19]] You won't be asked to apply makeup to any of the principal cast, only the extras. {{If there are dozens of extras involved, you'll need to keep up a swift pace, and not spend too long on each person.}}[[20]] It takes quite a lot of confidence to be able to do this well. OK, now, about terms and conditions.\n\nANNOUNCER: That is the end of part two. You now have 30 seconds to check your answers to part two.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part two.",
+          "start": 0.04,
+          "end": 0.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a woman giving advice on a podcast about how to become a makeup artist in the film industry.",
+          "start": 1.84,
+          "end": 10.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11~16.",
+          "start": 11.63,
+          "end": 16.71
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 11~16.",
+          "start": 67.48,
+          "end": 72.44
+        },
+        {
+          "speaker": "Ian",
+          "text": "Hello and welcome to the film making podcast.",
+          "start": 76.39,
+          "end": 79.19
+        },
+        {
+          "speaker": "Ian",
+          "text": "In this week's episode, Claire Lemarre talks to us about how to become a makeup artist.",
+          "start": 79.91,
+          "end": 85.11
+        },
+        {
+          "speaker": "Ian",
+          "text": "Claire's been working as a makeup artist in the industry for over 20 years, and has lots of useful advice about how to get started.",
+          "start": 86.31,
+          "end": 93.95
+        },
+        {
+          "speaker": "Claire",
+          "text": "Thanks, Ian.",
+          "start": 94.63,
+          "end": 96.07
+        },
+        {
+          "speaker": "Claire",
+          "text": "Well, before you can become a makeup artist on films, you have to spend about two years working as a makeup trainee.",
+          "start": 96.73,
+          "end": 104.21
+        },
+        {
+          "speaker": "Claire",
+          "text": "A good place to get your first job.",
+          "start": 105.33,
+          "end": 107.29
+        },
+        {
+          "speaker": "Claire",
+          "text": "Would be on a low budget short film.",
+          "start": 107.99,
+          "end": 110.07,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "Of course, this means that you'll be working for free, but it's often worth it for the experience.",
+          "start": 110.11,
+          "end": 115.87
+        },
+        {
+          "speaker": "Claire",
+          "text": "Make sure your transport costs are covered.",
+          "start": 116.31,
+          "end": 119.19,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "And remember, there's very unlikely to be any catering provided, so bring plenty of food.",
+          "start": 119.72,
+          "end": 126.24
+        },
+        {
+          "speaker": "Claire",
+          "text": "If you're lucky, you might start out on a big budget film, where you'll get the most useful experience.",
+          "start": 128.52,
+          "end": 134.6,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "On productions like this, makeup and hairstyling are separate departments.",
+          "start": 135.04,
+          "end": 140.88
+        },
+        {
+          "speaker": "Claire",
+          "text": "So you won't need to bring your curling tongs.",
+          "start": 141.5,
+          "end": 143.66
+        },
+        {
+          "speaker": "Claire",
+          "text": "But you're likely to get the opportunity to work with a range of age groups as well as different ethnicities.",
+          "start": 143.7,
+          "end": 151.02,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "Doing makeup for special effects is highly specialized, so don't expect to be offered any practical experience in that.",
+          "start": 152.34,
+          "end": 160.3
+        },
+        {
+          "speaker": "Claire",
+          "text": "One problem with working in the makeup department is that it's a high pressure environment.",
+          "start": 161.79,
+          "end": 166.27
+        },
+        {
+          "speaker": "Claire",
+          "text": "There are very few times when you'll be bored or have nothing to do.",
+          "start": 167.15,
+          "end": 171.23
+        },
+        {
+          "speaker": "Claire",
+          "text": "It can be stressful, but you'll see that the top makeup artists are very professional, even when they're having to work with directors who are impatient or unhappy with the makeup artist's work.",
+          "start": 172.42,
+          "end": 184.02,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "Follow your supervisor's lead, and try to remain calm at all times.",
+          "start": 185.02,
+          "end": 189.38
+        },
+        {
+          "speaker": "Claire",
+          "text": "I've worked with many very famous actors over the years.",
+          "start": 191.28,
+          "end": 194.28
+        },
+        {
+          "speaker": "Claire",
+          "text": "At first, I found it overwhelming and could hardly speak.",
+          "start": 194.96,
+          "end": 197.92,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "I was so in awe.",
+          "start": 198.4,
+          "end": 200.0
+        },
+        {
+          "speaker": "Claire",
+          "text": "That's preferable by the way.",
+          "start": 200.68,
+          "end": 202.32
+        },
+        {
+          "speaker": "Claire",
+          "text": "To becoming too excited and asking for selfies.",
+          "start": 202.78,
+          "end": 205.66
+        },
+        {
+          "speaker": "Claire",
+          "text": "Now meeting the talent is just a normal part of the job, and to be honest, most actors don't look that special without all the makeup.",
+          "start": 205.7,
+          "end": 215.02
+        },
+        {
+          "speaker": "Claire",
+          "text": "Every makeup trainee will need a makeup kit, which they'll be expected to have with them at all times.",
+          "start": 216.35,
+          "end": 222.47,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "Just the essentials will do for the kinds of tasks you'll be given.",
+          "start": 222.59,
+          "end": 226.91,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "It won't be anything complicated.",
+          "start": 227.6,
+          "end": 229.0
+        },
+        {
+          "speaker": "Claire",
+          "text": "It's worth looking at what the other makeup artists have in their kits, but whatever you do, don't borrow anything without asking first.",
+          "start": 229.92,
+          "end": 237.72
+        },
+        {
+          "speaker": "Claire",
+          "text": "It's very important to build your portfolio.",
+          "start": 239.79,
+          "end": 242.67
+        },
+        {
+          "speaker": "Claire",
+          "text": "You should take photos of all the work you do, and ideally show the different stages of makeup application if you can.",
+          "start": 243.51,
+          "end": 250.19
+        },
+        {
+          "speaker": "Claire",
+          "text": "But remember you'll need to get approval from the makeup designer in charge of the department.",
+          "start": 251.17,
+          "end": 255.85,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "As you'll be sending your portfolio digitally, you won't need to get photos printed.",
+          "start": 256.13,
+          "end": 261.69
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the podcast, you have some time to look at questions 17 to 20.",
+          "start": 265.91,
+          "end": 272.91
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 17~20.",
+          "start": 303.66,
+          "end": 307.86
+        },
+        {
+          "speaker": "Claire",
+          "text": "So what does a makeup trainee actually do?",
+          "start": 311.56,
+          "end": 314.12
+        },
+        {
+          "speaker": "Claire",
+          "text": "You need to think about whether you're the right kind of person to do the job, and whether you'd enjoy it.",
+          "start": 315.0,
+          "end": 320.68
+        },
+        {
+          "speaker": "Claire",
+          "text": "So to give you some idea, here are some of the things you might be required to do.",
+          "start": 321.52,
+          "end": 326.36
+        },
+        {
+          "speaker": "Claire",
+          "text": "You may be asked to help prep an actor ready for makeup.",
+          "start": 327.6,
+          "end": 330.88
+        },
+        {
+          "speaker": "Claire",
+          "text": "Some actors will arrive having already cleansed and moisturized their skin.",
+          "start": 331.66,
+          "end": 336.1
+        },
+        {
+          "speaker": "Claire",
+          "text": "But sometimes you'll need to step in and get this done without wasting any time.",
+          "start": 336.94,
+          "end": 342.26,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "Otherwise the makeup artist will get behind schedule.",
+          "start": 342.83,
+          "end": 345.83
+        },
+        {
+          "speaker": "Claire",
+          "text": "Trainees play a useful role in continuity.",
+          "start": 347.48,
+          "end": 350.4
+        },
+        {
+          "speaker": "Claire",
+          "text": "It will be your responsibility to take photos, log them digitally, and print out a hard copy to put in each actor's file.",
+          "start": 350.56,
+          "end": 359.72
+        },
+        {
+          "speaker": "Claire",
+          "text": "This information needs to be kept in good order, as a reshoot can mean replicating makeup months later.",
+          "start": 360.52,
+          "end": 367.2,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "General duties mean doing anything from getting the teas and coffees to putting on a wash.",
+          "start": 368.82,
+          "end": 374.54,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "Having a positive attitude and being willing to do whatever is asked of you will help you get your next film job.",
+          "start": 374.74,
+          "end": 381.9,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "You won't be asked to apply makeup to any of the principal cast, only the extras.",
+          "start": 383.24,
+          "end": 388.08
+        },
+        {
+          "speaker": "Claire",
+          "text": "If there are dozens of extras involved, you'll need to keep up a swift pace, and not spend too long on each person.",
+          "start": 388.08,
+          "end": 395.56,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "text": "It takes quite a lot of confidence to be able to do this well.",
+          "start": 396.41,
+          "end": 399.33
+        },
+        {
+          "speaker": "Claire",
+          "text": "OK, now, about terms and conditions.",
+          "start": 400.57,
+          "end": 403.33
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part two.",
+          "start": 407.75,
+          "end": 409.47
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part two.",
+          "start": 410.73,
+          "end": 414.97
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g3",
+          "type": "mcq_single",
+          "question_range": "11-16",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "What should trainees always expect to get when working on low budget short films?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "travel expenses"
+                },
+                {
+                  "letter": "B",
+                  "text": "a minimum wage"
+                },
+                {
+                  "letter": "C",
+                  "text": "meals"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Make sure your transport costs are covered."
+            },
+            {
+              "number": 12,
+              "text": "According to the speaker, on big budget films trainees may get experience of",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "makeup for special effects."
+                },
+                {
+                  "letter": "B",
+                  "text": "working with different ethnicities."
+                },
+                {
+                  "letter": "C",
+                  "text": "creating a variety of hair styles."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But you're likely to get the opportunity to work with a range of age groups as well as different ethnicities."
+            },
+            {
+              "number": 13,
+              "text": "The speaker says a problem for makeup artists is",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "dealing with difficult directors."
+                },
+                {
+                  "letter": "B",
+                  "text": "being shouted at by their supervisor."
+                },
+                {
+                  "letter": "C",
+                  "text": "waiting around for hours doing nothing."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It can be stressful, but you'll see that the top makeup artists are very professional, even when they're having to work with directors who are impatient or unhappy with the makeup artist's work."
+            },
+            {
+              "number": 14,
+              "text": "How did the speaker feel when she met famous actors for the first time?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "very shy"
+                },
+                {
+                  "letter": "B",
+                  "text": "very proud"
+                },
+                {
+                  "letter": "C",
+                  "text": "very disappointed"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "At first, I found it overwhelming and could hardly speak."
+            },
+            {
+              "number": 15,
+              "text": "What advice does the speaker give about makeup kits?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Always carry a basic kit with you."
+                },
+                {
+                  "letter": "B",
+                  "text": "Only buy the best products for a makeup kit."
+                },
+                {
+                  "letter": "C",
+                  "text": "Ask other makeup artists to check your kit."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Just the essentials will do for the kinds of tasks you'll be given."
+            },
+            {
+              "number": 16,
+              "text": "What advice does the speaker give about creating a portfolio?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Keep print and digital photos."
+                },
+                {
+                  "letter": "B",
+                  "text": "Only include a small selection of photos."
+                },
+                {
+                  "letter": "C",
+                  "text": "Get permission to use photos."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But remember you'll need to get approval from the makeup designer in charge of the department."
+            }
+          ]
+        },
+        {
+          "group_id": "g4",
+          "type": "matching_information",
+          "question_range": "17-20",
+          "instructions": "What ability is required for each of the following duties?\nChoose the correct letter, A–C, next to Questions 17–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "being well-organised"
+            },
+            {
+              "letter": "B",
+              "text": "being flexible"
+            },
+            {
+              "letter": "C",
+              "text": "working quickly"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 17,
+              "text": "Prepping an actor",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But sometimes you'll need to step in and get this done without wasting any time."
+            },
+            {
+              "number": 18,
+              "text": "Continuity",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "This information needs to be kept in good order, as a reshoot can mean replicating makeup months later."
+            },
+            {
+              "number": 19,
+              "text": "General",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Having a positive attitude and being willing to do whatever is asked of you will help you get your next film job."
+            },
+            {
+              "number": 20,
+              "text": "Applying makeup",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "If there are dozens of extras involved, you'll need to keep up a swift pace, and not spend too long on each person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-1-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t1l3.mp3",
+      "audio_duration": 416.548563,
+      "transcript": "Marine Biodiversity and Conservation\n\nANNOUNCER: Part three. You will hear two marine biology students discussing a lecture on marine biodiversity and conservation. From a visiting speaker. First, you have some time to look at questions 21 to 24. Now listen carefully, and answer questions 21~24.\n\nPHIL: That lecture from the visiting speaker yesterday was good, wasn't it?\n\nLUCY: Yeah, I learned a lot from her about ocean biodiversity. I've already done some reading on it. And I did an assignment on some of the problems associated with it last year. {{But I especially liked the way her lecture focused on more long-term issues.}}[[21]]\n\nPHIL: Yes, things that aren't currently receiving widespread attention, but are likely to be important in the future. That impressed me too. It wasn't exactly a feel-good conclusion. Because it's hard to see any real solution for a lot of the problems.\n\nLUCY: No, though she did point to where policy changes could be made to protect our marine and coastal environments.\n\nPHIL: But that's just at a national level. {{The examples she gave were at a more global level, and they really made it clear to me just how wide-ranging the threats to ocean biodiversity are.}}[[22]]\n\nLUCY: Yes, me too.\n\nPHIL: The research project she described was impressive, wasn't it? {{I'd have thought it was quite unusual to have so many experts working together.}}[[23]]\n\nLUCY: Yeah, and from such different backgrounds. Must have been a really exciting team to work with. I'd heard of a couple of them before. They were involved in research way back in 2009 warning about the dangers of ocean pollution.\n\nPHIL: But now people are much more aware of that, aren't they? I suppose so. Another thing about the research is that the team members came from all around the world. Though I suppose that's not unusual nowadays. Now everyone can work remotely. Right.\n\nLUCY: I liked the way she didn't bombard us with figures. I mean they were available, but she focused more on the general points they indicated. hmm.\n\nPHIL: And the description of improvements in systems used for tracking marine animals, and things like robots were really interesting.\n\nLUCY: {{And her description of how robotics can be used to investigate threats to biodiversity.}}[[24]]\n\nPHIL: Absolutely.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen, and answer questions 25~30.\n\nPHIL: While you're here, can we talk about the list of resources we have to evaluate for the seminar tomorrow? I've had a look at them all, but it's been a bit of a rush.\n\nLUCY: Yeah. What did you think of that article on invasive lionfish? The one claiming they were expanding their habitat throughout the Mediterranean Sea.\n\nPHIL: {{Well The writer went on about how dangerous they were in environmental terms, which is probably true, but he didn't really provide much information to explain why.}}[[25]]\n\nLUCY: I know what you mean.\n\nPHIL: {{I watched the documentary on microplastics, at least I started to, but then I found it was made ten years ago, so I gave up.}}[[26]]\n\nLUCY: I watched to the end, but you're right, it was showing its age. People had hardly heard of microplastics then, whereas now everyone knows about them and how dangerous they are.\n\nPHIL: Did you listen to the podcast on ocean pollution?\n\nLUCY: hmm, I didn't get anything out of it though. {{Most of it was stating the obvious.}}[[27]]\n\nPHIL: Yes, it mentioned pesticides and plastic and things. And it clearly made the point that they were a bad thing, but everybody knows that anyway. Did you read that book on coastal ecosystems?\n\nLUCY: The one by John Harper. Yes, I found it hard going at first. It went into a lot of detail about things like the effects of offshore wind farms and fish farms. {{But actually, I ended up with a much better understanding of the issues.}}[[28]]\n\nPHIL: Yes, I agree, and I thought it was a well-written summary of those, and the diagrams helped a lot too.\n\nLUCY: The article on metal toxicity was way above my head. I didn't know anything about how metals from industrial emissions react in the ocean. {{And I still don't understand it.}}[[29]]\n\nPHIL: I gave up reading after the first chapter, I just couldn't follow it.\n\nLUCY: That podcast on floating marine cities was interesting. Though it presented a rather one-sided picture, I thought.\n\nPHIL: {{Yes, it focused on how this would benefit people, and ignored the effects on the environment.}}[[30]]\n\nLUCY: But anyway, shall we talk about...\n\nANNOUNCER: That is the end of part three. You now have 30 seconds to check your answers to part three.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part three.",
+          "start": 0.04,
+          "end": 0.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear two marine biology students discussing a lecture on marine biodiversity and conservation.",
+          "start": 1.84,
+          "end": 9.84
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "From a visiting speaker.",
+          "start": 10.42,
+          "end": 11.78
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 11.9,
+          "end": 18.5
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 21~24.",
+          "start": 49.17,
+          "end": 54.29
+        },
+        {
+          "speaker": "PHIL",
+          "text": "That lecture from the visiting speaker yesterday was good, wasn't it?",
+          "start": 58.05,
+          "end": 61.73
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Yeah, I learned a lot from her about ocean biodiversity.",
+          "start": 61.85,
+          "end": 66.13
+        },
+        {
+          "speaker": "LUCY",
+          "text": "I've already done some reading on it.",
+          "start": 67.05,
+          "end": 69.01
+        },
+        {
+          "speaker": "LUCY",
+          "text": "And I did an assignment on some of the problems associated with it last year.",
+          "start": 69.43,
+          "end": 73.99
+        },
+        {
+          "speaker": "LUCY",
+          "text": "But I especially liked the way her lecture focused on more long-term issues.",
+          "start": 74.11,
+          "end": 78.91,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Yes, things that aren't currently receiving widespread attention, but are likely to be important in the future.",
+          "start": 79.73,
+          "end": 86.21
+        },
+        {
+          "speaker": "PHIL",
+          "text": "That impressed me too.",
+          "start": 87.01,
+          "end": 88.21
+        },
+        {
+          "speaker": "PHIL",
+          "text": "It wasn't exactly a feel-good conclusion.",
+          "start": 89.01,
+          "end": 91.33
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Because it's hard to see any real solution for a lot of the problems.",
+          "start": 91.87,
+          "end": 95.35
+        },
+        {
+          "speaker": "LUCY",
+          "text": "No, though she did point to where policy changes could be made to protect our marine and coastal environments.",
+          "start": 95.63,
+          "end": 102.71
+        },
+        {
+          "speaker": "PHIL",
+          "text": "But that's just at a national level.",
+          "start": 103.81,
+          "end": 106.01
+        },
+        {
+          "speaker": "PHIL",
+          "text": "The examples she gave were at a more global level, and they really made it clear to me just how wide-ranging the threats to ocean biodiversity are.",
+          "start": 106.65,
+          "end": 115.89,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Yes, me too.",
+          "start": 115.97,
+          "end": 117.17
+        },
+        {
+          "speaker": "PHIL",
+          "text": "The research project she described was impressive, wasn't it?",
+          "start": 117.87,
+          "end": 121.19
+        },
+        {
+          "speaker": "PHIL",
+          "text": "I'd have thought it was quite unusual to have so many experts working together.",
+          "start": 121.87,
+          "end": 126.27,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Yeah, and from such different backgrounds.",
+          "start": 126.43,
+          "end": 128.87
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Must have been a really exciting team to work with.",
+          "start": 129.63,
+          "end": 132.15
+        },
+        {
+          "speaker": "LUCY",
+          "text": "I'd heard of a couple of them before.",
+          "start": 132.43,
+          "end": 134.55
+        },
+        {
+          "speaker": "LUCY",
+          "text": "They were involved in research way back in 2009 warning about the dangers of ocean pollution.",
+          "start": 135.23,
+          "end": 141.43
+        },
+        {
+          "speaker": "PHIL",
+          "text": "But now people are much more aware of that, aren't they?",
+          "start": 141.99,
+          "end": 145.03
+        },
+        {
+          "speaker": "PHIL",
+          "text": "I suppose so.",
+          "start": 145.31,
+          "end": 146.07
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Another thing about the research is that the team members came from all around the world.",
+          "start": 146.27,
+          "end": 151.51
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Though I suppose that's not unusual nowadays.",
+          "start": 152.2,
+          "end": 154.64
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Now everyone can work remotely.",
+          "start": 154.68,
+          "end": 156.96
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Right.",
+          "start": 157.2,
+          "end": 157.6
+        },
+        {
+          "speaker": "LUCY",
+          "text": "I liked the way she didn't bombard us with figures.",
+          "start": 158.6,
+          "end": 161.28
+        },
+        {
+          "speaker": "LUCY",
+          "text": "I mean they were available, but she focused more on the general points they indicated.",
+          "start": 161.8,
+          "end": 167.32
+        },
+        {
+          "speaker": "LUCY",
+          "text": "hmm.",
+          "start": 167.64,
+          "end": 168.0
+        },
+        {
+          "speaker": "PHIL",
+          "text": "And the description of improvements in systems used for tracking marine animals, and things like robots were really interesting.",
+          "start": 168.61,
+          "end": 176.85
+        },
+        {
+          "speaker": "LUCY",
+          "text": "And her description of how robotics can be used to investigate threats to biodiversity.",
+          "start": 178.35,
+          "end": 183.87,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Absolutely.",
+          "start": 184.03,
+          "end": 184.71
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 188.96,
+          "end": 196.16
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen, and answer questions 25~30.",
+          "start": 231.69,
+          "end": 235.65
+        },
+        {
+          "speaker": "PHIL",
+          "text": "While you're here, can we talk about the list of resources we have to evaluate for the seminar tomorrow?",
+          "start": 239.32,
+          "end": 245.2
+        },
+        {
+          "speaker": "PHIL",
+          "text": "I've had a look at them all, but it's been a bit of a rush.",
+          "start": 246.08,
+          "end": 249.28
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Yeah.",
+          "start": 249.44,
+          "end": 249.92
+        },
+        {
+          "speaker": "LUCY",
+          "text": "What did you think of that article on invasive lionfish?",
+          "start": 250.81,
+          "end": 254.17
+        },
+        {
+          "speaker": "LUCY",
+          "text": "The one claiming they were expanding their habitat throughout the Mediterranean Sea.",
+          "start": 254.73,
+          "end": 259.17
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Well The writer went on about how dangerous they were in environmental terms, which is probably true, but he didn't really provide much information to explain why.",
+          "start": 259.37,
+          "end": 271.21,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "LUCY",
+          "text": "I know what you mean.",
+          "start": 271.7,
+          "end": 272.54
+        },
+        {
+          "speaker": "PHIL",
+          "text": "I watched the documentary on microplastics, at least I started to, but then I found it was made ten years ago, so I gave up.",
+          "start": 273.26,
+          "end": 281.94,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "LUCY",
+          "text": "I watched to the end, but you're right, it was showing its age.",
+          "start": 282.58,
+          "end": 286.1
+        },
+        {
+          "speaker": "LUCY",
+          "text": "People had hardly heard of microplastics then, whereas now everyone knows about them and how dangerous they are.",
+          "start": 286.3,
+          "end": 293.58
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Did you listen to the podcast on ocean pollution?",
+          "start": 294.92,
+          "end": 297.64
+        },
+        {
+          "speaker": "LUCY",
+          "text": "hmm, I didn't get anything out of it though.",
+          "start": 298.16,
+          "end": 300.72
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Most of it was stating the obvious.",
+          "start": 300.88,
+          "end": 302.6,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Yes, it mentioned pesticides and plastic and things.",
+          "start": 302.84,
+          "end": 307.2
+        },
+        {
+          "speaker": "PHIL",
+          "text": "And it clearly made the point that they were a bad thing, but everybody knows that anyway.",
+          "start": 307.85,
+          "end": 313.37
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Did you read that book on coastal ecosystems?",
+          "start": 313.53,
+          "end": 316.77
+        },
+        {
+          "speaker": "LUCY",
+          "text": "The one by John Harper.",
+          "start": 317.01,
+          "end": 318.45
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Yes, I found it hard going at first.",
+          "start": 319.31,
+          "end": 321.75
+        },
+        {
+          "speaker": "LUCY",
+          "text": "It went into a lot of detail about things like the effects of offshore wind farms and fish farms.",
+          "start": 321.75,
+          "end": 328.15
+        },
+        {
+          "speaker": "LUCY",
+          "text": "But actually, I ended up with a much better understanding of the issues.",
+          "start": 328.95,
+          "end": 332.87,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Yes, I agree, and I thought it was a well-written summary of those, and the diagrams helped a lot too.",
+          "start": 332.91,
+          "end": 340.03
+        },
+        {
+          "speaker": "LUCY",
+          "text": "The article on metal toxicity was way above my head.",
+          "start": 340.58,
+          "end": 344.18
+        },
+        {
+          "speaker": "LUCY",
+          "text": "I didn't know anything about how metals from industrial emissions react in the ocean.",
+          "start": 344.94,
+          "end": 349.82
+        },
+        {
+          "speaker": "LUCY",
+          "text": "And I still don't understand it.",
+          "start": 350.5,
+          "end": 352.58,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "PHIL",
+          "text": "I gave up reading after the first chapter, I just couldn't follow it.",
+          "start": 352.7,
+          "end": 357.38
+        },
+        {
+          "speaker": "LUCY",
+          "text": "That podcast on floating marine cities was interesting.",
+          "start": 358.26,
+          "end": 361.42
+        },
+        {
+          "speaker": "LUCY",
+          "text": "Though it presented a rather one-sided picture, I thought.",
+          "start": 362.16,
+          "end": 365.84
+        },
+        {
+          "speaker": "PHIL",
+          "text": "Yes, it focused on how this would benefit people, and ignored the effects on the environment.",
+          "start": 365.96,
+          "end": 371.96,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "LUCY",
+          "text": "But anyway, shall we talk about...",
+          "start": 372.71,
+          "end": 376.06
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part three.",
+          "start": 376.06,
+          "end": 379.97
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part three.",
+          "start": 381.86,
+          "end": 385.98
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO features of the lecture on ocean biodiversity had the greatest impact on the students?",
+              "answer": [
+                "B",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the references to local problems"
+                },
+                {
+                  "letter": "B",
+                  "text": "the broad focus of the examples"
+                },
+                {
+                  "letter": "C",
+                  "text": "the practical suggestions for solutions"
+                },
+                {
+                  "letter": "D",
+                  "text": "the type of issues discussed"
+                },
+                {
+                  "letter": "E",
+                  "text": "the implications for government policy"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "But I especially liked the way her lecture focused on more long-term issues."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO details about the research project particularly impressed the students?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the team's previous successes"
+                },
+                {
+                  "letter": "B",
+                  "text": "its wide geographical scale"
+                },
+                {
+                  "letter": "C",
+                  "text": "the use of new technology"
+                },
+                {
+                  "letter": "D",
+                  "text": "the extensive statistical evidence"
+                },
+                {
+                  "letter": "E",
+                  "text": "the large range of specialists involved"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I'd have thought it was quite unusual to have so many experts working together."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g7",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "What is the students' opinion of each of the following resources related to ocean biodiversity?\nOpinions\nChoose the correct letter, A–H, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "This is aimed at a very specialist audience."
+            },
+            {
+              "letter": "B",
+              "text": "This is now rather outdated."
+            },
+            {
+              "letter": "C",
+              "text": "This was an effective description of a new danger."
+            },
+            {
+              "letter": "D",
+              "text": "This suggests possible ways to improve the situation."
+            },
+            {
+              "letter": "E",
+              "text": "This does not give a balanced account."
+            },
+            {
+              "letter": "F",
+              "text": "This is too predictable to be useful."
+            },
+            {
+              "letter": "G",
+              "text": "This gives insufficient evidence for its claims."
+            },
+            {
+              "letter": "H",
+              "text": "This gives a clear explanation of the problems."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Article on invasive lionfish",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Well The writer went on about how dangerous they were in environmental terms, which is probably true, but he didn't really provide much information to explain why."
+            },
+            {
+              "number": 26,
+              "text": "Documentary on microplastics",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I watched the documentary on microplastics, at least I started to, but then I found it was made ten years ago, so I gave up."
+            },
+            {
+              "number": 27,
+              "text": "Podcast on ocean pollution",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Most of it was stating the obvious."
+            },
+            {
+              "number": 28,
+              "text": "Book on coastal ecosystems",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But actually, I ended up with a much better understanding of the issues."
+            },
+            {
+              "number": 29,
+              "text": "Article on metal toxicity",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And I still don't understand it."
+            },
+            {
+              "number": 30,
+              "text": "Podcast on floating marine cities",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yes, it focused on how this would benefit people, and ignored the effects on the environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-1-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t1l4.mp3",
+      "audio_duration": 530.370091,
+      "transcript": "Sources of Rubber\n\nANNOUNCER: Part four. You will hear part of a science lecture about different sources of rubber. First, you have some time to look at questions 31~40. Now listen carefully, and answer questions 31~40.\n\nMAN: Much of the world now lives in an industrial civilization, but this has only become possible because we have the necessary natural resources. There are three types of natural resource without which industry could not exist. One of these is {{metal}}[[31]]. Without that, we'd have no machines. And no transportation. Another is fossil fuels, which we need to power those machines. But there's a third resource that's essential to connect the different parts of a machine together. With belts and pipes and shock absorbers, and that is rubber. It's now used in over 40,000 products from waterproof footwear. To surgical gloves. At present, we have two types of rubber in common use. One is natural rubber, which nearly all comes from the Pará rubber tree. This was originally native to Brazil, but is now cultivated on plantations in Southeast Asia. Recently, however, concern's been growing that supplies may soon be insufficient for the world's needs. So, what exactly is limiting the supply of natural rubber? Well, for one thing, rubber trees don't just spring up overnight. It can take eight to ten years for a tree to start producing rubber. So cultivating them is a {{slow}}[[32]] process, and this leads to another problem. With most crops, farmers don't have to think very far ahead. So they can easily change what crop they produce, or how much of a crop they produce, if they find the {{demand}}[[33]] for that crop is rising or falling. But if you have to plant eight or ten years ahead, that's much harder. And also, the rubber tree is very choosy about where it grows. It needs the right temperature, the right amount of rainfall, and the right altitude, not too high and not too low. The result is that it can't be grown in the northern or southern parts of the globe, only around the {{equator}}[[34]]. Another problem is that the rubber is basically extracted in the same way as it's been done for hundreds of years. And that's by hand. By making small cuts in the trunk of the tree, and putting a little cup there to catch the latex, as the rubber is called. It's very labour-intensive. And it's not just the initial production that's limiting supplies. With other resources such as water and glass, when we've finished using them, we can recycle them. {{But although this is also possible with rubber, it's very difficult, so that also reduces the amount we have available.}}[[35]] And in the last few years, there have been new threats to the supply of natural rubber. One problem is linked to the fact that nearly all the rubber trees in Southeast Asia. Are descended from just a small number of seeds brought from Brazil in the nineteenth century. This means that there's very little genetic diversity among the trees. Which in turn makes them very vulnerable to disease. The most dangerous threat is a {{fungus}}[[36]] which destroyed large numbers of rubber trees in Brazil, and which could cause devastation to plantations worldwide. Another problem is that farmers in Southeast Asia are increasingly turning to the cultivation of palm oil, which is easier and more profitable for them. And finally, in recent years, Southeast Asia, like other parts of the world, has been repeatedly hit by extreme types of {{weather}}[[37]]. And this looks likely to continue in the future. However, as well as using natural rubber, it's also possible to make rubber synthetically. This works very well for some purposes, for example making engine parts or silicone pots and pans used for cooking. But compared with natural rubber, it's not anything like as {{strong}}[[38]], and this means it can't replace natural rubber in other products. For example, while a mixture of natural rubber and synthetic rubber works well in car tyres, only natural rubber can stand up to the extreme speeds of aircraft tyres during takeoff and landing. So, for some time, scientists have been looking for alternative sources of natural rubber. One that's been known about for some time seems initially to be a rather unlikely source. It's a wild plant with yellow flowers that we normally regard as a weed when we see it in our gardens. But when it's pulled up. And its {{roots}}[[39]] cut open, they are found to contain rubber. Now compared to the rubber tree, dandelions produce relatively small amounts of rubber. But unlike rubber trees, they're very adaptable. They'll grow in all sorts of places, and they don't need rich {{soil}}[[40]]. So at present, there are several projects underway investigating the possibility of using dandelions as a source of rubber. Another possibility is a desert shrub grown in Mexico and Texas, which is also...\n\nANNOUNCER: That is the end of part four. You now have one minute to check your answers to part four.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part four.",
+          "start": 0.04,
+          "end": 0.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear part of a science lecture about different sources of rubber.",
+          "start": 1.8,
+          "end": 6.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31~40.",
+          "start": 8.31,
+          "end": 13.55
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 31~40.",
+          "start": 64.329,
+          "end": 69.049
+        },
+        {
+          "speaker": "MAN",
+          "text": "Much of the world now lives in an industrial civilization, but this has only become possible because we have the necessary natural resources.",
+          "start": 72.94,
+          "end": 82.86
+        },
+        {
+          "speaker": "MAN",
+          "text": "There are three types of natural resource without which industry could not exist.",
+          "start": 84.09,
+          "end": 89.05
+        },
+        {
+          "speaker": "MAN",
+          "text": "One of these is metal.",
+          "start": 90.21,
+          "end": 91.85,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Without that, we'd have no machines.",
+          "start": 92.13,
+          "end": 94.81
+        },
+        {
+          "speaker": "MAN",
+          "text": "And no transportation.",
+          "start": 95.55,
+          "end": 96.87
+        },
+        {
+          "speaker": "MAN",
+          "text": "Another is fossil fuels, which we need to power those machines.",
+          "start": 97.15,
+          "end": 102.51
+        },
+        {
+          "speaker": "MAN",
+          "text": "But there's a third resource that's essential to connect the different parts of a machine together.",
+          "start": 102.71,
+          "end": 109.75
+        },
+        {
+          "speaker": "MAN",
+          "text": "With belts and pipes and shock absorbers, and that is rubber.",
+          "start": 110.37,
+          "end": 115.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's now used in over 40,000 products from waterproof footwear.",
+          "start": 116.77,
+          "end": 121.69
+        },
+        {
+          "speaker": "MAN",
+          "text": "To surgical gloves.",
+          "start": 122.17,
+          "end": 123.45
+        },
+        {
+          "speaker": "MAN",
+          "text": "At present, we have two types of rubber in common use.",
+          "start": 124.95,
+          "end": 129.07
+        },
+        {
+          "speaker": "MAN",
+          "text": "One is natural rubber, which nearly all comes from the Pará rubber tree.",
+          "start": 129.87,
+          "end": 135.39
+        },
+        {
+          "speaker": "MAN",
+          "text": "This was originally native to Brazil, but is now cultivated on plantations in Southeast Asia.",
+          "start": 136.47,
+          "end": 144.15
+        },
+        {
+          "speaker": "MAN",
+          "text": "Recently, however, concern's been growing that supplies may soon be insufficient for the world's needs.",
+          "start": 144.23,
+          "end": 152.27
+        },
+        {
+          "speaker": "MAN",
+          "text": "So, what exactly is limiting the supply of natural rubber?",
+          "start": 152.92,
+          "end": 158.0
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, for one thing, rubber trees don't just spring up overnight.",
+          "start": 159.27,
+          "end": 164.11
+        },
+        {
+          "speaker": "MAN",
+          "text": "It can take eight to ten years for a tree to start producing rubber.",
+          "start": 164.95,
+          "end": 169.99
+        },
+        {
+          "speaker": "MAN",
+          "text": "So cultivating them is a slow process, and this leads to another problem.",
+          "start": 170.64,
+          "end": 176.36,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "With most crops, farmers don't have to think very far ahead.",
+          "start": 177.0,
+          "end": 181.44
+        },
+        {
+          "speaker": "MAN",
+          "text": "So they can easily change what crop they produce, or how much of a crop they produce, if they find the demand for that crop is rising or falling.",
+          "start": 181.97,
+          "end": 192.85,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "But if you have to plant eight or ten years ahead, that's much harder.",
+          "start": 193.98,
+          "end": 198.86
+        },
+        {
+          "speaker": "MAN",
+          "text": "And also, the rubber tree is very choosy about where it grows.",
+          "start": 200.1,
+          "end": 204.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "It needs the right temperature, the right amount of rainfall, and the right altitude, not too high and not too low.",
+          "start": 204.98,
+          "end": 213.66
+        },
+        {
+          "speaker": "MAN",
+          "text": "The result is that it can't be grown in the northern or southern parts of the globe, only around the equator.",
+          "start": 214.63,
+          "end": 222.43,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Another problem is that the rubber is basically extracted in the same way as it's been done for hundreds of years.",
+          "start": 224.19,
+          "end": 232.03
+        },
+        {
+          "speaker": "MAN",
+          "text": "And that's by hand.",
+          "start": 232.47,
+          "end": 233.87
+        },
+        {
+          "speaker": "MAN",
+          "text": "By making small cuts in the trunk of the tree, and putting a little cup there to catch the latex, as the rubber is called.",
+          "start": 234.73,
+          "end": 243.49
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's very labour-intensive.",
+          "start": 244.37,
+          "end": 246.05
+        },
+        {
+          "speaker": "MAN",
+          "text": "And it's not just the initial production that's limiting supplies.",
+          "start": 247.22,
+          "end": 251.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "With other resources such as water and glass, when we've finished using them, we can recycle them.",
+          "start": 252.1,
+          "end": 259.78
+        },
+        {
+          "speaker": "MAN",
+          "text": "But although this is also possible with rubber, it's very difficult, so that also reduces the amount we have available.",
+          "start": 260.47,
+          "end": 269.31,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "And in the last few years, there have been new threats to the supply of natural rubber.",
+          "start": 271.05,
+          "end": 276.77
+        },
+        {
+          "speaker": "MAN",
+          "text": "One problem is linked to the fact that nearly all the rubber trees in Southeast Asia.",
+          "start": 277.53,
+          "end": 283.49
+        },
+        {
+          "speaker": "MAN",
+          "text": "Are descended from just a small number of seeds brought from Brazil in the nineteenth century.",
+          "start": 283.87,
+          "end": 290.95
+        },
+        {
+          "speaker": "MAN",
+          "text": "This means that there's very little genetic diversity among the trees.",
+          "start": 291.15,
+          "end": 296.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "Which in turn makes them very vulnerable to disease.",
+          "start": 297.67,
+          "end": 301.35
+        },
+        {
+          "speaker": "MAN",
+          "text": "The most dangerous threat is a fungus which destroyed large numbers of rubber trees in Brazil, and which could cause devastation to plantations worldwide.",
+          "start": 302.95,
+          "end": 314.55,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Another problem is that farmers in Southeast Asia are increasingly turning to the cultivation of palm oil, which is easier and more profitable for them.",
+          "start": 315.91,
+          "end": 327.27
+        },
+        {
+          "speaker": "MAN",
+          "text": "And finally, in recent years, Southeast Asia, like other parts of the world, has been repeatedly hit by extreme types of weather.",
+          "start": 328.23,
+          "end": 338.31,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "And this looks likely to continue in the future.",
+          "start": 339.04,
+          "end": 341.88
+        },
+        {
+          "speaker": "MAN",
+          "text": "However, as well as using natural rubber, it's also possible to make rubber synthetically.",
+          "start": 347.25,
+          "end": 354.01
+        },
+        {
+          "speaker": "MAN",
+          "text": "This works very well for some purposes, for example making engine parts or silicone pots and pans used for cooking.",
+          "start": 354.93,
+          "end": 364.01
+        },
+        {
+          "speaker": "MAN",
+          "text": "But compared with natural rubber, it's not anything like as strong, and this means it can't replace natural rubber in other products.",
+          "start": 365.35,
+          "end": 375.51,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "For example, while a mixture of natural rubber and synthetic rubber works well in car tyres, only natural rubber can stand up to the extreme speeds of aircraft tyres during takeoff and landing.",
+          "start": 376.3,
+          "end": 392.7
+        },
+        {
+          "speaker": "MAN",
+          "text": "So, for some time, scientists have been looking for alternative sources of natural rubber.",
+          "start": 394.52,
+          "end": 400.64
+        },
+        {
+          "speaker": "MAN",
+          "text": "One that's been known about for some time seems initially to be a rather unlikely source.",
+          "start": 401.68,
+          "end": 407.8
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's a wild plant with yellow flowers that we normally regard as a weed when we see it in our gardens.",
+          "start": 408.87,
+          "end": 416.23
+        },
+        {
+          "speaker": "MAN",
+          "text": "But when it's pulled up.",
+          "start": 416.39,
+          "end": 418.35
+        },
+        {
+          "speaker": "MAN",
+          "text": "And its roots cut open, they are found to contain rubber.",
+          "start": 418.67,
+          "end": 423.47,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Now compared to the rubber tree, dandelions produce relatively small amounts of rubber.",
+          "start": 424.67,
+          "end": 431.35
+        },
+        {
+          "speaker": "MAN",
+          "text": "But unlike rubber trees, they're very adaptable.",
+          "start": 432.07,
+          "end": 435.35
+        },
+        {
+          "speaker": "MAN",
+          "text": "They'll grow in all sorts of places, and they don't need rich soil.",
+          "start": 436.39,
+          "end": 441.51,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "So at present, there are several projects underway investigating the possibility of using dandelions as a source of rubber.",
+          "start": 442.36,
+          "end": 451.56
+        },
+        {
+          "speaker": "MAN",
+          "text": "Another possibility is a desert shrub grown in Mexico and Texas, which is also...",
+          "start": 452.78,
+          "end": 460.96
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part four.",
+          "start": 460.96,
+          "end": 465.05
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part four.",
+          "start": 466.45,
+          "end": 470.37
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g8",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Sources of rubber</h4>\n<ul>\n<li>[[31]]</li>\n<li>fossil fuels</li>\n<li>rubber</li>\n</ul>\n<p><strong>Natural rubber</strong></p>\n<ul>\n<li>the growth of the tree is [[32]]</li>\n<li>production cannot easily be adjusted because of increasing or decreasing [[33]]</li>\n<li>the tree only grows near the [[34]]</li>\n<li>extracting the latex (rubber) is labour-intensive</li>\n<li>it is very difficult to [[35]] rubber after production.</li>\n</ul>\n<p><strong>New threats include</strong></p>\n<ul>\n<li>lack of genetic diversity, leading to danger of disease caused by a [[36]]</li>\n<li>a shift to the cultivation of palm oil</li>\n<li>extreme [[37]] events.</li>\n</ul>\n<p><strong>Synthetic rubber</strong></p>\n<ul>\n<li>may be used for engine parts and cooking utensils</li>\n<li>is less [[38]] than natural rubber</li>\n<li>is unsuitable for many purposes e.g. the tyres of aircraft.</li>\n</ul>\n<p><strong>An alternative source of natural rubber</strong></p>\n<ul>\n<li>A wild flower (a type of dandelion) has rubber in its [[39]].</li>\n<li>It can be grown in many locations and does not require good [[40]].</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "metal",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "metals"
+              ],
+              "answer_location": "metal"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "slow",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "slow"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "demand",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "demand"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "equator",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "equator"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "recycle",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But although this is also possible with rubber, it's very difficult, so that also reduces the amount we have available."
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "fungus",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "fungus"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "weather",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "weather"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "strong",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "strong"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "roots",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "roots"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "soil",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "soil"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

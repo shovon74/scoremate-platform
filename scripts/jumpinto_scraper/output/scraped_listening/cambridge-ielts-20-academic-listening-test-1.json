@@ -1,0 +1,2565 @@
+{
+  "title": "Cambridge IELTS 20 Academic Listening Test 1",
+  "slug": "cambridge-ielts-20-academic-listening-test-1",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 20",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-1-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t1l1.mp3",
+      "audio_duration": 435.565583,
+      "transcript": "Restaurant Recommendations for a Celebration\n\nANNOUNCER: Part 1. You will hear a woman asking a friend for restaurant recommendations. First, you have some time to look at questions 1 to 4. Now listen carefully and answer questions 1 to 4.\n\nWOMAN: I've been meaning to ask you for some advice about restaurants. I need to book somewhere to celebrate my sister's 30th birthday, and I like the sound of that place you went to for your mum's 50th.\n\nMAN: The Junction? Yeah, I'd definitely recommend that for a special occasion. We had a great time there. Everyone really enjoyed it.\n\nWOMAN: Where is it again? I can't remember.\n\nMAN: It's on Greyson Street, only about a 2 minute walk from the station.\n\nWOMAN: Oh, that's good. I'd prefer not to have to drive anywhere, but I don't want to have to walk too far either.\n\nMAN: Yes, the location is perfect, but that's not necessarily why I'd recommend it. The food's amazing. If you like fish, {{it's probably the best restaurant in town for that.}}[[1]] It's always really fresh, and there are lots of interesting dishes to choose from, but all the food is good there.\n\nWOMAN: Is it really expensive?\n\nMAN: It's certainly not cheap, but for a special occasion, I think it's fine. It's got a great atmosphere. And before dinner, you can go up on the {{roof}}[[2]] and have a drink. It's really nice up there, but you need to book. It's very popular, as the views are spectacular.\n\nWOMAN: Hmm, sounds good. So that's definitely a possibility then. Is there anywhere else you can think of?\n\nMAN: um If you want somewhere a bit less formal then you could try Paloma.\n\nWOMAN: Where's that? I haven't heard of it.\n\nMAN: No, it's quite new. It's only been open a few months, but it's got a great reputation already. It's in a really beautiful old building on Bow Street.\n\nWOMAN: Oh, I think I know where you mean. Right beside the cinema.\n\nMAN: Yes, that's it. I've only been there a couple of times, but I was really impressed. The chef used to work at Don Filipe's apparently. I was really sorry when that closed down.\n\nWOMAN: So is all the food they serve Spanish then?\n\nMAN: {{Yeah, you can get lots of small dishes to share, which always works really well if you're in a group.}}[[3]]\n\nWOMAN: Hmm. Worth thinking about.\n\nMAN: Yeah, there's a lively atmosphere, and the waiters are really friendly. The only thing is that you need to pay a 50 pound deposit to book a table.\n\nWOMAN: A lot of restaurants are doing that these days. I should have a look at the menu to check there's a good choice of vegetarian dishes. A couple of my friends have stopped eating meat.\n\nMAN: {{Not sure, I'd say the selection of those would be quite limited.}}[[4]]\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 5 to 10. Now listen and answer questions 5 to 10.\n\nMAN: I've just thought of another idea. Have you been to the Audley?\n\nWOMAN: No, don't think I've heard of it. How's it spelt?\n\nMAN: {{AUDLEY}}[[5]]. You must have heard of it. There's been a lot about it in the press.\n\nWOMAN: I don't tend to pay much attention to that kind of thing. So where is it exactly?\n\nMAN: It's in that {{hotel}}[[6]] near Baxter Bridge, on the top floor.\n\nWOMAN: Oh, the views would be incredible from up there.\n\nMAN: Yeah, I'd love to go. I can't think of the chef's name, but she was a judge on that TV cookery show recently, and she's written a couple of cookery books.\n\nWOMAN: Oh, Angela Frayn.\n\nMAN: That's the one. Anyway, it's had excellent {{reviews}}[[7]] from all the newspapers.\n\nWOMAN: That would be a memorable place for a celebration.\n\nMAN: Definitely, obviously it's worth going there just for the view, but the food is supposed to be really special.\n\nWOMAN: She only likes cooking with local products, doesn't she?\n\nMAN: Yes. {{Everything at the restaurant has to be sourced within a short distance, and absolutely nothing flown in from abroad.}}[[8]]\n\nWOMAN: I imagine it's really expensive though.\n\nMAN: Well, you could go for the set lunch. That's quite reasonable for a top class restaurant, £{{30}}[[9]] a head. In the evening, I think it would be more like £50.\n\nWOMAN: At least that I should think, but I'm sure everyone would enjoy it. It's not the kind of place you leave feeling hungry though, is it? With tiny portions.\n\nMAN: No, the reviews I've read didn't mention that. I imagine they'd be {{average}}[[10]].\n\nWOMAN: Well, that's all great. Thanks...\n\nANNOUNCER: That is the end of part 1. You now have one minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 0.96,
+          "end": 1.56
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a woman asking a friend for restaurant recommendations.",
+          "start": 3.22,
+          "end": 7.38
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 4.",
+          "start": 8.72,
+          "end": 12.92
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 4.",
+          "start": 33.38,
+          "end": 37.5
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I've been meaning to ask you for some advice about restaurants.",
+          "start": 41.05,
+          "end": 44.45
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I need to book somewhere to celebrate my sister's 30th birthday, and I like the sound of that place you went to for your mum's 50th.",
+          "start": 45.05,
+          "end": 53.05
+        },
+        {
+          "speaker": "MAN",
+          "text": "The Junction?",
+          "start": 53.61,
+          "end": 54.16
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah, I'd definitely recommend that for a special occasion.",
+          "start": 54.6,
+          "end": 57.52
+        },
+        {
+          "speaker": "MAN",
+          "text": "We had a great time there.",
+          "start": 58.24,
+          "end": 59.52
+        },
+        {
+          "speaker": "MAN",
+          "text": "Everyone really enjoyed it.",
+          "start": 59.96,
+          "end": 61.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Where is it again?",
+          "start": 62.12,
+          "end": 63.0
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I can't remember.",
+          "start": 63.12,
+          "end": 63.88
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's on Greyson Street, only about a 2 minute walk from the station.",
+          "start": 64.98,
+          "end": 69.1
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, that's good.",
+          "start": 69.78,
+          "end": 70.74
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'd prefer not to have to drive anywhere, but I don't want to have to walk too far either.",
+          "start": 71.18,
+          "end": 76.3
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, the location is perfect, but that's not necessarily why I'd recommend it.",
+          "start": 77.45,
+          "end": 82.61
+        },
+        {
+          "speaker": "MAN",
+          "text": "The food's amazing. If you like fish,",
+          "start": 82.97,
+          "end": 86.61
+        },
+        {
+          "speaker": "MAN",
+          "text": "it's probably the best restaurant in town for that.",
+          "start": 87.43,
+          "end": 90.63,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's always really fresh, and there are lots of interesting dishes to choose from, but all the food is good there.",
+          "start": 91.27,
+          "end": 98.71
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Is it really expensive?",
+          "start": 99.3,
+          "end": 100.7
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's certainly not cheap, but for a special occasion, I think it's fine.",
+          "start": 101.82,
+          "end": 106.38
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's got a great atmosphere.",
+          "start": 107.34,
+          "end": 108.74
+        },
+        {
+          "speaker": "MAN",
+          "text": "And before dinner, you can go up on the roof and have a drink.",
+          "start": 109.72,
+          "end": 113.51,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's really nice up there, but you need to book.",
+          "start": 114.43,
+          "end": 117.47
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's very popular, as the views are spectacular.",
+          "start": 118.39,
+          "end": 121.63
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Hmm, sounds good.",
+          "start": 122.05,
+          "end": 123.17
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So that's definitely a possibility then.",
+          "start": 123.69,
+          "end": 126.09
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Is there anywhere else you can think of?",
+          "start": 126.77,
+          "end": 129.05
+        },
+        {
+          "speaker": "MAN",
+          "text": "um If you want somewhere a bit less formal then you could try Paloma.",
+          "start": 129.73,
+          "end": 134.79
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Where's that?",
+          "start": 135.47,
+          "end": 136.03
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I haven't heard of it.",
+          "start": 136.23,
+          "end": 137.31
+        },
+        {
+          "speaker": "MAN",
+          "text": "No, it's quite new.",
+          "start": 137.67,
+          "end": 138.75
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's only been open a few months, but it's got a great reputation already.",
+          "start": 139.43,
+          "end": 143.39
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's in a really beautiful old building on Bow Street.",
+          "start": 144.47,
+          "end": 147.87
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, I think I know where you mean.",
+          "start": 148.51,
+          "end": 150.79
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right beside the cinema.",
+          "start": 151.63,
+          "end": 153.03
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, that's it.",
+          "start": 153.47,
+          "end": 154.39
+        },
+        {
+          "speaker": "MAN",
+          "text": "I've only been there a couple of times, but I was really impressed.",
+          "start": 155.15,
+          "end": 158.71
+        },
+        {
+          "speaker": "MAN",
+          "text": "The chef used to work at Don Filipe's apparently.",
+          "start": 159.47,
+          "end": 162.59
+        },
+        {
+          "speaker": "MAN",
+          "text": "I was really sorry when that closed down.",
+          "start": 163.43,
+          "end": 165.71
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So is all the food they serve Spanish then?",
+          "start": 166.33,
+          "end": 168.97
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah, you can get lots of small dishes to share, which always works really well if you're in a group.",
+          "start": 169.41,
+          "end": 175.81,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Hmm.",
+          "start": 176.21,
+          "end": 176.37
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Worth thinking about.",
+          "start": 176.96,
+          "end": 177.96
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah, there's a lively atmosphere, and the waiters are really friendly.",
+          "start": 178.36,
+          "end": 182.6
+        },
+        {
+          "speaker": "MAN",
+          "text": "The only thing is that you need to pay a 50 pound deposit to book a table.",
+          "start": 183.8,
+          "end": 188.36
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "A lot of restaurants are doing that these days.",
+          "start": 188.99,
+          "end": 191.03
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I should have a look at the menu to check there's a good choice of vegetarian dishes.",
+          "start": 191.75,
+          "end": 196.31
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "A couple of my friends have stopped eating meat.",
+          "start": 196.91,
+          "end": 199.63
+        },
+        {
+          "speaker": "MAN",
+          "text": "Not sure, I'd say the selection of those would be quite limited.",
+          "start": 200.48,
+          "end": 204.12,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 5 to 10.",
+          "start": 207.86,
+          "end": 214.26
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 5 to 10.",
+          "start": 244.81,
+          "end": 248.37
+        },
+        {
+          "speaker": "MAN",
+          "text": "I've just thought of another idea.",
+          "start": 252.07,
+          "end": 253.43
+        },
+        {
+          "speaker": "MAN",
+          "text": "Have you been to the Audley?",
+          "start": 254.23,
+          "end": 255.79
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "No, don't think I've heard of it.",
+          "start": 256.43,
+          "end": 258.51
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "How's it spelt?",
+          "start": 259.35,
+          "end": 260.27
+        },
+        {
+          "speaker": "MAN",
+          "text": "AUDLEY.",
+          "start": 260.87,
+          "end": 264.83,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "You must have heard of it.",
+          "start": 265.71,
+          "end": 267.03
+        },
+        {
+          "speaker": "MAN",
+          "text": "There's been a lot about it in the press.",
+          "start": 267.31,
+          "end": 269.15
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I don't tend to pay much attention to that kind of thing.",
+          "start": 269.71,
+          "end": 272.71
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So where is it exactly?",
+          "start": 273.75,
+          "end": 275.07
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's in that hotel near Baxter Bridge, on the top floor.",
+          "start": 276.07,
+          "end": 280.23,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, the views would be incredible from up there.",
+          "start": 280.79,
+          "end": 283.71
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah, I'd love to go.",
+          "start": 284.29,
+          "end": 285.81
+        },
+        {
+          "speaker": "MAN",
+          "text": "I can't think of the chef's name, but she was a judge on that TV cookery show recently, and she's written a couple of cookery books.",
+          "start": 286.41,
+          "end": 295.25
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, Angela Frayn.",
+          "start": 295.93,
+          "end": 297.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's the one.",
+          "start": 298.21,
+          "end": 298.93
+        },
+        {
+          "speaker": "MAN",
+          "text": "Anyway, it's had excellent reviews from all the newspapers.",
+          "start": 299.69,
+          "end": 303.89,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That would be a memorable place for a celebration.",
+          "start": 304.49,
+          "end": 307.21
+        },
+        {
+          "speaker": "MAN",
+          "text": "Definitely, obviously it's worth going there just for the view, but the food is supposed to be really special.",
+          "start": 308.17,
+          "end": 315.25
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "She only likes cooking with local products, doesn't she?",
+          "start": 316.21,
+          "end": 319.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes.",
+          "start": 320.25,
+          "end": 320.45
+        },
+        {
+          "speaker": "MAN",
+          "text": "Everything at the restaurant has to be sourced within a short distance, and absolutely nothing flown in from abroad.",
+          "start": 321.52,
+          "end": 328.72,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I imagine it's really expensive though.",
+          "start": 329.2,
+          "end": 331.68
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well, you could go for the set lunch.",
+          "start": 332.59,
+          "end": 334.99
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's quite reasonable for a top class restaurant, £30 a head.",
+          "start": 335.55,
+          "end": 340.19,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "In the evening, I think it would be more like £50.",
+          "start": 340.99,
+          "end": 344.07
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "At least that I should think, but I'm sure everyone would enjoy it.",
+          "start": 345.59,
+          "end": 349.86
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's not the kind of place you leave feeling hungry though, is it?",
+          "start": 350.7,
+          "end": 354.18
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "With tiny portions.",
+          "start": 354.42,
+          "end": 355.74
+        },
+        {
+          "speaker": "MAN",
+          "text": "No, the reviews I've read didn't mention that.",
+          "start": 356.63,
+          "end": 359.19
+        },
+        {
+          "speaker": "MAN",
+          "text": "I imagine they'd be average.",
+          "start": 359.67,
+          "end": 362.03,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Well, that's all great.",
+          "start": 362.67,
+          "end": 364.11
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Thanks...",
+          "start": 364.91,
+          "end": 365.39
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 369.19,
+          "end": 371.07
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 1.",
+          "start": 371.71,
+          "end": 375.83
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "form_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the table below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<table class=\"completion-table\">\n<tr><th>Name of restaurant</th><th>Location</th><th>Reason for recommendation</th><th>Other comments</th></tr>\n<tr><td>The Junction</td><td>Greyson Street, near the station</td><td>Good for people who are especially keen on [[1]]</td><td><ul><li>Quite expensive</li><li>The [[2]] is a good place for a drink</li></ul></td></tr>\n<tr><td>Paloma</td><td>In Bow Street next to the cinema</td><td>[[3]] food, good for sharing</td><td><ul><li>Staff are very friendly</li><li>Need to pay £50 deposit</li><li>A limited selection of [[4]] food on the menu</li></ul></td></tr>\n<tr><td>The [[5]]</td><td>At the top of a [[6]]</td><td><ul><li>A famous chef</li><li>All the [[7]] are very good</li><li>Only uses [[8]] ingredients</li></ul></td><td><ul><li>Set lunch costs £[[9]] per person</li><li>Portions probably of [[10]] size</li></ul></td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "fish",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "it's probably the best restaurant in town for that."
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "roof",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "roof"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "Spanish",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Yeah, you can get lots of small dishes to share, which always works really well if you're in a group."
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "vegetarian",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Not sure, I'd say the selection of those would be quite limited."
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "Audley",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "AUDLEY"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "hotel",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "hotel"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "reviews",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "reviews"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "local",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Everything at the restaurant has to be sourced within a short distance, and absolutely nothing flown in from abroad."
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "thirty",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "30"
+              ],
+              "answer_location": "30"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "average",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "average"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-1-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t1l2.mp3",
+      "audio_duration": 511.582041,
+      "transcript": "Introduction to Pottery at Edelman Pottery\n\nANNOUNCER: Part 2. You will hear a potter, Heather McCallum speaking to a group of people who are visiting a pottery, a place where people make pots and other objects from clay. First, you have some time to look at questions 11 to 16. Now listen carefully and answer questions 11 to 16.\n\nHEATHER MCCALLUM: Hello, and welcome. My name's Heather McCallum, and I'm one of the potters who work here at Edelman Pottery. Before we go into the workshop, I just want to say a bit about the craft of pottery. Then we'll have a look at the equipment, and you can try making a pot of your own. Like many people, I'm sure you know that pottery as an art form is tens of thousands of years old, and we know this because it stands the test of time. {{Things like baskets and pictures don't survive in the earth in the same way that pots do.}}[[11]] And even if ancient pots are found in small pieces, they still provide a lot of information about the past. There's no doubt that pottery has given archaeologists a fascinating insight into how ancient humans lived. The shape of an artifact may have been lost. {{But archaeologists can tell whether the pots were for, say, storage or cooking by examining the impressions on the clay, the scratches from tools.}}[[12]] And the clay itself can reveal where the pots came from. When I ask people why they want to take a pottery class with me, they sometimes talk about these things, like our ancestors. {{They hope that something they create will also last longer than they do.}}[[13]] That their work, whether it is good or not, might say something about humanity many years after their death. Of course, you will all have your own reasons for coming here. As far as I'm concerned, what I love most is the concentration you need to make a good pot. {{That focus takes you away from the stresses of everyday life.}}[[14]] If you're elderly, it's also good exercise for hands and wrists. And helps with arthritis, and of course, it's a fun activity for children, because it's so messy. Here at Edelman Pottery we show you some of the basic pottery techniques, so that you can use these to create whatever you wish, a gift for a friend perhaps, like nearly everyone who comes here. {{I'm sure this is the first time you will have tried the art, so we'll keep things simple today.}}[[15]] Now, before we move on, can I just say a word about what you're wearing? {{As we said in our email, please remove any watches, necklaces, et cetera.}}[[16]] And put them somewhere safe. If you have long hair, do tie it back now. We'll provide aprons later, but I trust your clothes are old but comfortable. Not your favorite T-shirt or jeans.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 17 to 20. Now listen and answer questions 17 to 20.\n\nHEATHER MCCALLUM: So now we're in the workshop. Have a look around. There's a lot going on. To make pottery that will last, you need a Potter's wheel. A kiln, which is basically a very hot oven where you fire the pottery, and some tools. So first the kiln. If you look over in the far corner, you'll see one of ours. Since their invention kilns have changed very little. Though in the past 20 years, a lot of progress has been made in temperature control. {{Basically, a kiln removes the water from clay.}}[[17]] At temperatures of around 1,000 degrees Celsius. This allows anything you've made to set permanently in shape. It's a pretty ugly, heavy object that's hard to keep in a house or flat, so most people don't have one. You may think, 'can't I use my oven?' Well, that's possible, but domestic ovens don't really get hot enough, and eventually the clay will crack and fall apart. {{Some people fire pottery in a fire pit outside, but bear in mind that can be dangerous.}}[[18]] You also need to know about safety procedures for kilns. As they release toxic compounds into the air. Every Potter needs a Potter's wheel. This machine is used to shape the clay into an object with circular walls or sides, such as a bowl. Its invention revolutionized the pottery industry, allowing multiple items to be produced in a day. Lastly, there are a number of different tools that potters use, depending on what they want to make. When you start, your hands can make all kinds of shapes and curves without relying on a sculpting tool. {{However, there are some basic tools that you will need to handle the clay on the wheel.}}[[19]] Some look very strange and have even odder names. That you may find hard to remember. Rather than go through them all now, I'll just name a few tools as we go along. {{We can provide these.}}[[20]] And I wouldn't recommend spending money on them yet. So, let's try making a pot of your own... If you sit down...\n\nANNOUNCER: That is the end of part 2. You now have 30 seconds to check your answers to part two.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2.",
+          "start": 0.33,
+          "end": 0.93
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a potter, Heather McCallum speaking to a group of people who are visiting a pottery, a place where people make pots and other objects from clay.",
+          "start": 2.6,
+          "end": 13.12
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 16.",
+          "start": 14.42,
+          "end": 18.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 16.",
+          "start": 64.629,
+          "end": 69.069
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Hello, and welcome.",
+          "start": 72.98,
+          "end": 74.02
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "My name's Heather McCallum, and I'm one of the potters who work here at Edelman Pottery.",
+          "start": 75.14,
+          "end": 81.42
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Before we go into the workshop, I just want to say a bit about the craft of pottery.",
+          "start": 82.38,
+          "end": 87.89
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Then we'll have a look at the equipment, and you can try making a pot of your own.",
+          "start": 88.61,
+          "end": 94.01
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Like many people, I'm sure you know that pottery as an art form is tens of thousands of years old, and we know this because it stands the test of time.",
+          "start": 95.2,
+          "end": 107.57,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Things like baskets and pictures don't survive in the earth in the same way that pots do.",
+          "start": 108.41,
+          "end": 115.13,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "And even if ancient pots are found in small pieces, they still provide a lot of information about the past.",
+          "start": 115.84,
+          "end": 123.68
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "There's no doubt that pottery has given archaeologists a fascinating insight into how ancient humans lived.",
+          "start": 125.41,
+          "end": 133.73
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "The shape of an artifact may have been lost.",
+          "start": 134.69,
+          "end": 137.45
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "But archaeologists can tell whether the pots were for, say, storage or cooking by examining the impressions on the clay, the scratches from tools.",
+          "start": 138.42,
+          "end": 150.1,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "And the clay itself can reveal where the pots came from.",
+          "start": 151.02,
+          "end": 155.46
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "When I ask people why they want to take a pottery class with me, they sometimes talk about these things, like our ancestors.",
+          "start": 157.34,
+          "end": 166.86
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "They hope that something they create will also last longer than they do.",
+          "start": 167.4,
+          "end": 172.8,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "That their work, whether it is good or not, might say something about humanity many years after their death.",
+          "start": 173.28,
+          "end": 181.72
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Of course, you will all have your own reasons for coming here.",
+          "start": 183.37,
+          "end": 187.41
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "As far as I'm concerned, what I love most is the concentration you need to make a good pot.",
+          "start": 188.05,
+          "end": 195.09,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "That focus takes you away from the stresses of everyday life.",
+          "start": 196.25,
+          "end": 200.53,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "If you're elderly, it's also good exercise for hands and wrists.",
+          "start": 201.33,
+          "end": 206.21
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "And helps with arthritis, and of course, it's a fun activity for children, because it's so messy.",
+          "start": 206.69,
+          "end": 213.65
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Here at Edelman Pottery we show you some of the basic pottery techniques, so that you can use these to create whatever you wish, a gift for a friend perhaps, like nearly everyone who comes here.",
+          "start": 214.77,
+          "end": 229.11
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "I'm sure this is the first time you will have tried the art, so we'll keep things simple today.",
+          "start": 229.57,
+          "end": 235.41,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Now, before we move on, can I just say a word about what you're wearing?",
+          "start": 236.93,
+          "end": 241.77
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "As we said in our email, please remove any watches, necklaces, et cetera.",
+          "start": 242.57,
+          "end": 248.97,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "And put them somewhere safe.",
+          "start": 249.43,
+          "end": 250.87
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "If you have long hair, do tie it back now.",
+          "start": 251.87,
+          "end": 255.83
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "We'll provide aprons later, but I trust your clothes are old but comfortable.",
+          "start": 256.51,
+          "end": 261.59
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Not your favorite T-shirt or jeans.",
+          "start": 262.62,
+          "end": 264.98
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
+          "start": 268.84,
+          "end": 275.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 17 to 20.",
+          "start": 295.51,
+          "end": 299.27
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "So now we're in the workshop.",
+          "start": 303.07,
+          "end": 305.23
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Have a look around.",
+          "start": 305.87,
+          "end": 306.83
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "There's a lot going on.",
+          "start": 307.55,
+          "end": 308.91
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "To make pottery that will last, you need a Potter's wheel.",
+          "start": 309.59,
+          "end": 313.67
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "A kiln, which is basically a very hot oven where you fire the pottery, and some tools.",
+          "start": 314.27,
+          "end": 321.46
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "So first the kiln.",
+          "start": 323.04,
+          "end": 325.2
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "If you look over in the far corner, you'll see one of ours.",
+          "start": 325.96,
+          "end": 329.84
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Since their invention kilns have changed very little.",
+          "start": 331.04,
+          "end": 334.2
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Though in the past 20 years, a lot of progress has been made in temperature control.",
+          "start": 335.13,
+          "end": 340.53
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Basically, a kiln removes the water from clay.",
+          "start": 341.57,
+          "end": 345.17,
+          "q_refs": [
+            17,
+            18
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "At temperatures of around 1,000 degrees Celsius.",
+          "start": 345.73,
+          "end": 349.57
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "This allows anything you've made to set permanently in shape.",
+          "start": 350.37,
+          "end": 354.97
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "It's a pretty ugly, heavy object that's hard to keep in a house or flat, so most people don't have one.",
+          "start": 356.37,
+          "end": 363.89
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "You may think, 'can't I use my oven?'",
+          "start": 364.69,
+          "end": 368.05
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Well, that's possible, but domestic ovens don't really get hot enough, and eventually the clay will crack and fall apart.",
+          "start": 369.01,
+          "end": 377.97
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Some people fire pottery in a fire pit outside, but bear in mind that can be dangerous.",
+          "start": 379.47,
+          "end": 387.23,
+          "q_refs": [
+            17,
+            18
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "You also need to know about safety procedures for kilns.",
+          "start": 388.79,
+          "end": 392.43
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "As they release toxic compounds into the air.",
+          "start": 392.88,
+          "end": 395.76
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Every Potter needs a Potter's wheel.",
+          "start": 397.97,
+          "end": 401.01
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "This machine is used to shape the clay into an object with circular walls or sides, such as a bowl.",
+          "start": 401.85,
+          "end": 411.573
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Its invention revolutionized the pottery industry, allowing multiple items to be produced in a day.",
+          "start": 411.573,
+          "end": 419.91
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Lastly, there are a number of different tools that potters use, depending on what they want to make.",
+          "start": 421.33,
+          "end": 428.17
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "When you start, your hands can make all kinds of shapes and curves without relying on a sculpting tool.",
+          "start": 429.05,
+          "end": 436.33
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "However, there are some basic tools that you will need to handle the clay on the wheel.",
+          "start": 437.37,
+          "end": 443.41,
+          "q_refs": [
+            19,
+            20
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Some look very strange and have even odder names.",
+          "start": 444.41,
+          "end": 448.49
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "That you may find hard to remember.",
+          "start": 449.23,
+          "end": 451.07
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "Rather than go through them all now, I'll just name a few tools as we go along.",
+          "start": 452.39,
+          "end": 457.95
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "We can provide these.",
+          "start": 458.67,
+          "end": 460.03,
+          "q_refs": [
+            19,
+            20
+          ]
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "And I wouldn't recommend spending money on them yet.",
+          "start": 460.53,
+          "end": 463.48
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "So, let's try making a pot of your own...",
+          "start": 465.02,
+          "end": 467.98
+        },
+        {
+          "speaker": "HEATHER MCCALLUM",
+          "text": "If you sit down...",
+          "start": 468.9,
+          "end": 471.38
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 471.38,
+          "end": 475.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part two.",
+          "start": 476.56,
+          "end": 481.04
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-16",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "Heather says pottery differs from other art forms because",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "it lasts longer in the ground."
+                },
+                {
+                  "letter": "B",
+                  "text": "it is practised by more people."
+                },
+                {
+                  "letter": "C",
+                  "text": "it can be repaired more easily."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Things like baskets and pictures don't survive in the earth in the same way that pots do."
+            },
+            {
+              "number": 12,
+              "text": "Archaeologists sometimes identify the use of ancient pottery from",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the clay it was made with."
+                },
+                {
+                  "letter": "B",
+                  "text": "the marks that are on it."
+                },
+                {
+                  "letter": "C",
+                  "text": "the basic shape of it."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But archaeologists can tell whether the pots were for, say, storage or cooking by examining the impressions on the clay, the scratches from tools."
+            },
+            {
+              "number": 13,
+              "text": "Some people join Heather's pottery class because they want to",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "create an item that looks very old."
+                },
+                {
+                  "letter": "B",
+                  "text": "find something that they are good at."
+                },
+                {
+                  "letter": "C",
+                  "text": "make something that will outlive them."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They hope that something they create will also last longer than they do."
+            },
+            {
+              "number": 14,
+              "text": "What does Heather value most about being a potter?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "its calming effect"
+                },
+                {
+                  "letter": "B",
+                  "text": "its messy nature"
+                },
+                {
+                  "letter": "C",
+                  "text": "its physical benefits"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "That focus takes you away from the stresses of everyday life."
+            },
+            {
+              "number": 15,
+              "text": "Most of the visitors to Edelman Pottery",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "bring friends to join courses."
+                },
+                {
+                  "letter": "B",
+                  "text": "have never made a pot before."
+                },
+                {
+                  "letter": "C",
+                  "text": "try to learn techniques too quickly."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I'm sure this is the first time you will have tried the art, so we'll keep things simple today."
+            },
+            {
+              "number": 16,
+              "text": "Heather reminds her visitors that they should",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "put on their aprons."
+                },
+                {
+                  "letter": "B",
+                  "text": "change their clothes."
+                },
+                {
+                  "letter": "C",
+                  "text": "take off their jewellery."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "As we said in our email, please remove any watches, necklaces, et cetera."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_multiple",
+          "question_range": "17-18",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 17,
+              "numbers": [
+                17,
+                18
+              ],
+              "text": "Which TWO things does Heather explain about kilns?",
+              "answer": [
+                "A",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "what their function is"
+                },
+                {
+                  "letter": "B",
+                  "text": "when they were invented"
+                },
+                {
+                  "letter": "C",
+                  "text": "ways of keeping them safe"
+                },
+                {
+                  "letter": "D",
+                  "text": "where to put one in your home"
+                },
+                {
+                  "letter": "E",
+                  "text": "what some people use instead of one"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Basically, a kiln removes the water from clay."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "19-20",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 19,
+              "numbers": [
+                19,
+                20
+              ],
+              "text": "Which TWO points does Heather make about a potter's tools?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Some are hard to hold."
+                },
+                {
+                  "letter": "B",
+                  "text": "Some are worth buying."
+                },
+                {
+                  "letter": "C",
+                  "text": "Some are essential items."
+                },
+                {
+                  "letter": "D",
+                  "text": "Some have memorable names."
+                },
+                {
+                  "letter": "E",
+                  "text": "Some are available for use by participants."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "However, there are some basic tools that you will need to handle the clay on the wheel."
+            }
+          ],
+          "limit": 2
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-1-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t1l3.mp3",
+      "audio_duration": 478.667755,
+      "transcript": "Sociology Students' Research on Loneliness\n\nANNOUNCER: Part 3. You will hear two sociology students called Tamara and Dev discussing their research for a presentation on loneliness. First, you have some time to look at questions 21 to 26. Now listen carefully and answer questions 21 to 26.\n\nTAMARA: Shall we go through the notes we've made from our research into loneliness now, Dev?\n\nDEV: Ok, Tamara. ah It's been a real eye opener. I had no idea that loneliness has been increasing steadily for the last 20 years.\n\nTAMARA: ah I know. And it's the same all over the world, the downside of a modern lifestyle, I guess.\n\nDEV: Did you come to any conclusions about what the reasons for the increase are?\n\nTAMARA: Well, I assumed it was mainly an issue for the elderly, but in fact it's something which affects young people just as much.\n\nDEV: Mmm. So nothing really to do with longer life spans. um What about social media? In my case, far from making me feel isolated, it actually does the opposite.\n\nTAMARA: It definitely does more good than harm. {{I'd say loneliness has a lot to do with the way cities are designed.}}[[21]] People living in high rise flats with not much opportunity to speak to their neighbors.\n\nDEV: I think you're right.\n\nTAMARA: Another possible reason is that people are having fewer children, and don't live in large extended family groups.\n\nDEV: But in this country anyway, that all changed decades ago, and yet loneliness is a more recent problem.\n\nTAMARA: I suppose so. {{A more plausible explanation is that people are having to move around for work, and often end up living miles away from their family and friends.}}[[22]]\n\nDEV: That's true.\n\nTAMARA: Looking at the studies on health risks and loneliness, there are claims that loneliness has as much impact as smoking 15 cigarettes a day.\n\nDEV: Or similar to the risks caused by obesity. But I'm not sure there's enough evidence for some of these claims.\n\nTAMARA: {{Well, uh what about that one in Finland, which showed that loneliness increased the risk of cancer?}}[[23]] By about 10 percent, and those findings have been supported by other studies too.\n\nDEV: You're right about that one. I was actually thinking of the studies on dementia. Some found no association between loneliness and dementia, and others found the opposite.\n\nTAMARA: Not exactly reliable then. There's been a lot of research on cardiovascular disease, and whether the loneliness contributes to that.\n\nDEV: Yes, I read that it was hard to reach a judgment, as the definition of loneliness varied quite a lot. {{And the responses from participants were too subjective, but there's no doubt that loneliness contributes to a weakened immune system.}}[[24]]\n\nTAMARA: Unquestionably, the data on that is sound.\n\nDEV: What did you think about the evolutionary theory of loneliness?\n\nTAMARA: Well, I thought the idea that loneliness evolved because it motivated people to be with other people quite convincing. Survival often depended on group cooperation.\n\nDEV: But I don't think there's enough evidence to claim that there must be a group of neurons in our brains which influence social behavior by making us feel bad when we're alone.\n\nTAMARA: There are a few studies which support the theory, but not conclusively enough. {{More evidence is needed.}}[[25]]\n\nDEV: Mmm. {{And anyway, this theory is not really useful when it comes to solving the problem of loneliness today.}}[[26]]\n\nTAMARA: True.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 27 to 30. Now listen and answer questions 27 to 30.\n\nDEV: Should we look at the relationship between loneliness and mental health now?\n\nTAMARA: Ok, so loneliness and depression are clearly related, and that's been recognized by various governments around the world. But unlike depression, loneliness has no recognized clinical form.\n\nDEV: {{There's no available diagnosis or effective treatments, and that's not likely to change.}}[[27]]\n\nTAMARA: I don't think so either. I was thinking we should start our presentation with an example from our own experience. I'd like to talk about how lonely I was when I started university. Being away from home for the first time and all that.\n\nDEV: Good idea. {{Everyone will be able to relate to that, although a lot of students were probably too embarrassed to admit to it.}}[[28]]\n\nTAMARA: Yeah, uh we could discuss ways of dealing with loneliness as well, like just talking to strangers.\n\nDEV: Loads of studies have shown that interactions with shop assistants and bar staff make people feel more optimistic and relaxed.\n\nTAMARA: I don't know about that, but it must make people feel more connected with their community.\n\nDEV: {{True, although you need to be a certain kind of person to be able to just strike up a conversation.}}[[29]]\n\nTAMARA: Good point. We should say something about solitude, and how being alone and being lonely aren't the same thing. {{It's strange the way some people can't stand being by themselves, while others love it.}}[[30]]\n\nDEV: Yeah, the research shows a certain amount of solitude is beneficial for well-being, which I appreciate. But being alone isn't something I actually like. I'd never choose to go on holiday alone for example.\n\nTAMARA: Me neither.\n\nDEV: Well let's not...\n\nANNOUNCER: That is the end of part 3. You now have 30 seconds to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3.",
+          "start": 0.28,
+          "end": 0.88
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear two sociology students called Tamara and Dev discussing their research for a presentation on loneliness.",
+          "start": 2.6,
+          "end": 11.28
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 26.",
+          "start": 12.85,
+          "end": 17.69
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 26.",
+          "start": 48.72,
+          "end": 53.4
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Shall we go through the notes we've made from our research into loneliness now, Dev?",
+          "start": 57.59,
+          "end": 62.15
+        },
+        {
+          "speaker": "DEV",
+          "text": "Ok, Tamara.",
+          "start": 62.39,
+          "end": 63.31
+        },
+        {
+          "speaker": "DEV",
+          "text": "ah It's been a real eye opener.",
+          "start": 63.99,
+          "end": 65.83
+        },
+        {
+          "speaker": "DEV",
+          "text": "I had no idea that loneliness has been increasing steadily for the last 20 years.",
+          "start": 66.23,
+          "end": 71.91
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "ah I know.",
+          "start": 72.35,
+          "end": 73.15
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "And it's the same all over the world, the downside of a modern lifestyle, I guess.",
+          "start": 73.81,
+          "end": 79.25
+        },
+        {
+          "speaker": "DEV",
+          "text": "Did you come to any conclusions about what the reasons for the increase are?",
+          "start": 79.81,
+          "end": 84.29
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Well, I assumed it was mainly an issue for the elderly, but in fact it's something which affects young people just as much.",
+          "start": 85.21,
+          "end": 94.17
+        },
+        {
+          "speaker": "DEV",
+          "text": "Mmm.",
+          "start": 94.45,
+          "end": 94.61
+        },
+        {
+          "speaker": "DEV",
+          "text": "So nothing really to do with longer life spans.",
+          "start": 95.38,
+          "end": 98.22
+        },
+        {
+          "speaker": "DEV",
+          "text": "um What about social media?",
+          "start": 98.9,
+          "end": 101.78
+        },
+        {
+          "speaker": "DEV",
+          "text": "In my case, far from making me feel isolated, it actually does the opposite.",
+          "start": 102.06,
+          "end": 106.7
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "It definitely does more good than harm.",
+          "start": 107.67,
+          "end": 109.91
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "I'd say loneliness has a lot to do with the way cities are designed.",
+          "start": 110.87,
+          "end": 114.51,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "People living in high rise flats with not much opportunity to speak to their neighbors.",
+          "start": 115.47,
+          "end": 119.87
+        },
+        {
+          "speaker": "DEV",
+          "text": "I think you're right.",
+          "start": 120.15,
+          "end": 120.83
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Another possible reason is that people are having fewer children, and don't live in large extended family groups.",
+          "start": 121.91,
+          "end": 129.67
+        },
+        {
+          "speaker": "DEV",
+          "text": "But in this country anyway, that all changed decades ago, and yet loneliness is a more recent problem.",
+          "start": 130.03,
+          "end": 137.59
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "I suppose so.",
+          "start": 138.18,
+          "end": 139.22
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "A more plausible explanation is that people are having to move around for work, and often end up living miles away from their family and friends.",
+          "start": 139.94,
+          "end": 149.42,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "DEV",
+          "text": "That's true.",
+          "start": 149.86,
+          "end": 150.3
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Looking at the studies on health risks and loneliness, there are claims that loneliness has as much impact as smoking 15 cigarettes a day.",
+          "start": 151.25,
+          "end": 160.67
+        },
+        {
+          "speaker": "DEV",
+          "text": "Or similar to the risks caused by obesity.",
+          "start": 160.67,
+          "end": 163.81
+        },
+        {
+          "speaker": "DEV",
+          "text": "But I'm not sure there's enough evidence for some of these claims.",
+          "start": 164.59,
+          "end": 168.51
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Well, uh what about that one in Finland, which showed that loneliness increased the risk of cancer?",
+          "start": 169.27,
+          "end": 175.91,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "By about 10 percent, and those findings have been supported by other studies too.",
+          "start": 176.44,
+          "end": 182.24
+        },
+        {
+          "speaker": "DEV",
+          "text": "You're right about that one.",
+          "start": 182.68,
+          "end": 184.28
+        },
+        {
+          "speaker": "DEV",
+          "text": "I was actually thinking of the studies on dementia.",
+          "start": 184.64,
+          "end": 187.48
+        },
+        {
+          "speaker": "DEV",
+          "text": "Some found no association between loneliness and dementia, and others found the opposite.",
+          "start": 188.46,
+          "end": 194.78
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Not exactly reliable then.",
+          "start": 195.58,
+          "end": 197.3
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "There's been a lot of research on cardiovascular disease, and whether the loneliness contributes to that.",
+          "start": 198.38,
+          "end": 205.18
+        },
+        {
+          "speaker": "DEV",
+          "text": "Yes, I read that it was hard to reach a judgment, as the definition of loneliness varied quite a lot.",
+          "start": 205.74,
+          "end": 212.66
+        },
+        {
+          "speaker": "DEV",
+          "text": "And the responses from participants were too subjective, but there's no doubt that loneliness contributes to a weakened immune system.",
+          "start": 213.17,
+          "end": 222.49,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Unquestionably, the data on that is sound.",
+          "start": 223.42,
+          "end": 226.34
+        },
+        {
+          "speaker": "DEV",
+          "text": "What did you think about the evolutionary theory of loneliness?",
+          "start": 227.18,
+          "end": 230.78
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Well, I thought the idea that loneliness evolved because it motivated people to be with other people quite convincing.",
+          "start": 231.54,
+          "end": 238.66
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Survival often depended on group cooperation.",
+          "start": 239.65,
+          "end": 241.948
+        },
+        {
+          "speaker": "DEV",
+          "text": "But I don't think there's enough evidence to claim that there must be a group of neurons in our brains which influence social behavior by making us feel bad when we're alone.",
+          "start": 241.948,
+          "end": 254.21
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "There are a few studies which support the theory, but not conclusively enough.",
+          "start": 255.03,
+          "end": 260.43
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "More evidence is needed.",
+          "start": 261.27,
+          "end": 262.35,
+          "q_refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "speaker": "DEV",
+          "text": "Mmm.",
+          "start": 262.79,
+          "end": 263.03
+        },
+        {
+          "speaker": "DEV",
+          "text": "And anyway, this theory is not really useful when it comes to solving the problem of loneliness today.",
+          "start": 263.59,
+          "end": 269.75,
+          "q_refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "True.",
+          "start": 270.4,
+          "end": 270.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+          "start": 274.79,
+          "end": 281.23
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 27 to 30.",
+          "start": 311.92,
+          "end": 315.6
+        },
+        {
+          "speaker": "DEV",
+          "text": "Should we look at the relationship between loneliness and mental health now?",
+          "start": 319.44,
+          "end": 323.88
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Ok, so loneliness and depression are clearly related, and that's been recognized by various governments around the world.",
+          "start": 324.56,
+          "end": 333.2
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "But unlike depression, loneliness has no recognized clinical form.",
+          "start": 334.04,
+          "end": 339.4
+        },
+        {
+          "speaker": "DEV",
+          "text": "There's no available diagnosis or effective treatments, and that's not likely to change.",
+          "start": 340.04,
+          "end": 345.48,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "I don't think so either.",
+          "start": 346.16,
+          "end": 347.2
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "I was thinking we should start our presentation with an example from our own experience.",
+          "start": 348.28,
+          "end": 354.0
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "I'd like to talk about how lonely I was when I started university.",
+          "start": 355.24,
+          "end": 359.6
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Being away from home for the first time and all that.",
+          "start": 360.33,
+          "end": 362.77
+        },
+        {
+          "speaker": "DEV",
+          "text": "Good idea.",
+          "start": 363.01,
+          "end": 363.45
+        },
+        {
+          "speaker": "DEV",
+          "text": "Everyone will be able to relate to that, although a lot of students were probably too embarrassed to admit to it.",
+          "start": 364.33,
+          "end": 371.97,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Yeah, uh we could discuss ways of dealing with loneliness as well, like just talking to strangers.",
+          "start": 372.54,
+          "end": 379.78
+        },
+        {
+          "speaker": "DEV",
+          "text": "Loads of studies have shown that interactions with shop assistants and bar staff make people feel more optimistic and relaxed.",
+          "start": 380.62,
+          "end": 389.78,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "I don't know about that, but it must make people feel more connected with their community.",
+          "start": 390.45,
+          "end": 396.25,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "DEV",
+          "text": "True, although you need to be a certain kind of person to be able to just strike up a conversation.",
+          "start": 396.73,
+          "end": 402.73,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Good point.",
+          "start": 403.71,
+          "end": 404.19
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "We should say something about solitude, and how being alone and being lonely aren't the same thing.",
+          "start": 405.19,
+          "end": 412.79
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "It's strange the way some people can't stand being by themselves, while others love it.",
+          "start": 413.69,
+          "end": 418.93,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "DEV",
+          "text": "Yeah, the research shows a certain amount of solitude is beneficial for well-being, which I appreciate.",
+          "start": 419.37,
+          "end": 426.13
+        },
+        {
+          "speaker": "DEV",
+          "text": "But being alone isn't something I actually like.",
+          "start": 426.7,
+          "end": 430.62
+        },
+        {
+          "speaker": "DEV",
+          "text": "I'd never choose to go on holiday alone for example.",
+          "start": 431.22,
+          "end": 434.02
+        },
+        {
+          "speaker": "TAMARA",
+          "text": "Me neither.",
+          "start": 434.7,
+          "end": 435.14
+        },
+        {
+          "speaker": "DEV",
+          "text": "Well let's not...",
+          "start": 436.34,
+          "end": 438.422
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 438.422,
+          "end": 443.28
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part 3.",
+          "start": 444.08,
+          "end": 448.12
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO things do the students both believe are responsible for the increase in loneliness?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "social media"
+                },
+                {
+                  "letter": "B",
+                  "text": "smaller nuclear families"
+                },
+                {
+                  "letter": "C",
+                  "text": "urban design"
+                },
+                {
+                  "letter": "D",
+                  "text": "longer lifespans"
+                },
+                {
+                  "letter": "E",
+                  "text": "a mobile workforce"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I'd say loneliness has a lot to do with the way cities are designed."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO health risks associated with loneliness do the students agree are based on solid evidence?",
+              "answer": [
+                "A",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a weakened immune system"
+                },
+                {
+                  "letter": "B",
+                  "text": "dementia"
+                },
+                {
+                  "letter": "C",
+                  "text": "cancer"
+                },
+                {
+                  "letter": "D",
+                  "text": "obesity"
+                },
+                {
+                  "letter": "E",
+                  "text": "cardiovascular disease"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Well, uh what about that one in Finland, which showed that loneliness increased the risk of cancer?"
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g7",
+          "type": "mcq_multiple",
+          "question_range": "25-26",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "numbers": [
+                25,
+                26
+              ],
+              "text": "Which TWO opinions do both the students express about the evolutionary theory of loneliness?",
+              "answer": [
+                "A",
+                "B"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It has little practical relevance."
+                },
+                {
+                  "letter": "B",
+                  "text": "It needs further investigation."
+                },
+                {
+                  "letter": "C",
+                  "text": "It is misleading."
+                },
+                {
+                  "letter": "D",
+                  "text": "It should be more widely accepted."
+                },
+                {
+                  "letter": "E",
+                  "text": "It is difficult to understand."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "More evidence is needed."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g8",
+          "type": "mcq_single",
+          "question_range": "27-30",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 27,
+              "text": "When comparing loneliness to depression, the students",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "doubt that there will ever be a medical cure for loneliness."
+                },
+                {
+                  "letter": "B",
+                  "text": "claim that the link between loneliness and mental health is overstated."
+                },
+                {
+                  "letter": "C",
+                  "text": "express frustration that loneliness is not taken more seriously."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "There's no available diagnosis or effective treatments, and that's not likely to change."
+            },
+            {
+              "number": 28,
+              "text": "Why do the students decide to start their presentation with an example from their own experience?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "to explain how difficult loneliness can be"
+                },
+                {
+                  "letter": "B",
+                  "text": "to highlight a situation that most students will recognise"
+                },
+                {
+                  "letter": "C",
+                  "text": "to emphasise that feeling lonely is more common for men than women"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Everyone will be able to relate to that, although a lot of students were probably too embarrassed to admit to it."
+            },
+            {
+              "number": 29,
+              "text": "The students agree that talking to strangers is a good strategy for dealing with loneliness because",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "it creates a sense of belonging."
+                },
+                {
+                  "letter": "B",
+                  "text": "it builds self-confidence."
+                },
+                {
+                  "letter": "C",
+                  "text": "it makes people feel more positive."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "True, although you need to be a certain kind of person to be able to just strike up a conversation."
+            },
+            {
+              "number": 30,
+              "text": "The students find it difficult to understand why solitude is considered to be",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "similar to loneliness."
+                },
+                {
+                  "letter": "B",
+                  "text": "necessary for mental health."
+                },
+                {
+                  "letter": "C",
+                  "text": "an enjoyable experience."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It's strange the way some people can't stand being by themselves, while others love it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-20-academic-listening-test-1-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a20/a20t1l4.mp3",
+      "audio_duration": 454.41161,
+      "transcript": "The Role of Rivers in Global Cities\n\nANNOUNCER: Part 4. You will hear part of a presentation by an urban planning student about the role of rivers in cities around the world. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: It's quite hard to think of a city that doesn't have a big river running through it. If you think about the major cities in the world, Shanghai, New York, Mumbai, London, they're nearly all built on rivers. When these cities were established hundreds or even thousands of years ago, the rivers were a big part of people's lives. In 16th century London, the quickest way to get from one part of the city to another was by river. But people also used the river for fishing, as the water then was relatively clean. And they would also go on boat trips up and down the river just for pleasure, as a relaxing escape from the noise and bustle of the city streets. But as industries developed and populations increased city rivers suffered. The rising number of people meant there was a huge increase in the amount of sewage discharged into the rivers. Rivers had always been used for this purpose. But when the number of inhabitants was so small, that wasn't such a problem. However, as cities grew to over a million inhabitants, the impact on the rivers became more serious. In addition, other types of pollution increased as {{factories}}[[31]] were built beside the river and discharged their waste materials into the water. This got worse over time. As recently as 1957, scientists at London's Natural History Museum declared that the River Thames was {{dead}}[[32]], in biological terms. As the water was too filthy to support any kind of life. But in recent years, as rivers lost their industrial function, cities have begun to recognize their true value, and to take steps to clean them up. For example, the River Thames is now cleaner than it's been for 150 years. These days you can see seals swimming in the water, and recently people had to try to rescue a {{whale}}[[33]], which had got lost and swam up the river from the sea by mistake. Unfortunately they didn't succeed, but the problem was disorientation rather than the quality of the water. Then, all around the world Riverside areas are now seen as prime sites for development. Warehouses that were once used for storing goods are now being converted into expensive restaurants, and also into {{apartments}}[[34]] with river views, which are in great demand and sell for astronomical prices. In Los Angeles on the west coast of the USA, an architect has plans to revitalize the banks of the river. And to make a {{park}}[[35]] there, which can provide facilities for sports, as well as a natural environment for relaxing in. It's also hoped that the Riverside can be used for other purposes. It's been proposed that facilities could be provided for displaying projects related to various kinds of {{art}}[[36]] that have been produced by local people, for example. In the city of Paris, during the summer months of July and August, all the traffic is banned from the roads by the sides of the river, and the banks are transformed into {{beaches}}[[37]] where people can relax in deck chairs under potted palm trees, sunbathe, or buy a drink or a snack while enjoying the view. But to make the most of our rivers in our increasingly crowded cities, we need to allow them to regain their original purpose, and be used as a means of transport. Reclaiming our streets from cars and lorries. To do this, we'll have to shift more traffic back to the river, but this time cleanly and silently. Making the most of modern technology. Already, more than 2 billion passengers use the {{ferry}}[[38]] to travel in cities around the world, like Istanbul, San Francisco, and New York. And these numbers are set to rise further, admittedly it's not a fast way of traveling, but neither is a car when it's stuck in traffic. Of course, passenger traffic on roads might decrease as more people start working from home. But another recent development, the huge rise in online shopping, has meant that another form of urban traffic just keeps on growing, and that's deliveries. Trucks and vans in the city pollute and double park while dropping off parcels. Imagine using the immense capacity of shipping to take these trucks off the road. One freight barge can replace 44 large trucks, uses far less energy, and causes less pollution. When the barge docks at the Riverside the parcels could be taken the last few kilometers to their final destination on cargo {{bikes}}[[39]], electric ones of course. This is already happening in the Dutch city of Amsterdam. And in future, the final stage could even be carried out by {{drone}}[[40]], although at present this isn't allowed. Wouldn't it be great to unblock our city centers in this way? Looking further ahead...\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4.",
+          "start": 0.32,
+          "end": 0.96
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear part of a presentation by an urban planning student about the role of rivers in cities around the world.",
+          "start": 2.66,
+          "end": 10.22
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 11.42,
+          "end": 15.42
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 66.22,
+          "end": 70.38
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's quite hard to think of a city that doesn't have a big river running through it.",
+          "start": 74.17,
+          "end": 78.21
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "If you think about the major cities in the world, Shanghai, New York, Mumbai, London, they're nearly all built on rivers.",
+          "start": 78.69,
+          "end": 86.0
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When these cities were established hundreds or even thousands of years ago, the rivers were a big part of people's lives.",
+          "start": 86.96,
+          "end": 93.88
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In 16th century London, the quickest way to get from one part of the city to another was by river.",
+          "start": 94.77,
+          "end": 100.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But people also used the river for fishing, as the water then was relatively clean.",
+          "start": 101.21,
+          "end": 106.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And they would also go on boat trips up and down the river just for pleasure, as a relaxing escape from the noise and bustle of the city streets.",
+          "start": 106.67,
+          "end": 114.23
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But as industries developed and populations increased city rivers suffered.",
+          "start": 115.39,
+          "end": 119.176
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The rising number of people meant there was a huge increase in the amount of sewage discharged into the rivers.",
+          "start": 119.176,
+          "end": 126.75
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Rivers had always been used for this purpose.",
+          "start": 127.67,
+          "end": 129.51
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But when the number of inhabitants was so small, that wasn't such a problem.",
+          "start": 130.21,
+          "end": 134.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, as cities grew to over a million inhabitants, the impact on the rivers became more serious.",
+          "start": 135.72,
+          "end": 141.24
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In addition, other types of pollution increased as factories were built beside the river and discharged their waste materials into the water.",
+          "start": 142.4,
+          "end": 150.96,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This got worse over time.",
+          "start": 152.0,
+          "end": 153.48
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As recently as 1957, scientists at London's Natural History Museum declared that the River Thames was dead, in biological terms.",
+          "start": 154.26,
+          "end": 163.62,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As the water was too filthy to support any kind of life.",
+          "start": 164.3,
+          "end": 167.34
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But in recent years, as rivers lost their industrial function, cities have begun to recognize their true value, and to take steps to clean them up.",
+          "start": 168.65,
+          "end": 177.85
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For example, the River Thames is now cleaner than it's been for 150 years.",
+          "start": 178.65,
+          "end": 183.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These days you can see seals swimming in the water, and recently people had to try to rescue a whale, which had got lost and swam up the river from the sea by mistake.",
+          "start": 184.21,
+          "end": 194.29,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Unfortunately they didn't succeed, but the problem was disorientation rather than the quality of the water.",
+          "start": 195.36,
+          "end": 201.52
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Then, all around the world Riverside areas are now seen as prime sites for development.",
+          "start": 202.8,
+          "end": 208.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Warehouses that were once used for storing goods are now being converted into expensive restaurants, and also into apartments with river views, which are in great demand and sell for astronomical prices.",
+          "start": 209.43,
+          "end": 222.222,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In Los Angeles on the west coast of the USA, an architect has plans to revitalize the banks of the river.",
+          "start": 222.222,
+          "end": 229.64
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And to make a park there, which can provide facilities for sports, as well as a natural environment for relaxing in.",
+          "start": 230.2,
+          "end": 237.04,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's also hoped that the Riverside can be used for other purposes.",
+          "start": 238.24,
+          "end": 241.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's been proposed that facilities could be provided for displaying projects related to various kinds of art that have been produced by local people, for example.",
+          "start": 242.48,
+          "end": 252.32,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In the city of Paris, during the summer months of July and August, all the traffic is banned from the roads by the sides of the river, and the banks are transformed into beaches where people can relax in deck chairs under potted palm trees, sunbathe, or buy a drink or a snack while enjoying the view.",
+          "start": 253.63,
+          "end": 272.45,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But to make the most of our rivers in our increasingly crowded cities, we need to allow them to regain their original purpose, and be used as a means of transport.",
+          "start": 277.77,
+          "end": 287.12
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Reclaiming our streets from cars and lorries.",
+          "start": 287.84,
+          "end": 290.16
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "To do this, we'll have to shift more traffic back to the river, but this time cleanly and silently.",
+          "start": 291.16,
+          "end": 298.52
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Making the most of modern technology.",
+          "start": 299.1,
+          "end": 300.9
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Already, more than 2 billion passengers use the ferry to travel in cities around the world, like Istanbul, San Francisco, and New York.",
+          "start": 302.18,
+          "end": 311.02,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And these numbers are set to rise further, admittedly it's not a fast way of traveling, but neither is a car when it's stuck in traffic.",
+          "start": 311.81,
+          "end": 319.81
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Of course, passenger traffic on roads might decrease as more people start working from home.",
+          "start": 320.97,
+          "end": 326.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But another recent development, the huge rise in online shopping, has meant that another form of urban traffic just keeps on growing, and that's deliveries.",
+          "start": 327.03,
+          "end": 336.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Trucks and vans in the city pollute and double park while dropping off parcels.",
+          "start": 338.01,
+          "end": 342.29
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Imagine using the immense capacity of shipping to take these trucks off the road.",
+          "start": 343.53,
+          "end": 348.25
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One freight barge can replace 44 large trucks, uses far less energy, and causes less pollution.",
+          "start": 349.19,
+          "end": 356.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When the barge docks at the Riverside the parcels could be taken the last few kilometers to their final destination on cargo bikes, electric ones of course.",
+          "start": 357.43,
+          "end": 367.16,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is already happening in the Dutch city of Amsterdam.",
+          "start": 368.12,
+          "end": 370.8
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And in future, the final stage could even be carried out by drone, although at present this isn't allowed.",
+          "start": 371.14,
+          "end": 377.86,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Wouldn't it be great to unblock our city centers in this way?",
+          "start": 378.82,
+          "end": 382.26
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Looking further ahead...",
+          "start": 383.26,
+          "end": 385.273
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 385.273,
+          "end": 389.97
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 390.77,
+          "end": 394.41
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g9",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Reclaiming urban rivers</h4>\n<p><strong>Historical background</strong></p>\n<ul>\n<li>Nearly all major cities were built on a river.</li>\n<li>Rivers were traditionally used by city dwellers for transport, fishing and recreation.</li>\n<li>more sewage from houses being discharged into the riverpollution from [[31]] on the river bank.              </li>\n<li>In 1957, the River Thames in London was declared biologically [[32]].</li>\n</ul>\n<p><strong>Recent improvements</strong></p>\n<ul>\n<li>Seals and even a [[33]] have been seen in the River Thames.</li>\n<li>Riverside warehouses are converted to restaurants and [[34]].</li>\n<li>build a riverside [[35]]display [[36]] projects.</li>\n<li>In Paris, [[37]] are created on the sides of the river every summer.</li>\n</ul>\n<p><strong>Transport possibilities</strong></p>\n<ul>\n<li>Over 2 billion passengers already travel by [[38]] in cities round the world.</li>\n<li>Changes in shopping habits mean the number of deliveries that are made is increasing.</li>\n<li>Instead of road transport, goods could be transported by large freight barges and electric [[39]] or, in future, by [[40]].</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "factories",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "factories"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "dead",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "dead"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "whale",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "whale"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "apartments",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "apartments"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "park",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "park"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "art",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "art"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "beaches",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "beaches"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "ferry",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "ferry"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "bikes",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "bikes"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "drone",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "drone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

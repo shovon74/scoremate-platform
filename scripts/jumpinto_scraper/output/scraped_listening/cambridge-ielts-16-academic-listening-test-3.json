@@ -1,0 +1,2305 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 3",
+  "slug": "cambridge-ielts-16-academic-listening-test-3",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 16",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-3-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t3l1.mp3",
+      "audio_duration": 452.47127,
+      "transcript": "Junior Cycle Camp\n\nANNOUNCER: Part 1. You will hear a woman phoning to ask about a summer cycling camp for her young son, who is called Charlie. First you have some time to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.\n\nJAKE: Hello, Junior Cycle Camp, Jake speaking.\n\nWOMAN: Hi. I'm calling for some information about the cycle camp. I'm thinking of sending my son.\n\nJAKE: Great. Well, it's held every weekday morning over the summer vacation. And we focus on basic cycling skills and safety. We have eight levels for children from 3 years upwards. How old's your son?\n\nWOMAN: Charlie, he's 7. He can ride a bike, but he needs a little more training before he's safe to go on the road.\n\nJAKE: He'd probably be best in level 5. They start off practicing on the site here, and we aim to get them riding on the road. But first, they're taken to ride in the {{park}}[[1]], away from the traffic.\n\nWOMAN: Right. And can you tell me a bit about the instructors?\n\nJAKE: Well, all our staff wear different colored shirts. So we have three supervisors, and they have red shirts. They support the instructors, and they also stand in for me if I'm not around. Then the instructors themselves are in {{blue}}[[2]] shirts. And one of these is responsible for each class.\n\nWOMAN: OK.\n\nJAKE: In order to be accepted, all our instructors have to submit a {{reference}}[[3]] from someone who's seen them work with children. Like if they've worked as a babysitter for example. Then they have to complete our training course, including how to do lesson plans, and generally care for the well-being of the kids in their class. They do a great job, I have to say.\n\nWOMAN: Right, and tell me a bit about the classes. What size will Charlie's class be?\n\nJAKE: We have a limit of 8 children in each class, so their instructor really gets to know them well. They're out riding most of the time. But they have quiet times too, where their instructor might tell them a {{story}}[[4]] that's got something to do with cycling. Or get them to play a game together. It's a lot of fun.\n\nWOMAN: It must be. What happens if there's rain? Do the classes still run?\n\nJAKE: {{Oh yes, we don't let that put us off.}}[[5]] We just put on our waterproofs. And keep cycling.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 6 to 10. Now listen and answer questions 6 to 10.\n\nWOMAN: And is there anything special Charlie should bring along with him?\n\nJAKE: Well, maybe some spare clothes, especially if the weather's not so good. A {{snack}}[[6]] for break time.\n\nWOMAN: How about a drink?\n\nJAKE: No, we'll provide that. And make sure he has shoes, not sandals.\n\nWOMAN: Sure. And just at present, Charlie has to take {{medication}}[[7]] every few hours, so I'll make sure he has that.\n\nJAKE: Absolutely. Just give us details of when he has to take it, and we'll make sure he does.\n\nWOMAN: Thanks.\n\nJAKE: Now, there are a few things you should know about day one of the camp. The classes normally start at 9:30 every morning, but on day one, you should aim to get Charlie here by 9:20. The finishing time will be 12:30 as usual. We need the additional time because there are a few extra things to do. The most important is that we have a very careful check to make sure that every child's {{helmet}}[[8]] fits properly. If it doesn't fit, we'll try to adjust it, or we'll find him another one. But he must wear it all the time he's on the bike.\n\nWOMAN: Of course.\n\nJAKE: Then after that, all the instructors will be waiting to meet their classes, and they'll meet up in the {{tent}}[[9]]. You can't miss it. Each instructor will take their class away and get started.\n\nWOMAN: OK, well that all sounds good. Now, can you tell me how much the camp costs a week?\n\nJAKE: ${{199}}[[10]]. We've managed to keep the price more or less the same as last year. It was 190 then. But the places are filling up quite quickly.\n\nWOMAN: Right. OK, well, I'd like to book for the...\n\nANNOUNCER: That is the end of part 1. You now have half a minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 0.59,
+          "end": 1.23
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a woman phoning to ask about a summer cycling camp for her young son, who is called Charlie.",
+          "start": 2.75,
+          "end": 9.47
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First you have some time to look at questions 1 to 5.",
+          "start": 10.51,
+          "end": 13.95
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 5.",
+          "start": 39.45,
+          "end": 42.97
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Hello, Junior Cycle Camp, Jake speaking.",
+          "start": 46.94,
+          "end": 49.66
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Hi.",
+          "start": 49.76,
+          "end": 50.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'm calling for some information about the cycle camp.",
+          "start": 51.04,
+          "end": 55.39
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'm thinking of sending my son.",
+          "start": 55.49,
+          "end": 57.71
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Great.",
+          "start": 57.81,
+          "end": 58.83
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Well, it's held every weekday morning over the summer vacation.",
+          "start": 58.93,
+          "end": 64.43
+        },
+        {
+          "speaker": "JAKE",
+          "text": "And we focus on basic cycling skills and safety.",
+          "start": 64.53,
+          "end": 69.44
+        },
+        {
+          "speaker": "JAKE",
+          "text": "We have eight levels for children from 3 years upwards.",
+          "start": 69.54,
+          "end": 75.12
+        },
+        {
+          "speaker": "JAKE",
+          "text": "How old's your son?",
+          "start": 75.22,
+          "end": 77.25
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Charlie, he's 7.",
+          "start": 77.35,
+          "end": 79.77
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "He can ride a bike, but he needs a little more training before he's safe to go on the road.",
+          "start": 79.87,
+          "end": 87.09
+        },
+        {
+          "speaker": "JAKE",
+          "text": "He'd probably be best in level 5.",
+          "start": 87.19,
+          "end": 91.25
+        },
+        {
+          "speaker": "JAKE",
+          "text": "They start off practicing on the site here, and we aim to get them riding on the road.",
+          "start": 91.35,
+          "end": 98.77
+        },
+        {
+          "speaker": "JAKE",
+          "text": "But first, they're taken to ride in the park, away from the traffic.",
+          "start": 98.87,
+          "end": 104.73,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right.",
+          "start": 104.83,
+          "end": 105.97
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And can you tell me a bit about the instructors?",
+          "start": 106.07,
+          "end": 110.25
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Well, all our staff wear different colored shirts.",
+          "start": 110.35,
+          "end": 115.48
+        },
+        {
+          "speaker": "JAKE",
+          "text": "So we have three supervisors, and they have red shirts.",
+          "start": 115.58,
+          "end": 121.08
+        },
+        {
+          "speaker": "JAKE",
+          "text": "They support the instructors, and they also stand in for me if I'm not around.",
+          "start": 121.18,
+          "end": 128.12
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Then the instructors themselves are in blue shirts.",
+          "start": 128.22,
+          "end": 133.88,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "And one of these is responsible for each class.",
+          "start": 133.98,
+          "end": 137.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK.",
+          "start": 138.04,
+          "end": 139.06
+        },
+        {
+          "speaker": "JAKE",
+          "text": "In order to be accepted, all our instructors have to submit a reference from someone who's seen them work with children.",
+          "start": 139.16,
+          "end": 149.98,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Like if they've worked as a babysitter for example.",
+          "start": 150.08,
+          "end": 155.4
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Then they have to complete our training course, including how to do lesson plans, and generally care for the well-being of the kids in their class.",
+          "start": 155.5,
+          "end": 168.13
+        },
+        {
+          "speaker": "JAKE",
+          "text": "They do a great job, I have to say.",
+          "start": 168.23,
+          "end": 171.93
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right, and tell me a bit about the classes.",
+          "start": 172.03,
+          "end": 176.45
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "What size will Charlie's class be?",
+          "start": 176.55,
+          "end": 180.41
+        },
+        {
+          "speaker": "JAKE",
+          "text": "We have a limit of 8 children in each class, so their instructor really gets to know them well.",
+          "start": 180.51,
+          "end": 189.64
+        },
+        {
+          "speaker": "JAKE",
+          "text": "They're out riding most of the time.",
+          "start": 189.74,
+          "end": 192.96
+        },
+        {
+          "speaker": "JAKE",
+          "text": "But they have quiet times too, where their instructor might tell them a story that's got something to do with cycling.",
+          "start": 193.06,
+          "end": 203.35,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Or get them to play a game together.",
+          "start": 203.45,
+          "end": 206.29
+        },
+        {
+          "speaker": "JAKE",
+          "text": "It's a lot of fun.",
+          "start": 206.39,
+          "end": 207.81
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It must be.",
+          "start": 207.91,
+          "end": 209.73
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "What happens if there's rain?",
+          "start": 209.83,
+          "end": 213.88
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Do the classes still run?",
+          "start": 213.98,
+          "end": 216.4
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Oh yes, we don't let that put us off.",
+          "start": 216.5,
+          "end": 220.4,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "We just put on our waterproofs.",
+          "start": 220.5,
+          "end": 223.72
+        },
+        {
+          "speaker": "JAKE",
+          "text": "And keep cycling.",
+          "start": 223.82,
+          "end": 225.04
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+          "start": 228.89,
+          "end": 234.37
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 6 to 10.",
+          "start": 259.93,
+          "end": 262.72
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And is there anything special Charlie should bring along with him?",
+          "start": 266.34,
+          "end": 271.17
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Well, maybe some spare clothes, especially if the weather's not so good.",
+          "start": 271.27,
+          "end": 278.29
+        },
+        {
+          "speaker": "JAKE",
+          "text": "A snack for break time.",
+          "start": 278.39,
+          "end": 282.04,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "How about a drink?",
+          "start": 282.14,
+          "end": 283.68
+        },
+        {
+          "speaker": "JAKE",
+          "text": "No, we'll provide that.",
+          "start": 283.78,
+          "end": 286.8
+        },
+        {
+          "speaker": "JAKE",
+          "text": "And make sure he has shoes, not sandals.",
+          "start": 286.9,
+          "end": 290.97
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Sure.",
+          "start": 291.07,
+          "end": 291.89
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And just at present, Charlie has to take medication every few hours, so I'll make sure he has that.",
+          "start": 291.99,
+          "end": 302.09,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Absolutely.",
+          "start": 302.19,
+          "end": 303.21
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Just give us details of when he has to take it, and we'll make sure he does.",
+          "start": 303.31,
+          "end": 310.29
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Thanks.",
+          "start": 310.39,
+          "end": 311.09
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Now, there are a few things you should know about day one of the camp.",
+          "start": 311.19,
+          "end": 317.41
+        },
+        {
+          "speaker": "JAKE",
+          "text": "The classes normally start at 9:30 every morning, but on day one, you should aim to get Charlie here by 9:20.",
+          "start": 317.51,
+          "end": 328.16
+        },
+        {
+          "speaker": "JAKE",
+          "text": "The finishing time will be 12:30 as usual.",
+          "start": 328.26,
+          "end": 334.29
+        },
+        {
+          "speaker": "JAKE",
+          "text": "We need the additional time because there are a few extra things to do.",
+          "start": 334.39,
+          "end": 341.29
+        },
+        {
+          "speaker": "JAKE",
+          "text": "The most important is that we have a very careful check to make sure that every child's helmet fits properly.",
+          "start": 341.39,
+          "end": 351.55,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "If it doesn't fit, we'll try to adjust it, or we'll find him another one.",
+          "start": 351.65,
+          "end": 358.46
+        },
+        {
+          "speaker": "JAKE",
+          "text": "But he must wear it all the time he's on the bike.",
+          "start": 358.56,
+          "end": 362.7
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Of course.",
+          "start": 362.8,
+          "end": 364.4
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Then after that, all the instructors will be waiting to meet their classes, and they'll meet up in the tent.",
+          "start": 364.4,
+          "end": 373.31,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "You can't miss it.",
+          "start": 373.41,
+          "end": 375.27
+        },
+        {
+          "speaker": "JAKE",
+          "text": "Each instructor will take their class away and get started.",
+          "start": 375.37,
+          "end": 380.51
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, well that all sounds good.",
+          "start": 380.61,
+          "end": 385.15
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Now, can you tell me how much the camp costs a week?",
+          "start": 385.25,
+          "end": 390.47
+        },
+        {
+          "speaker": "JAKE",
+          "text": "$199.",
+          "start": 390.57,
+          "end": 392.07,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "JAKE",
+          "text": "We've managed to keep the price more or less the same as last year.",
+          "start": 392.17,
+          "end": 400.6
+        },
+        {
+          "speaker": "JAKE",
+          "text": "It was 190 then.",
+          "start": 400.7,
+          "end": 403.64
+        },
+        {
+          "speaker": "JAKE",
+          "text": "But the places are filling up quite quickly.",
+          "start": 403.74,
+          "end": 407.06
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right.",
+          "start": 407.16,
+          "end": 408.9
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, well, I'd like to book for the...",
+          "start": 409.0,
+          "end": 414.089
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 414.089,
+          "end": 418.07
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 1.",
+          "start": 418.83,
+          "end": 422.47
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>JUNIOR CYCLE CAMP</h4>\n<ul>\n<li>The course focuses on skills and safety.</li>\n<li>Charlie would be placed in Level 5.                                     First of all, children at this level are taken to practise in a [[1]].</li>\n<li>Instructors wear [[2]] shirts.            A [[3]] is required and training is given.</li>\n<li>The size of the classes is limited.                              There are quiet times during the morning for a [[4]] or a game.Classes are held even if there is [[5]].                       </li>\n<li>a change of clothinga [[6]]           shoes (not sandals) Charlie's [[7]]   </li>\n<li>Charlie should arrive at 9.20 am on the first day.            Before the class, his [[8]] will be checked.                He should then go to the [[9]] to meet his class instructor.</li>\n<li>The course costs $[[10]] per week.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "park",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "park"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "blue",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "blue"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "reference",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "reference"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "story",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "story"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "rain",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Oh yes, we don't let that put us off."
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "snack",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "snack"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "medication",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "medication"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "helmet",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "helmet"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "tent",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "tent"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "199",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "199"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-3-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t3l2.mp3",
+      "audio_duration": 407.771338,
+      "transcript": "Food and Agriculture Sector Job Opportunities\n\nANNOUNCER: Part 2, you will hear a recruitment officer called Megan Baker, giving a talk at a jobs fair about opportunities for those interested in the food and agriculture sectors. First, you have some time to look at questions 11 to 14. Now listen carefully and answer questions 11 to 14.\n\nMEGAN BAKER: Hello, everyone. My name is Megan Baker, and I'm a recruitment consultant at AVT Recruitment Specialists. Now, our company specializes in positions that involve working in the agriculture and horticulture sectors, so that's fresh food production. Garden and park maintenance and so on, and these sectors do provide some very special career opportunities. {{For a start, they often offer opportunities for those who don't want to be stuck with a 40 hour week, but need to juggle work with other responsibilities, such as childcare.}}[[11]] And this is very important for many of our recruits. {{Some people like working in a rural setting, surrounded by plants and trees instead of buildings.}}[[12]] Although we can't guarantee that. But there are certainly health benefits. Especially in jobs where you're not sitting all day looking at a screen, a big plus for many people. Salaries can sometimes be good too, although there's a lot of variety here. And you may have the opportunity in some types of jobs for travel overseas, although that obviously depends on the job, and not everyone is keen to do it. Of course, working outdoors does have its challenges. {{It's fine in summer, but can be extremely unpleasant when it's cold and windy.}}[[13]] You may need to be pretty fit for some jobs, though with modern technology, that's not as important as it once was. And standards of health and safety are much higher now than they used to be. {{So there are fewer work related accidents, but if you like a lively city environment surrounded by lots of people, these jobs are probably not for you.}}[[14]] They're often in pretty remote areas, and some people worry about finding a suitable place to live, but in our experience, this usually turns out fine.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\n\nMEGAN BAKER: Now, let me tell you about some of the exciting jobs that we have on our books right now. One is for a fresh Food Commercial Manager. Our client here is a very large fresh food producer, supplying a range of top supermarkets. They operate in a very fast paced environment with low profit margins. {{The staff there work hard, but they play hard as well.}}[[15]] So, if you have a sociable personality, this may be for you. We have an exciting post as an agronomist, advising farmers on issues such as crop nutrition, Protection against pests, and the latest legislation on farming and agricultural practices. {{There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.}}[[16]] {{A leading supermarket is looking for a fresh produce buyer, who is available for a 12-month maternity cover contract.}}[[17]] You need to have experience in administration. Planning and buying in the fresh produce industry, and in return will receive a very competitive salary. We have also received a request for a Sales Manager for a chain of garden centers. {{You will be visiting centers in the region to ensure their high levels of customer service are maintained.}}[[18]] This post is only suitable for someone who is prepared to live in the region. There is also a vacancy for a tree technician to carry out tree cutting, forestry and conservation work. Candidates must have a clean driving license. And have training in safety procedures. {{A year's experience would be preferred, but the company might be prepared to consider someone who has just completed an appropriate training course.}}[[19]] Finally, we have a position for a farm worker. This will involve a wide range of farm duties, including crop sowing and harvesting. Machine maintenance and animal care. {{Perks of the job include the possibility of renting a small cottage on the estate, and a chance to earn a competitive salary.}}[[20]] A driving license and tractor driving experience are essential.\n\nANNOUNCER: That is the end of part 2. You now have half a minute to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear a recruitment officer called Megan Baker, giving a talk at a jobs fair about opportunities for those interested in the food and agriculture sectors.",
+          "start": 0.28,
+          "end": 11.6
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 14.",
+          "start": 13.05,
+          "end": 16.57
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 37.08,
+          "end": 41.0
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Hello, everyone.",
+          "start": 45.03,
+          "end": 45.75
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "My name is Megan Baker, and I'm a recruitment consultant at AVT Recruitment Specialists.",
+          "start": 45.85,
+          "end": 52.35
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Now, our company specializes in positions that involve working in the agriculture and horticulture sectors, so that's fresh food production.",
+          "start": 52.45,
+          "end": 63.04
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Garden and park maintenance and so on, and these sectors do provide some very special career opportunities.",
+          "start": 63.14,
+          "end": 70.92
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "For a start, they often offer opportunities for those who don't want to be stuck with a 40 hour week, but need to juggle work with other responsibilities, such as childcare.",
+          "start": 71.02,
+          "end": 82.46,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "And this is very important for many of our recruits.",
+          "start": 82.56,
+          "end": 86.22
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Some people like working in a rural setting, surrounded by plants and trees instead of buildings.",
+          "start": 86.32,
+          "end": 93.8,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Although we can't guarantee that. But there are certainly health benefits.",
+          "start": 93.9,
+          "end": 99.56
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Especially in jobs where you're not sitting all day looking at a screen, a big plus for many people.",
+          "start": 99.66,
+          "end": 106.05
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Salaries can sometimes be good too, although there's a lot of variety here.",
+          "start": 106.15,
+          "end": 112.01
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "And you may have the opportunity in some types of jobs for travel overseas, although that obviously depends on the job, and not everyone is keen to do it.",
+          "start": 112.11,
+          "end": 122.97
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Of course, working outdoors does have its challenges.",
+          "start": 123.07,
+          "end": 128.02
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "It's fine in summer, but can be extremely unpleasant when it's cold and windy.",
+          "start": 128.12,
+          "end": 133.86,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "You may need to be pretty fit for some jobs, though with modern technology, that's not as important as it once was.",
+          "start": 133.96,
+          "end": 141.9
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "And standards of health and safety are much higher now than they used to be.",
+          "start": 142.0,
+          "end": 147.22
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "So there are fewer work related accidents, but if you like a lively city environment surrounded by lots of people, these jobs are probably not for you.",
+          "start": 147.32,
+          "end": 158.72,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "They're often in pretty remote areas, and some people worry about finding a suitable place to live, but in our experience, this usually turns out fine.",
+          "start": 158.82,
+          "end": 169.77
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 173.78,
+          "end": 179.06
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15 to 20.",
+          "start": 209.68,
+          "end": 212.92
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Now, let me tell you about some of the exciting jobs that we have on our books right now.",
+          "start": 217.06,
+          "end": 222.78
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "One is for a fresh Food Commercial Manager.",
+          "start": 222.88,
+          "end": 226.78
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Our client here is a very large fresh food producer, supplying a range of top supermarkets.",
+          "start": 226.88,
+          "end": 234.02
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "They operate in a very fast paced environment with low profit margins.",
+          "start": 234.12,
+          "end": 239.18
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "The staff there work hard, but they play hard as well.",
+          "start": 239.28,
+          "end": 243.41,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "So, if you have a sociable personality, this may be for you.",
+          "start": 243.51,
+          "end": 247.49
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "We have an exciting post as an agronomist, advising farmers on issues such as crop nutrition, Protection against pests, and the latest legislation on farming and agricultural practices.",
+          "start": 247.59,
+          "end": 261.65
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.",
+          "start": 261.75,
+          "end": 273.24,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "A leading supermarket is looking for a fresh produce buyer, who is available for a 12-month maternity cover contract.",
+          "start": 273.34,
+          "end": 282.53,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "You need to have experience in administration.",
+          "start": 282.63,
+          "end": 286.29
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Planning and buying in the fresh produce industry, and in return will receive a very competitive salary.",
+          "start": 286.39,
+          "end": 294.7
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "We have also received a request for a Sales Manager for a chain of garden centers.",
+          "start": 294.8,
+          "end": 301.1
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "You will be visiting centers in the region to ensure their high levels of customer service are maintained.",
+          "start": 301.2,
+          "end": 308.1,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "This post is only suitable for someone who is prepared to live in the region.",
+          "start": 308.2,
+          "end": 313.69
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "There is also a vacancy for a tree technician to carry out tree cutting, forestry and conservation work.",
+          "start": 313.79,
+          "end": 322.47
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Candidates must have a clean driving license.",
+          "start": 322.57,
+          "end": 326.31
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "And have training in safety procedures.",
+          "start": 326.41,
+          "end": 329.38
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "A year's experience would be preferred, but the company might be prepared to consider someone who has just completed an appropriate training course.",
+          "start": 329.48,
+          "end": 338.86,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Finally, we have a position for a farm worker.",
+          "start": 338.96,
+          "end": 343.57
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "This will involve a wide range of farm duties, including crop sowing and harvesting.",
+          "start": 343.67,
+          "end": 350.33
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Machine maintenance and animal care.",
+          "start": 350.43,
+          "end": 353.23
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "Perks of the job include the possibility of renting a small cottage on the estate, and a chance to earn a competitive salary.",
+          "start": 353.33,
+          "end": 362.39,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "MEGAN BAKER",
+          "text": "A driving license and tractor driving experience are essential.",
+          "start": 362.49,
+          "end": 367.84
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 371.45,
+          "end": 373.17
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 2.",
+          "start": 374.01,
+          "end": 377.77
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_multiple",
+          "question_range": "11-12",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "numbers": [
+                11,
+                12
+              ],
+              "text": "According to Megan, what are the TWO main advantages of working in the agriculture and horticulture sectors?",
+              "answer": [
+                "A",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the active lifestyle"
+                },
+                {
+                  "letter": "B",
+                  "text": "the above-average salaries"
+                },
+                {
+                  "letter": "C",
+                  "text": "the flexible working opportunities"
+                },
+                {
+                  "letter": "D",
+                  "text": "the opportunities for overseas travel"
+                },
+                {
+                  "letter": "E",
+                  "text": "the chance to be in a natural environment"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "For a start, they often offer opportunities for those who don't want to be stuck with a 40 hour week, but need to juggle work with other responsibilities, such as childcare."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_multiple",
+          "question_range": "13-14",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 13,
+              "numbers": [
+                13,
+                14
+              ],
+              "text": "Which TWO of the following are likely to be disadvantages for people working outdoors?",
+              "answer": [
+                "B",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the increasing risk of accidents"
+                },
+                {
+                  "letter": "B",
+                  "text": "being in a very quiet location"
+                },
+                {
+                  "letter": "C",
+                  "text": "difficult weather conditions at times"
+                },
+                {
+                  "letter": "D",
+                  "text": "the cost of housing"
+                },
+                {
+                  "letter": "E",
+                  "text": "the level of physical fitness required"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "It's fine in summer, but can be extremely unpleasant when it's cold and windy."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g4",
+          "type": "matching_information",
+          "question_range": "15-20",
+          "instructions": "What information does Megan give about each of the following job opportunities?\nInformation\nChoose the correct letter, A–H, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "not a permanent job"
+            },
+            {
+              "letter": "B",
+              "text": "involves leading a team"
+            },
+            {
+              "letter": "C",
+              "text": "experience not essential"
+            },
+            {
+              "letter": "D",
+              "text": "intensive work but also fun"
+            },
+            {
+              "letter": "E",
+              "text": "chance to earn more through overtime"
+            },
+            {
+              "letter": "F",
+              "text": "chance for rapid promotion"
+            },
+            {
+              "letter": "G",
+              "text": "accommodation available"
+            },
+            {
+              "letter": "H",
+              "text": "local travel involved"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "Fresh food commercial manager",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The staff there work hard, but they play hard as well."
+            },
+            {
+              "number": 16,
+              "text": "Agronomist",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants."
+            },
+            {
+              "number": 17,
+              "text": "Fresh produce buyer",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "A leading supermarket is looking for a fresh produce buyer, who is available for a 12-month maternity cover contract."
+            },
+            {
+              "number": 18,
+              "text": "Garden centre sales manager",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "You will be visiting centers in the region to ensure their high levels of customer service are maintained."
+            },
+            {
+              "number": 19,
+              "text": "Tree technician",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "A year's experience would be preferred, but the company might be prepared to consider someone who has just completed an appropriate training course."
+            },
+            {
+              "number": 20,
+              "text": "Farm worker",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Perks of the job include the possibility of renting a small cottage on the estate, and a chance to earn a competitive salary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-3-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t3l3.mp3",
+      "audio_duration": 410.711361,
+      "transcript": "Planning a Presentation on Diet, Obesity, and Related Solutions\n\nANNOUNCER: Part 3, you will hear two food science students called Adam and Rosie, starting to plan their presentation on diet and obesity. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nADAM: OK, Rosie. Shall we try to get some ideas together for our presentation on diet and obesity?\n\nROSIE: Sure.\n\nADAM: I can talk about the experiment I did. To see if people can tell the difference between real sugar and artificial sweeteners.\n\nROSIE: Where you gave people drinks with either sugar or artificial sweeteners, and they had to say which they thought it was.\n\nADAM: Yeah. {{It took me ages to decide exactly how I'd organize it, especially how I could make sure that people didn't know which drink I was giving them.}}[[21]] It was hard to keep track of it all. {{Especially as I had so many people doing it, I had to make sure I kept a proper record of what each person had had.}}[[22]]\n\nROSIE: So, could most people tell the difference?\n\nADAM: Yeah. I hadn't thought that they would be able to, but most people could.\n\nROSIE: Then there's that experiment I did, measuring the fat content of nuts to see if the nutritional information given on the packet was accurate.\n\nADAM: The one where you ground up the nuts and mixed them with a chemical to absorb the fat.\n\nROSIE: Yes, my results were a bit problematic. The fat content for that type of nut seemed much lower than it said on the package. But I reckon the package information was right. {{I think I should probably have ground up the nuts more than I did.}}[[23]] {{It's possible that the scales for weighing the fat weren't accurate enough too.}}[[24]] I'd really like to try the experiment again sometime.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nADAM: So what can we say about helping people to lose weight? There's a lot we could say about what restaurants could do to reduce obesity. I read that the items at the start of a menu and the items at the end of a menu are much more likely to be chosen than the items in the middle. {{So, if you put the low calorie items at the beginning and end of the menu, people will probably go for the food with fewer calories without even realizing what they're doing.}}[[25]]\n\nROSIE: I think food manufacturers could do more to encourage healthy eating.\n\nADAM: How?\n\nROSIE: Well, when manufacturers put calorie counts of a food on the label, {{they're sometimes really confusing, and I suspect they do it on purpose, because food that's high in calories tastes better, and so they'll sell more.}}[[26]]\n\nADAM: Yeah, so if you look at the amount of calories in a pizza. They'll give you the calories per quarter pizza, and you think oh that's not too bad, but who's going to eat a quarter pizza?\n\nROSIE: Exactly.\n\nADAM: I suppose another approach to this problem is to get people to exercise more.\n\nROSIE: Right. In England, the current guidelines are for at least 30 minutes of brisk walking. 5 days a week. Now when you ask them, about 40% of men and 30% of women say they do this, but when you objectively measure the amount of walking they do with motion sensors. {{You find that only 6% of men and 4% of women do the recommended amount of exercise.}}[[27]]\n\nADAM: Hmm, so you can see why obesity is growing.\n\nROSIE: So, how can people be encouraged to take more exercise?\n\nADAM: Well, for example, think of the location of stairs in a train station. If people reach the stairs before they reach the escalator when they're leaving the station, they're more likely to take the stairs, and if you increase the width of the stairs. {{You'll get more people using them at the same time.}}[[28]] It's an unconscious process and influenced by minor modifications in their environment.\n\nROSIE: Right. And it might not be a big change, but if it happens every day, it all adds up.\n\nADAM: Yes, but actually I'm not sure if we should be talking about exercise in our presentation.\n\nROSIE: Well, we've done quite a bit of reading about it.\n\nADAM: {{I know, but it's going to mean we have a very wide focus, and our tutor did say that we need to focus on causes and solutions in terms of nutrition.}}[[29]]\n\nROSIE: Oh, I suppose so. And we've got plenty of information about that. OK, well, that will be simpler.\n\nADAM: So what shall we do now? We've still got half an hour before our next lecture.\n\nROSIE: Let's think about what we're going to include, and what will go where. {{Then we can decide what slides we need.}}[[30]]\n\nADAM: OK, fine.\n\nANNOUNCER: That is the end of part 3. You now have half a minute to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two food science students called Adam and Rosie, starting to plan their presentation on diet and obesity.",
+          "start": 0.25,
+          "end": 9.85
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 10.96,
+          "end": 14.8
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 35.59,
+          "end": 42.79
+        },
+        {
+          "speaker": "ADAM",
+          "text": "OK, Rosie.",
+          "start": 42.79,
+          "end": 44.39
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Shall we try to get some ideas together for our presentation on diet and obesity?",
+          "start": 44.49,
+          "end": 49.39
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Sure.",
+          "start": 49.49,
+          "end": 50.07
+        },
+        {
+          "speaker": "ADAM",
+          "text": "I can talk about the experiment I did.",
+          "start": 50.17,
+          "end": 53.07
+        },
+        {
+          "speaker": "ADAM",
+          "text": "To see if people can tell the difference between real sugar and artificial sweeteners.",
+          "start": 53.17,
+          "end": 57.706
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Where you gave people drinks with either sugar or artificial sweeteners, and they had to say which they thought it was.",
+          "start": 57.706,
+          "end": 64.51
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Yeah.",
+          "start": 64.61,
+          "end": 65.11
+        },
+        {
+          "speaker": "ADAM",
+          "text": "It took me ages to decide exactly how I'd organize it, especially how I could make sure that people didn't know which drink I was giving them.",
+          "start": 65.21,
+          "end": 73.97,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "ADAM",
+          "text": "It was hard to keep track of it all.",
+          "start": 74.07,
+          "end": 76.57
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Especially as I had so many people doing it, I had to make sure I kept a proper record of what each person had had.",
+          "start": 76.67,
+          "end": 84.03,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "So, could most people tell the difference?",
+          "start": 84.13,
+          "end": 86.71
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Yeah.",
+          "start": 86.81,
+          "end": 87.75
+        },
+        {
+          "speaker": "ADAM",
+          "text": "I hadn't thought that they would be able to, but most people could.",
+          "start": 87.85,
+          "end": 91.69
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Then there's that experiment I did, measuring the fat content of nuts to see if the nutritional information given on the packet was accurate.",
+          "start": 91.79,
+          "end": 101.73
+        },
+        {
+          "speaker": "ADAM",
+          "text": "The one where you ground up the nuts and mixed them with a chemical to absorb the fat.",
+          "start": 101.83,
+          "end": 106.92
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Yes, my results were a bit problematic.",
+          "start": 107.02,
+          "end": 110.36
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "The fat content for that type of nut seemed much lower than it said on the package.",
+          "start": 110.46,
+          "end": 115.68
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "But I reckon the package information was right.",
+          "start": 115.78,
+          "end": 118.7
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I think I should probably have ground up the nuts more than I did.",
+          "start": 118.8,
+          "end": 122.82,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "It's possible that the scales for weighing the fat weren't accurate enough too.",
+          "start": 122.92,
+          "end": 127.46,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I'd really like to try the experiment again sometime.",
+          "start": 127.56,
+          "end": 131.18
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 135.0,
+          "end": 140.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 186.41,
+          "end": 189.93
+        },
+        {
+          "speaker": "ADAM",
+          "text": "So what can we say about helping people to lose weight?",
+          "start": 193.81,
+          "end": 196.93
+        },
+        {
+          "speaker": "ADAM",
+          "text": "There's a lot we could say about what restaurants could do to reduce obesity.",
+          "start": 197.03,
+          "end": 201.61
+        },
+        {
+          "speaker": "ADAM",
+          "text": "I read that the items at the start of a menu and the items at the end of a menu are much more likely to be chosen than the items in the middle.",
+          "start": 201.71,
+          "end": 210.49
+        },
+        {
+          "speaker": "ADAM",
+          "text": "So, if you put the low calorie items at the beginning and end of the menu, people will probably go for the food with fewer calories without even realizing what they're doing.",
+          "start": 210.59,
+          "end": 221.9,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "I think food manufacturers could do more to encourage healthy eating.",
+          "start": 222.0,
+          "end": 227.15
+        },
+        {
+          "speaker": "ADAM",
+          "text": "How?",
+          "start": 227.25,
+          "end": 227.87
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Well, when manufacturers put calorie counts of a food on the label,",
+          "start": 227.97,
+          "end": 232.63
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "they're sometimes really confusing, and I suspect they do it on purpose, because food that's high in calories tastes better, and so they'll sell more.",
+          "start": 232.73,
+          "end": 242.58,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Yeah, so if you look at the amount of calories in a pizza.",
+          "start": 242.68,
+          "end": 246.14
+        },
+        {
+          "speaker": "ADAM",
+          "text": "They'll give you the calories per quarter pizza, and you think oh that's not too bad, but who's going to eat a quarter pizza?",
+          "start": 246.24,
+          "end": 254.94
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Exactly.",
+          "start": 255.04,
+          "end": 255.58
+        },
+        {
+          "speaker": "ADAM",
+          "text": "I suppose another approach to this problem is to get people to exercise more.",
+          "start": 255.68,
+          "end": 261.598
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Right.",
+          "start": 261.598,
+          "end": 261.939
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "In England, the current guidelines are for at least 30 minutes of brisk walking.",
+          "start": 262.039,
+          "end": 267.339
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "5 days a week.",
+          "start": 267.439,
+          "end": 268.91
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Now when you ask them, about 40% of men and 30% of women say they do this, but when you objectively measure the amount of walking they do with motion sensors.",
+          "start": 269.01,
+          "end": 281.27,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "You find that only 6% of men and 4% of women do the recommended amount of exercise.",
+          "start": 281.37,
+          "end": 288.92,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Hmm, so you can see why obesity is growing.",
+          "start": 289.02,
+          "end": 291.84
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "So, how can people be encouraged to take more exercise?",
+          "start": 291.94,
+          "end": 296.78
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Well, for example, think of the location of stairs in a train station.",
+          "start": 296.88,
+          "end": 302.14
+        },
+        {
+          "speaker": "ADAM",
+          "text": "If people reach the stairs before they reach the escalator when they're leaving the station, they're more likely to take the stairs, and if you increase the width of the stairs.",
+          "start": 302.24,
+          "end": 313.52,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "ADAM",
+          "text": "You'll get more people using them at the same time.",
+          "start": 313.62,
+          "end": 317.01,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "ADAM",
+          "text": "It's an unconscious process and influenced by minor modifications in their environment.",
+          "start": 317.11,
+          "end": 323.25
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Right.",
+          "start": 323.35,
+          "end": 323.97
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "And it might not be a big change, but if it happens every day, it all adds up.",
+          "start": 324.07,
+          "end": 329.7
+        },
+        {
+          "speaker": "ADAM",
+          "text": "Yes, but actually I'm not sure if we should be talking about exercise in our presentation.",
+          "start": 329.8,
+          "end": 335.22
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Well, we've done quite a bit of reading about it.",
+          "start": 335.32,
+          "end": 338.5
+        },
+        {
+          "speaker": "ADAM",
+          "text": "I know, but it's going to mean we have a very wide focus, and our tutor did say that we need to focus on causes and solutions in terms of nutrition.",
+          "start": 338.6,
+          "end": 348.86,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Oh, I suppose so.",
+          "start": 348.96,
+          "end": 350.41
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "And we've got plenty of information about that.",
+          "start": 350.51,
+          "end": 353.69
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "OK, well, that will be simpler.",
+          "start": 353.79,
+          "end": 356.93
+        },
+        {
+          "speaker": "ADAM",
+          "text": "So what shall we do now?",
+          "start": 357.03,
+          "end": 359.45
+        },
+        {
+          "speaker": "ADAM",
+          "text": "We've still got half an hour before our next lecture.",
+          "start": 359.55,
+          "end": 362.45
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Let's think about what we're going to include, and what will go where.",
+          "start": 362.55,
+          "end": 366.5,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "ROSIE",
+          "text": "Then we can decide what slides we need.",
+          "start": 366.6,
+          "end": 369.26,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "ADAM",
+          "text": "OK, fine.",
+          "start": 369.36,
+          "end": 370.54
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 374.35,
+          "end": 376.03
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 3.",
+          "start": 376.91,
+          "end": 380.71
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO points does Adam make about his experiment on artificial sweeteners?",
+              "answer": [
+                "C",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "The results were what he had predicted."
+                },
+                {
+                  "letter": "B",
+                  "text": "The experiment was simple to set up."
+                },
+                {
+                  "letter": "C",
+                  "text": "A large sample of people was tested."
+                },
+                {
+                  "letter": "D",
+                  "text": "The subjects were unaware of what they were drinking."
+                },
+                {
+                  "letter": "E",
+                  "text": "The test was repeated several times for each person."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "It took me ages to decide exactly how I'd organize it, especially how I could make sure that people didn't know which drink I was giving them."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO problems did Rosie have when measuring the fat content of nuts?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "She used the wrong sort of nuts."
+                },
+                {
+                  "letter": "B",
+                  "text": "She used an unsuitable chemical."
+                },
+                {
+                  "letter": "C",
+                  "text": "She did not grind the nuts finely enough."
+                },
+                {
+                  "letter": "D",
+                  "text": "The information on the nut package was incorrect."
+                },
+                {
+                  "letter": "E",
+                  "text": "The weighing scales may have been unsuitable."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I think I should probably have ground up the nuts more than I did."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g7",
+          "type": "mcq_single",
+          "question_range": "25-30",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Adam suggests that restaurants could reduce obesity if their menus",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "offered fewer options."
+                },
+                {
+                  "letter": "B",
+                  "text": "had more low-calorie foods."
+                },
+                {
+                  "letter": "C",
+                  "text": "were organised in a particular way."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So, if you put the low calorie items at the beginning and end of the menu, people will probably go for the food with fewer calories without even realizing what they're doing."
+            },
+            {
+              "number": 26,
+              "text": "The students agree that food manufacturers deliberately",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "make calorie counts hard to understand."
+                },
+                {
+                  "letter": "B",
+                  "text": "fail to provide accurate calorie counts."
+                },
+                {
+                  "letter": "C",
+                  "text": "use ineffective methods to reduce calories."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "they're sometimes really confusing, and I suspect they do it on purpose, because food that's high in calories tastes better, and so they'll sell more."
+            },
+            {
+              "number": 27,
+              "text": "What does Rosie say about levels of exercise in England?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "The amount recommended is much too low."
+                },
+                {
+                  "letter": "B",
+                  "text": "Most people overestimate how much they do."
+                },
+                {
+                  "letter": "C",
+                  "text": "Women now exercise more than they used to."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "You find that only 6% of men and 4% of women do the recommended amount of exercise."
+            },
+            {
+              "number": 28,
+              "text": "Adam refers to the location and width of stairs in a train station to illustrate",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "practical changes that can influence people's behaviour."
+                },
+                {
+                  "letter": "B",
+                  "text": "methods of helping people who have mobility problems."
+                },
+                {
+                  "letter": "C",
+                  "text": "ways of preventing accidents by controlling crowd movement."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "You'll get more people using them at the same time."
+            },
+            {
+              "number": 29,
+              "text": "What do the students agree about including reference to exercise in their presentation?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "They should probably leave it out."
+                },
+                {
+                  "letter": "B",
+                  "text": "They need to do more research on it."
+                },
+                {
+                  "letter": "C",
+                  "text": "They should discuss this with their tutor."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I know, but it's going to mean we have a very wide focus, and our tutor did say that we need to focus on causes and solutions in terms of nutrition."
+            },
+            {
+              "number": 30,
+              "text": "What are the students going to do next for their presentation?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "prepare some slides for it"
+                },
+                {
+                  "letter": "B",
+                  "text": "find out how long they have for it"
+                },
+                {
+                  "letter": "C",
+                  "text": "decide on its content and organisation"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Then we can decide what slides we need."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-3-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t3l4.mp3",
+      "audio_duration": 500.241111,
+      "transcript": "The Revival and Significance of Hand Knitting\n\nANNOUNCER: Part 4, you will hear a lecturer on a fashion design course introducing the subject of hand knitting, which involves making things like woolen jumpers and scarves. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: Good morning everyone, so today we're going to look at an important creative activity, and that's hand knitting. Ancient knitted garments have been found in many different countries. Showing that knitting is a global activity with a long history. When someone says the word knitting, we might well picture an elderly person. A {{grandmother}}[[31]] perhaps, sitting by the fire, knitting garments for herself or other members of the family. It's a homely image. But one that may lead you to feel that knitting is an activity of the past, and indeed during the previous {{decade}}[[32]], it was one of the skills that was predicted to vanish from everyday life. For although humans have sewn and knitted their own clothing for a very long time, many of these craft-based skills went into decline. When industrial machines took over, mainly because they were no longer passed down from one generation to another. However, that's all changing, and interest in knitting classes in many countries is actually rising. As more and more people are seeking formal instruction in the skill. With that trend, we're also seeing an increase in the sales figures, for knitting {{equipment}}[[33]]. So, why do people want to be taught to knit at a time when a machine can readily do the job for them? The answer is that knitting as a handicraft has numerous benefits for those doing it. Let's consider what some of these might be. While many people knitted garments in the past, because they couldn't afford to buy clothes. It's still true today that knitting can be helpful, if you're experiencing {{economic}}[[34]] hardship. If you have several children who all need warm winter clothes, knitting may save you a lot of money. And the results of knitting your own clothes, can be very rewarding, even though the skills you need to get going are really quite {{basic}}[[35]], and the financial outlay is minimal. But the more significant benefits in today's world are to do with well-being. In a world where it's estimated that we spend up to nine hours a day online. Doing something with our hands that is craft based makes us feel good. It releases us from the stress of a technological fast paced life. Now, let's look back a bit to early knitting activities. In fact, no one really knows when knitting first began. But archaeological remains have disclosed plenty of information for us to think about. One of the interesting things about knitting is that the earliest pieces of clothing that have been found suggest that most of the items produced were {{round}}[[36]] rather than flat. Discoveries from the 3rd and 4th centuries in Egypt show that things like socks and gloves that were needed to keep hands and feet warm were knitted in one piece using four or five needles. That's very different. From most knitting patterns today, which only require two. What's more, the very first needles people used were hand carved out of wood. And other natural materials like {{bone}}[[37]], whereas today's needles are largely made of steel or plastic, and make that characteristic clicking sound. When someone's using them. Ancient people knitted using yarns made from linen, hemp, cotton, and wool. And these were often very {{rough}}[[38]] on the skin. The spinning wheel, which allowed people to make finer yarns, and produce much greater quantities of them, led to the dominance of wool in the knitting industry. Wool was often favored for its warmth. Another interesting fact about knitting is that because it was practiced in so many parts of the world, for so many purposes. Regional differences in {{style}}[[39]] developed. This visual identity has allowed researchers to match bits of knitted clothing. That have been unearthed over time to the region from which the wearer came, or the job that he or she did. As I've mentioned, knitting offered people from poor communities a way of making extra money while doing other tasks. For many centuries, it seems, men, women and children took every opportunity to knit, for example, while watching over {{sheep}}[[40]], walking to market. Or riding in boats. So let's move on to take...\n\nANNOUNCER: That is the end of part 4. Now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear a lecturer on a fashion design course introducing the subject of hand knitting, which involves making things like woolen jumpers and scarves.",
+          "start": 0.28,
+          "end": 11.16
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 12.28,
+          "end": 16.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 66.84,
+          "end": 70.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Good morning everyone, so today we're going to look at an important creative activity, and that's hand knitting.",
+          "start": 74.41,
+          "end": 82.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Ancient knitted garments have been found in many different countries.",
+          "start": 82.47,
+          "end": 88.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Showing that knitting is a global activity with a long history.",
+          "start": 88.19,
+          "end": 92.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When someone says the word knitting, we might well picture an elderly person.",
+          "start": 92.92,
+          "end": 100.1
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A grandmother perhaps, sitting by the fire, knitting garments for herself or other members of the family.",
+          "start": 100.2,
+          "end": 108.82,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's a homely image.",
+          "start": 108.92,
+          "end": 111.38
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But one that may lead you to feel that knitting is an activity of the past, and indeed during the previous decade, it was one of the skills that was predicted to vanish from everyday life.",
+          "start": 111.48,
+          "end": 126.45,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For although humans have sewn and knitted their own clothing for a very long time, many of these craft-based skills went into decline.",
+          "start": 126.55,
+          "end": 138.44
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When industrial machines took over, mainly because they were no longer passed down from one generation to another.",
+          "start": 138.54,
+          "end": 147.41
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, that's all changing, and interest in knitting classes in many countries is actually rising.",
+          "start": 147.51,
+          "end": 157.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As more and more people are seeking formal instruction in the skill. With that trend, we're also seeing an increase in the sales figures,",
+          "start": 157.8,
+          "end": 169.74,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "for knitting equipment.",
+          "start": 169.84,
+          "end": 171.49,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So, why do people want to be taught to knit at a time when a machine can readily do the job for them?",
+          "start": 171.59,
+          "end": 180.9
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The answer is that knitting as a handicraft has numerous benefits for those doing it.",
+          "start": 181.0,
+          "end": 189.0
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Let's consider what some of these might be.",
+          "start": 189.1,
+          "end": 192.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "While many people knitted garments in the past, because they couldn't afford to buy clothes.",
+          "start": 192.99,
+          "end": 199.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's still true today that knitting can be helpful, if you're experiencing economic hardship.",
+          "start": 199.83,
+          "end": 207.76,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "If you have several children who all need warm winter clothes, knitting may save you a lot of money. And the results of knitting your own clothes, can be very rewarding,",
+          "start": 207.86,
+          "end": 222.95
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "even though the skills you need to get going are really quite basic, and the financial outlay is minimal.",
+          "start": 222.95,
+          "end": 232.45,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But the more significant benefits in today's world are to do with well-being.",
+          "start": 232.55,
+          "end": 239.34
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In a world where it's estimated that we spend up to nine hours a day online.",
+          "start": 239.44,
+          "end": 246.14
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Doing something with our hands that is craft based makes us feel good.",
+          "start": 246.24,
+          "end": 252.25
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It releases us from the stress of a technological fast paced life.",
+          "start": 252.35,
+          "end": 258.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Now, let's look back a bit to early knitting activities.",
+          "start": 258.55,
+          "end": 268.52
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, no one really knows when knitting first began.",
+          "start": 268.62,
+          "end": 273.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But archaeological remains have disclosed plenty of information for us to think about.",
+          "start": 273.86,
+          "end": 281.18
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One of the interesting things about knitting is that the earliest pieces of clothing that have been found suggest that most of the items produced were round rather than flat.",
+          "start": 281.28,
+          "end": 296.71,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Discoveries from the 3rd and 4th centuries in Egypt show that things like socks and gloves that were needed to keep hands and feet warm were knitted in one piece using four or five needles.",
+          "start": 296.81,
+          "end": 314.28
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That's very different.",
+          "start": 314.38,
+          "end": 316.32
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "From most knitting patterns today, which only require two.",
+          "start": 316.42,
+          "end": 321.18
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "What's more, the very first needles people used were hand carved out of wood.",
+          "start": 321.28,
+          "end": 328.38,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And other natural materials like bone, whereas today's needles are largely made of steel or plastic, and make that characteristic clicking sound.",
+          "start": 328.48,
+          "end": 341.28,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When someone's using them.",
+          "start": 341.38,
+          "end": 343.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Ancient people knitted using yarns made from linen, hemp, cotton, and wool.",
+          "start": 343.4,
+          "end": 351.54
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And these were often very rough on the skin.",
+          "start": 351.64,
+          "end": 354.98,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The spinning wheel, which allowed people to make finer yarns, and produce much greater quantities of them, led to the dominance of wool in the knitting industry.",
+          "start": 355.08,
+          "end": 367.61
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Wool was often favored for its warmth.",
+          "start": 367.71,
+          "end": 370.42
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Another interesting fact about knitting is that because it was practiced in so many parts of the world, for so many purposes.",
+          "start": 370.52,
+          "end": 381.41
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Regional differences in style developed.",
+          "start": 381.51,
+          "end": 385.52,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This visual identity has allowed researchers to match bits of knitted clothing.",
+          "start": 385.62,
+          "end": 392.6
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That have been unearthed over time to the region from which the wearer came, or the job that he or she did.",
+          "start": 392.7,
+          "end": 401.2
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As I've mentioned, knitting offered people from poor communities a way of making extra money while doing other tasks.",
+          "start": 401.3,
+          "end": 411.2
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For many centuries, it seems, men, women and children took every opportunity to knit, for example, while watching over sheep, walking to market.",
+          "start": 411.3,
+          "end": 424.75,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Or riding in boats.",
+          "start": 424.85,
+          "end": 426.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So let's move on to take...",
+          "start": 426.47,
+          "end": 431.688
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 431.688,
+          "end": 435.63
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now have one minute to check your answers to part 4.",
+          "start": 437.0,
+          "end": 440.24
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g8",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Hand knitting</h4>\n<p><strong>Interest in knitting</strong></p>\n<ul>\n<li>Knitting has a long history around the world.</li>\n<li>We imagine someone like a [[31]] knitting.</li>\n<li>A [[32]] ago, knitting was expected to disappear.</li>\n<li>The number of knitting classes is now increasing.</li>\n<li>People are buying more [[33]] for knitting nowadays.</li>\n</ul>\n<p><strong>Benefits of knitting</strong></p>\n<ul>\n<li>gives support in times of [[34]] difficulty</li>\n<li>requires only [[35]] skills and little money to start</li>\n<li>reduces stress in a busy life</li>\n</ul>\n<p><strong>Early knitting</strong></p>\n<ul>\n<li>The origins are not known.</li>\n<li>Findings show early knitted items to be [[36]] in shape.</li>\n<li>The first needles were made of natural materials such as wood and [[37]].</li>\n<li>Early yarns felt [[38]] to touch.</li>\n<li>Wool became the most popular yarn for spinning.</li>\n<li>Geographical areas had their own [[39]] of knitting.</li>\n<li>Everyday tasks like looking after [[40]] were done while knitting.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "grandmother",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "grandmother"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "decade",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "decade"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "equipment",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "equipment"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "economic",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "economic"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "basic",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "basic"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "round",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "round"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "bone",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "bone"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "rough",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "rough"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "style",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "style"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "sheep",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "sheep"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

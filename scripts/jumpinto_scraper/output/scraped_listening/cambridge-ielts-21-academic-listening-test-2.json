@@ -1,0 +1,2367 @@
+{
+  "title": "Cambridge IELTS 21 Academic Listening Test 2",
+  "slug": "cambridge-ielts-21-academic-listening-test-2",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 21",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-2-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t2l1.mp3",
+      "audio_duration": 461.165688,
+      "transcript": "Steynford College One-Day Classes\n\nANNOUNCER: Part one. You will hear a woman phoning to find out about one day classes held at Steynford College. First, you have some time to look at questions 1~5. Now listen carefully and answer questions 1 to 5.\n\nMAN: Hello, Steynford College External Course Registration. Can I help you?\n\nWOMAN: Yeah, I'm ringing to find out about one day classes next year. I got a leaflet about them in the post, but I lost it. And I understand some of the classes are filling up fast, so I might need to book quite soon, if I want to go ahead.\n\nMAN: Sure, can you remember which one you were considering?\n\nWOMAN: There were a few actually. I remember there was one on how to make Vietnamese food that sounded good. I think that was on the {{13th of January}}[[1]]. It cost about 60 pounds.\n\nMAN: Yes, you're right about the date, but it's 59 pounds actually. It's a very popular class, and among other things, the teacher explains how Vietnamese food includes lots of different herbs. I'm afraid that all the places are taken at present, but I can put you on the waiting list if you want.\n\nWOMAN: No, that's OK. I'm quite interested in the bread making class. That's in March sometime, isn't it?\n\nMAN: Yeah, the 20th of March. Would you like to register for that?\n\nWOMAN: I'm not sure, uh, how much is it?\n\nMAN: The actual cost is £{{48}}[[2]], but then there's an extra charge as well as that for the ingredients. I'm not sure how much that is, no more than twenty pounds I think.\n\nWOMAN: So, what sorts of things do they make in the class?\n\nMAN: Oh, various types of bread. I think they make white bread, and then they make sourdough. That seems to be very fashionable at present. And they learn how to make {{pizza}}[[3]], which is apparently really good.\n\nWOMAN: Well, I'd definitely be interested in that, but there were also a few other classes that sounded interesting. I think there was one on face massage. I'd love to learn how to do that.\n\nMAN: Yeah, that's on the 23rd of February, and it costs just £35 for the day. The teacher's great. uh, The type of massage done is a traditional technique used in {{India}}[[4]], and she actually did her training there. The massage is meant to relax you and get rid of lines and wrinkles. You practice it on yourself, so you have to take a {{mirror}}[[5]] to the class, so you can see what you're doing.\n\nWOMAN: OK.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 6~10. Now listen and answer questions 6~10.\n\nWOMAN: And I think there was a class in candle making.\n\nMAN: Yes, that's sometime in April, I think. Let me check. {{uh, Yes, it's on the 6th.}}[[6]] It was on the 23rd of January, but they had to change the date. It's just £52. That's a popular course too. I think one reason why people like it is because the candles are all made out of {{natural}}[[7]] products. Filling up fast, but there's still a few places left.\n\nWOMAN: Yes, one of my friends did that class. She said the candles make really good presents. In fact, she gave me one.\n\nMAN: Oh, by the way, have you heard about the class on silk painting? That's being held on the 18th of May. You learn how to create designs on silk fabric and color them using special dyes. Apparently, people can produce beautiful artworks that way. Either to put on the wall as a picture, or to use for something like a scarf. It's £{{67.50}}[[8]], which is really good value, I think. There's a similar class I've seen that was £110.\n\nWOMAN: That sounds interesting. Would I need to bring the silk?\n\nMAN: No, the only thing is everyone has to bring something to protect their clothing. Like an apron, if you've got one, or a {{shirt}}[[9]] that you don't use anymore, because the dye can really stain your clothes.\n\nWOMAN: Right? um, Then the last class I was considering was a bit different. That was on DIY for beginners. I'd like to learn how to do household repairs. Are there any places left on that?\n\nMAN: That's on the 24th of February. uh, Yes, there are a few places. It's a bit more expensive, it's £125. But it's a very popular class. You learn how to use an electric drill and a saw.\n\nWOMAN: Yeah, that would be really useful, and I even need to learn how to use a {{hammer}}[[10]]. Because I always end up hitting my fingers.\n\nMAN: Ha ha, yes, you'll do that too. And when you've learned how to use the basic tools, you do a practical job, which is fixing a shelf to a wall.\n\nWOMAN: Great, just what I need to know. Right, well, I'd like to enroll for that, and also for the...\n\nANNOUNCER: That is the end of part one. You now have one minute to check your answers to part one.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part one.",
+          "start": 1.8,
+          "end": 2.52
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a woman phoning to find out about one day classes held at Steynford College.",
+          "start": 3.6,
+          "end": 10.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1~5.",
+          "start": 11.32,
+          "end": 15.48
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 5.",
+          "start": 41.02,
+          "end": 45.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "Hello, Steynford College External Course Registration.",
+          "start": 48.56,
+          "end": 51.68
+        },
+        {
+          "speaker": "MAN",
+          "text": "Can I help you?",
+          "start": 52.16,
+          "end": 52.88
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yeah, I'm ringing to find out about one day classes next year.",
+          "start": 53.12,
+          "end": 57.96
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I got a leaflet about them in the post, but I lost it.",
+          "start": 58.77,
+          "end": 61.85
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And I understand some of the classes are filling up fast, so I might need to book quite soon, if I want to go ahead.",
+          "start": 62.25,
+          "end": 69.65
+        },
+        {
+          "speaker": "MAN",
+          "text": "Sure, can you remember which one you were considering?",
+          "start": 70.13,
+          "end": 73.57
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "There were a few actually.",
+          "start": 74.49,
+          "end": 75.69
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I remember there was one on how to make Vietnamese food that sounded good.",
+          "start": 76.33,
+          "end": 80.73,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I think that was on the 13th of January.",
+          "start": 81.42,
+          "end": 83.5,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It cost about 60 pounds.",
+          "start": 83.86,
+          "end": 85.7
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, you're right about the date, but it's 59 pounds actually.",
+          "start": 86.38,
+          "end": 90.58
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's a very popular class, and among other things, the teacher explains how Vietnamese food includes lots of different herbs.",
+          "start": 91.57,
+          "end": 100.13
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'm afraid that all the places are taken at present, but I can put you on the waiting list if you want.",
+          "start": 101.37,
+          "end": 107.45
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "No, that's OK.",
+          "start": 108.29,
+          "end": 109.61
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'm quite interested in the bread making class.",
+          "start": 109.65,
+          "end": 112.37,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That's in March sometime, isn't it?",
+          "start": 113.07,
+          "end": 115.67
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah, the 20th of March.",
+          "start": 116.03,
+          "end": 117.75
+        },
+        {
+          "speaker": "MAN",
+          "text": "Would you like to register for that?",
+          "start": 118.55,
+          "end": 120.11
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'm not sure, uh, how much is it?",
+          "start": 120.71,
+          "end": 123.15
+        },
+        {
+          "speaker": "MAN",
+          "text": "The actual cost is £48, but then there's an extra charge as well as that for the ingredients.",
+          "start": 123.93,
+          "end": 130.69,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "I'm not sure how much that is, no more than twenty pounds I think.",
+          "start": 131.45,
+          "end": 135.89
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So, what sorts of things do they make in the class?",
+          "start": 136.55,
+          "end": 139.27
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, various types of bread.",
+          "start": 139.71,
+          "end": 141.75
+        },
+        {
+          "speaker": "MAN",
+          "text": "I think they make white bread, and then they make sourdough.",
+          "start": 142.35,
+          "end": 146.19
+        },
+        {
+          "speaker": "MAN",
+          "text": "That seems to be very fashionable at present.",
+          "start": 146.59,
+          "end": 148.67
+        },
+        {
+          "speaker": "MAN",
+          "text": "And they learn how to make pizza, which is apparently really good.",
+          "start": 149.78,
+          "end": 153.3,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Well, I'd definitely be interested in that, but there were also a few other classes that sounded interesting.",
+          "start": 153.34,
+          "end": 160.54
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I think there was one on face massage.",
+          "start": 161.42,
+          "end": 163.38
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'd love to learn how to do that.",
+          "start": 164.06,
+          "end": 165.58
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yeah, that's on the 23rd of February, and it costs just £35 for the day.",
+          "start": 166.5,
+          "end": 172.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "The teacher's great.",
+          "start": 173.5,
+          "end": 174.42
+        },
+        {
+          "speaker": "MAN",
+          "text": "uh, The type of massage done is a traditional technique used in India, and she actually did her training there.",
+          "start": 175.1,
+          "end": 182.78,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The massage is meant to relax you and get rid of lines and wrinkles.",
+          "start": 183.8,
+          "end": 188.08
+        },
+        {
+          "speaker": "MAN",
+          "text": "You practice it on yourself, so you have to take a mirror to the class, so you can see what you're doing.",
+          "start": 189.24,
+          "end": 195.4,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK.",
+          "start": 195.88,
+          "end": 196.28
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6~10.",
+          "start": 200.33,
+          "end": 206.93
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 6~10.",
+          "start": 232.38,
+          "end": 235.82
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And I think there was a class in candle making.",
+          "start": 239.41,
+          "end": 242.09,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Yes, that's sometime in April, I think.",
+          "start": 242.81,
+          "end": 245.37
+        },
+        {
+          "speaker": "MAN",
+          "text": "Let me check.",
+          "start": 246.05,
+          "end": 246.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "uh, Yes, it's on the 6th.",
+          "start": 247.73,
+          "end": 249.97,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It was on the 23rd of January, but they had to change the date.",
+          "start": 250.79,
+          "end": 254.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's just £52.",
+          "start": 254.91,
+          "end": 257.58
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's a popular course too.",
+          "start": 258.58,
+          "end": 260.3
+        },
+        {
+          "speaker": "MAN",
+          "text": "I think one reason why people like it is because the candles are all made out of natural products.",
+          "start": 261.38,
+          "end": 267.5,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Filling up fast, but there's still a few places left.",
+          "start": 268.93,
+          "end": 272.13
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yes, one of my friends did that class.",
+          "start": 272.53,
+          "end": 275.05
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "She said the candles make really good presents.",
+          "start": 275.45,
+          "end": 278.13
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "In fact, she gave me one.",
+          "start": 279.09,
+          "end": 280.61
+        },
+        {
+          "speaker": "MAN",
+          "text": "Oh, by the way, have you heard about the class on silk painting?",
+          "start": 281.13,
+          "end": 285.13,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's being held on the 18th of May.",
+          "start": 285.57,
+          "end": 287.97
+        },
+        {
+          "speaker": "MAN",
+          "text": "You learn how to create designs on silk fabric and color them using special dyes.",
+          "start": 289.16,
+          "end": 294.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "Apparently, people can produce beautiful artworks that way.",
+          "start": 295.16,
+          "end": 299.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "Either to put on the wall as a picture, or to use for something like a scarf.",
+          "start": 300.34,
+          "end": 306.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's £67.50, which is really good value, I think.",
+          "start": 307.1,
+          "end": 311.7,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "There's a similar class I've seen that was £110.",
+          "start": 312.53,
+          "end": 315.81
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That sounds interesting.",
+          "start": 316.73,
+          "end": 317.57
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Would I need to bring the silk?",
+          "start": 318.49,
+          "end": 320.09
+        },
+        {
+          "speaker": "MAN",
+          "text": "No, the only thing is everyone has to bring something to protect their clothing.",
+          "start": 320.53,
+          "end": 325.77
+        },
+        {
+          "speaker": "MAN",
+          "text": "Like an apron, if you've got one, or a shirt that you don't use anymore, because the dye can really stain your clothes.",
+          "start": 326.64,
+          "end": 334.48,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right?",
+          "start": 335.44,
+          "end": 335.52
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "um, Then the last class I was considering was a bit different.",
+          "start": 336.52,
+          "end": 340.0
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That was on DIY for beginners.",
+          "start": 340.56,
+          "end": 342.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'd like to learn how to do household repairs.",
+          "start": 342.6,
+          "end": 345.6
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Are there any places left on that?",
+          "start": 346.46,
+          "end": 348.42
+        },
+        {
+          "speaker": "MAN",
+          "text": "That's on the 24th of February.",
+          "start": 348.94,
+          "end": 351.46
+        },
+        {
+          "speaker": "MAN",
+          "text": "uh, Yes, there are a few places.",
+          "start": 352.18,
+          "end": 353.94
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's a bit more expensive, it's £125.",
+          "start": 355.06,
+          "end": 359.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "But it's a very popular class.",
+          "start": 359.83,
+          "end": 361.55
+        },
+        {
+          "speaker": "MAN",
+          "text": "You learn how to use an electric drill and a saw.",
+          "start": 362.55,
+          "end": 365.75
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yeah, that would be really useful, and I even need to learn how to use a hammer.",
+          "start": 366.71,
+          "end": 371.47,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Because I always end up hitting my fingers.",
+          "start": 371.84,
+          "end": 373.72
+        },
+        {
+          "speaker": "MAN",
+          "text": "Ha ha, yes, you'll do that too.",
+          "start": 374.28,
+          "end": 376.28
+        },
+        {
+          "speaker": "MAN",
+          "text": "And when you've learned how to use the basic tools, you do a practical job, which is fixing a shelf to a wall.",
+          "start": 376.92,
+          "end": 384.36
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Great, just what I need to know.",
+          "start": 385.08,
+          "end": 386.8
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right, well, I'd like to enroll for that, and also for the...",
+          "start": 387.12,
+          "end": 393.113
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part one.",
+          "start": 393.113,
+          "end": 396.61
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part one.",
+          "start": 397.41,
+          "end": 400.81
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "form_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the table below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>One-day classes at Steynford College</h4>\n<table class=\"completion-table\">\n<tr><th>Course</th><th>Date</th><th>Cost</th><th>Notes</th></tr>\n<tr><td>Vietnamese food</td><td>[[1]]</td><td>£59</td><td><ul><li>It provides information on the use of herbs.</li><li>There are no places at present.</li></ul></td></tr>\n<tr><td>Bread making</td><td>20 March</td><td>£[[2]]</td><td><ul><li>There is also an extra charge for ingredients.</li><li>Participants make white bread, sourdough and [[3]].</li></ul></td></tr>\n<tr><td>Face massage</td><td>23 February</td><td>£35</td><td><ul><li>The teacher trained in [[4]].</li><li>Bring a [[5]].</li></ul></td></tr>\n<tr><td>Candle making</td><td>[[6]]</td><td>£52</td><td><ul><li>Only [[7]] ingredients are used.</li><li>The candles can be used as presents.</li></ul></td></tr>\n<tr><td>Silk painting</td><td>18 May</td><td>£[[8]]</td><td>Bring an apron or old [[9]].</td></tr>\n<tr><td>DIY for beginners</td><td>24 February</td><td>£125</td><td>use a drill, saw and [[10]].put up a shelf.</td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "13 January",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "13th January",
+                "13th of January",
+                "the 13th January",
+                "the 13th of January",
+                "13.01",
+                "13.1"
+              ],
+              "answer_location": "13th of January"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "48",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "forty-eight"
+              ],
+              "answer_location": "48"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "pizza",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "pizza"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "India",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "India"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "mirror",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "mirror"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "6 April",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "6th April",
+                "6th of April",
+                "the 6th April",
+                "the 6th of April",
+                "06.04",
+                "6.4"
+              ],
+              "answer_location": "uh, Yes, it's on the 6th."
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "natural",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "natural"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "67.50",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "sixty-seven fifty"
+              ],
+              "answer_location": "67.50"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "shirt",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "shirt"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "hammer",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "hammer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-2-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t2l2.mp3",
+      "audio_duration": 368.06525,
+      "transcript": "Regional Walks and Melby Mine\n\nANNOUNCER: Part two. You will hear some recorded information for visitors to a region about history and nature walks there, and about a particular visitor attraction. First, you have some time to look at questions 11~14. Now listen carefully and answer questions 11 to 14.\n\nMAN: Here is some information about history and nature walks in the region. They can be completed in less than a day, and also be combined with a visit to Melby, a former coal mine. Now open to the public. The Marsden Coastal Walk is suitable for all the family, as there are no strenuous climbs. The route begins at Marsden Harbour, where there are hourly ferries to and from the beautiful Hooker Island. A great place for fishing. The walk covers part of the coastal path trail. {{As there are clear signposts all along the way, you don't even need to take a map with you.}}[[11]] At one point, the route goes inland slightly, and passes a castle built in the 1400s, near to a now vanished market town. {{The castle's now just a pile of stones, but it's a great place to take photos, and fascinating information boards show what it once looked like.}}[[12]] If you set off early You can be back in time for midday. The Melby Heritage Walk is a great place to take photos, especially of the night sky. At certain times of the year, people come here from far and wide. They climb to the top of the valley and take pictures of the stars. In the daytime, it's completely different. As you hike through the dense woods in the valley bottom. The only things you'll hear are the sound of your own footsteps. {{At the highest point, you can stop to take in the views, and those with lots of energy can climb the tower that's situated where there was once a seventeenth-century hunting lodge.}}[[13]] {{The route continues along the tops of the hills, and brings you back down to the starting point, the car park at Melby Coal Mine.}}[[14]]\n\nANNOUNCER: Before you hear the rest of the recorded information, you have some time to look at questions 15~20. Now listen, and answer questions 15~20.\n\nMAN: Melby Coal Mine has been open to the public for twenty years, and has won awards for its visitor experience. Many of the buildings around the mine are still standing. And have been converted into display areas. Firstly, there's an exhibition showing the history of the mine, with many original black and white photos. To see that, you go from the car park via a covered walkway to the Main Visitor Centre. Go through the ticket office to an area where there are lockers to leave heavy bags in. And where you can borrow raincoats. {{Beyond that room is the exhibition.}}[[15]] There is a small bathhouse where miners used to wash after their shift underground. {{You can see that in the building directly to the north of the engine house.}}[[16]] The boiler is gone from there now, but there are lines of tin baths on the stone floor. There is a display of early mining tools from the days before mechanisation. {{You can find that in a small L-shaped building in the middle of the northern boundary of the site.}}[[17]] It's incredible to think how miners were able to use hand implements to cut through rock. {{The vehicle shed, where you can find wagons of different sizes, along with some of the hi-tech cutting machines that were in use until the mine closed, is in the southwest corner of the site.}}[[18]] And can be accessed via a covered walkway. {{There is a field with ponies which are always popular with children on the north-eastern boundary of the site, not approached via a covered walkway.}}[[19]] The other building to mention is the education centre. This is where school groups go when they visit the mine, but it's also accessible to the public, as it contains a library and small gift shop. {{The centre is connected to the ticket office via a short section of covered walkway.}}[[20]]\n\nANNOUNCER: That is the end of part two. You now have 30 seconds to check your answers to part two.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part two.",
+          "start": 0.04,
+          "end": 0.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear some recorded information for visitors to a region about history and nature walks there, and about a particular visitor attraction.",
+          "start": 1.84,
+          "end": 11.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11~14.",
+          "start": 13.06,
+          "end": 17.78
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 38.29,
+          "end": 42.97
+        },
+        {
+          "speaker": "MAN",
+          "text": "Here is some information about history and nature walks in the region.",
+          "start": 46.74,
+          "end": 50.78
+        },
+        {
+          "speaker": "MAN",
+          "text": "They can be completed in less than a day, and also be combined with a visit to Melby, a former coal mine.",
+          "start": 51.62,
+          "end": 58.02
+        },
+        {
+          "speaker": "MAN",
+          "text": "Now open to the public.",
+          "start": 58.58,
+          "end": 59.62
+        },
+        {
+          "speaker": "MAN",
+          "text": "The Marsden Coastal Walk is suitable for all the family, as there are no strenuous climbs.",
+          "start": 61.3,
+          "end": 67.18
+        },
+        {
+          "speaker": "MAN",
+          "text": "The route begins at Marsden Harbour, where there are hourly ferries to and from the beautiful Hooker Island.",
+          "start": 68.1,
+          "end": 74.82
+        },
+        {
+          "speaker": "MAN",
+          "text": "A great place for fishing.",
+          "start": 75.34,
+          "end": 76.34
+        },
+        {
+          "speaker": "MAN",
+          "text": "The walk covers part of the coastal path trail.",
+          "start": 77.38,
+          "end": 80.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "As there are clear signposts all along the way, you don't even need to take a map with you.",
+          "start": 80.78,
+          "end": 85.66,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "At one point, the route goes inland slightly, and passes a castle built in the 1400s, near to a now vanished market town.",
+          "start": 86.82,
+          "end": 95.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "The castle's now just a pile of stones, but it's a great place to take photos, and fascinating information boards show what it once looked like.",
+          "start": 96.7,
+          "end": 105.1,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "If you set off early You can be back in time for midday.",
+          "start": 105.74,
+          "end": 109.12
+        },
+        {
+          "speaker": "MAN",
+          "text": "The Melby Heritage Walk is a great place to take photos, especially of the night sky.",
+          "start": 110.5,
+          "end": 116.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "At certain times of the year, people come here from far and wide.",
+          "start": 117.14,
+          "end": 121.1
+        },
+        {
+          "speaker": "MAN",
+          "text": "They climb to the top of the valley and take pictures of the stars.",
+          "start": 121.98,
+          "end": 125.3
+        },
+        {
+          "speaker": "MAN",
+          "text": "In the daytime, it's completely different.",
+          "start": 126.46,
+          "end": 128.98
+        },
+        {
+          "speaker": "MAN",
+          "text": "As you hike through the dense woods in the valley bottom.",
+          "start": 129.54,
+          "end": 132.18
+        },
+        {
+          "speaker": "MAN",
+          "text": "The only things you'll hear are the sound of your own footsteps.",
+          "start": 132.85,
+          "end": 136.29
+        },
+        {
+          "speaker": "MAN",
+          "text": "At the highest point, you can stop to take in the views, and those with lots of energy can climb the tower that's situated where there was once a seventeenth-century hunting lodge.",
+          "start": 137.45,
+          "end": 148.65,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The route continues along the tops of the hills, and brings you back down to the starting point, the car park at Melby Coal Mine.",
+          "start": 150.01,
+          "end": 157.61,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the recorded information, you have some time to look at questions 15~20.",
+          "start": 161.55,
+          "end": 168.67
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen, and answer questions 15~20.",
+          "start": 199.44,
+          "end": 203.36
+        },
+        {
+          "speaker": "MAN",
+          "text": "Melby Coal Mine has been open to the public for twenty years, and has won awards for its visitor experience.",
+          "start": 207.14,
+          "end": 213.5
+        },
+        {
+          "speaker": "MAN",
+          "text": "Many of the buildings around the mine are still standing.",
+          "start": 214.58,
+          "end": 217.3
+        },
+        {
+          "speaker": "MAN",
+          "text": "And have been converted into display areas.",
+          "start": 217.84,
+          "end": 220.44
+        },
+        {
+          "speaker": "MAN",
+          "text": "Firstly, there's an exhibition showing the history of the mine, with many original black and white photos.",
+          "start": 220.48,
+          "end": 227.68
+        },
+        {
+          "speaker": "MAN",
+          "text": "To see that, you go from the car park via a covered walkway to the Main Visitor Centre.",
+          "start": 228.24,
+          "end": 234.08
+        },
+        {
+          "speaker": "MAN",
+          "text": "Go through the ticket office to an area where there are lockers to leave heavy bags in.",
+          "start": 235.04,
+          "end": 239.6
+        },
+        {
+          "speaker": "MAN",
+          "text": "And where you can borrow raincoats.",
+          "start": 239.99,
+          "end": 241.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "Beyond that room is the exhibition.",
+          "start": 241.95,
+          "end": 244.99,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "There is a small bathhouse where miners used to wash after their shift underground.",
+          "start": 246.34,
+          "end": 250.94
+        },
+        {
+          "speaker": "MAN",
+          "text": "You can see that in the building directly to the north of the engine house.",
+          "start": 251.9,
+          "end": 255.94,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The boiler is gone from there now, but there are lines of tin baths on the stone floor.",
+          "start": 256.78,
+          "end": 261.66
+        },
+        {
+          "speaker": "MAN",
+          "text": "There is a display of early mining tools from the days before mechanisation.",
+          "start": 263.3,
+          "end": 267.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "You can find that in a small L-shaped building in the middle of the northern boundary of the site.",
+          "start": 268.14,
+          "end": 273.54,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It's incredible to think how miners were able to use hand implements to cut through rock.",
+          "start": 274.52,
+          "end": 280.12
+        },
+        {
+          "speaker": "MAN",
+          "text": "The vehicle shed, where you can find wagons of different sizes, along with some of the hi-tech cutting machines that were in use until the mine closed, is in the southwest corner of the site.",
+          "start": 281.48,
+          "end": 292.8,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "And can be accessed via a covered walkway.",
+          "start": 293.21,
+          "end": 296.21
+        },
+        {
+          "speaker": "MAN",
+          "text": "There is a field with ponies which are always popular with children on the north-eastern boundary of the site, not approached via a covered walkway.",
+          "start": 297.81,
+          "end": 306.65,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The other building to mention is the education centre.",
+          "start": 308.04,
+          "end": 310.92
+        },
+        {
+          "speaker": "MAN",
+          "text": "This is where school groups go when they visit the mine, but it's also accessible to the public, as it contains a library and small gift shop.",
+          "start": 311.16,
+          "end": 320.48
+        },
+        {
+          "speaker": "MAN",
+          "text": "The centre is connected to the ticket office via a short section of covered walkway.",
+          "start": 321.45,
+          "end": 326.65,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part two.",
+          "start": 330.27,
+          "end": 332.03
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part two.",
+          "start": 333.29,
+          "end": 337.53
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_multiple",
+          "question_range": "11-12",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "numbers": [
+                11,
+                12
+              ],
+              "text": "Which TWO pieces of advice are given about the Marsden Coastal Walk?",
+              "answer": [
+                "B",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Stop for lunch in an ancient town."
+                },
+                {
+                  "letter": "B",
+                  "text": "Don't miss the ruins of a certain building."
+                },
+                {
+                  "letter": "C",
+                  "text": "Catch a boat to the start of this walk."
+                },
+                {
+                  "letter": "D",
+                  "text": "Be careful of the steep and rocky paths."
+                },
+                {
+                  "letter": "E",
+                  "text": "Don't worry about getting lost."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "As there are clear signposts all along the way, you don't even need to take a map with you."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_multiple",
+          "question_range": "13-14",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 13,
+              "numbers": [
+                13,
+                14
+              ],
+              "text": "Which TWO things are said about the Melby Heritage Walk?",
+              "answer": [
+                "C",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "This walk is mostly downhill."
+                },
+                {
+                  "letter": "B",
+                  "text": "The paths can get busy during the day."
+                },
+                {
+                  "letter": "C",
+                  "text": "This is a circular walk."
+                },
+                {
+                  "letter": "D",
+                  "text": "A tower stands on the site of an older structure."
+                },
+                {
+                  "letter": "E",
+                  "text": "There are far-reaching views the whole way."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "At the highest point, you can stop to take in the views, and those with lots of energy can climb the tower that's situated where there was once a seventeenth-century hunting lodge."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g4",
+          "type": "map_labelling",
+          "question_range": "15-20",
+          "instructions": "Label the map below.\nMelby Coal Mine\nChoose the correct letter, A–I, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "option_range": [
+            "A",
+            "I"
+          ],
+          "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a21t2l2.jpg",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Exhibition",
+              "answer": "F",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Beyond that room is the exhibition."
+            },
+            {
+              "number": 16,
+              "text": "Baths",
+              "answer": "B",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "You can see that in the building directly to the north of the engine house."
+            },
+            {
+              "number": 17,
+              "text": "Tools",
+              "answer": "D",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "You can find that in a small L-shaped building in the middle of the northern boundary of the site."
+            },
+            {
+              "number": 18,
+              "text": "Vehicles",
+              "answer": "A",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "The vehicle shed, where you can find wagons of different sizes, along with some of the hi-tech cutting machines that were in use until the mine closed, is in the southwest corner of the site."
+            },
+            {
+              "number": 19,
+              "text": "Ponies",
+              "answer": "H",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "There is a field with ponies which are always popular with children on the north-eastern boundary of the site, not approached via a covered walkway."
+            },
+            {
+              "number": 20,
+              "text": "Education centre",
+              "answer": "E",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "The centre is connected to the ticket office via a short section of covered walkway."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-2-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t2l3.mp3",
+      "audio_duration": 446.014688,
+      "transcript": "Food Science Course Feedback\n\nANNOUNCER: Part three. You will hear two food science students called Nadia and Fergus talking to their tutor about their course. First, you have some time to look at questions 21 to 26. Now listen carefully, and answer questions 21~26.\n\nTUTOR: Thanks for coming along Nadia and Fergus. So, this is a chance for you to give us some feedback about different aspects of your course. What would you like to begin with?\n\nNADIA: I've enjoyed the sessions on food safety. There was some information there that I found really surprising, although some was stuff I knew already, like the rise in rates of obesity.\n\nFERGUS: Yeah, that's been in the news a lot. {{I hadn't realized that unsafe food causes more than 200 different diseases.}}[[21]]\n\nNADIA: No, I had no idea it was that many. And speaking of diseases, I knew resistance to antibiotics is on the increase, but I didn't know why.\n\nFERGUS: {{That it's partly because when animals are treated with antibiotics then consumed by humans.}}[[22]] The antibiotics get into the food chain. I had no idea about that either.\n\nNADIA: Then the sessions provided a lot of information about plastic pollution from food packaging in the ocean. But I think that most of us were already aware of that.\n\nFERGUS: But I thought we could have done more on how much food is thrown away unnecessarily through fear of it being out of date. That was only mentioned in passing.\n\nTUTOR: OK, I'll bear that in mind. What did you think about the sessions from visiting lecturers, Fergus?\n\nFERGUS: For me, the most interesting one was about that project to prevent companies giving incorrect information to consumers about food.\n\nTUTOR: Food fraud, yes.\n\nFERGUS: {{I thought it was really good to address a problem that's faced by so many different groups, people with special religious rules, as well as vegetarians and vegans.}}[[23]]\n\nNADIA: And those with allergies.\n\nFERGUS: Yeah. And another thing, we've had effective ways of analyzing DNA for some time now, and these can easily be applied to analyzing food. {{But what the researchers succeeded in doing was to ensure that these tests were carried out at different stages in the food's journey.}}[[24]] From the producer to the consumer.\n\nNADIA: So they knew that the food actually came from the place it was supposed to, and had the ingredients it was meant to.\n\nFERGUS: Exactly. So customers can be confident about what they buy.\n\nNADIA: And the researchers had a good system for publicizing their findings too.\n\nFERGUS: Well, I thought there were some problems with that actually.\n\nTUTOR: OK, and do you have any recommendations for new topics that we could include in the course?\n\nNADIA: Well, I'm interested in how crop yields can be increased without damaging the environment.\n\nFERGUS: But we've already done quite a bit on that. {{But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up.}}[[25]]\n\nNADIA: Yes. That'd be a good topic, and I'm interested in the idea of a personalized approach to diet. Now we have the technology to analyze exactly what individuals need.\n\nFERGUS: That sounds more like a medical topic than food science.\n\nNADIA: OK. {{What about sessions on the variety of food and eating habits around the world?}}[[26]] That's very relevant nowadays.\n\nFERGUS: Yes, I think the whole class would be interested in that.\n\nNADIA: Then there's technological stuff, things like 3D printing of food and smart packaging.\n\nFERGUS: Mmm - maybe too specialist.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 27~30. Now listen and answer questions 27~30.\n\nTUTOR: Now, I'm particularly interested in your project, the one where you developed a new food product. So, talk me through the stages. First, you had to decide on your initial aim.\n\nFERGUS: We decided we wanted to create something people could eat on the go, rather than in a restaurant.\n\nNADIA: Yeah, so we chose falafel, which was originally a Middle Eastern snack.\n\nFERGUS: {{We made up our minds about that pretty quickly.}}[[27]] I know some students found it a lot harder to choose, and wasted a lot of time.\n\nNADIA: Then we had to do the literature review. {{We hadn't done one of these before, so the handout with advice for the project was very useful here.}}[[28]]\n\nFERGUS: Yes, especially the advice on how to present the information. Then, product development, actually deciding what we'd use to make the falafel. And for me, the interesting thing about that was that we wanted it to be something a bit different from an ordinary falafel.\n\nNADIA: {{We really made the right choice when we finally decided to use Jackfruit, even though it wasn't something that either of us had ever tasted before.}}[[29]]\n\nFERGUS: Yeah, like the name tells you, it's a fruit, but actually it's really good in savory dishes. The product production working out how to make the falafel was harder than I expected because I'd never made them before.\n\nNADIA: It was mostly trial and error. We started off with the basic recipe, and then experimented, and when it went wrong.\n\nFERGUS: Which it did a lot of the time.\n\nNADIA: {{We just moved on and kept adapting it, and in the end, it turned out fine, and we had a lot of fun.}}[[30]]\n\nFERGUS: We did.\n\nTUTOR: Thank you. Well, your project was a very good...\n\nANNOUNCER: That is the end of part three. You now have 30 seconds to check your answers to part three.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part three.",
+          "start": 0.04,
+          "end": 0.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear two food science students called Nadia and Fergus talking to their tutor about their course.",
+          "start": 2.07,
+          "end": 9.63
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 26.",
+          "start": 10.96,
+          "end": 16.36
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 21~26.",
+          "start": 47.03,
+          "end": 52.07
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Thanks for coming along Nadia and Fergus.",
+          "start": 55.57,
+          "end": 58.57
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "So, this is a chance for you to give us some feedback about different aspects of your course.",
+          "start": 58.69,
+          "end": 64.01
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "What would you like to begin with?",
+          "start": 64.93,
+          "end": 66.33
+        },
+        {
+          "speaker": "NADIA",
+          "text": "I've enjoyed the sessions on food safety.",
+          "start": 66.99,
+          "end": 69.15
+        },
+        {
+          "speaker": "NADIA",
+          "text": "There was some information there that I found really surprising, although some was stuff I knew already, like the rise in rates of obesity.",
+          "start": 70.07,
+          "end": 77.71
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Yeah, that's been in the news a lot.",
+          "start": 78.03,
+          "end": 80.07
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "I hadn't realized that unsafe food causes more than 200 different diseases.",
+          "start": 81.02,
+          "end": 85.62,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "NADIA",
+          "text": "No, I had no idea it was that many.",
+          "start": 86.02,
+          "end": 88.78
+        },
+        {
+          "speaker": "NADIA",
+          "text": "And speaking of diseases, I knew resistance to antibiotics is on the increase, but I didn't know why.",
+          "start": 89.38,
+          "end": 96.88
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "That it's partly because when animals are treated with antibiotics then consumed by humans.",
+          "start": 97.12,
+          "end": 102.72,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "The antibiotics get into the food chain.",
+          "start": 103.35,
+          "end": 105.51
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "I had no idea about that either.",
+          "start": 105.51,
+          "end": 107.39
+        },
+        {
+          "speaker": "NADIA",
+          "text": "Then the sessions provided a lot of information about plastic pollution from food packaging in the ocean.",
+          "start": 109.04,
+          "end": 115.24
+        },
+        {
+          "speaker": "NADIA",
+          "text": "But I think that most of us were already aware of that.",
+          "start": 115.88,
+          "end": 118.68
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "But I thought we could have done more on how much food is thrown away unnecessarily through fear of it being out of date.",
+          "start": 119.89,
+          "end": 126.09
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "That was only mentioned in passing.",
+          "start": 126.73,
+          "end": 128.17
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "OK, I'll bear that in mind.",
+          "start": 128.65,
+          "end": 131.01
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "What did you think about the sessions from visiting lecturers, Fergus?",
+          "start": 131.82,
+          "end": 136.1
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "For me, the most interesting one was about that project to prevent companies giving incorrect information to consumers about food.",
+          "start": 136.1,
+          "end": 143.86
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Food fraud, yes.",
+          "start": 145.26,
+          "end": 146.62
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "I thought it was really good to address a problem that's faced by so many different groups, people with special religious rules, as well as vegetarians and vegans.",
+          "start": 147.18,
+          "end": 156.46,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "NADIA",
+          "text": "And those with allergies.",
+          "start": 156.74,
+          "end": 158.3
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Yeah.",
+          "start": 158.54,
+          "end": 159.26
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "And another thing, we've had effective ways of analyzing DNA for some time now, and these can easily be applied to analyzing food.",
+          "start": 159.57,
+          "end": 167.77
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "But what the researchers succeeded in doing was to ensure that these tests were carried out at different stages in the food's journey.",
+          "start": 168.25,
+          "end": 174.89,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "From the producer to the consumer.",
+          "start": 175.57,
+          "end": 177.25
+        },
+        {
+          "speaker": "NADIA",
+          "text": "So they knew that the food actually came from the place it was supposed to, and had the ingredients it was meant to.",
+          "start": 177.45,
+          "end": 183.97
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Exactly.",
+          "start": 184.01,
+          "end": 184.61
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "So customers can be confident about what they buy.",
+          "start": 185.31,
+          "end": 188.19
+        },
+        {
+          "speaker": "NADIA",
+          "text": "And the researchers had a good system for publicizing their findings too.",
+          "start": 188.35,
+          "end": 192.63
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Well, I thought there were some problems with that actually.",
+          "start": 192.79,
+          "end": 195.99
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "OK, and do you have any recommendations for new topics that we could include in the course?",
+          "start": 197.79,
+          "end": 202.91
+        },
+        {
+          "speaker": "NADIA",
+          "text": "Well, I'm interested in how crop yields can be increased without damaging the environment.",
+          "start": 203.15,
+          "end": 209.11
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "But we've already done quite a bit on that.",
+          "start": 209.35,
+          "end": 211.47
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up.",
+          "start": 211.82,
+          "end": 220.94,
+          "q_refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "speaker": "NADIA",
+          "text": "Yes.",
+          "start": 221.02,
+          "end": 221.58
+        },
+        {
+          "speaker": "NADIA",
+          "text": "That'd be a good topic, and I'm interested in the idea of a personalized approach to diet.",
+          "start": 222.44,
+          "end": 228.24
+        },
+        {
+          "speaker": "NADIA",
+          "text": "Now we have the technology to analyze exactly what individuals need.",
+          "start": 228.68,
+          "end": 232.92
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "That sounds more like a medical topic than food science.",
+          "start": 233.02,
+          "end": 237.04
+        },
+        {
+          "speaker": "NADIA",
+          "text": "OK.",
+          "start": 237.64,
+          "end": 238.28
+        },
+        {
+          "speaker": "NADIA",
+          "text": "What about sessions on the variety of food and eating habits around the world?",
+          "start": 238.96,
+          "end": 243.56,
+          "q_refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "speaker": "NADIA",
+          "text": "That's very relevant nowadays.",
+          "start": 244.24,
+          "end": 245.72
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Yes, I think the whole class would be interested in that.",
+          "start": 245.92,
+          "end": 249.0
+        },
+        {
+          "speaker": "NADIA",
+          "text": "Then there's technological stuff, things like 3D printing of food and smart packaging.",
+          "start": 249.45,
+          "end": 255.01
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Mmm - maybe too specialist.",
+          "start": 255.21,
+          "end": 258.01
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 27~30.",
+          "start": 261.46,
+          "end": 268.54
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 27~30.",
+          "start": 289.09,
+          "end": 293.13
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Now, I'm particularly interested in your project, the one where you developed a new food product.",
+          "start": 297.0,
+          "end": 302.76
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "So, talk me through the stages.",
+          "start": 303.56,
+          "end": 305.32
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "First, you had to decide on your initial aim.",
+          "start": 305.92,
+          "end": 309.24
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "We decided we wanted to create something people could eat on the go, rather than in a restaurant.",
+          "start": 309.77,
+          "end": 315.37
+        },
+        {
+          "speaker": "NADIA",
+          "text": "Yeah, so we chose falafel, which was originally a Middle Eastern snack.",
+          "start": 315.57,
+          "end": 320.89
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "We made up our minds about that pretty quickly.",
+          "start": 321.41,
+          "end": 323.45,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "I know some students found it a lot harder to choose, and wasted a lot of time.",
+          "start": 323.77,
+          "end": 328.73
+        },
+        {
+          "speaker": "NADIA",
+          "text": "Then we had to do the literature review.",
+          "start": 328.89,
+          "end": 331.45
+        },
+        {
+          "speaker": "NADIA",
+          "text": "We hadn't done one of these before, so the handout with advice for the project was very useful here.",
+          "start": 332.46,
+          "end": 338.22,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Yes, especially the advice on how to present the information.",
+          "start": 338.38,
+          "end": 342.3
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Then, product development, actually deciding what we'd use to make the falafel.",
+          "start": 343.75,
+          "end": 348.51
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "And for me, the interesting thing about that was that we wanted it to be something a bit different from an ordinary falafel.",
+          "start": 348.91,
+          "end": 356.35
+        },
+        {
+          "speaker": "NADIA",
+          "text": "We really made the right choice when we finally decided to use Jackfruit, even though it wasn't something that either of us had ever tasted before.",
+          "start": 357.72,
+          "end": 366.16,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Yeah, like the name tells you, it's a fruit, but actually it's really good in savory dishes.",
+          "start": 366.36,
+          "end": 372.87
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "The product production working out how to make the falafel was harder than I expected because I'd never made them before.",
+          "start": 373.63,
+          "end": 381.41
+        },
+        {
+          "speaker": "NADIA",
+          "text": "It was mostly trial and error.",
+          "start": 381.57,
+          "end": 383.53
+        },
+        {
+          "speaker": "NADIA",
+          "text": "We started off with the basic recipe, and then experimented, and when it went wrong.",
+          "start": 384.45,
+          "end": 390.01
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "Which it did a lot of the time.",
+          "start": 390.25,
+          "end": 392.17
+        },
+        {
+          "speaker": "NADIA",
+          "text": "We just moved on and kept adapting it, and in the end, it turned out fine, and we had a lot of fun.",
+          "start": 392.91,
+          "end": 399.79,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "FERGUS",
+          "text": "We did.",
+          "start": 399.87,
+          "end": 400.35
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Thank you.",
+          "start": 400.43,
+          "end": 401.55
+        },
+        {
+          "speaker": "TUTOR",
+          "text": "Well, your project was a very good...",
+          "start": 401.83,
+          "end": 405.635
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part three.",
+          "start": 405.635,
+          "end": 409.44
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part three.",
+          "start": 411.32,
+          "end": 415.44
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO facts in the sessions on food safety were new information for Nadia and Fergus?",
+              "answer": [
+                "B",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the amount of plastic in the ocean"
+                },
+                {
+                  "letter": "B",
+                  "text": "the number of diseases caused by contaminated food"
+                },
+                {
+                  "letter": "C",
+                  "text": "the amount of food that is wasted"
+                },
+                {
+                  "letter": "D",
+                  "text": "the number of people who are obese"
+                },
+                {
+                  "letter": "E",
+                  "text": "the result of treating animals with antibiotics"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I hadn't realized that unsafe food causes more than 200 different diseases."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO features of a project aiming to prevent food fraud impressed Fergus?",
+              "answer": [
+                "C",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the new technology it used"
+                },
+                {
+                  "letter": "B",
+                  "text": "the publicity it received"
+                },
+                {
+                  "letter": "C",
+                  "text": "the use of multiple tests on food items"
+                },
+                {
+                  "letter": "D",
+                  "text": "the variety of dietary requirements included"
+                },
+                {
+                  "letter": "E",
+                  "text": "the way information was made widely accessible"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I thought it was really good to address a problem that's faced by so many different groups, people with special religious rules, as well as vegetarians and vegans."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g7",
+          "type": "mcq_multiple",
+          "question_range": "25-26",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "numbers": [
+                25,
+                26
+              ],
+              "text": "Which TWO topics do both students recommend should be included in the course?",
+              "answer": [
+                "A",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "sustainable fishing"
+                },
+                {
+                  "letter": "B",
+                  "text": "targeted nutrition"
+                },
+                {
+                  "letter": "C",
+                  "text": "global differences in consumption"
+                },
+                {
+                  "letter": "D",
+                  "text": "sustainable agriculture"
+                },
+                {
+                  "letter": "E",
+                  "text": "digital technology and food"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g8",
+          "type": "matching_information",
+          "question_range": "27-30",
+          "instructions": "Complete the flow-chart below.\nStudent project: developing a new food product\nChoose the correct letter, A–F, next to Questions 27–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "This was challenging but enjoyable."
+            },
+            {
+              "letter": "B",
+              "text": "This led to some disagreement."
+            },
+            {
+              "letter": "C",
+              "text": "This was easy to decide on."
+            },
+            {
+              "letter": "D",
+              "text": "This was helped by the guidelines provided."
+            },
+            {
+              "letter": "E",
+              "text": "This seemed like an unnecessary stage."
+            },
+            {
+              "letter": "F",
+              "text": "This involved selecting a new ingredient."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 27,
+              "text": "Initial aim",
+              "answer": "C",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We made up our minds about that pretty quickly."
+            },
+            {
+              "number": 28,
+              "text": "Literature review",
+              "answer": "D",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We hadn't done one of these before, so the handout with advice for the project was very useful here."
+            },
+            {
+              "number": 29,
+              "text": "Product development",
+              "answer": "F",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We really made the right choice when we finally decided to use Jackfruit, even though it wasn't something that either of us had ever tasted before."
+            },
+            {
+              "number": 30,
+              "text": "Product production",
+              "answer": "A",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "We just moved on and kept adapting it, and in the end, it turned out fine, and we had a lot of fun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-2-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t2l4.mp3",
+      "audio_duration": 442.940091,
+      "transcript": "Cruise Ship Industry Issues\n\nANNOUNCER: Part four. You will hear part of a presentation by a tourism studies student on the cruise ship industry. First, you have some time to look at questions 31~40. Now listen carefully, and answer questions 31~40.\n\nMAN: For my presentation today, I'm going to talk about some of the issues facing the cruise ship industry, and then some ways these can be addressed. The cruise ship industry has partly been responsible for the effects of overtourism in recent decades. Overtourism occurs in places where excessive numbers of tourists Cause significant problems. {{Pollution}}[[31]] for example is among the greatest threats to many popular tourist destinations. Of course, for many places, it's a difficult balance to achieve. They want to promote their city or island as a desirable tourist destination. But at the same time, are unable to cope with thousands of cruise ship passengers on a daily basis. The trouble is, excessive tourism is destroying the beauty spots and places of interest that people come to visit. Several cities such as Barcelona Have responded by imposing a {{tax}}[[32]] which all visitors to the city from cruise ships have to pay. But as it's only a couple of Euros, many green campaigners think it won't deter enough people to make any difference. is another city which became impossible to navigate at times because of the huge numbers of cruise passengers arriving on day trips from the port of The city was becoming like a theme park with shops only catering for tourists selling {{chocolate}}[[33]]. which Belgium is famous for, and other souvenirs. The local council took action to limit cruise passengers to a more manageable level. Dubrovnik had to limit the numbers of cruise ships after it became extremely popular as a cruise ship destination, when it featured in a hugely successful TV series. What it does now is control the {{timing}}[[34]] of all cruise ship entries to the city's port. However, many people feel this measure does not go far enough. Cruise ships may be unpopular in some of their destinations, but they also have an image problem. They've always been perceived as a safe holiday for the elderly. With not much on offer for families or young couples. A recent survey showed that {{cost}}[[35]] is also a major factor in putting younger groups off going on a cruise. But what they don't realize is that compared to other types of package holidays. Cruises can actually be good value, as all activities and drinks are often included. And another perception is that cruises have lots of {{rules}}[[36]] about what to wear and how to behave. But these days, most cruises are no longer very formal and behind the times. So what solutions are there for cruise lines to overcome some of these problems? How can they appeal to younger customers? Well One selling point is that cruise ships are becoming more sustainable. New ships are built with hybrid engines with large batteries, which means ships do not have to keep their engines running while docked. Cruise lines are also designing ships especially for those in the age range of 21~45. The decor in these feels contemporary, and there are a range of activities on board that you wouldn't find on a more traditional cruise. There's even a boxing ring on one ship. And most offer {{diving}}[[37]] expeditions, but there's also a huge focus on well being, with a variety of sessions of different kinds. Food is always a very important part of any cruise, and cruise ships have had to radically update their menus to suit the tastes of their younger customers. {{Vegan}}[[38]] dishes are standard. For example, the restaurants on board have also gone paperless, with menus available on screen. Unlike older generations who went on cruises largely to get away from everything, younger people expect to be able to keep in touch with friends and family. Many people going on longer cruises also spend time working, so companies have to guarantee {{wifi}}[[39]] that can be relied upon at all times. My grandparents used to love looking through cruise brochures, even when they weren't planning on going on a cruise. Until very recently, TV ads for cruises always felt dated and aimed at retirees. Cruise lines have been slow to adopt the power of social media, but that's all changing. Leading cruise lines now employ top agencies to produce first rate {{videos}}[[40]]. For social media channels. It will be interesting to see whether the crew...\n\nANNOUNCER: That is the end of part four. You now have one minute to check your answers to part four.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part four.",
+          "start": 0.04,
+          "end": 0.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear part of a presentation by a tourism studies student on the cruise ship industry.",
+          "start": 1.32,
+          "end": 8.28
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31~40.",
+          "start": 9.87,
+          "end": 15.11
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 31~40.",
+          "start": 65.93,
+          "end": 70.65
+        },
+        {
+          "speaker": "MAN",
+          "text": "For my presentation today, I'm going to talk about some of the issues facing the cruise ship industry, and then some ways these can be addressed.",
+          "start": 74.26,
+          "end": 82.74
+        },
+        {
+          "speaker": "MAN",
+          "text": "The cruise ship industry has partly been responsible for the effects of overtourism in recent decades.",
+          "start": 84.25,
+          "end": 90.01
+        },
+        {
+          "speaker": "MAN",
+          "text": "Overtourism occurs in places where excessive numbers of tourists Cause significant problems.",
+          "start": 90.09,
+          "end": 97.19
+        },
+        {
+          "speaker": "MAN",
+          "text": "Pollution for example is among the greatest threats to many popular tourist destinations.",
+          "start": 97.27,
+          "end": 103.07,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Of course, for many places, it's a difficult balance to achieve.",
+          "start": 104.68,
+          "end": 108.32
+        },
+        {
+          "speaker": "MAN",
+          "text": "They want to promote their city or island as a desirable tourist destination.",
+          "start": 109.36,
+          "end": 113.68
+        },
+        {
+          "speaker": "MAN",
+          "text": "But at the same time, are unable to cope with thousands of cruise ship passengers on a daily basis.",
+          "start": 114.56,
+          "end": 120.04
+        },
+        {
+          "speaker": "MAN",
+          "text": "The trouble is, excessive tourism is destroying the beauty spots and places of interest that people come to visit.",
+          "start": 121.33,
+          "end": 128.17
+        },
+        {
+          "speaker": "MAN",
+          "text": "Several cities such as Barcelona Have responded by imposing a tax which all visitors to the city from cruise ships have to pay.",
+          "start": 128.41,
+          "end": 138.02,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "But as it's only a couple of Euros, many green campaigners think it won't deter enough people to make any difference.",
+          "start": 138.9,
+          "end": 145.62
+        },
+        {
+          "speaker": "MAN",
+          "text": "is another city which became impossible to navigate at times because of the huge numbers of cruise passengers arriving on day trips from the port of The city was becoming like a theme park with shops only catering for tourists selling chocolate.",
+          "start": 148.08,
+          "end": 164.81,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "which Belgium is famous for, and other souvenirs.",
+          "start": 165.25,
+          "end": 168.29,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "The local council took action to limit cruise passengers to a more manageable level.",
+          "start": 169.29,
+          "end": 174.65
+        },
+        {
+          "speaker": "MAN",
+          "text": "Dubrovnik had to limit the numbers of cruise ships after it became extremely popular as a cruise ship destination, when it featured in a hugely successful TV series.",
+          "start": 176.15,
+          "end": 186.23
+        },
+        {
+          "speaker": "MAN",
+          "text": "What it does now is control the timing of all cruise ship entries to the city's port.",
+          "start": 187.48,
+          "end": 192.44,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "However, many people feel this measure does not go far enough.",
+          "start": 192.92,
+          "end": 197.0
+        },
+        {
+          "speaker": "MAN",
+          "text": "Cruise ships may be unpopular in some of their destinations, but they also have an image problem.",
+          "start": 202.23,
+          "end": 207.91
+        },
+        {
+          "speaker": "MAN",
+          "text": "They've always been perceived as a safe holiday for the elderly.",
+          "start": 208.71,
+          "end": 211.99
+        },
+        {
+          "speaker": "MAN",
+          "text": "With not much on offer for families or young couples.",
+          "start": 212.6,
+          "end": 215.32
+        },
+        {
+          "speaker": "MAN",
+          "text": "A recent survey showed that cost is also a major factor in putting younger groups off going on a cruise.",
+          "start": 216.73,
+          "end": 223.69,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "But what they don't realize is that compared to other types of package holidays.",
+          "start": 223.69,
+          "end": 228.93
+        },
+        {
+          "speaker": "MAN",
+          "text": "Cruises can actually be good value, as all activities and drinks are often included.",
+          "start": 229.45,
+          "end": 235.41
+        },
+        {
+          "speaker": "MAN",
+          "text": "And another perception is that cruises have lots of rules about what to wear and how to behave.",
+          "start": 236.13,
+          "end": 241.77,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "But these days, most cruises are no longer very formal and behind the times.",
+          "start": 242.71,
+          "end": 247.87
+        },
+        {
+          "speaker": "MAN",
+          "text": "So what solutions are there for cruise lines to overcome some of these problems?",
+          "start": 248.99,
+          "end": 253.19
+        },
+        {
+          "speaker": "MAN",
+          "text": "How can they appeal to younger customers?",
+          "start": 254.39,
+          "end": 256.03
+        },
+        {
+          "speaker": "MAN",
+          "text": "Well One selling point is that cruise ships are becoming more sustainable.",
+          "start": 256.87,
+          "end": 261.83
+        },
+        {
+          "speaker": "MAN",
+          "text": "New ships are built with hybrid engines with large batteries, which means ships do not have to keep their engines running while docked.",
+          "start": 263.23,
+          "end": 270.71
+        },
+        {
+          "speaker": "MAN",
+          "text": "Cruise lines are also designing ships especially for those in the age range of 21~45.",
+          "start": 272.26,
+          "end": 278.54
+        },
+        {
+          "speaker": "MAN",
+          "text": "The decor in these feels contemporary, and there are a range of activities on board that you wouldn't find on a more traditional cruise.",
+          "start": 279.93,
+          "end": 287.77
+        },
+        {
+          "speaker": "MAN",
+          "text": "There's even a boxing ring on one ship.",
+          "start": 288.57,
+          "end": 290.33
+        },
+        {
+          "speaker": "MAN",
+          "text": "And most offer diving expeditions, but there's also a huge focus on well being, with a variety of sessions of different kinds.",
+          "start": 290.83,
+          "end": 299.39,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "Food is always a very important part of any cruise, and cruise ships have had to radically update their menus to suit the tastes of their younger customers.",
+          "start": 301.26,
+          "end": 310.22
+        },
+        {
+          "speaker": "MAN",
+          "text": "Vegan dishes are standard.",
+          "start": 311.41,
+          "end": 312.65,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "For example, the restaurants on board have also gone paperless, with menus available on screen.",
+          "start": 312.65,
+          "end": 319.85
+        },
+        {
+          "speaker": "MAN",
+          "text": "Unlike older generations who went on cruises largely to get away from everything, younger people expect to be able to keep in touch with friends and family.",
+          "start": 321.96,
+          "end": 330.84
+        },
+        {
+          "speaker": "MAN",
+          "text": "Many people going on longer cruises also spend time working, so companies have to guarantee wifi that can be relied upon at all times.",
+          "start": 331.89,
+          "end": 340.57,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "My grandparents used to love looking through cruise brochures, even when they weren't planning on going on a cruise.",
+          "start": 342.23,
+          "end": 347.83
+        },
+        {
+          "speaker": "MAN",
+          "text": "Until very recently, TV ads for cruises always felt dated and aimed at retirees.",
+          "start": 347.91,
+          "end": 354.39
+        },
+        {
+          "speaker": "MAN",
+          "text": "Cruise lines have been slow to adopt the power of social media, but that's all changing.",
+          "start": 355.74,
+          "end": 361.02
+        },
+        {
+          "speaker": "MAN",
+          "text": "Leading cruise lines now employ top agencies to produce first rate videos.",
+          "start": 361.54,
+          "end": 366.82,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "For social media channels.",
+          "start": 367.35,
+          "end": 368.71,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "MAN",
+          "text": "It will be interesting to see whether the crew...",
+          "start": 370.2,
+          "end": 374.368
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part four.",
+          "start": 374.368,
+          "end": 377.61
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part four.",
+          "start": 379.02,
+          "end": 382.94
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g9",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Challenges facing the cruise ship industry</h4>\n<p><strong>Problems with overtourism</strong></p>\n<ul>\n<li>[[31]] is one of the worst problems.</li>\n<li>A tourist [[32]] is being introduced in some cities to reduce numbers, e.g. Barcelona.</li>\n<li>Bruges: action was taken to limit day trips from the nearby port because the city was becoming a 'theme park' (e.g. many shops were only stocking [[33]] and souvenirs).</li>\n<li>Dubrovnik: limits the number of tourists by managing the [[34]] of cruise ship arrivals.</li>\n</ul>\n<p><strong>Problems of perception</strong></p>\n<ul>\n<li>Cruises are generally associated with the elderly.</li>\n<li>There is an assumption about the [[35]] of cruises.</li>\n<li>People think there may be too many [[36]].</li>\n</ul>\n<p><strong>Solutions</strong></p>\n<ul>\n<li>becoming more sustainable e.g. using hybrid engines.</li>\n<li>having a wide range of activities e.g. boxing, [[37]] and well-being programmes.</li>\n<li>offering a diverse selection of food including [[38]] options.</li>\n<li>providing reliable [[39]].</li>\n<li>improving marketing on social media with high quality [[40]].</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "Pollution",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Pollution"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "tax",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "tax"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "chocolate",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "chocolate"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "timing",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "timing"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "cost",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "cost"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "rules",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "rules"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "diving",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "diving"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "vegan",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Vegan"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "wifi",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "wifi"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "videos",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "videos"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

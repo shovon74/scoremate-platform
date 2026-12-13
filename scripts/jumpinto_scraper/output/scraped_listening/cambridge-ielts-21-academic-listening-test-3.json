@@ -1,0 +1,2449 @@
+{
+  "title": "Cambridge IELTS 21 Academic Listening Test 3",
+  "slug": "cambridge-ielts-21-academic-listening-test-3",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 21",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-3-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t3l1.mp3",
+      "audio_duration": 389.642438,
+      "transcript": "Shetland Ferry Travel Advice\n\nANNOUNCER: Part one. Hear a woman asking a friend for advice on travelling by ferry to an island in Scotland. First, you have some time to look at questions 1~4. Now listen carefully and answer questions 1~4.\n\nTAMMY: You know when you went to the Shetland Islands last year, Paul. Did you go by ferry or did you fly?\n\nPAUL: We went by ferry, Tammy. I prefer driving to flying. The journey feels like part of the holiday. hmm.\n\nTAMMY: Which ferry company did you use?\n\nPAUL: There's only one, it's called {{Northern}}[[1]] Ferries. The ferries all leave from Aberdeen.\n\nTAMMY: How frequent are they?\n\nPAUL: The service is pretty limited. There's only one ferry leaving every evening in summer anyway, seven days a {{week}}[[2]]. I'm not sure about the winter months. They may only run on four or five days then.\n\nTAMMY: OK, so it's an overnight trip. I quite like that idea, leaving at night and waking up as you arrive on the island. Can you remember how much you paid for your tickets?\n\nPAUL: They were really cheap, and four people and a car worked out at just under £{{250}}[[3]]. Really?\n\nTAMMY: I was expecting it to be more like £400 during the peak season.\n\nPAUL: So was I. It's great value. It's a good idea to book in advance, because I think they get booked up quite quickly. Especially during the school holidays.\n\nTAMMY: Yes, I suppose so. I'm just not 100 percent sure of our plans yet. What if I had to cancel?\n\nPAUL: That could be a problem. I don't think it's their policy to give refunds, just a {{voucher}}[[4]], which you can use at a later date. But you have to cancel a month in advance to get that.\n\nTAMMY: Right, well, we need to make up our minds quickly then.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 5~10. Now listen and answer questions 5~10.\n\nPAUL: You'd want to book a cabin too. We booked too late to get a cabin with a {{window}}[[5]]. They're more expensive, but much nicer than the inner cabins. You don't have to book a cabin at all, but I think it's worth paying for. They also have luxury cabins which are only for two people, and have a TV. But I wouldn't bother with those.\n\nTAMMY: No, I agree.\n\nPAUL: The only other thing I can think of is to make sure you bring snacks for the kids. The selection on board is quite limited, and not that healthy either. hmm.\n\nTAMMY: What about WiFi on board? Is that any good? Not really.\n\nPAUL: So it's best to bring some {{books}}[[6]] for them.\n\nTAMMY: OK. We may need to bring the dog, if I can't get anyone to look after him.\n\nPAUL: We brought ours, and it was fine. The kennels on board are OK. They're quite big, you just need to provide a {{blanket}}[[7]].\n\nTAMMY: Uh huh, sounds good.\n\nPAUL: It was all very easy, really. And it was quite an adventure for the kids. They loved being on the sea at night, and in the morning, keeping a lookout for {{dolphins}}[[8]]. We saw loads.\n\nTAMMY: Oh, the kids would love that.\n\nPAUL: One other thing. We arrived in Aberdeen hours before the ferry was due to leave. So we decided to go somewhere else rather than hang around at the port for so long.\n\nTAMMY: Where did you go?\n\nPAUL: {{Drum}}[[9]] Castle.\n\nTAMMY: I've never heard of it. Is that spelled like the instrument?\n\nPAUL: Yeah, it's really worth visiting. It's got an impressive tower and beautiful gardens and ancient woodland.\n\nTAMMY: Sounds lovely. Does it have a restaurant?\n\nPAUL: It's only got a coffee shop, no restaurant. We looked up restaurants in the area, and found an {{Italian}}[[10]] one in a village nearby. I can check the name of it for you if you're interested.\n\nTAMMY: Oh, thanks, Paul. That would be great.\n\nANNOUNCER: That is the end of part one. You now have one minute to check your answers to part one.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part one.",
+          "start": 1.47,
+          "end": 2.15
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Hear a woman asking a friend for advice on travelling by ferry to an island in Scotland.",
+          "start": 3.55,
+          "end": 10.47
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1~4.",
+          "start": 10.67,
+          "end": 15.87
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1~4.",
+          "start": 41.47,
+          "end": 45.47
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "You know when you went to the Shetland Islands last year, Paul.",
+          "start": 49.32,
+          "end": 52.76
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Did you go by ferry or did you fly?",
+          "start": 53.44,
+          "end": 55.96
+        },
+        {
+          "speaker": "PAUL",
+          "text": "We went by ferry, Tammy.",
+          "start": 56.44,
+          "end": 58.12
+        },
+        {
+          "speaker": "PAUL",
+          "text": "I prefer driving to flying.",
+          "start": 58.48,
+          "end": 60.2
+        },
+        {
+          "speaker": "PAUL",
+          "text": "The journey feels like part of the holiday.",
+          "start": 60.4,
+          "end": 62.44
+        },
+        {
+          "speaker": "PAUL",
+          "text": "hmm.",
+          "start": 62.76,
+          "end": 62.96
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Which ferry company did you use?",
+          "start": 63.74,
+          "end": 65.98
+        },
+        {
+          "speaker": "PAUL",
+          "text": "There's only one, it's called Northern Ferries.",
+          "start": 66.26,
+          "end": 69.5,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "PAUL",
+          "text": "The ferries all leave from Aberdeen.",
+          "start": 70.22,
+          "end": 71.86
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "How frequent are they?",
+          "start": 71.98,
+          "end": 73.66
+        },
+        {
+          "speaker": "PAUL",
+          "text": "The service is pretty limited.",
+          "start": 74.14,
+          "end": 75.46
+        },
+        {
+          "speaker": "PAUL",
+          "text": "There's only one ferry leaving every evening in summer anyway, seven days a week.",
+          "start": 76.1,
+          "end": 80.54,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "PAUL",
+          "text": "I'm not sure about the winter months.",
+          "start": 80.94,
+          "end": 82.86
+        },
+        {
+          "speaker": "PAUL",
+          "text": "They may only run on four or five days then.",
+          "start": 83.62,
+          "end": 86.3
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "OK, so it's an overnight trip.",
+          "start": 86.98,
+          "end": 89.58
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "I quite like that idea, leaving at night and waking up as you arrive on the island.",
+          "start": 90.22,
+          "end": 96.22
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Can you remember how much you paid for your tickets?",
+          "start": 97.54,
+          "end": 100.5
+        },
+        {
+          "speaker": "PAUL",
+          "text": "They were really cheap, and four people and a car worked out at just under £250.",
+          "start": 100.5,
+          "end": 105.82,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "PAUL",
+          "text": "Really?",
+          "start": 106.1,
+          "end": 106.78
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "I was expecting it to be more like £400 during the peak season.",
+          "start": 107.66,
+          "end": 112.14
+        },
+        {
+          "speaker": "PAUL",
+          "text": "So was I.",
+          "start": 112.38,
+          "end": 113.02
+        },
+        {
+          "speaker": "PAUL",
+          "text": "It's great value.",
+          "start": 113.26,
+          "end": 114.26
+        },
+        {
+          "speaker": "PAUL",
+          "text": "It's a good idea to book in advance, because I think they get booked up quite quickly.",
+          "start": 114.74,
+          "end": 119.06
+        },
+        {
+          "speaker": "PAUL",
+          "text": "Especially during the school holidays.",
+          "start": 119.68,
+          "end": 121.4
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Yes, I suppose so.",
+          "start": 121.48,
+          "end": 123.96
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "I'm just not 100 percent sure of our plans yet.",
+          "start": 124.6,
+          "end": 128.08
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "What if I had to cancel?",
+          "start": 129.28,
+          "end": 130.52
+        },
+        {
+          "speaker": "PAUL",
+          "text": "That could be a problem.",
+          "start": 131.329,
+          "end": 132.889
+        },
+        {
+          "speaker": "PAUL",
+          "text": "I don't think it's their policy to give refunds, just a voucher, which you can use at a later date.",
+          "start": 133.609,
+          "end": 139.849,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "PAUL",
+          "text": "But you have to cancel a month in advance to get that.",
+          "start": 140.329,
+          "end": 143.209
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Right, well, we need to make up our minds quickly then.",
+          "start": 143.86,
+          "end": 147.54
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 5~10.",
+          "start": 151.18,
+          "end": 157.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 5~10.",
+          "start": 198.46,
+          "end": 202.06
+        },
+        {
+          "speaker": "PAUL",
+          "text": "You'd want to book a cabin too.",
+          "start": 205.77,
+          "end": 207.41
+        },
+        {
+          "speaker": "PAUL",
+          "text": "We booked too late to get a cabin with a window.",
+          "start": 208.01,
+          "end": 210.61,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "PAUL",
+          "text": "They're more expensive, but much nicer than the inner cabins.",
+          "start": 211.37,
+          "end": 214.65
+        },
+        {
+          "speaker": "PAUL",
+          "text": "You don't have to book a cabin at all, but I think it's worth paying for.",
+          "start": 215.61,
+          "end": 219.09
+        },
+        {
+          "speaker": "PAUL",
+          "text": "They also have luxury cabins which are only for two people, and have a TV.",
+          "start": 219.85,
+          "end": 225.21
+        },
+        {
+          "speaker": "PAUL",
+          "text": "But I wouldn't bother with those.",
+          "start": 225.29,
+          "end": 226.73
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "No, I agree.",
+          "start": 226.89,
+          "end": 228.29
+        },
+        {
+          "speaker": "PAUL",
+          "text": "The only other thing I can think of is to make sure you bring snacks for the kids.",
+          "start": 228.87,
+          "end": 233.43
+        },
+        {
+          "speaker": "PAUL",
+          "text": "The selection on board is quite limited, and not that healthy either.",
+          "start": 233.83,
+          "end": 237.79
+        },
+        {
+          "speaker": "PAUL",
+          "text": "hmm.",
+          "start": 238.15,
+          "end": 238.39
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "What about WiFi on board?",
+          "start": 239.66,
+          "end": 241.7
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Is that any good?",
+          "start": 242.42,
+          "end": 243.22
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Not really.",
+          "start": 243.34,
+          "end": 244.14
+        },
+        {
+          "speaker": "PAUL",
+          "text": "So it's best to bring some books for them.",
+          "start": 244.7,
+          "end": 246.94,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "OK.",
+          "start": 247.06,
+          "end": 247.34
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "We may need to bring the dog, if I can't get anyone to look after him.",
+          "start": 248.3,
+          "end": 252.1
+        },
+        {
+          "speaker": "PAUL",
+          "text": "We brought ours, and it was fine.",
+          "start": 252.65,
+          "end": 254.25
+        },
+        {
+          "speaker": "PAUL",
+          "text": "The kennels on board are OK.",
+          "start": 254.89,
+          "end": 256.89
+        },
+        {
+          "speaker": "PAUL",
+          "text": "They're quite big, you just need to provide a blanket.",
+          "start": 257.05,
+          "end": 260.33,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Uh huh, sounds good.",
+          "start": 260.53,
+          "end": 262.05
+        },
+        {
+          "speaker": "PAUL",
+          "text": "It was all very easy, really.",
+          "start": 262.72,
+          "end": 264.2
+        },
+        {
+          "speaker": "PAUL",
+          "text": "And it was quite an adventure for the kids.",
+          "start": 264.6,
+          "end": 266.72
+        },
+        {
+          "speaker": "PAUL",
+          "text": "They loved being on the sea at night, and in the morning, keeping a lookout for dolphins.",
+          "start": 267.52,
+          "end": 272.56,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "PAUL",
+          "text": "We saw loads.",
+          "start": 272.88,
+          "end": 273.72
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Oh, the kids would love that.",
+          "start": 274.04,
+          "end": 276.2
+        },
+        {
+          "speaker": "PAUL",
+          "text": "One other thing.",
+          "start": 276.76,
+          "end": 277.4
+        },
+        {
+          "speaker": "PAUL",
+          "text": "We arrived in Aberdeen hours before the ferry was due to leave.",
+          "start": 278.07,
+          "end": 281.31
+        },
+        {
+          "speaker": "PAUL",
+          "text": "So we decided to go somewhere else rather than hang around at the port for so long.",
+          "start": 281.71,
+          "end": 286.07
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Where did you go?",
+          "start": 286.15,
+          "end": 287.31
+        },
+        {
+          "speaker": "PAUL",
+          "text": "Drum Castle.",
+          "start": 287.76,
+          "end": 288.76,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "I've never heard of it.",
+          "start": 289.8,
+          "end": 291.04
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Is that spelled like the instrument?",
+          "start": 291.8,
+          "end": 293.96
+        },
+        {
+          "speaker": "PAUL",
+          "text": "Yeah, it's really worth visiting.",
+          "start": 294.12,
+          "end": 296.48
+        },
+        {
+          "speaker": "PAUL",
+          "text": "It's got an impressive tower and beautiful gardens and ancient woodland.",
+          "start": 297.08,
+          "end": 301.56
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Sounds lovely.",
+          "start": 302.2,
+          "end": 302.68
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Does it have a restaurant?",
+          "start": 304.12,
+          "end": 305.4
+        },
+        {
+          "speaker": "PAUL",
+          "text": "It's only got a coffee shop, no restaurant.",
+          "start": 306.08,
+          "end": 308.6
+        },
+        {
+          "speaker": "PAUL",
+          "text": "We looked up restaurants in the area, and found an Italian one in a village nearby.",
+          "start": 309.2,
+          "end": 313.72,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "PAUL",
+          "text": "I can check the name of it for you if you're interested.",
+          "start": 314.45,
+          "end": 316.61
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "Oh, thanks, Paul.",
+          "start": 317.13,
+          "end": 318.45
+        },
+        {
+          "speaker": "TAMMY",
+          "text": "That would be great.",
+          "start": 318.93,
+          "end": 319.73
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part one.",
+          "start": 323.62,
+          "end": 325.1
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part one.",
+          "start": 325.9,
+          "end": 329.3
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<p><strong>Ferry to Shetland Islands</strong></p>\n<ul>\n<li>Name of ferry company: [[1]] Ferries</li>\n<li>Ferries depart seven times per [[2]] in summer</li>\n<li>Cost for four people with car: a little less than £[[3]]</li>\n<li>Cancellation policy: receive a [[4]] (if cancelled a month in advance)</li>\n</ul>\n<p><strong>Advice</strong></p>\n<ul>\n<li>book one with a [[5]]luxury cabins have a TV</li>\n<li>Bring snacks and [[6]] for the children</li>\n<li>A [[7]] is required for the dog kennels</li>\n<li>Try to see [[8]] in the morning</li>\n<li>If time, visit [[9]] Castle</li>\n<li>The [[10]] restaurant in a nearby village is recommended</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "Northern",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Northern"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "week",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "week"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "250",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "two hundred and fifty"
+              ],
+              "answer_location": "250"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "voucher",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "voucher"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "window",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "window"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "books",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "books"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "blanket",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "blanket"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "dolphins",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "dolphins"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "Drum",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Drum"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "Italian",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Italian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-3-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t3l2.mp3",
+      "audio_duration": 410.488125,
+      "transcript": "Starting a Street Food Business\n\nANNOUNCER: Part two. You will hear a man giving a talk to people who are interested in starting their own street food business. First, you have some time to look at questions 11~14. Now listen carefully and answer questions 11 to 14.\n\nJon: Good evening, everyone. My name is Jon, and I run Veg Out, a street food business selling vegan food. Since 2012, I've been traveling all around the country cooking vegan food in my converted van. And selling it at all kinds of outdoor events. I'm here to give you some advice based on my experience. The good news is that there's never been a better time to start your own street food business. Street food continues to grow in popularity. I think there are a couple of reasons for this. The first is that street food is a reaction against fast food. Street food ranges from high quality burgers to vegan curries and everything in between. But while fast food is cheap and easy to find, it's not particularly good for you. It's also the same everywhere. What you get with street food on the other hand is something different. {{People like the idea of trying something they can't get anywhere else.}}[[11]] {{They also like seeing food prepared in front of them, and which hasn't come straight out of a freezer.}}[[12]] You need to think about the best place to sell your street food. People always think music festivals are an obvious place to start, but the cost of renting a space can be huge. And there's always a lot of competition. {{Food markets on the other hand are great, because customers are always really interested in food, and give great feedback.}}[[13]] {{And if you can get a spot in your local park, fantastic.}}[[14]] Usually very relaxed, but with lots of customers passing by. Once you get established, you'll start getting asked to do parties, which can be really challenging but lots of fun. Having street food at weddings has become quite fashionable too, but you need to really know what you're doing, as everything needs to be perfect.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15~20.\n\nJon: Setting up a street food business costs a lot less than opening a restaurant or cafe. But you'll have to buy some basic equipment. {{I'd try to get things like hobs and fridges second hand if you can.}}[[15]] You can replace them with better quality stuff if your business takes off. Renting is another option, but you'll end up spending more money rather than saving it. You've probably got a good idea about the food you're planning to sell. I expect you've done some research to find out if anyone else is selling a similar product, and you'll have thought about any possible allergies to nuts or eggs etcetera. But there's one thing people don't always think about, and that's how you're going to serve it. On a plate? In a bag? Will you provide a fork? Will it all be easily recyclable or reusable? {{It's got to be easy to eat and look attractive, or customers won't come back.}}[[16]] Once you get started, you should be prepared for things to go wrong. Every business faces problems, and here are a few examples from street food businesses that I know. My friends who run Thai Basil started by juggling their street food business with their day jobs in a restaurant. {{Their work life balance was non existent, as they were working till midnight in the restaurant all week.}}[[17]] And then took their food truck to markets on their days off. {{The owners of Basque found it was hard to make a profit, because the price of fish essential for some of their dishes was so high, and it was hard to charge customers a lot more for those dishes.}}[[18]] So they had to stop focusing on fish dishes, and include more vegetarian food. The owners of Lou's Kitchen were making salads to order from their van, and some of their dishes were quite complicated. {{At one of their first events, they ended up with people standing in a long queue for more than 15 minutes, and many of them lost patience.}}[[19]] So make sure whatever you offer can be served quickly and efficiently. The owners of Chip Chop had found a perfect venue near a beach where there weren't any other street food trucks. {{But what they hadn't realized was that they'd need a special license.}}[[20]] Which individual businesses don't need at markets or festivals. It was a complicated process, and in the end, they gave up. So, I hope that's given you a flavor of some of the things that can have.\n\nANNOUNCER: That is the end of part two. You now have 30 seconds to check your answers to part two.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part two.",
+          "start": 0.04,
+          "end": 0.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a man giving a talk to people who are interested in starting their own street food business.",
+          "start": 1.84,
+          "end": 8.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11~14.",
+          "start": 10.11,
+          "end": 14.79
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 35.31,
+          "end": 39.99
+        },
+        {
+          "speaker": "Jon",
+          "text": "Good evening, everyone.",
+          "start": 43.88,
+          "end": 44.8
+        },
+        {
+          "speaker": "Jon",
+          "text": "My name is Jon, and I run Veg Out, a street food business selling vegan food.",
+          "start": 45.08,
+          "end": 50.28
+        },
+        {
+          "speaker": "Jon",
+          "text": "Since 2012, I've been traveling all around the country cooking vegan food in my converted van.",
+          "start": 51.24,
+          "end": 57.0
+        },
+        {
+          "speaker": "Jon",
+          "text": "And selling it at all kinds of outdoor events.",
+          "start": 57.59,
+          "end": 59.87
+        },
+        {
+          "speaker": "Jon",
+          "text": "I'm here to give you some advice based on my experience.",
+          "start": 60.87,
+          "end": 63.71
+        },
+        {
+          "speaker": "Jon",
+          "text": "The good news is that there's never been a better time to start your own street food business.",
+          "start": 65.27,
+          "end": 71.11
+        },
+        {
+          "speaker": "Jon",
+          "text": "Street food continues to grow in popularity.",
+          "start": 72.27,
+          "end": 75.55
+        },
+        {
+          "speaker": "Jon",
+          "text": "I think there are a couple of reasons for this.",
+          "start": 76.65,
+          "end": 78.81
+        },
+        {
+          "speaker": "Jon",
+          "text": "The first is that street food is a reaction against fast food.",
+          "start": 79.41,
+          "end": 84.01
+        },
+        {
+          "speaker": "Jon",
+          "text": "Street food ranges from high quality burgers to vegan curries and everything in between.",
+          "start": 85.05,
+          "end": 90.65
+        },
+        {
+          "speaker": "Jon",
+          "text": "But while fast food is cheap and easy to find, it's not particularly good for you.",
+          "start": 91.71,
+          "end": 96.75
+        },
+        {
+          "speaker": "Jon",
+          "text": "It's also the same everywhere.",
+          "start": 97.67,
+          "end": 99.39
+        },
+        {
+          "speaker": "Jon",
+          "text": "What you get with street food on the other hand is something different.",
+          "start": 99.59,
+          "end": 103.47
+        },
+        {
+          "speaker": "Jon",
+          "text": "People like the idea of trying something they can't get anywhere else.",
+          "start": 104.47,
+          "end": 108.47,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "They also like seeing food prepared in front of them, and which hasn't come straight out of a freezer.",
+          "start": 109.75,
+          "end": 114.83,
+          "q_refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "You need to think about the best place to sell your street food.",
+          "start": 116.3,
+          "end": 119.5
+        },
+        {
+          "speaker": "Jon",
+          "text": "People always think music festivals are an obvious place to start, but the cost of renting a space can be huge.",
+          "start": 119.66,
+          "end": 126.62
+        },
+        {
+          "speaker": "Jon",
+          "text": "And there's always a lot of competition.",
+          "start": 127.39,
+          "end": 129.07
+        },
+        {
+          "speaker": "Jon",
+          "text": "Food markets on the other hand are great, because customers are always really interested in food, and give great feedback.",
+          "start": 130.57,
+          "end": 138.69,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "And if you can get a spot in your local park, fantastic.",
+          "start": 139.37,
+          "end": 142.69,
+          "q_refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "Usually very relaxed, but with lots of customers passing by.",
+          "start": 144.09,
+          "end": 147.69
+        },
+        {
+          "speaker": "Jon",
+          "text": "Once you get established, you'll start getting asked to do parties, which can be really challenging but lots of fun.",
+          "start": 148.77,
+          "end": 154.89
+        },
+        {
+          "speaker": "Jon",
+          "text": "Having street food at weddings has become quite fashionable too, but you need to really know what you're doing, as everything needs to be perfect.",
+          "start": 156.0,
+          "end": 163.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 167.93,
+          "end": 174.13
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15~20.",
+          "start": 204.91,
+          "end": 208.83
+        },
+        {
+          "speaker": "Jon",
+          "text": "Setting up a street food business costs a lot less than opening a restaurant or cafe.",
+          "start": 212.52,
+          "end": 217.32
+        },
+        {
+          "speaker": "Jon",
+          "text": "But you'll have to buy some basic equipment.",
+          "start": 217.76,
+          "end": 220.32
+        },
+        {
+          "speaker": "Jon",
+          "text": "I'd try to get things like hobs and fridges second hand if you can.",
+          "start": 221.4,
+          "end": 225.16,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "You can replace them with better quality stuff if your business takes off.",
+          "start": 225.9,
+          "end": 229.3
+        },
+        {
+          "speaker": "Jon",
+          "text": "Renting is another option, but you'll end up spending more money rather than saving it.",
+          "start": 230.1,
+          "end": 234.78
+        },
+        {
+          "speaker": "Jon",
+          "text": "You've probably got a good idea about the food you're planning to sell.",
+          "start": 236.34,
+          "end": 239.34
+        },
+        {
+          "speaker": "Jon",
+          "text": "I expect you've done some research to find out if anyone else is selling a similar product, and you'll have thought about any possible allergies to nuts or eggs etcetera.",
+          "start": 239.86,
+          "end": 249.34
+        },
+        {
+          "speaker": "Jon",
+          "text": "But there's one thing people don't always think about, and that's how you're going to serve it.",
+          "start": 250.11,
+          "end": 255.59,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "On a plate?",
+          "start": 256.23,
+          "end": 256.87
+        },
+        {
+          "speaker": "Jon",
+          "text": "In a bag?",
+          "start": 257.43,
+          "end": 258.23
+        },
+        {
+          "speaker": "Jon",
+          "text": "Will you provide a fork?",
+          "start": 258.71,
+          "end": 259.91
+        },
+        {
+          "speaker": "Jon",
+          "text": "Will it all be easily recyclable or reusable?",
+          "start": 260.46,
+          "end": 263.46
+        },
+        {
+          "speaker": "Jon",
+          "text": "It's got to be easy to eat and look attractive, or customers won't come back.",
+          "start": 264.46,
+          "end": 269.22,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "Once you get started, you should be prepared for things to go wrong.",
+          "start": 270.89,
+          "end": 274.17
+        },
+        {
+          "speaker": "Jon",
+          "text": "Every business faces problems, and here are a few examples from street food businesses that I know.",
+          "start": 274.33,
+          "end": 281.53
+        },
+        {
+          "speaker": "Jon",
+          "text": "My friends who run Thai Basil started by juggling their street food business with their day jobs in a restaurant.",
+          "start": 283.5,
+          "end": 290.34,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "Their work life balance was non existent, as they were working till midnight in the restaurant all week.",
+          "start": 291.38,
+          "end": 296.82,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "And then took their food truck to markets on their days off.",
+          "start": 297.3,
+          "end": 300.58
+        },
+        {
+          "speaker": "Jon",
+          "text": "The owners of Basque found it was hard to make a profit, because the price of fish essential for some of their dishes was so high, and it was hard to charge customers a lot more for those dishes.",
+          "start": 301.85,
+          "end": 312.81,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "So they had to stop focusing on fish dishes, and include more vegetarian food.",
+          "start": 313.74,
+          "end": 318.62
+        },
+        {
+          "speaker": "Jon",
+          "text": "The owners of Lou's Kitchen were making salads to order from their van, and some of their dishes were quite complicated.",
+          "start": 319.94,
+          "end": 326.58,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "At one of their first events, they ended up with people standing in a long queue for more than 15 minutes, and many of them lost patience.",
+          "start": 327.54,
+          "end": 334.82,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "So make sure whatever you offer can be served quickly and efficiently.",
+          "start": 335.64,
+          "end": 340.68
+        },
+        {
+          "speaker": "Jon",
+          "text": "The owners of Chip Chop had found a perfect venue near a beach where there weren't any other street food trucks.",
+          "start": 342.32,
+          "end": 349.08,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "But what they hadn't realized was that they'd need a special license.",
+          "start": 349.16,
+          "end": 353.72,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "Jon",
+          "text": "Which individual businesses don't need at markets or festivals.",
+          "start": 354.57,
+          "end": 358.97
+        },
+        {
+          "speaker": "Jon",
+          "text": "It was a complicated process, and in the end, they gave up.",
+          "start": 360.09,
+          "end": 363.57
+        },
+        {
+          "speaker": "Jon",
+          "text": "So, I hope that's given you a flavor of some of the things that can have.",
+          "start": 365.04,
+          "end": 369.0
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part two.",
+          "start": 372.7,
+          "end": 374.46
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part two.",
+          "start": 375.7,
+          "end": 379.94
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_multiple",
+          "question_range": "11-12",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "numbers": [
+                11,
+                12
+              ],
+              "text": "Which TWO explanations for the popularity of street food are given?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "low price"
+                },
+                {
+                  "letter": "B",
+                  "text": "locally sourced"
+                },
+                {
+                  "letter": "C",
+                  "text": "freshly made"
+                },
+                {
+                  "letter": "D",
+                  "text": "convenience"
+                },
+                {
+                  "letter": "E",
+                  "text": "unusual food"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "People like the idea of trying something they can't get anywhere else."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_multiple",
+          "question_range": "13-14",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 13,
+              "numbers": [
+                13,
+                14
+              ],
+              "text": "Which TWO places are recommended for new street food businesses?",
+              "answer": [
+                "B",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "music festivals"
+                },
+                {
+                  "letter": "B",
+                  "text": "food markets"
+                },
+                {
+                  "letter": "C",
+                  "text": "weddings"
+                },
+                {
+                  "letter": "D",
+                  "text": "parties"
+                },
+                {
+                  "letter": "E",
+                  "text": "parks"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Food markets on the other hand are great, because customers are always really interested in food, and give great feedback."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g4",
+          "type": "mcq_single",
+          "question_range": "15-16",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "What does the speaker say about getting equipment for a street food business?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "High quality equipment is a good investment."
+                },
+                {
+                  "letter": "B",
+                  "text": "It's best to buy second-hand equipment."
+                },
+                {
+                  "letter": "C",
+                  "text": "Renting equipment can be cheap."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I'd try to get things like hobs and fridges second hand if you can."
+            },
+            {
+              "number": 16,
+              "text": "What advice is given about creating a product for a street food business?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Provide information about the ingredients."
+                },
+                {
+                  "letter": "B",
+                  "text": "It is important to have an original product."
+                },
+                {
+                  "letter": "C",
+                  "text": "The presentation is an important factor."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It's got to be easy to eat and look attractive, or customers won't come back."
+            }
+          ]
+        },
+        {
+          "group_id": "g5",
+          "type": "matching_information",
+          "question_range": "17-20",
+          "instructions": "What problem did the owners of each of the following street food businesses experience?\nProblems\nChoose the correct letter, A–F, next to Questions 17–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Some ingredients were too expensive."
+            },
+            {
+              "letter": "B",
+              "text": "The meals took a long time to prepare."
+            },
+            {
+              "letter": "C",
+              "text": "They had no money for marketing."
+            },
+            {
+              "letter": "D",
+              "text": "It was difficult to get a permit to sell food."
+            },
+            {
+              "letter": "E",
+              "text": "A competitor was selling similar food in their area."
+            },
+            {
+              "letter": "F",
+              "text": "They worked very long hours."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 17,
+              "text": "Thai Basil",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Their work life balance was non existent, as they were working till midnight in the restaurant all week."
+            },
+            {
+              "number": 18,
+              "text": "Basque",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The owners of Basque found it was hard to make a profit, because the price of fish essential for some of their dishes was so high, and it was hard to charge customers a lot more for those dishes."
+            },
+            {
+              "number": 19,
+              "text": "Lou's kitchen",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "At one of their first events, they ended up with people standing in a long queue for more than 15 minutes, and many of them lost patience."
+            },
+            {
+              "number": 20,
+              "text": "Chip Chop",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But what they hadn't realized was that they'd need a special license."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-3-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t3l3.mp3",
+      "audio_duration": 391.941188,
+      "transcript": "Sustainable Fashion Research\n\nANNOUNCER: Part three. You will hear part of a discussion between two textile students about their research into sustainable fashion. First, you have some time to look at questions 21~24. Now listen carefully, and answer questions 21~24.\n\nMADDY: Shall we go through our research for our sustainable fashion project?\n\nRYAN: Good idea. I think I've done enough reading now.\n\nMADDY: Me too. I've learned such a lot about what sustainability actually means.\n\nRYAN: hmm, Same for me with ethical fashion. I didn't really appreciate the difference between that and sustainable fashion before doing this research.\n\nMADDY: {{I know, most people use these terms interchangeably, but in fact, the difference is quite distinct when you think about it.}}[[21]] Sustainable relates to the environment, and ethical relates more to the way workers or animals are treated.\n\nRYAN: I totally understand why people get confused though. There are so many other terms used, like eco-friendly, which is actually quite meaningless.\n\nMADDY: And the way companies use these terms when describing their products doesn't help. {{They're often deliberately vague, I think, and don't provide enough information about how their products are made.}}[[22]]\n\nRYAN: Yes.\n\nMADDY: It was interesting to read about the debates surrounding wool production. And how ethical and sustainable that is. It's generally considered to be sustainable because it's a natural product.\n\nRYAN: And it also lasts a long time and can be recycled. {{All very positive, but I wasn't convinced by the argument that wool production is sustainable because it doesn't use many chemicals.}}[[23]] What about all the fungicides and insecticides used in sheep farming?\n\nMADDY: {{Good point, and I couldn't find any evidence for the claim about sheep farming being better for the environment than cattle farming.}}[[24]]\n\nRYAN: No, they're both really bad. I read different reports about how unethical it is to even shear sheep. Some people say it's cruel, but as long as the sheep are kept in good condition. I can't see anything wrong with it.\n\nMADDY: Me neither.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25~30. Now listen, and answer questions 25~30.\n\nRYAN: Shall we talk about some of the semi-synthetic new fabrics now?\n\nMADDY: OK, let's do that.\n\nRYAN: Let's start with Lyocell. I've been reading about that.\n\nMADDY: Yeah, that's the one produced from the pulp of eucalyptus trees, isn't it?\n\nRYAN: Yes, and what happens with that is really impressive. {{Over 99 percent of dissolving agents used in the manufacturing process are used again.}}[[25]]\n\nMADDY: Yeah. Now, there are a few semi-synthetic fabrics that I'd never heard of, like Cupro, for example.\n\nRYAN: Made from byproducts of the cotton industry to create a kind of vegan silk. {{But I'm not sure how sustainable this really is, as there are so many reports of pollution caused by the manufacturing process.}}[[26]] {{Bamboo is one fabric we're all familiar with, but I didn't know that it was only organic bamboo that's truly sustainable.}}[[27]] Me neither.\n\nMADDY: Apparently, the manufacturing process for a significant proportion of bamboo Is chemically quite intensive, which obviously can be quite damaging.\n\nRYAN: EcoVero is an example of a semi-synthetic fabric which is becoming really popular.\n\nMADDY: {{Probably because manufacturing causes 50 percent fewer emissions, and takes up half as much energy as conventional fabrics.}}[[28]] That saves production costs as well as being better for the environment.\n\nRYAN: That's true. I think demand for cork will continue to grow. It works really well in vegan shoes and bags.\n\nMADDY: {{hmm, and it's the only fabric that's fundamentally sustainable.}}[[29]] The cork trees it comes from are renewable, and the product itself is both recyclable and biodegradable, which is unique.\n\nRYAN: And the harvesting process is actually good for the trees. There are no downsides to using this source at all.\n\nMADDY: Hemp is another really good sustainable fabric from a natural source.\n\nRYAN: Yes, did you know that clothes made from hemp protect the wearer from the sun? {{And it's also antibacterial.}}[[30]]\n\nMADDY: No, I didn't. But I did read that it's quite hard to grow, so perhaps that's why it's not as common as you think.\n\nRYAN: I'm sure that'll change. Then, there are recite.\n\nANNOUNCER: That is the end of part three. You now have 30 seconds to check your answers to part three.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part three.",
+          "start": 0.04,
+          "end": 0.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear part of a discussion between two textile students about their research into sustainable fashion.",
+          "start": 2.03,
+          "end": 9.63
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21~24.",
+          "start": 11.09,
+          "end": 16.57
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 21~24.",
+          "start": 37.1,
+          "end": 42.22
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Shall we go through our research for our sustainable fashion project?",
+          "start": 45.86,
+          "end": 49.3
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Good idea.",
+          "start": 49.7,
+          "end": 50.34
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I think I've done enough reading now.",
+          "start": 51.1,
+          "end": 52.7
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Me too.",
+          "start": 52.86,
+          "end": 53.54
+        },
+        {
+          "speaker": "MADDY",
+          "text": "I've learned such a lot about what sustainability actually means.",
+          "start": 53.78,
+          "end": 57.7
+        },
+        {
+          "speaker": "RYAN",
+          "text": "hmm, Same for me with ethical fashion.",
+          "start": 58.18,
+          "end": 60.14
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I didn't really appreciate the difference between that and sustainable fashion before doing this research.",
+          "start": 61.04,
+          "end": 66.68
+        },
+        {
+          "speaker": "MADDY",
+          "text": "I know, most people use these terms interchangeably, but in fact, the difference is quite distinct when you think about it.",
+          "start": 67.12,
+          "end": 74.36,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Sustainable relates to the environment, and ethical relates more to the way workers or animals are treated.",
+          "start": 74.94,
+          "end": 81.34
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I totally understand why people get confused though.",
+          "start": 81.58,
+          "end": 84.74
+        },
+        {
+          "speaker": "RYAN",
+          "text": "There are so many other terms used, like eco-friendly, which is actually quite meaningless.",
+          "start": 85.47,
+          "end": 91.63
+        },
+        {
+          "speaker": "MADDY",
+          "text": "And the way companies use these terms when describing their products doesn't help.",
+          "start": 91.87,
+          "end": 96.51
+        },
+        {
+          "speaker": "MADDY",
+          "text": "They're often deliberately vague, I think, and don't provide enough information about how their products are made.",
+          "start": 97.03,
+          "end": 102.71,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Yes.",
+          "start": 102.87,
+          "end": 103.47
+        },
+        {
+          "speaker": "MADDY",
+          "text": "It was interesting to read about the debates surrounding wool production.",
+          "start": 104.23,
+          "end": 107.51
+        },
+        {
+          "speaker": "MADDY",
+          "text": "And how ethical and sustainable that is.",
+          "start": 108.05,
+          "end": 110.29
+        },
+        {
+          "speaker": "MADDY",
+          "text": "It's generally considered to be sustainable because it's a natural product.",
+          "start": 111.01,
+          "end": 114.89
+        },
+        {
+          "speaker": "RYAN",
+          "text": "And it also lasts a long time and can be recycled.",
+          "start": 115.17,
+          "end": 118.65
+        },
+        {
+          "speaker": "RYAN",
+          "text": "All very positive, but I wasn't convinced by the argument that wool production is sustainable because it doesn't use many chemicals.",
+          "start": 119.4,
+          "end": 127.68,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "RYAN",
+          "text": "What about all the fungicides and insecticides used in sheep farming?",
+          "start": 127.76,
+          "end": 132.36
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Good point, and I couldn't find any evidence for the claim about sheep farming being better for the environment than cattle farming.",
+          "start": 133.01,
+          "end": 140.85,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "RYAN",
+          "text": "No, they're both really bad.",
+          "start": 141.09,
+          "end": 143.17
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I read different reports about how unethical it is to even shear sheep.",
+          "start": 144.31,
+          "end": 148.55
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Some people say it's cruel, but as long as the sheep are kept in good condition.",
+          "start": 149.51,
+          "end": 153.87
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I can't see anything wrong with it.",
+          "start": 154.64,
+          "end": 156.12
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Me neither.",
+          "start": 156.28,
+          "end": 156.88
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25~30.",
+          "start": 160.97,
+          "end": 168.17
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen, and answer questions 25~30.",
+          "start": 198.89,
+          "end": 202.85
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Shall we talk about some of the semi-synthetic new fabrics now?",
+          "start": 206.72,
+          "end": 210.16
+        },
+        {
+          "speaker": "MADDY",
+          "text": "OK, let's do that.",
+          "start": 210.24,
+          "end": 211.92
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Let's start with Lyocell.",
+          "start": 212.6,
+          "end": 214.36
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I've been reading about that.",
+          "start": 214.88,
+          "end": 216.2
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Yeah, that's the one produced from the pulp of eucalyptus trees, isn't it?",
+          "start": 216.79,
+          "end": 220.99
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Yes, and what happens with that is really impressive.",
+          "start": 221.11,
+          "end": 224.75
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Over 99 percent of dissolving agents used in the manufacturing process are used again.",
+          "start": 225.39,
+          "end": 231.03,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Yeah.",
+          "start": 231.23,
+          "end": 231.87
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Now, there are a few semi-synthetic fabrics that I'd never heard of, like Cupro, for example.",
+          "start": 232.88,
+          "end": 239.4
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Made from byproducts of the cotton industry to create a kind of vegan silk.",
+          "start": 239.76,
+          "end": 244.56
+        },
+        {
+          "speaker": "RYAN",
+          "text": "But I'm not sure how sustainable this really is, as there are so many reports of pollution caused by the manufacturing process.",
+          "start": 245.24,
+          "end": 252.92,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Bamboo is one fabric we're all familiar with, but I didn't know that it was only organic bamboo that's truly sustainable.",
+          "start": 259.369,
+          "end": 266.889,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Me neither.",
+          "start": 267.249,
+          "end": 267.809
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Apparently, the manufacturing process for a significant proportion of bamboo Is chemically quite intensive, which obviously can be quite damaging.",
+          "start": 268.049,
+          "end": 278.18
+        },
+        {
+          "speaker": "RYAN",
+          "text": "EcoVero is an example of a semi-synthetic fabric which is becoming really popular.",
+          "start": 278.38,
+          "end": 284.02
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Probably because manufacturing causes 50 percent fewer emissions, and takes up half as much energy as conventional fabrics.",
+          "start": 284.75,
+          "end": 292.55,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "MADDY",
+          "text": "That saves production costs as well as being better for the environment.",
+          "start": 293.35,
+          "end": 297.03
+        },
+        {
+          "speaker": "RYAN",
+          "text": "That's true.",
+          "start": 297.19,
+          "end": 297.99
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I think demand for cork will continue to grow.",
+          "start": 298.97,
+          "end": 301.45
+        },
+        {
+          "speaker": "RYAN",
+          "text": "It works really well in vegan shoes and bags.",
+          "start": 301.65,
+          "end": 305.05
+        },
+        {
+          "speaker": "MADDY",
+          "text": "hmm, and it's the only fabric that's fundamentally sustainable.",
+          "start": 305.45,
+          "end": 309.09,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "MADDY",
+          "text": "The cork trees it comes from are renewable, and the product itself is both recyclable and biodegradable, which is unique.",
+          "start": 309.62,
+          "end": 317.78
+        },
+        {
+          "speaker": "RYAN",
+          "text": "And the harvesting process is actually good for the trees.",
+          "start": 317.94,
+          "end": 321.9
+        },
+        {
+          "speaker": "RYAN",
+          "text": "There are no downsides to using this source at all.",
+          "start": 322.83,
+          "end": 325.43
+        },
+        {
+          "speaker": "MADDY",
+          "text": "Hemp is another really good sustainable fabric from a natural source.",
+          "start": 325.63,
+          "end": 330.59
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Yes, did you know that clothes made from hemp protect the wearer from the sun?",
+          "start": 330.75,
+          "end": 335.55
+        },
+        {
+          "speaker": "RYAN",
+          "text": "And it's also antibacterial.",
+          "start": 336.22,
+          "end": 338.3,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "MADDY",
+          "text": "No, I didn't.",
+          "start": 338.86,
+          "end": 339.94
+        },
+        {
+          "speaker": "MADDY",
+          "text": "But I did read that it's quite hard to grow, so perhaps that's why it's not as common as you think.",
+          "start": 339.98,
+          "end": 346.3
+        },
+        {
+          "speaker": "RYAN",
+          "text": "I'm sure that'll change.",
+          "start": 346.42,
+          "end": 347.78
+        },
+        {
+          "speaker": "RYAN",
+          "text": "Then, there are recite.",
+          "start": 348.64,
+          "end": 350.24
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part three.",
+          "start": 353.73,
+          "end": 355.37
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have 30 seconds to check your answers to part three.",
+          "start": 357.25,
+          "end": 361.37
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g6",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO points do the speakers make about the terms 'ethical' and 'sustainable' fashion?",
+              "answer": [
+                "B",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Their definitions keep changing."
+                },
+                {
+                  "letter": "B",
+                  "text": "People think they mean the same thing."
+                },
+                {
+                  "letter": "C",
+                  "text": "The term 'eco-friendly' is preferable."
+                },
+                {
+                  "letter": "D",
+                  "text": "They are often used imprecisely."
+                },
+                {
+                  "letter": "E",
+                  "text": "Companies should avoid using them on clothing labels."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I know, most people use these terms interchangeably, but in fact, the difference is quite distinct when you think about it."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g7",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO claims about wool production do the speakers disagree with?",
+              "answer": [
+                "D",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Sheep are generally well-treated."
+                },
+                {
+                  "letter": "B",
+                  "text": "Wool is easy to recycle."
+                },
+                {
+                  "letter": "C",
+                  "text": "Wool is a long-lasting fabric."
+                },
+                {
+                  "letter": "D",
+                  "text": "Wool production involves few chemicals."
+                },
+                {
+                  "letter": "E",
+                  "text": "Sheep do less environmental damage than other livestock."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "All very positive, but I wasn't convinced by the argument that wool production is sustainable because it doesn't use many chemicals."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g8",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "What comment do the speakers make about each of the following semi-synthetic fabrics?\nComments\nChoose the correct letter, A–H, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "The production process is fuel efficient."
+            },
+            {
+              "letter": "B",
+              "text": "It is the least sustainable of alternative fabrics."
+            },
+            {
+              "letter": "C",
+              "text": "Production costs are high."
+            },
+            {
+              "letter": "D",
+              "text": "It provides additional health benefits."
+            },
+            {
+              "letter": "E",
+              "text": "It is not durable in the long-term."
+            },
+            {
+              "letter": "F",
+              "text": "It needs to be produced in a certain way to be sustainable."
+            },
+            {
+              "letter": "G",
+              "text": "Chemicals required for production can be reused."
+            },
+            {
+              "letter": "H",
+              "text": "This is from a wholly sustainable source."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Lyocell",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Over 99 percent of dissolving agents used in the manufacturing process are used again."
+            },
+            {
+              "number": 26,
+              "text": "Cupro",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "But I'm not sure how sustainable this really is, as there are so many reports of pollution caused by the manufacturing process."
+            },
+            {
+              "number": 27,
+              "text": "Bamboo",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Bamboo is one fabric we're all familiar with, but I didn't know that it was only organic bamboo that's truly sustainable."
+            },
+            {
+              "number": 28,
+              "text": "EcoVero",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Probably because manufacturing causes 50 percent fewer emissions, and takes up half as much energy as conventional fabrics."
+            },
+            {
+              "number": 29,
+              "text": "Cork",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "hmm, and it's the only fabric that's fundamentally sustainable."
+            },
+            {
+              "number": 30,
+              "text": "Hemp",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And it's also antibacterial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-21-academic-listening-test-3-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a21/a21t3l4.mp3",
+      "audio_duration": 546.140023,
+      "transcript": "Invasive Species of Plants and Animals\n\nANNOUNCER: Part four. You will hear part of an ecology lecture about invasive species of plants and animals. First, you have some time to look at questions 31~40. Now listen carefully, and answer questions 31~40.\n\nWOMAN: Today, I'm going to talk about invasive species. Let me start by saying what an invasive species is, and what it's not. Invasive species are any animal or plant that is introduced into an environment by humans, and which is then harmful to that environment. It's important to be clear that not all introduced species are invasive. Many introduced or non-native species thrive in new areas without posing any threat. In some cases, invasive species have changed the natural world beyond recognition. So let's look at the different ways they can be problematic. First of all, invasive species may eat native species, or sometimes they may bring a {{disease}}[[31]] with them, which native species have never faced before. And therefore have no defenses against. Often the invasive species breed very quickly, which further adds to the problem of native species losing their sources of food. Species invasions are one of the biggest causes of damage in an {{ecosystem}}[[32]], actually putting its survival at risk. So how do invasive species spread? Without a doubt, the biggest cause is human activity. This could be intentional. Or it could be accidental, such as when people who've been on {{holiday}}[[33]] in another country come back with, say, the seeds of plants on their clothes or shoes. Plants and animals, especially insects, arrive in or on the cargo of ships, and then escape into their new home. Sometimes humans deliberately move animals and plants around the world. For example, to use them to control pests on farms. Or to be {{pets}}[[34]]. This can go very wrong if those animals and plants move into wild settings, and start breeding or begin growing in ways that weren't predicted. Let's now look at an example of an invasive species here in Australia. Rhinella marina is a species of toad that was deliberately introduced from Hawaii in 1935, as a form of biological control. It was hoped that the toads would eat the grey-backed beetles responsible for destroying crops of {{sugar}}[[35]] on many of the plantations. At first, just a handful of toads were released by scientists into Queensland. But this number soon grew as other states followed suit. Within two years, 62,000 young toads had been released into the wild. The toads did nothing to protect the plantations, but they did reproduce rapidly, and could soon be found all over the northern half of the country. The toads are poisonous at every stage of their life cycle, and anything that eats them will die. My second example regarding invasive species is the United Kingdom. Actually, there are more than 3,000 invasive species there. Including some that are extremely common. Some invasive plants such as Japanese knotweed have had a devastating impact on parts of the UK. Gardeners in the nineteenth century considered it a beautiful ornamental plant, which it is when it's kept under control. But it soon spread into the countryside, and remains a problem even to this day, as it's so hard to eradicate. Another invasive plant is rhododendrons, which can be found in UK parks and woodlands. Their introduction dates back to 1763. But they're now seen as harmful because they block out so much {{light}}[[36]] that native wild flowers can't grow beneath them. And then there are grey squirrels, which are one invasive species almost everyone in the UK will have come across. They were brought to the UK from North America. And introduced to private estates around the 1870s, but are now found everywhere from forests to city squares. Grey squirrels have outcompeted the smaller native red squirrels. They both eat the same food, and the grey squirrels carry a type of {{virus}}[[37]] that is deadly to the red squirrels. Red squirrel populations have collapsed, and there are only a handful of sites left in the UK where they're found. An important question for ecologists worldwide is What can we do to tackle the problem of invasive species? The first step in controlling invasive species is learning about the {{behavior}}[[38]] of new species coming into the country. Monitoring is an important part of this so that we can know if the new species begins to have a negative impact in its new environment. One effective way to keep track of invasive species is to create a {{database}}[[39]] for the whole country. That way, all relevant authorities and agencies can share important information. And take whatever action's needed. But the public also have a vital role to play in this process. They should be encouraged to {{photograph}}[[40]] harmful species because this helps with identification. And then, to report when and where these were observed. It's important to tell people not to destroy or even touch what they've found. Now, I'm going to move on to an exam.\n\nANNOUNCER: That is the end of part four. You now have one minute to check your answers to part four.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part four.",
+          "start": 0.04,
+          "end": 0.72
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear part of an ecology lecture about invasive species of plants and animals.",
+          "start": 1.8,
+          "end": 7.6
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31~40.",
+          "start": 9.38,
+          "end": 14.62
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully, and answer questions 31~40.",
+          "start": 65.42,
+          "end": 70.14
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Today, I'm going to talk about invasive species.",
+          "start": 73.82,
+          "end": 77.02
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Let me start by saying what an invasive species is, and what it's not.",
+          "start": 78.22,
+          "end": 83.38
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Invasive species are any animal or plant that is introduced into an environment by humans, and which is then harmful to that environment.",
+          "start": 84.4,
+          "end": 93.96
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's important to be clear that not all introduced species are invasive.",
+          "start": 95.41,
+          "end": 100.01
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Many introduced or non-native species thrive in new areas without posing any threat.",
+          "start": 100.37,
+          "end": 108.01
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "In some cases, invasive species have changed the natural world beyond recognition.",
+          "start": 109.56,
+          "end": 115.28
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So let's look at the different ways they can be problematic.",
+          "start": 116.16,
+          "end": 119.48
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "First of all, invasive species may eat native species, or sometimes they may bring a disease with them, which native species have never faced before.",
+          "start": 120.95,
+          "end": 132.63,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And therefore have no defenses against.",
+          "start": 133.17,
+          "end": 135.65
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Often the invasive species breed very quickly, which further adds to the problem of native species losing their sources of food.",
+          "start": 135.89,
+          "end": 146.49
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Species invasions are one of the biggest causes of damage in an ecosystem, actually putting its survival at risk.",
+          "start": 147.89,
+          "end": 155.73,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So how do invasive species spread?",
+          "start": 157.85,
+          "end": 160.57
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Without a doubt, the biggest cause is human activity.",
+          "start": 160.89,
+          "end": 165.37
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "This could be intentional.",
+          "start": 165.69,
+          "end": 168.13
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Or it could be accidental, such as when people who've been on holiday in another country come back with, say, the seeds of plants on their clothes or shoes.",
+          "start": 168.86,
+          "end": 180.18,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Plants and animals, especially insects, arrive in or on the cargo of ships, and then escape into their new home.",
+          "start": 181.62,
+          "end": 191.22
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Sometimes humans deliberately move animals and plants around the world.",
+          "start": 193.49,
+          "end": 197.97
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "For example, to use them to control pests on farms.",
+          "start": 198.41,
+          "end": 202.41
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Or to be pets.",
+          "start": 203.21,
+          "end": 204.61,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "This can go very wrong if those animals and plants move into wild settings, and start breeding or begin growing in ways that weren't predicted.",
+          "start": 205.76,
+          "end": 215.68
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Let's now look at an example of an invasive species here in Australia.",
+          "start": 218.3,
+          "end": 222.98
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Rhinella marina is a species of toad that was deliberately introduced from Hawaii in 1935, as a form of biological control.",
+          "start": 224.33,
+          "end": 235.09
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It was hoped that the toads would eat the grey-backed beetles responsible for destroying crops of sugar on many of the plantations.",
+          "start": 236.73,
+          "end": 244.89,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "At first, just a handful of toads were released by scientists into Queensland.",
+          "start": 247.09,
+          "end": 252.25
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But this number soon grew as other states followed suit.",
+          "start": 252.49,
+          "end": 257.21
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Within two years, 62,000 young toads had been released into the wild.",
+          "start": 258.78,
+          "end": 264.54
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The toads did nothing to protect the plantations, but they did reproduce rapidly, and could soon be found all over the northern half of the country.",
+          "start": 266.04,
+          "end": 275.96
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The toads are poisonous at every stage of their life cycle, and anything that eats them will die.",
+          "start": 277.64,
+          "end": 284.6
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "My second example regarding invasive species is the United Kingdom.",
+          "start": 290.38,
+          "end": 295.1
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Actually, there are more than 3,000 invasive species there.",
+          "start": 295.38,
+          "end": 300.58
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Including some that are extremely common.",
+          "start": 301.13,
+          "end": 304.01
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Some invasive plants such as Japanese knotweed have had a devastating impact on parts of the UK.",
+          "start": 305.65,
+          "end": 313.33
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Gardeners in the nineteenth century considered it a beautiful ornamental plant, which it is when it's kept under control.",
+          "start": 314.56,
+          "end": 322.88
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But it soon spread into the countryside, and remains a problem even to this day, as it's so hard to eradicate.",
+          "start": 323.16,
+          "end": 332.16
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Another invasive plant is rhododendrons, which can be found in UK parks and woodlands.",
+          "start": 334.31,
+          "end": 340.43
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Their introduction dates back to 1763.",
+          "start": 341.99,
+          "end": 345.31
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But they're now seen as harmful because they block out so much light that native wild flowers can't grow beneath them.",
+          "start": 346.04,
+          "end": 353.52,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And then there are grey squirrels, which are one invasive species almost everyone in the UK will have come across.",
+          "start": 355.34,
+          "end": 362.86
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "They were brought to the UK from North America.",
+          "start": 364.3,
+          "end": 366.7
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And introduced to private estates around the 1870s, but are now found everywhere from forests to city squares.",
+          "start": 367.18,
+          "end": 376.5
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Grey squirrels have outcompeted the smaller native red squirrels.",
+          "start": 378.27,
+          "end": 382.63
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "They both eat the same food, and the grey squirrels carry a type of virus that is deadly to the red squirrels.",
+          "start": 383.91,
+          "end": 390.71,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Red squirrel populations have collapsed, and there are only a handful of sites left in the UK where they're found.",
+          "start": 392.29,
+          "end": 399.73
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "An important question for ecologists worldwide is What can we do to tackle the problem of invasive species?",
+          "start": 400.09,
+          "end": 409.29
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The first step in controlling invasive species is learning about the behavior of new species coming into the country.",
+          "start": 411.03,
+          "end": 418.15,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Monitoring is an important part of this so that we can know if the new species begins to have a negative impact in its new environment.",
+          "start": 419.66,
+          "end": 428.46
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "One effective way to keep track of invasive species is to create a database for the whole country.",
+          "start": 430.04,
+          "end": 436.52,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That way, all relevant authorities and agencies can share important information.",
+          "start": 438.04,
+          "end": 443.16
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And take whatever action's needed.",
+          "start": 443.96,
+          "end": 445.92
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "But the public also have a vital role to play in this process.",
+          "start": 447.45,
+          "end": 451.57
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "They should be encouraged to photograph harmful species because this helps with identification.",
+          "start": 452.73,
+          "end": 459.01,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And then, to report when and where these were observed.",
+          "start": 460.32,
+          "end": 463.88
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "It's important to tell people not to destroy or even touch what they've found.",
+          "start": 465.97,
+          "end": 470.97
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Now, I'm going to move on to an exam.",
+          "start": 472.92,
+          "end": 475.36
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part four.",
+          "start": 479.09,
+          "end": 480.81
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part four.",
+          "start": 482.22,
+          "end": 486.14
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g9",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Invasive species</h4>\n<ul>\n<li></li>\n<li>eats native species.introduces a new [[31]].takes food from native species.threatens an entire [[32]].</li>\n<li></li>\n<li>were introduced to Australia from Hawaii in 1935 to eat a type of insect that was damaging the [[33]] plantations.failed to solve the problem and became widespread in the north of Australia.are poisonous for any species that eats them and reduce the food available for native frogs.Japanese knotweed plants were popular among 19th-century gardeners in the UK.Rhododendron plants prevent [[34]] from reaching native plants.Grey squirrels from N. America reduce sources of food for the UK's native red squirrels and spread a [[35]] that kills red squirrels.</li>\n<li>Monitoring helps us to understand the [[36]] of invasive species and the impact they have.Setting up a national [[37]] makes it easier to track them.Asking the public to [[38]] and report them helps with monitoring.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "disease",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "disease"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "ecosystem",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "ecosystem"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "holiday",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "holidays"
+              ],
+              "answer_location": "holiday"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "pets",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "pets"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "sugar",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "sugar"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "light",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "light"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "virus",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "virus"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "behaviour",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "behavior"
+              ],
+              "answer_location": "behavior"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "database",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "database"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "photograph",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "photograph"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

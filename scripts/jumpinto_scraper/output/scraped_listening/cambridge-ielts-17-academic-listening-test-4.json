@@ -1,0 +1,2408 @@
+{
+  "title": "Cambridge IELTS 17 Academic Listening Test 4",
+  "slug": "cambridge-ielts-17-academic-listening-test-4",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 17",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-4-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t4l1.mp3",
+      "audio_duration": 345.821179,
+      "transcript": "Easy Life Cleaning Services\n\nANNOUNCER: Part 1, you will hear a man phoning to inquire about a cleaning service for his apartment. First, you have some time to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.\n\nJACINTA: Hello, Easy Life Cleaning Services, Jacinta speaking.\n\nCLIENT: Oh, hello. I'm looking for a cleaning service for my apartment. Do you do domestic cleaning?\n\nJACINTA: Sure.\n\nCLIENT: Well, it's just a 1 bedroom flat. Do you have a basic cleaning package?\n\nJACINTA: Yes, for a 1 bedroom flat, we're probably looking at about 2 hours for a clean. So we'd do a thorough clean of all surfaces in each room, and polish them where necessary. Does your apartment have carpets?\n\nCLIENT: No, I don't have any, but the floor would need cleaning.\n\nJACINTA: {{Of course, we'd do that in every room. And we'd do a thorough clean of the kitchen and bathroom.}}[[1]]\n\nCLIENT: OK.\n\nJACINTA: Then we have some additional services, which you can request if you want, so for example, we can clean your oven for you every week.\n\nCLIENT: Actually, I hardly ever use that, but can you do the {{fridge}}[[2]]?\n\nJACINTA: Sure, would you like that done every week?\n\nCLIENT: Yes, definitely. And would ironing clothes be an additional service you can do?\n\nJACINTA: Yes, of course.\n\nCLIENT: It wouldn't be much, just my {{shirts}}[[3]] for work that week.\n\nJACINTA: That's fine, and we could also clean your microwave if you want.\n\nCLIENT: No, I wipe that out pretty regularly, so there's no need for that.\n\nJACINTA: We also offer additional services that you might want a bit less often, say every month. So for example, if the inside of your {{windows}}[[4]] need cleaning, we could do that.\n\nCLIENT: Yes, that'd be good. I'm on the 15th floor, so the outside gets done regularly by specialists, but the inside does get a bit grubby.\n\nJACINTA: And we could arrange for your curtains to get cleaned if necessary.\n\nCLIENT: No, they're OK. But would you be able to do something about the {{balcony}}[[5]]? It's quite small, and I don't use it much, but it could do with a wash every month or so.\n\nJACINTA: Yes, we can get the pressure washer onto that.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 6 to 10. Now listen and answer questions 6 to 10.\n\nJACINTA: Now, if you're interested, we do offer some other possibilities to do with general maintenance. For example, if you have a problem with water, and you need a plumber in a hurry, we can put you in touch with a reliable one who can come out straightaway. And the same thing if you need an {{electrician}}[[6]].\n\nCLIENT: Right, that's good to know. I've only just moved here, so I don't have any of those sorts of contacts.\n\nJACINTA: And I don't know if this is of interest to you, but we also offer a special vacuum cleaning system, which can improve the indoor air quality of your home by capturing up to 99% of all the {{dust}}[[7]] in the air. So, if you're troubled by allergies, this can make a big difference.\n\nCLIENT: Right. In fact, I don't have that sort of problem, but I'll bear it in mind. Now, can you tell me a bit about your cleaning staff?\n\nJACINTA: Of course, so all our cleaners are very carefully selected. When they apply to us, they have to undergo a security check with the {{police}}[[8]] to make sure they don't have any sort of criminal background. And of course they have to provide references as well. Then if we think they might be suitable for the job, we give them {{training}}[[9]] for it. That lasts for two weeks, so it's very thorough. And at the end of it, they have a test. If they pass that, we take them on, but we monitor them very carefully. We ask all our clients to complete a {{review}}[[10]] of their performance after every visit. And to email it to us, so we can pick up any problems straightaway and deal with them.\n\nCLIENT: OK, well, that all sounds good. And will I always have the same cleaner?\n\nJACINTA: Yes. We do our best to organize it that way, and we usually manage it.\n\nCLIENT: Good, that's fine. Right, so I'd like to go ahead and...\n\nANNOUNCER: That is the end of part 1. You now have half a minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1, you will hear a man phoning to inquire about a cleaning service for his apartment.",
+          "start": 0.6,
+          "end": 6.6
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 5.",
+          "start": 7.8,
+          "end": 11.52
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 5.",
+          "start": 37.1,
+          "end": 40.89
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Hello, Easy Life Cleaning Services, Jacinta speaking.",
+          "start": 44.72,
+          "end": 47.8
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Oh, hello.",
+          "start": 47.9,
+          "end": 49.08
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "I'm looking for a cleaning service for my apartment.",
+          "start": 49.18,
+          "end": 51.68
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Do you do domestic cleaning?",
+          "start": 51.78,
+          "end": 54.0
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Sure.",
+          "start": 54.1,
+          "end": 54.64
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Well, it's just a 1 bedroom flat.",
+          "start": 54.74,
+          "end": 57.59
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Do you have a basic cleaning package?",
+          "start": 57.69,
+          "end": 60.35
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Yes, for a 1 bedroom flat, we're probably looking at about 2 hours for a clean.",
+          "start": 60.45,
+          "end": 66.23
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "So we'd do a thorough clean of all surfaces in each room, and polish them where necessary.",
+          "start": 66.33,
+          "end": 71.93
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Does your apartment have carpets?",
+          "start": 72.03,
+          "end": 74.29
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "No, I don't have any, but the floor would need cleaning.",
+          "start": 74.39,
+          "end": 78.13
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Of course, we'd do that in every room. And we'd do a thorough clean of the kitchen and bathroom.",
+          "start": 78.23,
+          "end": 84.28,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "OK.",
+          "start": 84.38,
+          "end": 85.011
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Then we have some additional services, which you can request if you want,",
+          "start": 85.011,
+          "end": 89.32
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "so for example, we can clean your oven for you every week.",
+          "start": 89.42,
+          "end": 93.3
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Actually, I hardly ever use that, but can you do the fridge?",
+          "start": 93.4,
+          "end": 97.94,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Sure, would you like that done every week?",
+          "start": 98.04,
+          "end": 100.78
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Yes, definitely.",
+          "start": 100.88,
+          "end": 102.1
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "And would ironing clothes be an additional service you can do?",
+          "start": 102.2,
+          "end": 106.76
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Yes, of course.",
+          "start": 106.86,
+          "end": 107.72
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "It wouldn't be much, just my shirts for work that week.",
+          "start": 107.82,
+          "end": 111.36,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "That's fine, and we could also clean your microwave if you want.",
+          "start": 111.46,
+          "end": 115.64
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "No, I wipe that out pretty regularly, so there's no need for that.",
+          "start": 115.74,
+          "end": 119.92
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "We also offer additional services that you might want a bit less often, say every month.",
+          "start": 120.02,
+          "end": 126.02
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "So for example, if the inside of your windows need cleaning, we could do that.",
+          "start": 126.12,
+          "end": 130.98,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Yes, that'd be good.",
+          "start": 131.08,
+          "end": 132.49
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "I'm on the 15th floor, so the outside gets done regularly by specialists, but the inside does get a bit grubby.",
+          "start": 132.59,
+          "end": 140.25
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "And we could arrange for your curtains to get cleaned if necessary.",
+          "start": 140.35,
+          "end": 143.81
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "No, they're OK.",
+          "start": 143.91,
+          "end": 145.17
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "But would you be able to do something about the balcony?",
+          "start": 145.27,
+          "end": 148.82,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "It's quite small, and I don't use it much, but it could do with a wash every month or so.",
+          "start": 148.92,
+          "end": 154.62,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Yes, we can get the pressure washer onto that.",
+          "start": 154.72,
+          "end": 157.3
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+          "start": 161.04,
+          "end": 166.76
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 6 to 10.",
+          "start": 192.18,
+          "end": 195.46
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Now, if you're interested, we do offer some other possibilities to do with general maintenance.",
+          "start": 199.02,
+          "end": 204.26
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "For example, if you have a problem with water, and you need a plumber in a hurry,",
+          "start": 204.36,
+          "end": 209.06
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "we can put you in touch with a reliable one who can come out straightaway. And the same thing if you need an electrician.",
+          "start": 209.16,
+          "end": 216.5,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Right, that's good to know.",
+          "start": 216.6,
+          "end": 218.62
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "I've only just moved here, so I don't have any of those sorts of contacts.",
+          "start": 218.72,
+          "end": 223.42
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "And I don't know if this is of interest to you, but we also offer a special vacuum cleaning system, which can improve the indoor air quality of your home by capturing up to 99% of all the dust in the air.",
+          "start": 223.52,
+          "end": 236.99,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "So, if you're troubled by allergies, this can make a big difference.",
+          "start": 237.09,
+          "end": 240.69
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Right.",
+          "start": 240.79,
+          "end": 241.81
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "In fact, I don't have that sort of problem, but I'll bear it in mind.",
+          "start": 241.91,
+          "end": 245.57
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Now, can you tell me a bit about your cleaning staff?",
+          "start": 245.67,
+          "end": 249.21
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Of course, so all our cleaners are very carefully selected.",
+          "start": 249.31,
+          "end": 253.83
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "When they apply to us, they have to undergo a security check with the police to make sure they don't have any sort of criminal background.",
+          "start": 253.93,
+          "end": 261.47,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "And of course they have to provide references as well.",
+          "start": 261.57,
+          "end": 264.95
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Then if we think they might be suitable for the job, we give them training for it.",
+          "start": 265.05,
+          "end": 269.75,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "That lasts for two weeks, so it's very thorough.",
+          "start": 269.85,
+          "end": 272.95,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "And at the end of it, they have a test.",
+          "start": 273.05,
+          "end": 274.75
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "If they pass that, we take them on, but we monitor them very carefully.",
+          "start": 274.85,
+          "end": 279.59
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "We ask all our clients to complete a review of their performance after every visit.",
+          "start": 279.69,
+          "end": 284.87,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "And to email it to us, so we can pick up any problems straightaway and deal with them.",
+          "start": 284.97,
+          "end": 290.32
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "OK, well, that all sounds good.",
+          "start": 290.42,
+          "end": 293.0
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "And will I always have the same cleaner?",
+          "start": 293.1,
+          "end": 296.28
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "Yes.",
+          "start": 296.38,
+          "end": 296.8
+        },
+        {
+          "speaker": "JACINTA",
+          "text": "We do our best to organize it that way, and we usually manage it.",
+          "start": 296.9,
+          "end": 301.06
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Good, that's fine.",
+          "start": 301.16,
+          "end": 302.42
+        },
+        {
+          "speaker": "CLIENT",
+          "text": "Right, so I'd like to go ahead and...",
+          "start": 302.52,
+          "end": 307.71
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 307.71,
+          "end": 311.5
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 1.",
+          "start": 312.1,
+          "end": 315.82
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Easy Life Cleaning Services</h4>\n<p><strong>Basic cleaning package offered</strong></p>\n<ul>\n<li>Cleaning all surfaces</li>\n<li>Cleaning the [[1]] throughout the apartment</li>\n<li>Cleaning shower, sinks, toilet etc.</li>\n</ul>\n<p><strong>Additional services agreed</strong></p>\n<ul>\n<li>Cleaning the [[2]]          Ironing clothes - [[3]] only</li>\n<li>Cleaning all the [[4]] from the insideWashing down the [[5]]                </li>\n</ul>\n<p><strong>Other possibilities</strong></p>\n<ul>\n<li>They can organise a plumber or an [[6]] if necessary.</li>\n<li>A special cleaning service is available for customers who are allergic to [[7]].</li>\n</ul>\n<p><strong>Information on the cleaners</strong></p>\n<ul>\n<li>Before being hired, all cleaners have a background check carried out by the [[8]].</li>\n<li>References are required.</li>\n<li>All cleaners are given [[9]] for two weeks.</li>\n<li>Customers send a [[10]] after each visit.</li>\n<li>Usually, each customer has one regular cleaner.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "floors",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "floor"
+              ],
+              "answer_location": "Of course, we'd do that in every room. And we'd do a thorough clean of the kitchen and bathroom."
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "fridge",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "fridge"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "shirts",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "shirts"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "windows",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "windows"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "balcony",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "balcony"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "electrician",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "electrician"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "dust",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "dust"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "police",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "police"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "training",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "training"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "review",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-4-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t4l2.mp3",
+      "audio_duration": 472.081746,
+      "transcript": "Hotel Management\n\nANNOUNCER: Part 2, you will hear a training manager giving a talk to a group of senior staff from a hotel chain about the problem of high staff turnover. First, you have some time to look at questions 11 to 14. Now listen carefully and answer questions 11 to 14.\n\nSPEAKER: As many of you here today have worked in the hotel industry for some time, I'm sure you have experienced the problem of high staff turnover in your hotels. Every hotel relies on having loyal and experienced members of staff who make sure that everything runs smoothly. If staff are constantly changing it can make life difficult for everyone. But why do staff leave frequently in many hotels? Of course, many hotel jobs such as cleaning are low skilled and are not well paid. {{A lot of managers think it's this, and the long hours that are the main causes of high staff turnover, but what they don't realize is that it's the lack of training in many hotel jobs.}}[[11]] Which is a huge factor. So, what kind of problems does a high turnover of staff cause? Well, having to recruit new staff all the time can be very time consuming. And managers may have to cover some duties while waiting for new staff to arrive. {{This means they don't have time to think about less immediate problems, such as how to improve their service.}}[[12]] When staff leave, it can also severely affect the colleagues they leave behind. It has a negative effect on remaining staff, who may start to feel that they too should be thinking about leaving. So what can be done to change this situation? Firstly, managers should stop making basic errors, which leave their staff feeling upset and resentful. When organizing shifts, for example. {{Make sure you never give certain staff preferential treatment.}}[[13]] All staff should be given some choice about when they work, and everyone should have to work some evening and weekend shifts. If you treat staff fairly, they'll be more likely to step in and help when extra staff are needed. Keeping staff happy has other tangible benefits for the business. Take the Dunwich Hotel as an example. It had been experiencing a problem with staff complaints, and in order to deal with this, invested in staff training and improved staff conditions. {{Not only did the level of complaints fall, but they also noticed a significant increase in the amount each customer spent during their stay.}}[[14]] They have now introduced a customer loyalty scheme, which is going really well.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\n\nSPEAKER: Now, I'd like to look at some ways you can reduce staff turnover in your hotels, and I'll do this by giving some examples of hotels where I've done some training recently. The Sun Club received feedback which showed that staff thought managers didn't value their opinions. They weren't made to feel they were partners who were contributing to the success of the business as a whole. This situation has changed. {{Junior staff at all levels are regularly invited to meetings where their ideas are welcomed.}}[[15]] A year ago, The Portland recognized the need to invest in staff retention. {{Their first step was to introduce a scheme for recognizing talent amongst their employees.}}[[16]] The hope is that organizing training for individuals with management potential will encourage them to stay with the business. At Bluewater, managers decided to recognize 50 high achievers from across the company's huge hotel chain as a reward. {{They're sent on an all-expenses-paid trip abroad every year.}}[[17]] Fun is an important element in the trips, but there's also the opportunity to learn something useful. This year's trip included a visit to a brewery, where staff learned about the new beer that would be served in the hotel. {{Pentlow Hotels identified that retention of junior reception staff was an issue in order to encourage them to see that working in a hotel could be worthwhile and rewarding, with good prospects, they introduced a management program.}}[[18]] These staff were given additional responsibilities. And the chance to work in various roles in the hotel. Green Planet wanted to be seen as a caring employer. To make life easier for staff, many of whom had childcare responsibilities, {{the hotel began issuing vouchers to help cover the cost of childcare.}}[[19]] Louise Marsh at the Amesbury has one of the best staff retention rates in the business. Since she joined the company, she's made a huge effort to achieve this. {{By creating a co-operative and supportive environment.}}[[20]] For her, the staff are part of a large family where everyone is valued. OK, now I'd like to...\n\nANNOUNCER: That is the end of part 2. You now have half a minute to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear a training manager giving a talk to a group of senior staff from a hotel chain about the problem of high staff turnover.",
+          "start": 0.27,
+          "end": 10.23
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 14.",
+          "start": 11.38,
+          "end": 14.98
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 45.65,
+          "end": 49.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As many of you here today have worked in the hotel industry for some time, I'm sure you have experienced the problem of high staff turnover in your hotels.",
+          "start": 53.25,
+          "end": 64.33
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Every hotel relies on having loyal and experienced members of staff who make sure that everything runs smoothly.",
+          "start": 64.43,
+          "end": 74.26
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "If staff are constantly changing it can make life difficult for everyone.",
+          "start": 74.36,
+          "end": 80.58
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But why do staff leave frequently in many hotels?",
+          "start": 80.68,
+          "end": 86.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Of course, many hotel jobs such as cleaning are low skilled and are not well paid.",
+          "start": 86.5,
+          "end": 93.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A lot of managers think it's this, and the long hours that are the main causes of high staff turnover, but what they don't realize is that it's the lack of training in many hotel jobs.",
+          "start": 93.5,
+          "end": 107.83,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Which is a huge factor.",
+          "start": 107.93,
+          "end": 109.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So, what kind of problems does a high turnover of staff cause?",
+          "start": 109.8,
+          "end": 115.39
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, having to recruit new staff all the time can be very time consuming.",
+          "start": 115.49,
+          "end": 122.35
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And managers may have to cover some duties while waiting for new staff to arrive.",
+          "start": 122.45,
+          "end": 128.26
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This means they don't have time to think about less immediate problems, such as how to improve their service.",
+          "start": 128.36,
+          "end": 135.7,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When staff leave, it can also severely affect the colleagues they leave behind.",
+          "start": 135.8,
+          "end": 142.5
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It has a negative effect on remaining staff, who may start to feel that they too should be thinking about leaving.",
+          "start": 142.6,
+          "end": 149.9
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So what can be done to change this situation?",
+          "start": 150.0,
+          "end": 153.58
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Firstly, managers should stop making basic errors, which leave their staff feeling upset and resentful.",
+          "start": 153.68,
+          "end": 162.8
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When organizing shifts, for example.",
+          "start": 162.9,
+          "end": 165.8
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Make sure you never give certain staff preferential treatment.",
+          "start": 165.9,
+          "end": 170.56,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "All staff should be given some choice about when they work, and everyone should have to work some evening and weekend shifts.",
+          "start": 170.66,
+          "end": 179.84
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "If you treat staff fairly, they'll be more likely to step in and help when extra staff are needed.",
+          "start": 179.94,
+          "end": 187.52
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Keeping staff happy has other tangible benefits for the business.",
+          "start": 187.62,
+          "end": 193.91
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Take the Dunwich Hotel as an example.",
+          "start": 194.01,
+          "end": 197.31
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It had been experiencing a problem with staff complaints, and in order to deal with this, invested in staff training and improved staff conditions.",
+          "start": 197.41,
+          "end": 208.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Not only did the level of complaints fall, but they also noticed a significant increase in the amount each customer spent during their stay.",
+          "start": 208.97,
+          "end": 219.64,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They have now introduced a customer loyalty scheme, which is going really well.",
+          "start": 219.74,
+          "end": 225.47
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 229.3,
+          "end": 234.98
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15 to 20.",
+          "start": 265.7,
+          "end": 268.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Now, I'd like to look at some ways you can reduce staff turnover in your hotels, and I'll do this by giving some examples of hotels where I've done some training recently.",
+          "start": 273.11,
+          "end": 283.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The Sun Club received feedback which showed that staff thought managers didn't value their opinions.",
+          "start": 283.92,
+          "end": 291.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They weren't made to feel they were partners who were contributing to the success of the business as a whole.",
+          "start": 291.66,
+          "end": 298.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This situation has changed.",
+          "start": 298.5,
+          "end": 301.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Junior staff at all levels are regularly invited to meetings where their ideas are welcomed.",
+          "start": 301.15,
+          "end": 308.89,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A year ago, The Portland recognized the need to invest in staff retention.",
+          "start": 308.99,
+          "end": 315.66
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Their first step was to introduce a scheme for recognizing talent amongst their employees.",
+          "start": 315.76,
+          "end": 322.5,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The hope is that organizing training for individuals with management potential will encourage them to stay with the business.",
+          "start": 322.6,
+          "end": 331.03
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "At Bluewater, managers decided to recognize 50 high achievers from across the company's huge hotel chain as a reward.",
+          "start": 331.13,
+          "end": 343.28
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They're sent on an all-expenses-paid trip abroad every year.",
+          "start": 343.38,
+          "end": 347.91,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Fun is an important element in the trips, but there's also the opportunity to learn something useful.",
+          "start": 348.01,
+          "end": 355.95
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This year's trip included a visit to a brewery, where staff learned about the new beer that would be served in the hotel.",
+          "start": 356.05,
+          "end": 364.6
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Pentlow Hotels identified that retention of junior reception staff was an issue in order to encourage them to see that working in a hotel could be worthwhile and rewarding, with good prospects, they introduced a management program.",
+          "start": 364.7,
+          "end": 383.27,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These staff were given additional responsibilities.",
+          "start": 383.37,
+          "end": 386.83
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And the chance to work in various roles in the hotel.",
+          "start": 386.93,
+          "end": 390.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Green Planet wanted to be seen as a caring employer. To make life easier for staff, many of whom had childcare responsibilities,",
+          "start": 390.19,
+          "end": 401.66
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "the hotel began issuing vouchers to help cover the cost of childcare.",
+          "start": 401.76,
+          "end": 407.02,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Louise Marsh at the Amesbury has one of the best staff retention rates in the business.",
+          "start": 407.12,
+          "end": 414.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Since she joined the company, she's made a huge effort to achieve this.",
+          "start": 414.27,
+          "end": 419.53
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "By creating a co-operative and supportive environment.",
+          "start": 419.63,
+          "end": 423.23,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For her, the staff are part of a large family where everyone is valued.",
+          "start": 423.33,
+          "end": 428.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "OK, now I'd like to...",
+          "start": 428.97,
+          "end": 431.92
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 435.92,
+          "end": 437.6
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 2.",
+          "start": 438.28,
+          "end": 442.08
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-14",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "Many hotel managers are unaware that their staff often leave because of",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a lack of training."
+                },
+                {
+                  "letter": "B",
+                  "text": "long hours."
+                },
+                {
+                  "letter": "C",
+                  "text": "low pay."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "A lot of managers think it's this, and the long hours that are the main causes of high staff turnover, but what they don't realize is that it's the lack of training in many hotel jobs."
+            },
+            {
+              "number": 12,
+              "text": "What is the impact of high staff turnover on managers?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "an increased workload"
+                },
+                {
+                  "letter": "B",
+                  "text": "low morale"
+                },
+                {
+                  "letter": "C",
+                  "text": "an inability to meet targets"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "This means they don't have time to think about less immediate problems, such as how to improve their service."
+            },
+            {
+              "number": 13,
+              "text": "What mistake should managers always avoid?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "failing to treat staff equally"
+                },
+                {
+                  "letter": "B",
+                  "text": "reorganising shifts without warning"
+                },
+                {
+                  "letter": "C",
+                  "text": "neglecting to have enough staff during busy periods"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Make sure you never give certain staff preferential treatment."
+            },
+            {
+              "number": 14,
+              "text": "What unexpected benefit did Dunwich Hotel notice after improving staff retention rates?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a fall in customer complaints"
+                },
+                {
+                  "letter": "B",
+                  "text": "an increase in loyalty club membership"
+                },
+                {
+                  "letter": "C",
+                  "text": "a rise in spending per customer"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Not only did the level of complaints fall, but they also noticed a significant increase in the amount each customer spent during their stay."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "matching_information",
+          "question_range": "15-20",
+          "instructions": "Which way of reducing staff turnover was used in each of the following hotels?\nWays of reducing staff turnover\nChoose the correct letter, A–C, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "improving relationships and teamwork"
+            },
+            {
+              "letter": "B",
+              "text": "offering incentives and financial benefits"
+            },
+            {
+              "letter": "C",
+              "text": "providing career opportunities"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "The Sun Club",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Junior staff at all levels are regularly invited to meetings where their ideas are welcomed."
+            },
+            {
+              "number": 16,
+              "text": "The Portland",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Their first step was to introduce a scheme for recognizing talent amongst their employees."
+            },
+            {
+              "number": 17,
+              "text": "Bluewater Hotels",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They're sent on an all-expenses-paid trip abroad every year."
+            },
+            {
+              "number": 18,
+              "text": "Pentlow Hotels",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Pentlow Hotels identified that retention of junior reception staff was an issue in order to encourage them to see that working in a hotel could be worthwhile and rewarding, with good prospects, they introduced a management program."
+            },
+            {
+              "number": 19,
+              "text": "Green Planet",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "the hotel began issuing vouchers to help cover the cost of childcare."
+            },
+            {
+              "number": 20,
+              "text": "The Amesbury",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "By creating a co-operative and supportive environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-4-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t4l3.mp3",
+      "audio_duration": 411.051247,
+      "transcript": "Sporting Activities at School\n\nANNOUNCER: Part 3, you will hear two students called Jeanne and Thomas discussing their sport science course. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nJEANNE: Hi, Thomas. How are you enjoying the course so far?\n\nTHOMAS: Yeah, I think it's good.\n\nJEANNE: Remind me why did you decide to study sports science? Didn't you want to be a professional athlete when you were at school?\n\nTHOMAS: {{Yeah, that was my goal, and all my classmates assumed I would achieve it.}}[[21]] They thought I was brilliant.\n\nJEANNE: That must have been a nice feeling.\n\nTHOMAS: Hmm, I thought I could win anything. There was no one who could run faster than me.\n\nJEANNE: Exactly. So what happened? Did your mom and dad want you to be more academic?\n\nTHOMAS: Not at all. Perhaps they should have pushed me harder, though.\n\nJEANNE: What do you mean?\n\nTHOMAS: {{I think I should have practiced more.}}[[22]]\n\nJEANNE: What makes you say that?\n\nTHOMAS: Well, I went out to Kenya for a couple of weeks to train.\n\nJEANNE: Really! I didn't know that.\n\nTHOMAS: I was chosen to go there out of loads of kids and run with some of the top teenage athletes in the world. And I was so calm about it. {{I just kept thinking how fortunate I was, what a great chance this was.}}[[23]] Everyone back home was so proud of me. But once we started competing, I very quickly realized I wasn't good enough.\n\nJEANNE: Hmm, that must have been a huge shock.\n\nTHOMAS: {{I thought 'this can't be happening'!}}[[24]] I was used to winning.\n\nJEANNE: I'm sorry to hear that.\n\nTHOMAS: It's OK. I'm over it now. And I think it's much better to do a university course. And this one has such a variety of sports related areas. It's going to be good.\n\nJEANNE: Oh, I agree. I chose it because of that.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nTHOMAS: So, Jeanne, have you thought of any ideas for the discussion session next week on technology and sport?\n\nJEANNE: We have to cover more than one sport, don't we?\n\nTHOMAS: Yeah.\n\nJEANNE: You know, we always think technology is about the future, but we could gather some ideas about past developments in sport.\n\nTHOMAS: Look at early types of equipment, perhaps. Uh. I remember reading something about table tennis bats once, how they ended up being covered with pimpled rubber.\n\nJEANNE: Cos they were just wooden at first, I'd imagine.\n\nTHOMAS: Yeah. {{In about the 1920s, a factory was making rolls of the rubber in bulk, for something like horse harnesses.}}[[25]]\n\nJEANNE: Really!\n\nTHOMAS: Yeah, and someone realized that it would make a perfect covering for the wooden bats.\n\nJEANNE: So, what about cricket? That's had a few innovative changes, maybe the pads they wear on their legs.\n\nTHOMAS: I don't think they've changed much, but I'm just looking on the internet. {{And it says that when the first cricket helmet came in 1978, the Australian batsman who first wore it was booed and jeered by people watching because it was so ugly!}}[[26]]\n\nJEANNE: Wow, players have to protect themselves from getting hurt. I mean everyone wears one now. Hmm, unlike the cycle helmet, well unless you're a professional, but you're right. Many ordinary bikers don't wear a helmet.\n\nTHOMAS: Hey, look at these pictures of original helmet designs. This one looks like an upside-down bowl.\n\nJEANNE: Yet the woman's laughing. Ha, she's so proud to be wearing it.\n\nTHOMAS: {{It says serious cyclists ended up with wet hair from all the hard exercise.}}[[27]]\n\nJEANNE: I guess that's why they have large air vents in them now, so that the skin can breathe more easily.\n\nTHOMAS: OK, so we've done helmets. What about golf balls? Or better still, golf clubs. They've changed a lot.\n\nJEANNE: Yeah, I remember my great grandfather telling me that because a club was made entirely of wood. {{It would easily break, and players had to get another.}}[[28]]\n\nTHOMAS: There's no wood at all in them now, is there?\n\nJEANNE: No, they're much more powerful.\n\nTHOMAS: The same must be true of hockey sticks.\n\nJEANNE: Hmm. I don't think so, because players still use wooden sticks today. {{Hmm. What it does say here though, is that when the game started, you had to produce a stick yourself.}}[[29]]\n\nTHOMAS: I guess they just weren't being manufactured. So one more perhaps, what about football?\n\nJEANNE: Well, I know the first balls were made of animal skin.\n\nTHOMAS: Yeah, they covered them with pieces of leather that were stitched together. The balls let in water when it rained.\n\nJEANNE: Oh, that would have made them much heavier.\n\nTHOMAS: That's right. {{You can imagine the damage to players' necks when the ball was headed.}}[[30]]\n\nJEANNE: Oh, how painful that must have been.\n\nTHOMAS: Yeah, well, I think we can put together some useful ideas...\n\nANNOUNCER: That is the end of part 3. You now have half a minute to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two students called Jeanne and Thomas discussing their sport science course.",
+          "start": 0.33,
+          "end": 7.73
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 8.97,
+          "end": 12.89
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 33.64,
+          "end": 40.979
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Hi, Thomas.",
+          "start": 40.979,
+          "end": 42.61
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "How are you enjoying the course so far?",
+          "start": 42.71,
+          "end": 45.09
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Yeah, I think it's good.",
+          "start": 45.19,
+          "end": 46.77
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Remind me why did you decide to study sports science?",
+          "start": 46.87,
+          "end": 50.45
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Didn't you want to be a professional athlete when you were at school?",
+          "start": 50.55,
+          "end": 54.09
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Yeah, that was my goal, and all my classmates assumed I would achieve it.",
+          "start": 54.19,
+          "end": 58.8,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "They thought I was brilliant.",
+          "start": 58.88,
+          "end": 60.08
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "That must have been a nice feeling.",
+          "start": 60.18,
+          "end": 61.76
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Hmm, I thought I could win anything.",
+          "start": 61.86,
+          "end": 64.12
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "There was no one who could run faster than me.",
+          "start": 64.22,
+          "end": 67.37
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Exactly.",
+          "start": 67.47,
+          "end": 68.25
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "So what happened?",
+          "start": 68.35,
+          "end": 70.13
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Did your mom and dad want you to be more academic?",
+          "start": 70.23,
+          "end": 73.73
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Not at all.",
+          "start": 73.83,
+          "end": 74.61
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Perhaps they should have pushed me harder, though.",
+          "start": 74.71,
+          "end": 77.82
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "What do you mean?",
+          "start": 77.92,
+          "end": 78.86
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I think I should have practiced more.",
+          "start": 78.96,
+          "end": 81.34,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "What makes you say that?",
+          "start": 81.44,
+          "end": 82.82
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Well, I went out to Kenya for a couple of weeks to train.",
+          "start": 82.92,
+          "end": 86.42
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Really!",
+          "start": 86.52,
+          "end": 87.22
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "I didn't know that.",
+          "start": 87.32,
+          "end": 89.14
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I was chosen to go there out of loads of kids and run with some of the top teenage athletes in the world.",
+          "start": 89.24,
+          "end": 95.14
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "And I was so calm about it.",
+          "start": 95.24,
+          "end": 99.93
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I just kept thinking how fortunate I was, what a great chance this was.",
+          "start": 100.03,
+          "end": 104.69,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Everyone back home was so proud of me.",
+          "start": 104.79,
+          "end": 107.41
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "But once we started competing, I very quickly realized I wasn't good enough.",
+          "start": 107.51,
+          "end": 112.41
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Hmm, that must have been a huge shock.",
+          "start": 112.51,
+          "end": 115.29
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I thought 'this can't be happening'!",
+          "start": 115.39,
+          "end": 117.61,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I was used to winning.",
+          "start": 117.71,
+          "end": 119.25
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "I'm sorry to hear that.",
+          "start": 119.35,
+          "end": 120.89
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "It's OK.",
+          "start": 120.99,
+          "end": 121.61
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I'm over it now.",
+          "start": 121.71,
+          "end": 123.21
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "And I think it's much better to do a university course.",
+          "start": 123.31,
+          "end": 126.37
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "And this one has such a variety of sports related areas.",
+          "start": 126.47,
+          "end": 130.61
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "It's going to be good.",
+          "start": 130.71,
+          "end": 131.85
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Oh, I agree.",
+          "start": 131.95,
+          "end": 132.97
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "I chose it because of that.",
+          "start": 133.07,
+          "end": 134.99
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 139.0,
+          "end": 145.08
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 175.75,
+          "end": 179.51
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "So, Jeanne, have you thought of any ideas for the discussion session next week on technology and sport?",
+          "start": 183.34,
+          "end": 189.06
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "We have to cover more than one sport, don't we?",
+          "start": 189.16,
+          "end": 192.46
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Yeah.",
+          "start": 192.56,
+          "end": 192.9
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "You know, we always think technology is about the future, but we could gather some ideas about past developments in sport.",
+          "start": 193.0,
+          "end": 201.42
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Look at early types of equipment, perhaps.",
+          "start": 201.52,
+          "end": 204.46
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Uh. I remember reading something about table tennis bats once, how they ended up being covered with pimpled rubber.",
+          "start": 204.56,
+          "end": 212.78
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Cos they were just wooden at first, I'd imagine.",
+          "start": 212.88,
+          "end": 215.58
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Yeah.",
+          "start": 215.68,
+          "end": 216.34
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "In about the 1920s, a factory was making rolls of the rubber in bulk, for something like horse harnesses.",
+          "start": 216.44,
+          "end": 223.84,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Really!",
+          "start": 223.94,
+          "end": 224.68
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Yeah, and someone realized that it would make a perfect covering for the wooden bats.",
+          "start": 224.78,
+          "end": 229.92
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "So, what about cricket?",
+          "start": 230.02,
+          "end": 232.12
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "That's had a few innovative changes, maybe the pads they wear on their legs.",
+          "start": 232.22,
+          "end": 238.0
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I don't think they've changed much, but I'm just looking on the internet.",
+          "start": 238.1,
+          "end": 241.64
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "And it says that when the first cricket helmet came in 1978, the Australian batsman who first wore it was booed and jeered by people watching because it was so ugly!",
+          "start": 241.74,
+          "end": 254.82,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Wow, players have to protect themselves from getting hurt.",
+          "start": 254.92,
+          "end": 259.27
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "I mean everyone wears one now.",
+          "start": 259.37,
+          "end": 262.07
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Hmm, unlike the cycle helmet, well unless you're a professional, but you're right.",
+          "start": 262.17,
+          "end": 268.63
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Many ordinary bikers don't wear a helmet.",
+          "start": 268.73,
+          "end": 271.55
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Hey, look at these pictures of original helmet designs.",
+          "start": 271.65,
+          "end": 275.87
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "This one looks like an upside-down bowl.",
+          "start": 275.97,
+          "end": 278.9
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Yet the woman's laughing.",
+          "start": 279.0,
+          "end": 281.06
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Ha, she's so proud to be wearing it.",
+          "start": 281.16,
+          "end": 284.34
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "It says serious cyclists ended up with wet hair from all the hard exercise.",
+          "start": 284.44,
+          "end": 289.78,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "I guess that's why they have large air vents in them now, so that the skin can breathe more easily.",
+          "start": 289.88,
+          "end": 295.61
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "OK, so we've done helmets.",
+          "start": 295.71,
+          "end": 298.57
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "What about golf balls?",
+          "start": 298.67,
+          "end": 301.05
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Or better still, golf clubs.",
+          "start": 301.15,
+          "end": 303.92
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "They've changed a lot.",
+          "start": 304.02,
+          "end": 305.36
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Yeah, I remember my great grandfather telling me that because a club was made entirely of wood.",
+          "start": 305.46,
+          "end": 311.92
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "It would easily break, and players had to get another.",
+          "start": 312.02,
+          "end": 315.31,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "There's no wood at all in them now, is there?",
+          "start": 315.41,
+          "end": 317.99
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "No, they're much more powerful.",
+          "start": 318.09,
+          "end": 319.99
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "The same must be true of hockey sticks.",
+          "start": 320.09,
+          "end": 322.83
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Hmm. I don't think so, because players still use wooden sticks today.",
+          "start": 322.93,
+          "end": 328.31
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Hmm. What it does say here though, is that when the game started, you had to produce a stick yourself.",
+          "start": 328.41,
+          "end": 335.95,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "I guess they just weren't being manufactured.",
+          "start": 336.05,
+          "end": 338.84
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "So one more perhaps, what about football?",
+          "start": 338.94,
+          "end": 343.76
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Well, I know the first balls were made of animal skin.",
+          "start": 343.86,
+          "end": 347.88
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Yeah, they covered them with pieces of leather that were stitched together.",
+          "start": 347.98,
+          "end": 352.0
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "The balls let in water when it rained.",
+          "start": 352.1,
+          "end": 356.18
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Oh, that would have made them much heavier.",
+          "start": 356.28,
+          "end": 358.86
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "That's right.",
+          "start": 358.96,
+          "end": 359.98
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "You can imagine the damage to players' necks when the ball was headed.",
+          "start": 360.08,
+          "end": 364.1,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "JEANNE",
+          "text": "Oh, how painful that must have been.",
+          "start": 364.2,
+          "end": 366.42
+        },
+        {
+          "speaker": "THOMAS",
+          "text": "Yeah, well, I think we can put together some useful ideas...",
+          "start": 366.52,
+          "end": 372.957
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 372.957,
+          "end": 376.41
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 3.",
+          "start": 377.09,
+          "end": 381.05
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO points do Thomas and Jeanne make about Thomas's sporting activities at school?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "He should have felt more positive about them."
+                },
+                {
+                  "letter": "B",
+                  "text": "The training was too challenging for him."
+                },
+                {
+                  "letter": "C",
+                  "text": "He could have worked harder at them."
+                },
+                {
+                  "letter": "D",
+                  "text": "His parents were disappointed in him."
+                },
+                {
+                  "letter": "E",
+                  "text": "His fellow students admired him."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Yeah, that was my goal, and all my classmates assumed I would achieve it."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO feelings did Thomas experience when he was in Kenya?",
+              "answer": [
+                "A",
+                "D"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "disbelief"
+                },
+                {
+                  "letter": "B",
+                  "text": "relief"
+                },
+                {
+                  "letter": "C",
+                  "text": "stress"
+                },
+                {
+                  "letter": "D",
+                  "text": "gratitude"
+                },
+                {
+                  "letter": "E",
+                  "text": "homesickness"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I just kept thinking how fortunate I was, what a great chance this was."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "What comment do the students make about the development of each of the following items of sporting equipment?\nComments about the development of the equipment\nChoose the correct letter, A–H, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "It could cause excessive sweating."
+            },
+            {
+              "letter": "B",
+              "text": "The material was being mass produced for another purpose."
+            },
+            {
+              "letter": "C",
+              "text": "People often needed to make their own."
+            },
+            {
+              "letter": "D",
+              "text": "It often had to be replaced."
+            },
+            {
+              "letter": "E",
+              "text": "The material was expensive."
+            },
+            {
+              "letter": "F",
+              "text": "It was unpopular among spectators."
+            },
+            {
+              "letter": "G",
+              "text": "It caused injuries."
+            },
+            {
+              "letter": "H",
+              "text": "No one using it liked it at first."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "the table tennis bat",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "In about the 1920s, a factory was making rolls of the rubber in bulk, for something like horse harnesses."
+            },
+            {
+              "number": 26,
+              "text": "the cricket helmet",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And it says that when the first cricket helmet came in 1978, the Australian batsman who first wore it was booed and jeered by people watching because it was so ugly!"
+            },
+            {
+              "number": 27,
+              "text": "the cycle helmet",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It says serious cyclists ended up with wet hair from all the hard exercise."
+            },
+            {
+              "number": 28,
+              "text": "the golf club",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "It would easily break, and players had to get another."
+            },
+            {
+              "number": 29,
+              "text": "the hockey stick",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Hmm. What it does say here though, is that when the game started, you had to produce a stick yourself."
+            },
+            {
+              "number": 30,
+              "text": "the football",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "You can imagine the damage to players' necks when the ball was headed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-17-academic-listening-test-4-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a17/a17t4l4.mp3",
+      "audio_duration": 504.58229,
+      "transcript": "Maple Syrup\n\nANNOUNCER: Part 4, you will hear a presentation by a food science student about the production of maple syrup. For first, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: Hello, everyone. Today we're going to look at another natural food product, and that's maple syrup. What is this exactly? Well, maple syrup looks rather like clear honey, but it's not made by bees. It's produced from the plant fluid or sap. Inside the maple tree, and that makes maple syrup a very natural product. Maple syrup is a thick, {{golden}}[[31]], sweet-tasting liquid. That can be bought in bottles or jars, and poured onto foods such as waffles and ice cream, or used in the baking of cakes and pastries. It contains no preservatives or added ingredients, and it provides a {{healthy}}[[32]] alternative to refined sugar. Let's just talk a bit about the maple tree itself, which is where maple syrup comes from. So, there are many species of maple tree. And they'll grow without fertilizer in areas where there's plenty of moisture in the soil. However, they'll only do this if another important criterion is fulfilled. Which is that they must have full or partial sun exposure during the day and very cool nights, and I'll talk more about that in a minute. There are only certain parts of the world that provide all these conditions. One is Canada, and by that, I mean all parts of Canada. And the other is the northeastern states of North America. In these areas, the {{climate}}[[33]] suits the trees perfectly. In fact, Canada produces over two thirds of the world's maple syrup. Which is why the five pointed maple leaf is a Canadian symbol, and has featured on the flag since 1964. So how did maple syrup production begin? Well, long before Europeans settled in these parts of the world, the indigenous communities had started producing maple sugar. They bored holes in the trunks of maple trees, and used containers made of tree bark to collect the liquid sap as it poured out. As they were unable to keep the liquid for any length of time, they didn't have storage facilities in those days. They boiled the liquid by placing pieces of {{rock}}[[34]] that had become scorching hot from the sun. Into the sap. They did this until it turned into sugar, and they were then able to use this to sweeten their food and drinks. Since that time, improvements have been made to the process, but it has changed very little overall. So, let's look at the production of maple syrup today. Clearly, the maple forests are a valuable resource in many Canadian and North American communities. The trees have to be well looked after, and they cannot be used to make syrup until the trunks reach a {{diameter}}[[35]] of around 25 cm. This can take anything up to 40 years. As I've already mentioned, maple trees need the right conditions to grow, and also to produce sap. Why is this? Well, what happens is that during a cold night, the tree absorbs water from the soil, and that rises through the tree's vascular system. But then in the warmer daytime, the change in temperature causes the water to be pushed back down to the bottom of the tree. This continual movement up and down leads to the formation of the sap, needed for maple syrup production. When the tree is ready, it can be tapped, and this involves drilling a small hole into the trunk, and inserting a {{tube}}[[36]] into it that ends in a bucket. The trees can often take several taps, though the workers take care not to cause any damage to the healthy growth of the tree itself. The sap that comes out of the trees consists of 98% water and 2% sugar and other nutrients. It has to be boiled, so that much of that water evaporates. And this process has to take place immediately, using what are called evaporators. These are basically extremely large pans. The sap is poured into these, a {{fire}}[[37]] is built, and the pans are then heated until the sap boils. As it does this, the water evaporates. And the syrup begins to form. The evaporation process creates large quantities of {{steam}}[[38]], and the sap becomes thicker and denser, and at just the right moment, when the sap is thick enough to be called maple syrup, the worker removes it from the heat. After this process, something called sugar sand has to be filtered out, as this builds up during the boiling and gives the syrup a {{cloudy}}[[39]] appearance and a slightly gritty taste. Once this has been done, the syrup is ready to be packaged, so that it can be used for a whole variety of products. It takes 40 liters of sap to produce 1 {{liter}}[[40]] of maple syrup. So you can get an idea of how much is needed. So that's the basic process. In places like Quebec where...\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear a presentation by a food science student about the production of maple syrup.",
+          "start": 0.28,
+          "end": 7.48
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "For first, you have some time to look at questions 31 to 40.",
+          "start": 8.28,
+          "end": 12.1
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 62.95,
+          "end": 66.99
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Hello, everyone.",
+          "start": 71.16,
+          "end": 72.08
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Today we're going to look at another natural food product, and that's maple syrup.",
+          "start": 72.18,
+          "end": 78.88
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "What is this exactly?",
+          "start": 78.98,
+          "end": 80.8
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, maple syrup looks rather like clear honey, but it's not made by bees.",
+          "start": 80.9,
+          "end": 87.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's produced from the plant fluid or sap.",
+          "start": 87.86,
+          "end": 91.64
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Inside the maple tree, and that makes maple syrup a very natural product.",
+          "start": 91.74,
+          "end": 98.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Maple syrup is a thick, golden, sweet-tasting liquid.",
+          "start": 98.15,
+          "end": 103.09,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That can be bought in bottles or jars, and poured onto foods such as waffles and ice cream, or used in the baking of cakes and pastries.",
+          "start": 103.19,
+          "end": 113.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It contains no preservatives or added ingredients, and it provides a healthy alternative to refined sugar.",
+          "start": 113.65,
+          "end": 122.31,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Let's just talk a bit about the maple tree itself, which is where maple syrup comes from.",
+          "start": 122.41,
+          "end": 129.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So, there are many species of maple tree.",
+          "start": 129.65,
+          "end": 133.83
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And they'll grow without fertilizer in areas where there's plenty of moisture in the soil.",
+          "start": 133.93,
+          "end": 140.23
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "However, they'll only do this if another important criterion is fulfilled.",
+          "start": 140.33,
+          "end": 146.27
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Which is that they must have full or partial sun exposure during the day and very cool nights, and I'll talk more about that in a minute.",
+          "start": 146.37,
+          "end": 156.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There are only certain parts of the world that provide all these conditions.",
+          "start": 156.84,
+          "end": 162.07
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One is Canada, and by that, I mean all parts of Canada.",
+          "start": 162.17,
+          "end": 167.63
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And the other is the northeastern states of North America.",
+          "start": 167.73,
+          "end": 171.77
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In these areas, the climate suits the trees perfectly.",
+          "start": 171.87,
+          "end": 177.18,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, Canada produces over two thirds of the world's maple syrup.",
+          "start": 177.28,
+          "end": 183.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Which is why the five pointed maple leaf is a Canadian symbol, and has featured on the flag since 1964.",
+          "start": 183.32,
+          "end": 191.02
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So how did maple syrup production begin?",
+          "start": 191.12,
+          "end": 196.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, long before Europeans settled in these parts of the world, the indigenous communities had started producing maple sugar.",
+          "start": 196.15,
+          "end": 205.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They bored holes in the trunks of maple trees, and used containers made of tree bark to collect the liquid sap as it poured out.",
+          "start": 205.83,
+          "end": 215.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As they were unable to keep the liquid for any length of time, they didn't have storage facilities in those days.",
+          "start": 216.08,
+          "end": 224.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They boiled the liquid by placing pieces of rock that had become scorching hot from the sun.",
+          "start": 224.19,
+          "end": 230.65,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Into the sap.",
+          "start": 230.75,
+          "end": 232.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They did this until it turned into sugar, and they were then able to use this to sweeten their food and drinks.",
+          "start": 232.19,
+          "end": 241.722
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Since that time,",
+          "start": 241.722,
+          "end": 242.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "improvements have been made to the process, but it has changed very little overall.",
+          "start": 242.97,
+          "end": 249.0
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So, let's look at the production of maple syrup today.",
+          "start": 249.1,
+          "end": 258.05
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Clearly, the maple forests are a valuable resource in many Canadian and North American communities.",
+          "start": 258.15,
+          "end": 265.41
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The trees have to be well looked after, and they cannot be used to make syrup until the trunks reach a diameter of around 25 cm.",
+          "start": 265.51,
+          "end": 276.03,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This can take anything up to 40 years.",
+          "start": 276.13,
+          "end": 279.74,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As I've already mentioned, maple trees need the right conditions to grow, and also to produce sap.",
+          "start": 279.84,
+          "end": 288.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Why is this?",
+          "start": 288.32,
+          "end": 289.93
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Well, what happens is that during a cold night, the tree absorbs water from the soil, and that rises through the tree's vascular system.",
+          "start": 290.03,
+          "end": 300.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But then in the warmer daytime, the change in temperature causes the water to be pushed back down to the bottom of the tree.",
+          "start": 300.55,
+          "end": 309.1
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This continual movement up and down leads to the formation of the sap, needed for maple syrup production.",
+          "start": 309.2,
+          "end": 318.36
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When the tree is ready, it can be tapped, and this involves drilling a small hole into the trunk, and inserting a tube into it that ends in a bucket.",
+          "start": 318.46,
+          "end": 330.85,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The trees can often take several taps, though the workers take care not to cause any damage to the healthy growth of the tree itself.",
+          "start": 330.95,
+          "end": 341.1
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The sap that comes out of the trees consists of 98% water and 2% sugar and other nutrients.",
+          "start": 341.2,
+          "end": 350.49
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It has to be boiled, so that much of that water evaporates.",
+          "start": 350.59,
+          "end": 355.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And this process has to take place immediately, using what are called evaporators.",
+          "start": 355.19,
+          "end": 361.43
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These are basically extremely large pans.",
+          "start": 361.53,
+          "end": 366.15
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The sap is poured into these, a fire is built, and the pans are then heated until the sap boils.",
+          "start": 366.25,
+          "end": 374.08,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As it does this, the water evaporates.",
+          "start": 374.18,
+          "end": 377.92
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And the syrup begins to form.",
+          "start": 378.02,
+          "end": 379.91
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The evaporation process creates large quantities of steam, and the sap becomes thicker and denser, and at just the right moment, when the sap is thick enough to be called maple syrup, the worker removes it from the heat.",
+          "start": 380.01,
+          "end": 396.66,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "After this process, something called sugar sand has to be filtered out, as this builds up during the boiling and gives the syrup a cloudy appearance and a slightly gritty taste.",
+          "start": 396.76,
+          "end": 409.62,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Once this has been done, the syrup is ready to be packaged, so that it can be used for a whole variety of products.",
+          "start": 409.72,
+          "end": 417.91
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It takes 40 liters of sap to produce 1 liter of maple syrup.",
+          "start": 418.01,
+          "end": 424.67,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So you can get an idea of how much is needed.",
+          "start": 424.77,
+          "end": 428.11
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So that's the basic process.",
+          "start": 428.21,
+          "end": 432.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In places like Quebec where...",
+          "start": 432.09,
+          "end": 434.33
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 438.5,
+          "end": 440.14
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 440.9,
+          "end": 444.58
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Maple syrup</h4>\n<p><strong>What is maple syrup?</strong></p>\n<ul>\n<li>made from the sap of the maple tree</li>\n<li>colour described as [[31]]</li>\n<li>added to food or used in cooking</li>\n<li>very [[32]] compared to refined sugar</li>\n</ul>\n<p><strong>The maple tree</strong></p>\n<ul>\n<li>has many species</li>\n<li>needs moist soil but does not need fertiliser as well</li>\n<li>needs sunny days and cool nights</li>\n<li>best growing conditions and [[33]] are in Canada and North America</li>\n<li>maple leaf has been on the Canadian flag since 1964</li>\n</ul>\n<p><strong>Early maple sugar producers</strong></p>\n<ul>\n<li>made holes in the tree trunks</li>\n<li>used tree bark to make containers for collection</li>\n<li>used hot [[34]] to heat the sap</li>\n<li>sweetened food and drink with sugar</li>\n</ul>\n<p><strong>Today's maple syrup</strong></p>\n<ul>\n<li>Tree trunks may not have the correct [[35]] until they have been growing for 40 years.The changing temperature and movement of water within the tree produces the sap.       </li>\n<li>A tap is drilled into the trunk and a [[36]] carries the sap into a bucket.          Large pans of sap called evaporators are heated by means of a [[37]].                A lot of [[38]] is produced during the evaporation process.                          'Sugar sand' is removed because it makes the syrup look [[39]] and affects the taste.The syrup is ready for use.                                                           A huge quantity of sap is needed to make a [[40]] of maple syrup.                    </li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "golden",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "golden"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "healthy",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "healthy"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "climate",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "climate"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "rock",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "rocks"
+              ],
+              "answer_location": "rock"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "diameter",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "diameter"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "tube",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "tube"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "fire",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "fire"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "steam",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "steam"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "cloudy",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "cloudy"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "litre",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "liter"
+              ],
+              "answer_location": "liter"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

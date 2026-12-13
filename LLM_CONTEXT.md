@@ -236,6 +236,22 @@ Cookie name: `assessment_access_token`, domain: `www.jumpinto.com`
 
 **Cloudflare bypass:** Raw HTTP requests (even with JWT) get 403. Must use Playwright `headless=False`.
 
+### Pipeline C — Jumpinto listening (`scripts/jumpinto_scraper/5_scrape_listening.py`)
+
+```bash
+export JUMPINTO_TOKEN=...   # assessment_access_token cookie value; never commit it
+python scripts/jumpinto_scraper/5_scrape_listening.py --book 21            # capture + build tests 1-4
+python scripts/jumpinto_scraper/5_scrape_listening.py --book 21 --offline  # rebuild from raw files only
+python scripts/jumpinto_scraper/6_fetch_audio.py                           # download audio (gitignored)
+python scripts/engnovate_scraper/2_upload.py --module listening            # upload (server must be running)
+```
+
+- **Capture** saves raw API responses to `output/raw_api/book{B}_test{T}_listening_*.json`. It never submits answers. The answer key comes from `get-my-answer-result-by-test-id` on the test's score page.
+- **Build** writes `output/scraped_listening/<slug>.json`. It reuses `build_question_group()` from `3_scrape.py` and remaps the types to listening types. An unknown Jumpinto type stops the build until a mapping is added.
+- **Answer locations** come from Jumpinto's own audioscript tags (`question_ids` on the answer sentence) and become `{{span}}[[N]]` transcript markup. Jumpinto's `explain` text is Jumpinto's own content and is not copied.
+- **Content built so far:** Cambridge 16–21 Academic, tests 1–4, 24 tests in total. Every answer key scores 40/40, and every transcript marks all 40 answer locations. Map images are saved to `output/images/`, which is untracked, like the reading images.
+- **Audio** comes from `oss.jumpinto.com`, which needs no login. It is never committed. Every machine that serves listening tests runs `6_fetch_audio.py` once.
+
 ---
 
 ## 8. Critical Architecture Decisions (Do NOT change these)
@@ -282,7 +298,7 @@ Cookie name: `assessment_access_token`, domain: `www.jumpinto.com`
 | `mcq_multiple` | Choose TWO/THREE letters | `limit` on group; `options: [{letter, text}]`; answer is list `["B","C"]`; optional `numbers: [21,22]` (v2, one mark per correct letter) |
 | `matching_information` | Match each item to a letter (dropdown) | `option_pool: [{letter, text}]` |
 | `drag_drop_matching` | Drag options onto items | `option_pool: [{letter, text}]` |
-| `map_labelling` | Label a map or plan | `diagram_url` on group; per-question `answer` is label text |
+| `map_labelling` | Label a map or plan | `image_url` on group; per-question `answer` is a letter A–I chosen from a dropdown |
 
 Any other type falls back to plain text inputs.
 

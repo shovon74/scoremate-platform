@@ -1,0 +1,2397 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 2",
+  "slug": "cambridge-ielts-16-academic-listening-test-2",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 16",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-2-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t2l1.mp3",
+      "audio_duration": 356.981927,
+      "transcript": "Picture Conversion Service\n\nANNOUNCER: Part 1. You will hear a woman phoning a company that converts old photographs to digital format. First, you have some time to look at questions 1 to 3. Now listen carefully and answer questions 1 to 3.\n\nEMPLOYEE: Hello, Picturerep. Can I help you?\n\nWOMAN: Oh, hi. I saw your advertisement about copying pictures to disk, and I'd like a bit more information about what you do.\n\nEMPLOYEE: Sure, what would you like to know?\n\nWOMAN: Well, I've got a box full of old family photos that's been up in the attic for years. Some of them must be 50 or 60 years old. And I'd like to get them converted to digital format.\n\nEMPLOYEE: Sure, we can do that for you.\n\nWOMAN: Right, and what about size? The photos are all sorts of sizes. Are there any restrictions?\n\nEMPLOYEE: Well, the maximum size of photo we can do with our normal service is 30 centimeters, and each picture must be at least 4 cm. That's the minimum we can cope with.\n\nWOMAN: Oh, that should be fine. And some of them are in a {{frame}}[[1]]. Should I take them out before I send them?\n\nEMPLOYEE: Yes, please. We can't copy them otherwise, and also the photos must all be separate, they mustn't be stuck into an album.\n\nWOMAN: OK, that's not a problem. So, can you give me an idea of how much this will cost? I've got about 360 photos, I think.\n\nEMPLOYEE: We charge £{{195}}[[2]] for 300 to 400 photos for the basic service.\n\nWOMAN: OK, and does that include the disk?\n\nEMPLOYEE: Yes, one disk, but you can get extra ones for £5 each.\n\nWOMAN: That's good. So, do I need to pay when I send you the photos?\n\nEMPLOYEE: No, we won't need anything until we've actually copied the pictures. Then we'll let you know how much it is, and once we've received the {{payment}}[[3]], we'll send the parcel off to you.\n\nWOMAN: Right.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 4 to 10. Now listen and answer questions 4 to 10.\n\nEMPLOYEE: Is there anything else you'd like to ask about our services?\n\nWOMAN: Yes, I've roughly sorted out the photos into groups according to what they're about. So, can you keep them in those groups when you copy them?\n\nEMPLOYEE: Sure, we'll save each group in a different folder on the disk, and if you like, you can suggest a name for each folder.\n\nWOMAN: So, I could have one called '{{Grandparents}}[[4]]' for instance?\n\nEMPLOYEE: Exactly.\n\nWOMAN: And do you do anything besides scan the photos? Like, can you make any improvements?\n\nEMPLOYEE: Yes, in the standard service, each photo is checked, and we can sometimes touch up the {{color}}[[5]] a bit, or improve the contrast, that can make a big difference.\n\nWOMAN: OK, and some of the photos are actually quite fragile. They won't get damaged in the process, will they?\n\nEMPLOYEE: No, if any look particularly fragile, we'd do them by {{hand}}[[6]]. We do realize how precious these old photos can be.\n\nWOMAN: Sure.\n\nEMPLOYEE: And another thing is we can make changes to a photo if you want, so, if you want to remove an object from a photo, or maybe alter the {{background}}[[7]], we can do that.\n\nWOMAN: Really? I might be interested in that. I'll have a look through the photos and see. Oh, and talking of fixing photos. I've got a few that aren't properly in {{focus}}[[8]]. Can you do anything to make that better?\n\nEMPLOYEE: No, I'm afraid that's one thing we can't do.\n\nWOMAN: OK.\n\nEMPLOYEE: Any other information I can give you?\n\nWOMAN: Er... oh, how long will it all take?\n\nEMPLOYEE: We aim to get the copying done in {{10 days}}[[9]].\n\nWOMAN: Fine. Right, well, I'll get the photos packed up in a box and post them off to you.\n\nEMPLOYEE: Right, if you've got a strong cardboard box, that's best. We've found that {{plastic}}[[10]] ones sometimes break in the post.\n\nWOMAN: OK. Right, thanks for your help. Bye.\n\nEMPLOYEE: Bye.\n\nANNOUNCER: That is the end of part 1. You now have half a minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 0.7,
+          "end": 1.34
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a woman phoning a company that converts old photographs to digital format.",
+          "start": 2.85,
+          "end": 8.33
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 3.",
+          "start": 9.69,
+          "end": 13.45
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 3.",
+          "start": 28.73,
+          "end": 32.65
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Hello, Picturerep.",
+          "start": 36.42,
+          "end": 37.25
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Can I help you?",
+          "start": 37.29,
+          "end": 37.97
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, hi.",
+          "start": 38.07,
+          "end": 39.01
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I saw your advertisement about copying pictures to disk, and I'd like a bit more information about what you do.",
+          "start": 39.11,
+          "end": 46.97
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Sure, what would you like to know?",
+          "start": 47.07,
+          "end": 49.32
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Well, I've got a box full of old family photos that's been up in the attic for years.",
+          "start": 49.42,
+          "end": 56.04
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Some of them must be 50 or 60 years old.",
+          "start": 56.14,
+          "end": 59.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And I'd like to get them converted to digital format.",
+          "start": 59.66,
+          "end": 63.11
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Sure, we can do that for you.",
+          "start": 63.21,
+          "end": 65.47
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right, and what about size?",
+          "start": 65.57,
+          "end": 68.31
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "The photos are all sorts of sizes.",
+          "start": 68.41,
+          "end": 71.63
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Are there any restrictions?",
+          "start": 71.73,
+          "end": 73.56
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Well, the maximum size of photo we can do with our normal service is 30 centimeters, and each picture must be at least 4 cm.",
+          "start": 73.66,
+          "end": 83.96
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "That's the minimum we can cope with.",
+          "start": 84.06,
+          "end": 86.08
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, that should be fine.",
+          "start": 86.16,
+          "end": 87.12
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And some of them are in a frame.",
+          "start": 87.22,
+          "end": 89.86,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Should I take them out before I send them?",
+          "start": 89.96,
+          "end": 92.86
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Yes, please.",
+          "start": 92.96,
+          "end": 93.98
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "We can't copy them otherwise, and also the photos must all be separate, they mustn't be stuck into an album.",
+          "start": 94.08,
+          "end": 100.94
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, that's not a problem.",
+          "start": 101.04,
+          "end": 103.27
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So, can you give me an idea of how much this will cost?",
+          "start": 103.37,
+          "end": 107.11
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I've got about 360 photos, I think.",
+          "start": 107.21,
+          "end": 111.99
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "We charge £195 for 300 to 400 photos for the basic service.",
+          "start": 112.09,
+          "end": 118.72,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, and does that include the disk?",
+          "start": 118.82,
+          "end": 122.4
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Yes, one disk, but you can get extra ones for £5 each.",
+          "start": 122.5,
+          "end": 127.62
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "That's good.",
+          "start": 127.72,
+          "end": 128.82
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So, do I need to pay when I send you the photos?",
+          "start": 128.92,
+          "end": 132.46
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "No, we won't need anything until we've actually copied the pictures.",
+          "start": 132.56,
+          "end": 136.66
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Then we'll let you know how much it is, and once we've received the payment, we'll send the parcel off to you.",
+          "start": 136.76,
+          "end": 143.9,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right.",
+          "start": 144.0,
+          "end": 144.58
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 4 to 10.",
+          "start": 148.66,
+          "end": 154.58
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 4 to 10.",
+          "start": 185.29,
+          "end": 188.21
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Is there anything else you'd like to ask about our services?",
+          "start": 191.84,
+          "end": 194.6
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Yes, I've roughly sorted out the photos into groups according to what they're about.",
+          "start": 194.7,
+          "end": 201.8
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So, can you keep them in those groups when you copy them?",
+          "start": 201.9,
+          "end": 205.6
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Sure, we'll save each group in a different folder on the disk, and if you like, you can suggest a name for each folder.",
+          "start": 205.7,
+          "end": 213.56
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "So, I could have one called 'Grandparents' for instance?",
+          "start": 213.66,
+          "end": 217.76,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Exactly.",
+          "start": 217.86,
+          "end": 218.88
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "And do you do anything besides scan the photos?",
+          "start": 218.98,
+          "end": 223.84
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Like, can you make any improvements?",
+          "start": 223.94,
+          "end": 226.45
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Yes, in the standard service, each photo is checked, and we can sometimes touch up the color a bit, or improve the contrast,",
+          "start": 226.55,
+          "end": 235.93,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "that can make a big difference.",
+          "start": 236.03,
+          "end": 237.64
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK, and some of the photos are actually quite fragile.",
+          "start": 237.74,
+          "end": 242.48
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "They won't get damaged in the process, will they?",
+          "start": 242.58,
+          "end": 245.52
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "No, if any look particularly fragile, we'd do them by hand.",
+          "start": 245.62,
+          "end": 250.1,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "We do realize how precious these old photos can be.",
+          "start": 250.2,
+          "end": 253.9
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Sure.",
+          "start": 254.0,
+          "end": 254.356
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "And another thing is we can make changes to a photo if you want,",
+          "start": 254.356,
+          "end": 259.34
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "so, if you want to remove an object from a photo, or maybe alter the background,",
+          "start": 259.44,
+          "end": 265.3,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "we can do that.",
+          "start": 265.4,
+          "end": 267.06
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Really?",
+          "start": 267.06,
+          "end": 267.34
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I might be interested in that.",
+          "start": 267.44,
+          "end": 270.02
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I'll have a look through the photos and see.",
+          "start": 270.12,
+          "end": 273.06
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Oh, and talking of fixing photos.",
+          "start": 273.16,
+          "end": 276.5
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "I've got a few that aren't properly in focus.",
+          "start": 276.6,
+          "end": 279.5,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Can you do anything to make that better?",
+          "start": 279.6,
+          "end": 282.22
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "No, I'm afraid that's one thing we can't do.",
+          "start": 282.32,
+          "end": 285.82
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK.",
+          "start": 285.92,
+          "end": 286.78
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Any other information I can give you?",
+          "start": 286.88,
+          "end": 289.45
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Er... oh, how long will it all take?",
+          "start": 289.55,
+          "end": 293.53
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "We aim to get the copying done in 10 days.",
+          "start": 293.63,
+          "end": 296.45,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Fine.",
+          "start": 296.55,
+          "end": 297.57
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right, well, I'll get the photos packed up in a box and post them off to you.",
+          "start": 297.67,
+          "end": 303.53
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Right, if you've got a strong cardboard box, that's best.",
+          "start": 303.63,
+          "end": 307.53
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "We've found that plastic ones sometimes break in the post.",
+          "start": 307.63,
+          "end": 311.33,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "OK.",
+          "start": 311.43,
+          "end": 312.45
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Right, thanks for your help.",
+          "start": 312.55,
+          "end": 315.47
+        },
+        {
+          "speaker": "WOMAN",
+          "text": "Bye.",
+          "start": 315.57,
+          "end": 316.65
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "text": "Bye.",
+          "start": 316.65,
+          "end": 317.23
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 321.03,
+          "end": 322.58
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 1.",
+          "start": 323.34,
+          "end": 326.98
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Copying photos to digital format</h4>\n<ul>\n<li></li>\n<li>Maximum size of photos is 30 cm, minimum size 4 cm.Photos must not be in a [[1]] or an album.       </li>\n<li>The cost for 360 photos is £[[2]] (including one disk).Before the completed order is sent, [[3]] is required. </li>\n<li>Photos can be placed in a folder,e.g. with the name [[4]].The [[5]] and contrast can be improved if necessary.      Photos which are very fragile will be scanned by [[6]].   </li>\n<li>It may be possible to remove an object from a photo, or change the [[7]].A photo which is not correctly in [[8]] cannot be fixed.                 </li>\n<li>Orders are completed within [[9]].   Send the photos in a box (not [[10]]).</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "frame",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "frame"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "195",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "195"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "payment",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "payment"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "Grandparents",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Grandparents"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "colour",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "color"
+              ],
+              "answer_location": "color"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "hand",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "hand"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "background",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "background"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "focus",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "focus"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "ten days",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "10 days"
+              ],
+              "answer_location": "10 days"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "plastic",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "plastic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-2-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t2l2.mp3",
+      "audio_duration": 463.511111,
+      "transcript": "Updates on School Developments and Facilities\n\nANNOUNCER: Part 2, you will hear a head teacher talking to parents of pupils about changes at the school. First, you have some time to look at questions 11 to 15. Now listen carefully and answer questions 11 to 15.\n\nSPEAKER: Good morning, and thank you for coming here today. I'd like to bring you up to date with changes in the school that will affect your children. As you know, the school buildings date from various times, some from the 1970s, some from the last five years, and of course, Dartfield House is over a century old. It was commissioned by a businessman, Neville Richards, and intended as his family home, but he died before it was completed. His heir chose to sell it to the local council, {{who turned it into offices.}}[[11]] A later plan to convert it into a tourist information center didn't come about through lack of money, and instead it formed the nucleus of this school when it opened 40 years ago. The school has grown as the local population has increased, and I can now give you some news about the lower school site, which is separated from the main site by a road. Planning permission has been granted for development of both sites. The lower school will move to new buildings that will be constructed on the main site. {{Developers will construct houses on the existing lower school site.}}[[12]] Work on the new school buildings should start within the next few months. A more imminent change concerns the catering facilities and the canteen. The canteen is always very busy throughout the lunch period. In fact, it's often full to capacity, because a lot of our pupils like the food that's on offer there, but there's only one serving point. {{So most pupils have to wait a considerable time to be served.}}[[13]] This is obviously unsatisfactory, as they may have hardly finished their lunch, before afternoon lessons start. So we've had a new Food Hall built, and this will come into use next week. It'll have several serving areas, and I'll give you more details about those in a minute. But one thing we ask you to do to help in the smooth running of the Food Hall, {{is to discuss with your children each morning which type of food they want to eat that day, so they can go straight to the relevant serving point.}}[[14]] There won't be any junk food, everything on offer will be healthy, and there's no change to the current system of paying for lunches by topping up your child's electronic payment card online. You may be wondering what will happen to the old canteen. {{We'll still have tables and chairs in there, and pupils can eat food from the Food Hall or lunch they've brought from home.}}[[15]] Eventually, we may use part of the canteen for storage, but first, we'll see how many pupils go in there at lunchtime.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 16 to 20. Now listen and answer questions 16 to 20.\n\nSPEAKER: OK, back to the serving points in the Food Hall, which will all have side dishes, desserts, and drinks on sale, as well as main courses. One serving point we call World Adventures. {{This will serve a different country's cuisine each day, maybe Chinese one day.}}[[16]] And Lebanese the next. The menus will be planned for a week at a time, so pupils will know what's going to be available, the whole of that week. Street Life is also international, with food from three particular cultures. {{We'll ask pupils to make suggestions, so perhaps sometimes there'll be food from Thailand,}}[[17]] Ethiopia and Mexico, and then one of them will be replaced by Jamaican food for a week or two. {{The speedy Italian serving point will cater particularly for the many pupils who don't eat meat or fish.}}[[18]] They can be sure that all the food served there is suitable for them. There'll be plenty of variety, so they shouldn't get bored with the food. OK, that's all on the new Food Hall. Now after-school lessons. These are very popular with pupils, particularly swimming. In fact, there's a waiting list for lessons. Cycling is another favorite. And I'm delighted that dozens of pupils make use of the chance to learn to ride in off-road conditions. It means that more and more cycle to and from school every day. {{As you know, we have a well-equipped performance center, and we're going to start drama classes in there too.}}[[19]] Pupils will be able to join in just for fun. Or work up to taking part in a play. We hope to put on at least one a year. We already teach a number of pupils to use the sound and lighting systems in the center, and a former pupil has given a magnificent grand piano to the school. {{So a few pupils will be able to learn at the school, instead of going to the local college, as many of them do at the moment.}}[[20]]\n\nANNOUNCER: That is the end of part 2. You now have half a minute to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear a head teacher talking to parents of pupils about changes at the school.",
+          "start": 0.24,
+          "end": 6.96
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 11 to 15.",
+          "start": 8.08,
+          "end": 11.36
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 15.",
+          "start": 46.99,
+          "end": 50.43
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Good morning, and thank you for coming here today.",
+          "start": 54.34,
+          "end": 57.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I'd like to bring you up to date with changes in the school that will affect your children.",
+          "start": 57.8,
+          "end": 63.1
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As you know, the school buildings date from various times, some from the 1970s, some from the last five years, and of course, Dartfield House is over a century old.",
+          "start": 63.2,
+          "end": 77.039
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It was commissioned by a businessman, Neville Richards, and intended as his family home, but he died before it was completed.",
+          "start": 77.139,
+          "end": 86.66
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "His heir chose to sell it to the local council,",
+          "start": 86.76,
+          "end": 90.38
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "who turned it into offices.",
+          "start": 90.48,
+          "end": 92.25,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A later plan to convert it into a tourist information center didn't come about through lack of money, and instead it formed the nucleus of this school when it opened 40 years ago.",
+          "start": 92.35,
+          "end": 106.23
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The school has grown as the local population has increased, and I can now give you some news about the lower school site, which is separated from the main site by a road.",
+          "start": 106.33,
+          "end": 119.11
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Planning permission has been granted for development of both sites.",
+          "start": 119.21,
+          "end": 124.28
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The lower school will move to new buildings that will be constructed on the main site.",
+          "start": 124.38,
+          "end": 130.76
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Developers will construct houses on the existing lower school site.",
+          "start": 130.86,
+          "end": 135.95,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Work on the new school buildings should start within the next few months.",
+          "start": 136.05,
+          "end": 141.27
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A more imminent change concerns the catering facilities and the canteen.",
+          "start": 141.37,
+          "end": 148.25
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The canteen is always very busy throughout the lunch period.",
+          "start": 148.35,
+          "end": 153.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, it's often full to capacity, because a lot of our pupils like the food that's on offer there, but there's only one serving point.",
+          "start": 153.27,
+          "end": 163.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So most pupils have to wait a considerable time to be served.",
+          "start": 163.66,
+          "end": 168.02,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is obviously unsatisfactory, as they may have hardly finished their lunch,",
+          "start": 168.12,
+          "end": 174.26
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "before afternoon lessons start. So we've had a new Food Hall built, and this will come into use next week.",
+          "start": 174.36,
+          "end": 183.37
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It'll have several serving areas, and I'll give you more details about those in a minute.",
+          "start": 183.47,
+          "end": 189.63
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "But one thing we ask you to do to help in the smooth running of the Food Hall,",
+          "start": 189.73,
+          "end": 194.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "is to discuss with your children each morning which type of food they want to eat that day, so they can go straight to the relevant serving point.",
+          "start": 194.97,
+          "end": 204.81,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There won't be any junk food, everything on offer will be healthy, and there's no change to the current system of paying for lunches by topping up your child's electronic payment card online.",
+          "start": 204.91,
+          "end": 218.36
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "You may be wondering what will happen to the old canteen.",
+          "start": 218.46,
+          "end": 223.07
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We'll still have tables and chairs in there, and pupils can eat food from the Food Hall or lunch they've brought from home.",
+          "start": 223.17,
+          "end": 231.47,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Eventually, we may use part of the canteen for storage, but first, we'll see how many pupils go in there at lunchtime.",
+          "start": 231.57,
+          "end": 240.68
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+          "start": 244.54,
+          "end": 249.98
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 16 to 20.",
+          "start": 275.58,
+          "end": 278.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "OK, back to the serving points in the Food Hall, which will all have side dishes, desserts, and drinks on sale, as well as main courses.",
+          "start": 282.52,
+          "end": 292.6
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One serving point we call World Adventures.",
+          "start": 292.7,
+          "end": 297.08
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This will serve a different country's cuisine each day, maybe Chinese one day.",
+          "start": 297.18,
+          "end": 304.12,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And Lebanese the next.",
+          "start": 304.22,
+          "end": 305.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The menus will be planned for a week at a time, so pupils will know what's going to be available, the whole of that week.",
+          "start": 305.84,
+          "end": 314.5
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Street Life is also international, with food from three particular cultures.",
+          "start": 314.6,
+          "end": 321.95
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We'll ask pupils to make suggestions, so perhaps sometimes there'll be food from Thailand,",
+          "start": 322.05,
+          "end": 329.11,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Ethiopia and Mexico, and then one of them will be replaced by Jamaican food for a week or two.",
+          "start": 329.21,
+          "end": 336.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The speedy Italian serving point will cater particularly for the many pupils who don't eat meat or fish.",
+          "start": 336.97,
+          "end": 346.33,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They can be sure that all the food served there is suitable for them.",
+          "start": 346.43,
+          "end": 351.65
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There'll be plenty of variety, so they shouldn't get bored with the food.",
+          "start": 351.75,
+          "end": 357.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "OK, that's all on the new Food Hall.",
+          "start": 357.32,
+          "end": 361.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Now after-school lessons.",
+          "start": 361.32,
+          "end": 363.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "These are very popular with pupils, particularly swimming.",
+          "start": 363.92,
+          "end": 368.67
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, there's a waiting list for lessons.",
+          "start": 368.77,
+          "end": 372.07
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Cycling is another favorite.",
+          "start": 372.17,
+          "end": 374.99
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And I'm delighted that dozens of pupils make use of the chance to learn to ride in off-road conditions.",
+          "start": 375.09,
+          "end": 381.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It means that more and more cycle to and from school every day.",
+          "start": 381.69,
+          "end": 386.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "As you know, we have a well-equipped performance center, and we're going to start drama classes in there too.",
+          "start": 386.69,
+          "end": 394.14,
+          "q_refs": [
+            19,
+            20
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Pupils will be able to join in just for fun.",
+          "start": 394.24,
+          "end": 397.74
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Or work up to taking part in a play.",
+          "start": 397.84,
+          "end": 400.7
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We hope to put on at least one a year.",
+          "start": 400.8,
+          "end": 403.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "We already teach a number of pupils to use the sound and lighting systems in the center, and a former pupil has given a magnificent grand piano to the school.",
+          "start": 403.92,
+          "end": 415.59
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "So a few pupils will be able to learn at the school, instead of going to the local college, as many of them do at the moment.",
+          "start": 415.69,
+          "end": 423.43,
+          "q_refs": [
+            19,
+            20
+          ]
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 427.19,
+          "end": 428.87
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 2.",
+          "start": 429.75,
+          "end": 433.51
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-15",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "Dartfield House school used to be",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a tourist information centre."
+                },
+                {
+                  "letter": "B",
+                  "text": "a private home."
+                },
+                {
+                  "letter": "C",
+                  "text": "a local council building."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "who turned it into offices."
+            },
+            {
+              "number": 12,
+              "text": "What is planned with regard to the lower school?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "All buildings on the main site will be improved."
+                },
+                {
+                  "letter": "B",
+                  "text": "The lower school site will be used for new homes."
+                },
+                {
+                  "letter": "C",
+                  "text": "Additional school buildings will be constructed on the lower school site."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Developers will construct houses on the existing lower school site."
+            },
+            {
+              "number": 13,
+              "text": "The catering has been changed because of",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "long queuing times."
+                },
+                {
+                  "letter": "B",
+                  "text": "changes to the school timetable."
+                },
+                {
+                  "letter": "C",
+                  "text": "dissatisfaction with the menus."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So most pupils have to wait a considerable time to be served."
+            },
+            {
+              "number": 14,
+              "text": "Parents are asked to",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "help their children to decide in advance which serving point to use."
+                },
+                {
+                  "letter": "B",
+                  "text": "make sure their children have enough money for food."
+                },
+                {
+                  "letter": "C",
+                  "text": "advise their children on healthy food to eat."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "is to discuss with your children each morning which type of food they want to eat that day, so they can go straight to the relevant serving point."
+            },
+            {
+              "number": 15,
+              "text": "What does the speaker say about the existing canteen?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Food will still be served there."
+                },
+                {
+                  "letter": "B",
+                  "text": "Only staff will have access to it."
+                },
+                {
+                  "letter": "C",
+                  "text": "Pupils can take their food into it."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We'll still have tables and chairs in there, and pupils can eat food from the Food Hall or lunch they've brought from home."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "matching_information",
+          "question_range": "16-18",
+          "instructions": "What comment does the speaker make about each of the following serving points in the Food Hall？\nComments\nChoose the correct letter, A–D, next to Questions 16–18.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "pupils help to plan menus"
+            },
+            {
+              "letter": "B",
+              "text": "only vegetarian food"
+            },
+            {
+              "letter": "C",
+              "text": "different food every week"
+            },
+            {
+              "letter": "D",
+              "text": "daily change in menu"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 16,
+              "text": "World Adventures",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "This will serve a different country's cuisine each day, maybe Chinese one day."
+            },
+            {
+              "number": 17,
+              "text": "Street Life",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We'll ask pupils to make suggestions, so perhaps sometimes there'll be food from Thailand,"
+            },
+            {
+              "number": 18,
+              "text": "Speedy Italian",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "The speedy Italian serving point will cater particularly for the many pupils who don't eat meat or fish."
+            }
+          ]
+        },
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "19-20",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 19,
+              "numbers": [
+                19,
+                20
+              ],
+              "text": "Which TWO optional after-school lessons are new?",
+              "answer": [
+                "B",
+                "C"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "swimming"
+                },
+                {
+                  "letter": "B",
+                  "text": "piano"
+                },
+                {
+                  "letter": "C",
+                  "text": "acting"
+                },
+                {
+                  "letter": "D",
+                  "text": "cycling"
+                },
+                {
+                  "letter": "E",
+                  "text": "theatre sound and lighting"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "As you know, we have a well-equipped performance center, and we're going to start drama classes in there too."
+            }
+          ],
+          "limit": 2
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-2-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t2l3.mp3",
+      "audio_duration": 416.021111,
+      "transcript": "Planning a Psychology Assignment on Sleep and Dreams\n\nANNOUNCER: Part 3, you will hear two psychology students called Luke and Susie discussing their assignment on sleep and dreams. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nSUSIE: So, Luke, for our next psychology assignment, we have to do something on sleep and dreams.\n\nLUKE: Right. I've just read an article suggesting why we tend to forget most of our dreams soon after we wake up. {{I mean most of my dreams aren't that interesting anyway, but what it said was that if we remembered everything, we might get mixed up about what actually happened.}}[[21]] And what we dreamed, so it's a sort of protection. I hadn't heard that idea before. I'd always assumed that it was just that we didn't have room in our memories for all that stuff.\n\nSUSIE: Me too. What do you think about the idea that our dreams may predict the future?\n\nLUKE: It's a belief that you get all over the world.\n\nSUSIE: Yeah, lots of people have a story of it happening to them. But the explanation I've read is that for each dream that comes true, we have thousands that don't. But we don't notice those, we don't even remember them. We just remember the ones where something in the real world, like a view or an action happens to trigger a dream memory.\n\nLUKE: Right. {{So it's just a coincidence really.}}[[22]]\n\nSUSIE: Hmm.\n\nLUKE: Something else I read about is what they call segmented sleeping. That's a theory that hundreds of years ago, people used to get up in the middle of the night, and have a chat or something to eat. Then go back to bed. So I tried it myself.\n\nSUSIE: Why?\n\nLUKE: Well, it's meant to make you more creative. I don't know why, but I gave it up after a week, it just didn't fit in with my lifestyle.\n\nSUSIE: But most preschool children have a short sleep in the day, don't they? There was an experiment some students did here last term. To see at what age kids should stop having naps, but they didn't really find an answer. {{They spent a lot of time working out the most appropriate methodology, but the results didn't seem to show any obvious patterns.}}[[23]]\n\nLUKE: Right. Anyway, let's think about our assignment. Last time, I had problems with the final stage. Where we had to describe and justify how successful we thought we'd been. I struggled a bit with the action plan too.\n\nSUSIE: {{I was OK with the planning, but I got marked down for the self assessment as well.}}[[24]] And I had big problems with the statistical stuff. That's where I really lost marks.\n\nLUKE: Right.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nSUSIE: So, shall we plan what we have to do for this assignment?\n\nLUKE: OK.\n\nSUSIE: First we have to decide on our research question. So, how about 'Is there a relationship between hours of sleep and number of dreams?'\n\nLUKE: OK, then we need to think about who we'll do the study on. About 12 people.\n\nSUSIE: Right. And shall we use other psychology students?\n\nLUKE: Let's use people from a different department. What about {{history}}[[25]]?\n\nSUSIE: Yes, they might have interesting dreams, or literature students.\n\nLUKE: I don't really know any.\n\nSUSIE: OK, forget that idea. Then we have to think about our methodology. So we could use observation, but that doesn't seem appropriate.\n\nLUKE: No, it needs to be self reporting, I think. And we could ask them to answer questions online.\n\nSUSIE: But in this case, {{paper}}[[26]] might be better, as they'll be doing it straight after they wake up, in fact, while they're still half-asleep.\n\nLUKE: Right. And we'll have to check the ethical guidelines for this sort of research.\n\nSUSIE: Mm, because our experiment involves {{humans}}[[27]], so there are special regulations.\n\nLUKE: Yes. I had a look at those for another assignment I did. There's a whole section on risk assessment, and another section on making sure they aren't put under any unnecessary {{stress}}[[28]].\n\nSUSIE: Let's hope they don't have any bad dreams.\n\nLUKE: Yeah.\n\nSUSIE: Then when we've collected all our data, we have to analyze it and calculate the correlation between our two variables. That's time sleeping and number of dreams, and then present our results visually in a {{graph}}[[29]].\n\nLUKE: Right, and the final thing is to think about our research and {{evaluate}}[[30]] it. So that seems quite straightforward.\n\nSUSIE: Yeah, so now let's get started...\n\nANNOUNCER: That is the end of part 3. You now have half a minute to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two psychology students called Luke and Susie discussing their assignment on sleep and dreams.",
+          "start": 0.25,
+          "end": 9.09
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 10.28,
+          "end": 14.12
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 45.03,
+          "end": 49.03
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "So, Luke, for our next psychology assignment, we have to do something on sleep and dreams.",
+          "start": 53.07,
+          "end": 59.15
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Right.",
+          "start": 59.25,
+          "end": 59.83
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I've just read an article suggesting why we tend to forget most of our dreams soon after we wake up.",
+          "start": 59.93,
+          "end": 66.87
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I mean most of my dreams aren't that interesting anyway, but what it said was that if we remembered everything, we might get mixed up about what actually happened.",
+          "start": 66.97,
+          "end": 77.52,
+          "q_refs": [
+            21
+          ]
+        },
+        {
+          "speaker": "LUKE",
+          "text": "And what we dreamed, so it's a sort of protection.",
+          "start": 77.62,
+          "end": 81.73
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I hadn't heard that idea before.",
+          "start": 81.83,
+          "end": 84.25
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I'd always assumed that it was just that we didn't have room in our memories for all that stuff.",
+          "start": 84.35,
+          "end": 89.69
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Me too.",
+          "start": 89.79,
+          "end": 90.65
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "What do you think about the idea that our dreams may predict the future?",
+          "start": 90.75,
+          "end": 95.52
+        },
+        {
+          "speaker": "LUKE",
+          "text": "It's a belief that you get all over the world.",
+          "start": 95.62,
+          "end": 98.44
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Yeah, lots of people have a story of it happening to them.",
+          "start": 98.54,
+          "end": 102.64
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "But the explanation I've read is that for each dream that comes true, we have thousands that don't.",
+          "start": 102.74,
+          "end": 109.67
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "But we don't notice those, we don't even remember them.",
+          "start": 109.77,
+          "end": 113.39
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "We just remember the ones where something in the real world, like a view or an action happens to trigger a dream memory.",
+          "start": 113.49,
+          "end": 121.88
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Right.",
+          "start": 121.98,
+          "end": 122.8
+        },
+        {
+          "speaker": "LUKE",
+          "text": "So it's just a coincidence really.",
+          "start": 122.9,
+          "end": 125.72,
+          "q_refs": [
+            22
+          ]
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Hmm.",
+          "start": 125.82,
+          "end": 126.28
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Something else I read about is what they call segmented sleeping.",
+          "start": 126.38,
+          "end": 131.03
+        },
+        {
+          "speaker": "LUKE",
+          "text": "That's a theory that hundreds of years ago, people used to get up in the middle of the night, and have a chat or something to eat.",
+          "start": 131.13,
+          "end": 138.95
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Then go back to bed.",
+          "start": 139.05,
+          "end": 140.48
+        },
+        {
+          "speaker": "LUKE",
+          "text": "So I tried it myself.",
+          "start": 140.58,
+          "end": 142.24
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Why?",
+          "start": 142.34,
+          "end": 143.2
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Well, it's meant to make you more creative.",
+          "start": 143.3,
+          "end": 146.0
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I don't know why, but I gave it up after a week,",
+          "start": 146.1,
+          "end": 149.44
+        },
+        {
+          "speaker": "LUKE",
+          "text": "it just didn't fit in with my lifestyle.",
+          "start": 149.54,
+          "end": 152.53
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "But most preschool children have a short sleep in the day, don't they?",
+          "start": 152.53,
+          "end": 157.39
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "There was an experiment some students did here last term.",
+          "start": 157.49,
+          "end": 161.35
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "To see at what age kids should stop having naps, but they didn't really find an answer.",
+          "start": 161.45,
+          "end": 167.13,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "They spent a lot of time working out the most appropriate methodology, but the results didn't seem to show any obvious patterns.",
+          "start": 167.23,
+          "end": 175.42,
+          "q_refs": [
+            23
+          ]
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Right.",
+          "start": 175.52,
+          "end": 175.9
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Anyway, let's think about our assignment.",
+          "start": 176.0,
+          "end": 179.26
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Last time, I had problems with the final stage.",
+          "start": 179.36,
+          "end": 182.78
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Where we had to describe and justify how successful we thought we'd been.",
+          "start": 182.88,
+          "end": 187.68
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I struggled a bit with the action plan too.",
+          "start": 187.78,
+          "end": 190.76
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "I was OK with the planning, but I got marked down for the self assessment as well.",
+          "start": 190.86,
+          "end": 196.28,
+          "q_refs": [
+            24
+          ]
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "And I had big problems with the statistical stuff.",
+          "start": 196.38,
+          "end": 199.99
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "That's where I really lost marks.",
+          "start": 200.09,
+          "end": 202.51
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Right.",
+          "start": 202.61,
+          "end": 203.11
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 207.19,
+          "end": 212.71
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 243.39,
+          "end": 246.91
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "So, shall we plan what we have to do for this assignment?",
+          "start": 250.85,
+          "end": 254.05
+        },
+        {
+          "speaker": "LUKE",
+          "text": "OK.",
+          "start": 254.15,
+          "end": 254.778
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "First we have to decide on our research question.",
+          "start": 254.778,
+          "end": 258.45
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "So, how about 'Is there a relationship between hours of sleep and number of dreams?'",
+          "start": 258.55,
+          "end": 267.15
+        },
+        {
+          "speaker": "LUKE",
+          "text": "OK, then we need to think about who we'll do the study on.",
+          "start": 267.25,
+          "end": 272.11
+        },
+        {
+          "speaker": "LUKE",
+          "text": "About 12 people.",
+          "start": 272.21,
+          "end": 274.325
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Right.",
+          "start": 274.325,
+          "end": 275.03
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "And shall we use other psychology students?",
+          "start": 275.13,
+          "end": 278.67
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Let's use people from a different department.",
+          "start": 278.77,
+          "end": 281.79
+        },
+        {
+          "speaker": "LUKE",
+          "text": "What about history?",
+          "start": 281.89,
+          "end": 283.8,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Yes, they might have interesting dreams, or literature students.",
+          "start": 283.9,
+          "end": 289.52
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I don't really know any.",
+          "start": 289.62,
+          "end": 291.2
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "OK, forget that idea.",
+          "start": 291.3,
+          "end": 293.12
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Then we have to think about our methodology.",
+          "start": 293.22,
+          "end": 296.84
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "So we could use observation, but that doesn't seem appropriate.",
+          "start": 296.94,
+          "end": 302.0
+        },
+        {
+          "speaker": "LUKE",
+          "text": "No, it needs to be self reporting, I think.",
+          "start": 302.1,
+          "end": 306.04
+        },
+        {
+          "speaker": "LUKE",
+          "text": "And we could ask them to answer questions online.",
+          "start": 306.14,
+          "end": 310.05
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "But in this case, paper might be better, as they'll be doing it straight after they wake up,",
+          "start": 310.05,
+          "end": 316.39,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "in fact, while they're still half-asleep.",
+          "start": 316.49,
+          "end": 319.951
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Right.",
+          "start": 319.951,
+          "end": 320.42
+        },
+        {
+          "speaker": "LUKE",
+          "text": "And we'll have to check the ethical guidelines for this sort of research.",
+          "start": 320.52,
+          "end": 325.02
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Mm, because our experiment involves humans, so there are special regulations.",
+          "start": 325.12,
+          "end": 331.42,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Yes.",
+          "start": 331.52,
+          "end": 332.18
+        },
+        {
+          "speaker": "LUKE",
+          "text": "I had a look at those for another assignment I did.",
+          "start": 332.28,
+          "end": 335.92
+        },
+        {
+          "speaker": "LUKE",
+          "text": "There's a whole section on risk assessment, and another section on making sure they aren't put under any unnecessary stress.",
+          "start": 336.02,
+          "end": 344.36,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Let's hope they don't have any bad dreams.",
+          "start": 344.46,
+          "end": 347.6
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Yeah.",
+          "start": 347.7,
+          "end": 348.193
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Then when we've collected all our data, we have to analyze it and calculate the correlation between our two variables.",
+          "start": 348.193,
+          "end": 358.06
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "That's time sleeping and number of dreams, and then present our results visually in a graph.",
+          "start": 358.16,
+          "end": 365.85,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "LUKE",
+          "text": "Right, and the final thing is to think about our research and evaluate it.",
+          "start": 365.95,
+          "end": 370.81,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "LUKE",
+          "text": "So that seems quite straightforward.",
+          "start": 370.91,
+          "end": 373.3
+        },
+        {
+          "speaker": "SUSIE",
+          "text": "Yeah, so now let's get started...",
+          "start": 373.4,
+          "end": 376.3
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 379.66,
+          "end": 381.34
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 3.",
+          "start": 382.22,
+          "end": 386.02
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g5",
+          "type": "mcq_single",
+          "question_range": "21-24",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "Luke read that one reason why we often forget dreams is that",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "our memories cannot cope with too much information."
+                },
+                {
+                  "letter": "B",
+                  "text": "we might otherwise be confused about what is real."
+                },
+                {
+                  "letter": "C",
+                  "text": "we do not think they are important."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I mean most of my dreams aren't that interesting anyway, but what it said was that if we remembered everything, we might get mixed up about what actually happened."
+            },
+            {
+              "number": 22,
+              "text": "What do Luke and Susie agree about dreams predicting the future?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It may just be due to chance."
+                },
+                {
+                  "letter": "B",
+                  "text": "It only happens with certain types of event."
+                },
+                {
+                  "letter": "C",
+                  "text": "It happens more often than some people think."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "So it's just a coincidence really."
+            },
+            {
+              "number": 23,
+              "text": "Susie says that a study on pre-school children having a short nap in the day",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "had controversial results."
+                },
+                {
+                  "letter": "B",
+                  "text": "used faulty research methodology."
+                },
+                {
+                  "letter": "C",
+                  "text": "failed to reach any clear conclusions."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "They spent a lot of time working out the most appropriate methodology, but the results didn't seem to show any obvious patterns."
+            },
+            {
+              "number": 24,
+              "text": "In their last assignment，both students had problems with",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "statistical analysis."
+                },
+                {
+                  "letter": "B",
+                  "text": "making an action plan."
+                },
+                {
+                  "letter": "C",
+                  "text": "self-assessment."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I was OK with the planning, but I got marked down for the self assessment as well."
+            }
+          ]
+        },
+        {
+          "group_id": "g6",
+          "type": "note_completion",
+          "question_range": "25-30",
+          "instructions": "Complete the flow-chart below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Assignment plan</h4>\n<div class=\"flowchart-box\">Is there a relationship between hours of sleep and number of dreams?</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Twelve students from the [[25]] department</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Self-reporting</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Answers on [[26]]</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Check ethical guidelines for working with [[27]]            Ensure that risk is assessed and [[28]] is kept to a minimum</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Analyse the resultsCalculate the correlation and make a [[29]]</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">[[30]] the research</div>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "",
+              "answer": "history",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "history"
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "paper",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "paper"
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "humans",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "people"
+              ],
+              "answer_location": "humans"
+            },
+            {
+              "number": 28,
+              "text": "",
+              "answer": "stress",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "stress"
+            },
+            {
+              "number": 29,
+              "text": "",
+              "answer": "graph",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "graph"
+            },
+            {
+              "number": 30,
+              "text": "",
+              "answer": "evaluate",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "evaluate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-2-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t2l4.mp3",
+      "audio_duration": 511.452494,
+      "transcript": "Health Benefits of Dance\n\nANNOUNCER: Part 4, you will hear a sport Science student giving a presentation on the health benefits of dance. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: Dancing is something that humans do when they want to have a good time. It's a universal response to music found in all cultures. But what's only been discovered recently, is that dancing not only makes us feel good, it's also extremely good for our health. Dancing, like other forms of exercise, releases hormones. Such as dopamine, which make us feel relaxed and happy, and it also reduces feelings of stress or anxiety. Dancing is also a sociable activity, which is another reason it makes us feel good. One study compared people's enjoyment of dancing at home, in front of a video. With dancing in a group in a studio. The people dancing in a group reported feeling happier, whereas those dancing alone did not. In another experiment, university researchers at York and Sheffield took a group of students and sent each of them into a lab where music was played for five minutes. Each had to choose from three options, to sit and listen quietly to the music, to cycle on an exercise bike while they listened. Or to get up and dance. All were given cognitive tasks to perform before and after. The result showed that those who chose to dance showed much more {{creativity}}[[31]]. When doing problem solving tasks. Doctor Lovatt, at the University of Hertfordshire, believes dance could be a very useful way to help people suffering from mental health problems. He thinks dance should be prescribed as {{therapy}}[[32]] to help people overcome issues such as depression. It's well established that dance is a good way of encouraging adolescent girls to take exercise, but what about older people? Studies have shown that there are enormous benefits for people in their 60s and beyond. One of the great things about dance is that there are no barriers to participation. Anyone can have a go, even those whose standard of {{fitness}}[[33]] is quite low. Dance can be especially beneficial for older adults who can't run or do more intense workouts, or for those who don't want to. One 2015 study found that even a gentle dance workout helps to promote a healthy heart. And there's plenty of evidence which suggests that dancing lowers the risk of falls. Which could result in a broken hip for example, by helping people to improve their {{balance}}[[34]]. There are some less obvious benefits of dance for older people too. One thing I hadn't realized before researching this topic was that dance isn't just a physical challenge. It also requires a lot of concentration, because you need to remember different steps and routines. For older people, this kind of activity is especially important. Because it forces their {{brain}}[[35]] to process things more quickly, and to retain more information. Current research also shows that dance promotes a general sense of well-being in older participants, which can last up to a week after a class. Participants report feeling less tired, and having greater {{motivation}}[[36]] to be more active, and do daily activities such as gardening. Or walking to the shops or a park. Ballroom or country dancing, both popular with older people, have to be done in groups. They require collaboration, and often involve touching a dance partner. All of which encourages interaction on the dance floor. This helps to develop new relationships, and can reduce older people's sense of {{isolation}}[[37]]. Which is a huge problem in many countries. I also looked at the benefits of Zumba. 15 million people in 180 countries now regularly take a Zumba class. An aerobic workout based on Latin American dance moves, John Porcari, a professor of exercise and sport science at the University of Wisconsin, analyzed a group of women who were Zumba regulars, and found that a class lasting 40 minutes burns about 370 {{calories}}[[38]]. This is similar to moderately intense exercises like step aerobics or kickboxing. A study in the American Journal of Health Behavior showed that when women with {{obesity}}[[39]] did Zumba three times a week for 16 weeks. They lost an average of 1.2 kilos, and lowered their percentage of body fat by 1%. More importantly, the women enjoyed the class so much. That they made it a {{habit}}[[40]], and continued to attend classes at least once a week, very unusual for an aerobic exercise program. Dance is never going to compete with high intensity workouts when it comes to physical fitness gains, but its popularity is likely to keep on rising. Because it's such a fun way to keep fit.\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear a sport Science student giving a presentation on the health benefits of dance.",
+          "start": 0.28,
+          "end": 7.4
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 8.6,
+          "end": 12.48
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 63.33,
+          "end": 67.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Dancing is something that humans do when they want to have a good time.",
+          "start": 71.03,
+          "end": 75.19
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's a universal response to music found in all cultures. But what's only been discovered recently,",
+          "start": 75.29,
+          "end": 82.63
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "is that dancing not only makes us feel good, it's also extremely good for our health.",
+          "start": 82.73,
+          "end": 89.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Dancing, like other forms of exercise, releases hormones.",
+          "start": 89.56,
+          "end": 94.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Such as dopamine, which make us feel relaxed and happy, and it also reduces feelings of stress or anxiety.",
+          "start": 95.08,
+          "end": 103.93
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Dancing is also a sociable activity, which is another reason it makes us feel good.",
+          "start": 104.03,
+          "end": 111.89
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One study compared people's enjoyment of dancing at home, in front of a video.",
+          "start": 111.99,
+          "end": 118.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "With dancing in a group in a studio.",
+          "start": 118.19,
+          "end": 121.26
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The people dancing in a group reported feeling happier, whereas those dancing alone did not.",
+          "start": 121.36,
+          "end": 128.78
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In another experiment, university researchers at York and Sheffield took a group of students and sent each of them into a lab where music was played for five minutes.",
+          "start": 128.88,
+          "end": 141.92
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Each had to choose from three options, to sit and listen quietly to the music, to cycle on an exercise bike while they listened.",
+          "start": 142.02,
+          "end": 152.97
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Or to get up and dance.",
+          "start": 153.07,
+          "end": 155.48
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "All were given cognitive tasks to perform before and after.",
+          "start": 155.58,
+          "end": 161.52
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The result showed that those who chose to dance showed much more creativity.",
+          "start": 161.62,
+          "end": 168.56,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "When doing problem solving tasks.",
+          "start": 168.66,
+          "end": 171.49,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Doctor Lovatt, at the University of Hertfordshire, believes dance could be a very useful way to help people suffering from mental health problems.",
+          "start": 171.59,
+          "end": 182.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "He thinks dance should be prescribed as therapy to help people overcome issues such as depression.",
+          "start": 183.08,
+          "end": 190.85,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's well established that dance is a good way of encouraging adolescent girls to take exercise, but what about older people?",
+          "start": 190.95,
+          "end": 205.14
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Studies have shown that there are enormous benefits for people in their 60s and beyond.",
+          "start": 205.24,
+          "end": 211.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One of the great things about dance is that there are no barriers to participation.",
+          "start": 211.5,
+          "end": 217.6
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Anyone can have a go, even those whose standard of fitness is quite low.",
+          "start": 217.7,
+          "end": 224.0,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Dance can be especially beneficial for older adults who can't run or do more intense workouts, or for those who don't want to.",
+          "start": 224.1,
+          "end": 235.35
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One 2015 study found that even a gentle dance workout helps to promote a healthy heart.",
+          "start": 235.45,
+          "end": 244.29
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And there's plenty of evidence which suggests that dancing lowers the risk of falls.",
+          "start": 244.39,
+          "end": 251.17,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Which could result in a broken hip for example, by helping people to improve their balance.",
+          "start": 251.27,
+          "end": 257.99,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "There are some less obvious benefits of dance for older people too.",
+          "start": 258.09,
+          "end": 264.43
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "One thing I hadn't realized before researching this topic was that dance isn't just a physical challenge.",
+          "start": 264.53,
+          "end": 272.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It also requires a lot of concentration, because you need to remember different steps and routines.",
+          "start": 272.97,
+          "end": 280.4
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "For older people, this kind of activity is especially important.",
+          "start": 280.5,
+          "end": 285.48,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Because it forces their brain to process things more quickly, and to retain more information.",
+          "start": 285.58,
+          "end": 292.83,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Current research also shows that dance promotes a general sense of well-being in older participants, which can last up to a week after a class.",
+          "start": 292.93,
+          "end": 305.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Participants report feeling less tired, and having greater motivation to be more active, and do daily activities such as gardening.",
+          "start": 305.56,
+          "end": 316.65,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Or walking to the shops or a park.",
+          "start": 316.75,
+          "end": 319.45
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Ballroom or country dancing, both popular with older people, have to be done in groups.",
+          "start": 319.55,
+          "end": 327.41
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They require collaboration, and often involve touching a dance partner.",
+          "start": 327.51,
+          "end": 333.13
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "All of which encourages interaction on the dance floor.",
+          "start": 333.23,
+          "end": 337.04
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This helps to develop new relationships, and can reduce older people's sense of isolation.",
+          "start": 337.14,
+          "end": 344.36,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Which is a huge problem in many countries.",
+          "start": 344.46,
+          "end": 347.69
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I also looked at the benefits of Zumba.",
+          "start": 347.79,
+          "end": 352.12
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "15 million people in 180 countries now regularly take a Zumba class.",
+          "start": 352.22,
+          "end": 359.36
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "An aerobic workout based on Latin American dance moves, John Porcari, a professor of exercise and sport science at the University of Wisconsin,",
+          "start": 359.46,
+          "end": 372.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "analyzed a group of women who were Zumba regulars, and found that a class lasting 40 minutes burns about 370 calories.",
+          "start": 372.27,
+          "end": 383.28,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is similar to moderately intense exercises like step aerobics or kickboxing.",
+          "start": 383.38,
+          "end": 391.0
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A study in the American Journal of Health Behavior showed that when women with obesity did Zumba three times a week for 16 weeks.",
+          "start": 391.1,
+          "end": 401.89,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They lost an average of 1.2 kilos, and lowered their percentage of body fat by 1%. More importantly, the women enjoyed the class so much.",
+          "start": 401.99,
+          "end": 414.69
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "That they made it a habit, and continued to attend classes at least once a week, very unusual for an aerobic exercise program.",
+          "start": 414.79,
+          "end": 425.81,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Dance is never going to compete with high intensity workouts when it comes to physical fitness gains, but its popularity is likely to keep on rising.",
+          "start": 425.91,
+          "end": 438.17
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Because it's such a fun way to keep fit.",
+          "start": 438.27,
+          "end": 441.46
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 445.25,
+          "end": 446.85
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 448.14,
+          "end": 451.45
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Health benefits of dance</h4>\n<p><strong>Recent findings:</strong></p>\n<ul>\n<li>All forms of dance produce various hormones associated with feelings of happiness.</li>\n<li>Dancing with others has a more positive impact than dancing alone.</li>\n<li>An experiment on university students suggested that dance increases [[31]].</li>\n<li>For those with mental illness, dance could be used as a form of [[32]].</li>\n</ul>\n<p><strong>Benefits of dance for older people:</strong></p>\n<ul>\n<li>accessible for people with low levels of [[33]].</li>\n<li>reduces the risk of heart disease</li>\n<li>better [[34]] reduces the risk of accidents</li>\n<li>improves [[35]] function by making it work faster</li>\n<li>improves participants' general well-being</li>\n<li>gives people more [[36]] to take exercise</li>\n<li>can lessen the feeling of [[37]], very common in older people</li>\n</ul>\n<p><strong>Benefits of Zumba:</strong></p>\n<ul>\n<li>A study at The University of Wisconsin showed that doing Zumba for 40 minutes uses up as many [[38]] as other quite intense forms of exercise.</li>\n<li>women suffering from [[39]] benefited from doing Zumba.Zumba became a [[40]] for the participants.            </li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "creativity",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "creativity"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "therapy",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "therapy"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "fitness",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "fitness"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "balance",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "balance"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "brain",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "brain"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "motivation",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "motivation"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "isolation",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "isolation"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "calories",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "calories"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "obesity",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "obesity"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "habit",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "habit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

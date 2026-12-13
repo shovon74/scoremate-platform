@@ -1,0 +1,2370 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 1",
+  "slug": "cambridge-ielts-16-academic-listening-test-1",
+  "category": "academic",
+  "source_book": "Cambridge IELTS 16",
+  "total_questions": 40,
+  "time_limit": 30,
+  "has_transcript": true,
+  "parts": [
+    {
+      "part_number": 1,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-1-part-1.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t1l1.mp3",
+      "audio_duration": 370.291338,
+      "transcript": "Children's Engineering Workshops\n\nANNOUNCER: Part 1. You will hear a man phoning to find out about some children's engineering workshops. First, you have some time to look at questions 1 to 3. Now listen carefully and answer questions 1 to 3.\n\nSARAH: Hello, children's engineering workshops.\n\nFATHER: Oh, hello. I wanted some information about the workshops in the school holidays.\n\nSARAH: Sure.\n\nFATHER: I have two daughters who are interested. The younger one's Lydia. She's 4. Do you take children as young as that?\n\nSARAH: Yes, our Tiny Engineers workshop is for 4 to 5 year olds.\n\nFATHER: What sorts of activities do they do?\n\nSARAH: All sorts. For example, they work together to design a special cover that goes round an {{egg}}[[1]], so that when it's inside, they can drop it from a height, and it doesn't break. Well, sometimes it does break, but that's part of the fun.\n\nFATHER: Right. And Lydia loves building things. Is there any opportunity for her to do that?\n\nSARAH: Well, they have a competition to see who can make the highest {{tower}}[[2]]. You'd be amazed how high they can go.\n\nFATHER: Right.\n\nSARAH: But they're learning all the time as well as having fun. For example, one thing they do is to design and build a {{car}}[[3]] that's attached to a balloon. And the force of the air in that actually powers the car, and makes it move along. They go really fast too.\n\nFATHER: OK, well, all this sounds perfect.\n\nANNOUNCER: Before you hear the rest of the conversation, you have some time to look at questions 4 to 10. Now listen and answer questions 4 to 10.\n\nFATHER: Now Carly, that's my older daughter, has just had her 7th birthday. So presumably she'd be in a different group.\n\nSARAH: Yes. She'd be in the Junior Engineers. That's for children from 6 to 8.\n\nFATHER: And do they do the same sorts of activities?\n\nSARAH: Some are the same. But a bit more advanced. So they work out how to build model vehicles, things like cars and trucks, but also how to construct {{animals}}[[4]] using the same sorts of material and technique. And then they learn how they can program them and make them move.\n\nFATHER: So they learn a bit of coding.\n\nSARAH: They do. They pick it up really quickly. We're there to help if they need it, but they learn from one another too.\n\nFATHER: Right. And do they have competitions too?\n\nSARAH: Yes, with the Junior Engineers, it's to use recycled materials like card and wood. To build a {{bridge}}[[5]], and the longest one gets a prize.\n\nFATHER: That sounds fun, I wouldn't mind doing that myself.\n\nSARAH: Then they have something a bit different. Which is to think up an idea for a 5 minute {{movie}}[[6]], and then film it using special animation software. You'd be amazed what they come up with.\n\nFATHER: And of course that's something they can put on their phone, and take home to show all their friends.\n\nSARAH: Exactly. And then they also build a robot in the shape of a human, and they {{decorate}}[[7]] it and program it so that it can move its arms and legs.\n\nFATHER: Perfect. So is it the same price as the tiny engineers?\n\nSARAH: It's just a bit more, £50 for the 5 weeks.\n\nFATHER: And are the classes on a Monday too?\n\nSARAH: They used to be, but we found it didn't give our staff enough time to clear up after the first workshop, so we moved them to {{Wednesdays}}[[8]]. The classes are held in the morning from 10 to 11.\n\nFATHER: OK, that's better for me actually. And what about the location? Where exactly are the workshops held?\n\nSARAH: They're in building 10A. There's a big sign on the door, you can't miss it. And that's in {{Fradstone}}[[9]] Industrial Estate.\n\nFATHER: Sorry?\n\nSARAH: Fradstone. That's FRADSTONE.\n\nFATHER: And that's in Grasford, isn't it?\n\nSARAH: Yes, up past the station.\n\nFATHER: And will I have any parking problems there?\n\nSARAH: {{No, there's always plenty available.}}[[10]] So would you like to enroll Lydia and Carly now?\n\nFATHER: OK.\n\nSARAH: So can I have your full name?\n\nANNOUNCER: That is the end of part 1. You now have half a minute to check your answers to part 1.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 1.",
+          "start": 0.33,
+          "end": 0.97
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You will hear a man phoning to find out about some children's engineering workshops.",
+          "start": 2.52,
+          "end": 7.67
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 1 to 3.",
+          "start": 9.02,
+          "end": 12.78
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 1 to 3.",
+          "start": 28.04,
+          "end": 31.96
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Hello, children's engineering workshops.",
+          "start": 35.74,
+          "end": 37.82
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Oh, hello.",
+          "start": 37.92,
+          "end": 38.9
+        },
+        {
+          "speaker": "FATHER",
+          "text": "I wanted some information about the workshops in the school holidays.",
+          "start": 39.0,
+          "end": 43.5
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Sure.",
+          "start": 43.6,
+          "end": 44.38
+        },
+        {
+          "speaker": "FATHER",
+          "text": "I have two daughters who are interested.",
+          "start": 44.48,
+          "end": 46.86
+        },
+        {
+          "speaker": "FATHER",
+          "text": "The younger one's Lydia.",
+          "start": 46.96,
+          "end": 49.26
+        },
+        {
+          "speaker": "FATHER",
+          "text": "She's 4.",
+          "start": 49.36,
+          "end": 50.06
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Do you take children as young as that?",
+          "start": 50.16,
+          "end": 52.66
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Yes, our Tiny Engineers workshop is for 4 to 5 year olds.",
+          "start": 52.76,
+          "end": 58.42
+        },
+        {
+          "speaker": "FATHER",
+          "text": "What sorts of activities do they do?",
+          "start": 58.52,
+          "end": 60.93
+        },
+        {
+          "speaker": "SARAH",
+          "text": "All sorts.",
+          "start": 61.03,
+          "end": 62.09
+        },
+        {
+          "speaker": "SARAH",
+          "text": "For example, they work together to design a special cover that goes round an egg, so that when it's inside, they can drop it from a height, and it doesn't break.",
+          "start": 62.19,
+          "end": 73.13,
+          "q_refs": [
+            1
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Well, sometimes it does break, but that's part of the fun.",
+          "start": 73.23,
+          "end": 77.35
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Right.",
+          "start": 77.45,
+          "end": 78.19
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And Lydia loves building things.",
+          "start": 78.29,
+          "end": 80.99
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Is there any opportunity for her to do that?",
+          "start": 81.09,
+          "end": 84.67
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Well, they have a competition to see who can make the highest tower.",
+          "start": 84.77,
+          "end": 89.43,
+          "q_refs": [
+            2
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "You'd be amazed how high they can go.",
+          "start": 89.53,
+          "end": 92.51
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Right.",
+          "start": 92.61,
+          "end": 93.07
+        },
+        {
+          "speaker": "SARAH",
+          "text": "But they're learning all the time as well as having fun.",
+          "start": 93.17,
+          "end": 97.09
+        },
+        {
+          "speaker": "SARAH",
+          "text": "For example, one thing they do is to design and build a car that's attached to a balloon.",
+          "start": 97.19,
+          "end": 103.73,
+          "q_refs": [
+            3
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "And the force of the air in that actually powers the car, and makes it move along.",
+          "start": 103.83,
+          "end": 109.27
+        },
+        {
+          "speaker": "SARAH",
+          "text": "They go really fast too.",
+          "start": 109.37,
+          "end": 111.71
+        },
+        {
+          "speaker": "FATHER",
+          "text": "OK, well, all this sounds perfect.",
+          "start": 111.81,
+          "end": 114.95
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 4 to 10.",
+          "start": 119.35,
+          "end": 125.27
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 4 to 10.",
+          "start": 155.99,
+          "end": 158.91
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Now Carly, that's my older daughter, has just had her 7th birthday.",
+          "start": 162.26,
+          "end": 167.82
+        },
+        {
+          "speaker": "FATHER",
+          "text": "So presumably she'd be in a different group.",
+          "start": 167.92,
+          "end": 171.06
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Yes.",
+          "start": 171.16,
+          "end": 171.82
+        },
+        {
+          "speaker": "SARAH",
+          "text": "She'd be in the Junior Engineers.",
+          "start": 171.92,
+          "end": 174.62
+        },
+        {
+          "speaker": "SARAH",
+          "text": "That's for children from 6 to 8.",
+          "start": 174.72,
+          "end": 177.58
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And do they do the same sorts of activities?",
+          "start": 177.68,
+          "end": 180.66
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Some are the same.",
+          "start": 180.76,
+          "end": 182.1
+        },
+        {
+          "speaker": "SARAH",
+          "text": "But a bit more advanced.",
+          "start": 182.2,
+          "end": 183.96
+        },
+        {
+          "speaker": "SARAH",
+          "text": "So they work out how to build model vehicles, things like cars and trucks, but also how to construct animals using the same sorts of material and technique.",
+          "start": 184.06,
+          "end": 196.72,
+          "q_refs": [
+            4
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "And then they learn how they can program them and make them move.",
+          "start": 196.82,
+          "end": 201.15
+        },
+        {
+          "speaker": "FATHER",
+          "text": "So they learn a bit of coding.",
+          "start": 201.25,
+          "end": 203.59
+        },
+        {
+          "speaker": "SARAH",
+          "text": "They do.",
+          "start": 203.69,
+          "end": 204.35
+        },
+        {
+          "speaker": "SARAH",
+          "text": "They pick it up really quickly.",
+          "start": 204.45,
+          "end": 206.23
+        },
+        {
+          "speaker": "SARAH",
+          "text": "We're there to help if they need it, but they learn from one another too.",
+          "start": 206.33,
+          "end": 211.45
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Right.",
+          "start": 211.55,
+          "end": 212.09
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And do they have competitions too?",
+          "start": 212.19,
+          "end": 215.33
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Yes, with the Junior Engineers, it's to use recycled materials like card and wood.",
+          "start": 215.43,
+          "end": 221.93,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "To build a bridge, and the longest one gets a prize.",
+          "start": 222.03,
+          "end": 226.12,
+          "q_refs": [
+            5
+          ]
+        },
+        {
+          "speaker": "FATHER",
+          "text": "That sounds fun, I wouldn't mind doing that myself.",
+          "start": 226.22,
+          "end": 229.56
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Then they have something a bit different.",
+          "start": 229.66,
+          "end": 232.24
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Which is to think up an idea for a 5 minute movie, and then film it using special animation software.",
+          "start": 232.34,
+          "end": 240.8,
+          "q_refs": [
+            6
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "You'd be amazed what they come up with.",
+          "start": 240.9,
+          "end": 243.612
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And of course that's something they can put on their phone,",
+          "start": 243.612,
+          "end": 246.6
+        },
+        {
+          "speaker": "FATHER",
+          "text": "and take home to show all their friends.",
+          "start": 246.7,
+          "end": 248.91
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Exactly.",
+          "start": 249.01,
+          "end": 249.91
+        },
+        {
+          "speaker": "SARAH",
+          "text": "And then they also build a robot in the shape of a human, and they decorate it and program it so that it can move its arms and legs.",
+          "start": 250.01,
+          "end": 259.75,
+          "q_refs": [
+            7
+          ]
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Perfect.",
+          "start": 259.85,
+          "end": 260.51
+        },
+        {
+          "speaker": "FATHER",
+          "text": "So is it the same price as the tiny engineers?",
+          "start": 260.61,
+          "end": 264.71
+        },
+        {
+          "speaker": "SARAH",
+          "text": "It's just a bit more, £50 for the 5 weeks.",
+          "start": 264.81,
+          "end": 268.79
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And are the classes on a Monday too?",
+          "start": 268.89,
+          "end": 271.39
+        },
+        {
+          "speaker": "SARAH",
+          "text": "They used to be, but we found it didn't give our staff enough time to clear up after the first workshop, so we moved them to Wednesdays.",
+          "start": 271.49,
+          "end": 280.81,
+          "q_refs": [
+            8
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "The classes are held in the morning from 10 to 11.",
+          "start": 280.91,
+          "end": 284.95
+        },
+        {
+          "speaker": "FATHER",
+          "text": "OK, that's better for me actually.",
+          "start": 285.05,
+          "end": 288.19
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And what about the location?",
+          "start": 288.29,
+          "end": 290.31
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Where exactly are the workshops held?",
+          "start": 290.41,
+          "end": 292.75
+        },
+        {
+          "speaker": "SARAH",
+          "text": "They're in building 10A.",
+          "start": 292.85,
+          "end": 295.09
+        },
+        {
+          "speaker": "SARAH",
+          "text": "There's a big sign on the door, you can't miss it.",
+          "start": 295.19,
+          "end": 298.57
+        },
+        {
+          "speaker": "SARAH",
+          "text": "And that's in Fradstone Industrial Estate.",
+          "start": 298.67,
+          "end": 301.09,
+          "q_refs": [
+            9
+          ]
+        },
+        {
+          "speaker": "FATHER",
+          "text": "Sorry?",
+          "start": 301.19,
+          "end": 302.75
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Fradstone.",
+          "start": 302.75,
+          "end": 303.49
+        },
+        {
+          "speaker": "SARAH",
+          "text": "That's FRADSTONE.",
+          "start": 303.59,
+          "end": 312.61
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And that's in Grasford, isn't it?",
+          "start": 312.71,
+          "end": 315.89
+        },
+        {
+          "speaker": "SARAH",
+          "text": "Yes, up past the station.",
+          "start": 315.99,
+          "end": 317.69
+        },
+        {
+          "speaker": "FATHER",
+          "text": "And will I have any parking problems there?",
+          "start": 317.79,
+          "end": 320.81
+        },
+        {
+          "speaker": "SARAH",
+          "text": "No, there's always plenty available.",
+          "start": 320.91,
+          "end": 323.42,
+          "q_refs": [
+            10
+          ]
+        },
+        {
+          "speaker": "SARAH",
+          "text": "So would you like to enroll Lydia and Carly now?",
+          "start": 323.52,
+          "end": 327.14
+        },
+        {
+          "speaker": "FATHER",
+          "text": "OK.",
+          "start": 327.24,
+          "end": 327.617
+        },
+        {
+          "speaker": "SARAH",
+          "text": "So can I have your full name?",
+          "start": 327.617,
+          "end": 330.26
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 1.",
+          "start": 334.34,
+          "end": 335.89
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 1.",
+          "start": 336.65,
+          "end": 340.29
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "1-10",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "context_html": "<h4>Children's Engineering Workshops</h4>\n<p><strong>Tiny Engineers (ages 4-5)</strong></p>\n<ul>\n<li>Create a cover for an [[1]] so they can drop it from a height without breaking it.Take part in a competition to build the tallest [[2]].                            Make a [[3]] powered by a balloon.                                                </li>\n</ul>\n<p><strong>Junior Engineers (ages 6-8)</strong></p>\n<ul>\n<li>Build model cars, trucks and [[4]] and learn how to program them so they can move.Take part in a competition to build the longest [[5]] using card and wood.        Create a short [[6]] with special software.                                       Build, [[7]] and program a humanoid robot.                                        </li>\n<li>Cost for a five-week block: £50</li>\n<li>Held on [[8]] from 10 am to 11 am</li>\n</ul>\n<p><strong>Location</strong></p>\n<ul>\n<li>Building 10A, [[9]] Industrial Estate, Grasford</li>\n<li>Plenty of [[10]] is available.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "",
+              "answer": "egg",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "egg"
+            },
+            {
+              "number": 2,
+              "text": "",
+              "answer": "tower",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "tower"
+            },
+            {
+              "number": 3,
+              "text": "",
+              "answer": "car",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "car"
+            },
+            {
+              "number": 4,
+              "text": "",
+              "answer": "animals",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "animals"
+            },
+            {
+              "number": 5,
+              "text": "",
+              "answer": "bridge",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "bridge"
+            },
+            {
+              "number": 6,
+              "text": "",
+              "answer": "movie",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "film"
+              ],
+              "answer_location": "movie"
+            },
+            {
+              "number": 7,
+              "text": "",
+              "answer": "decorate",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "decorate"
+            },
+            {
+              "number": 8,
+              "text": "",
+              "answer": "Wednesdays",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Wednesdays"
+            },
+            {
+              "number": 9,
+              "text": "",
+              "answer": "Fradstone",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Fradstone"
+            },
+            {
+              "number": 10,
+              "text": "",
+              "answer": "parking",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "No, there's always plenty available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-1-part-2.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t1l2.mp3",
+      "audio_duration": 416.661678,
+      "transcript": "Stevenson's Metal Goods Company and Work Experience Program\n\nANNOUNCER: Part 2, you will hear the Managing Director of a company called Stevenson's welcoming a group of work experience students. First you have some time to look at questions 11 to 14. Now listen carefully and answer questions 11 to 14.\n\nJULIA SIMMONS: Good morning everyone, and welcome to Stevenson's, one of the country's major manufacturers of metal goods. Thank you for choosing us for your two weeks of work experience. My name is Julia Simmons, and since the beginning of this year, I've been the managing director. Stevenson's is quite an old company. Like me, the founder Ronald Stevenson went into the steel industry when he left school. That was in 1923. {{He set up this company when he finished his apprenticeship, in 1926, although he actually started making plans two years earlier, in 1924. He was a very determined young man!}}[[11]] Stevenson's long-term plan was to manufacture components for the machine tools industry, although in fact that never came about, and for the automotive industry, that is, cars and lorries. However, there was a delay of five years before that happened. Because shortly before the company went into production, Stevenson was given the opportunity to make goods for hospitals. {{And other players in the health care industry, so that's what we did for the first five years.}}[[12]] Over the years, we've expanded the premises considerably. {{We were lucky that the site is big enough, so moving to a new location has never been necessary.}}[[13]] However, the layout is far from ideal for modern machinery and production methods, so we intend to carry out major refurbishment of this site over the next five years. I'd better give you some idea of what you'll be doing during your two weeks with us, so you know what to expect. {{Most mornings you'll have a presentation from one of the managers.}}[[14]] To learn about their department, starting this morning with research and development. And you'll all spend some time in each department, observing what's going on and talking to people, as long as you don't stop them from doing their work altogether! In the past, a teacher from your school has come in at the end of each week to find out how the group were getting on. But your school isn't able to arrange that this year.\n\nANNOUNCER: Before you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\n\nJULIA SIMMONS: OK, now I'll briefly help you to orientate yourselves around the site. As you can see, we're in the reception area, which we try to make attractive and welcoming to visitors. There's a corridor running left from here, and if you go along that, the door facing you at the end is the entrance to the coffee room. This looks out onto the main road on one side, and some trees on the other. {{And that'll be where you meet each morning.}}[[15]] The factory is the very big room on the far side of the site. Next to it is the warehouse, which can be accessed by lorries going up the road to the turning area at the end. {{You can get to the warehouse by crossing to the far side of the courtyard, and then the door is on your right.}}[[16]] Somewhere you'll be keen to find is the staff canteen. {{This is right next to reception.}}[[17]] I can confidently say that the food's very good, but the view isn't. The windows on one side look onto a corridor and courtyard. Which aren't very attractive at all, and on the other onto the access road, which isn't much better. You'll be using the meeting room quite often, and you'll find it by walking along the corridor to the left of the courtyard, and continuing along it to the end. {{The meeting room is the last one on the right, and I'm afraid there's no natural daylight in the room.}}[[18]] Then you'll need to know where some of the offices are. The human resources department is at the front of this building, so you head to the left along the corridor from reception. {{And it's the second room you come to, it looks out onto the main road.}}[[19]] And finally the board room where you'll be meeting sometimes. That has quite a pleasant view, as it looks out onto the trees. Go along the corridor past the courtyard, right to the end. The boardroom is on the left. {{Next to the factory.}}[[20]] OK, now are there any questions before we...\n\nANNOUNCER: That is the end of part 2. You now have half a minute to check your answers to part 2.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 2, you will hear the Managing Director of a company called Stevenson's welcoming a group of work experience students.",
+          "start": 0.24,
+          "end": 8.4
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First you have some time to look at questions 11 to 14.",
+          "start": 9.88,
+          "end": 13.44
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 11 to 14.",
+          "start": 44.05,
+          "end": 48.01
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Good morning everyone, and welcome to Stevenson's, one of the country's major manufacturers of metal goods.",
+          "start": 51.71,
+          "end": 57.79
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Thank you for choosing us for your two weeks of work experience.",
+          "start": 57.89,
+          "end": 61.43
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "My name is Julia Simmons, and since the beginning of this year, I've been the managing director.",
+          "start": 61.53,
+          "end": 68.42
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Stevenson's is quite an old company.",
+          "start": 68.52,
+          "end": 72.17
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Like me, the founder Ronald Stevenson went into the steel industry when he left school.",
+          "start": 72.27,
+          "end": 78.57
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "That was in 1923.",
+          "start": 78.67,
+          "end": 80.17
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "He set up this company when he finished his apprenticeship, in 1926, although he actually started making plans two years earlier, in 1924. He was a very determined young man!",
+          "start": 80.27,
+          "end": 94.99,
+          "q_refs": [
+            11
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Stevenson's long-term plan was to manufacture components for the machine tools industry, although in fact that never came about, and for the automotive industry, that is, cars and lorries.",
+          "start": 95.09,
+          "end": 108.79
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "However, there was a delay of five years before that happened.",
+          "start": 108.89,
+          "end": 113.43
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Because shortly before the company went into production, Stevenson was given the opportunity to make goods for hospitals.",
+          "start": 113.53,
+          "end": 121.75,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "And other players in the health care industry, so that's what we did for the first five years.",
+          "start": 121.85,
+          "end": 127.89,
+          "q_refs": [
+            12
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Over the years, we've expanded the premises considerably.",
+          "start": 127.99,
+          "end": 133.4
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "We were lucky that the site is big enough, so moving to a new location has never been necessary.",
+          "start": 133.5,
+          "end": 139.8,
+          "q_refs": [
+            13
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "However, the layout is far from ideal for modern machinery and production methods, so we intend to carry out major refurbishment of this site over the next five years.",
+          "start": 139.9,
+          "end": 152.11
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "I'd better give you some idea of what you'll be doing during your two weeks with us, so you know what to expect.",
+          "start": 152.21,
+          "end": 160.8
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Most mornings you'll have a presentation from one of the managers.",
+          "start": 160.9,
+          "end": 165.44,
+          "q_refs": [
+            14
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "To learn about their department, starting this morning with research and development.",
+          "start": 165.54,
+          "end": 171.87
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "And you'll all spend some time in each department, observing what's going on and talking to people,",
+          "start": 171.97,
+          "end": 178.79
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "as long as you don't stop them from doing their work altogether! In the past, a teacher from your school has come in at the end of each week to find out how the group were getting on.",
+          "start": 178.89,
+          "end": 191.0
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "But your school isn't able to arrange that this year.",
+          "start": 191.1,
+          "end": 194.58
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+          "start": 198.41,
+          "end": 203.81
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 15 to 20.",
+          "start": 234.53,
+          "end": 237.77
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "OK, now I'll briefly help you to orientate yourselves around the site.",
+          "start": 241.62,
+          "end": 246.58
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "As you can see, we're in the reception area, which we try to make attractive and welcoming to visitors.",
+          "start": 246.68,
+          "end": 253.98
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "There's a corridor running left from here, and if you go along that, the door facing you at the end is the entrance to the coffee room.",
+          "start": 254.08,
+          "end": 263.56,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "This looks out onto the main road on one side, and some trees on the other.",
+          "start": 263.66,
+          "end": 268.64
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "And that'll be where you meet each morning.",
+          "start": 268.74,
+          "end": 271.67,
+          "q_refs": [
+            15
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "The factory is the very big room on the far side of the site.",
+          "start": 271.77,
+          "end": 277.44
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Next to it is the warehouse, which can be accessed by lorries going up the road to the turning area at the end.",
+          "start": 277.54,
+          "end": 285.24,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "You can get to the warehouse by crossing to the far side of the courtyard, and then the door is on your right.",
+          "start": 285.34,
+          "end": 292.53,
+          "q_refs": [
+            16
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Somewhere you'll be keen to find is the staff canteen.",
+          "start": 292.63,
+          "end": 297.09
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "This is right next to reception.",
+          "start": 297.19,
+          "end": 299.56,
+          "q_refs": [
+            17
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "I can confidently say that the food's very good, but the view isn't.",
+          "start": 299.66,
+          "end": 305.28
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "The windows on one side look onto a corridor and courtyard.",
+          "start": 305.38,
+          "end": 309.08
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Which aren't very attractive at all, and on the other onto the access road, which isn't much better.",
+          "start": 309.18,
+          "end": 316.34
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "You'll be using the meeting room quite often, and you'll find it by walking along the corridor to the left of the courtyard, and continuing along it to the end.",
+          "start": 316.44,
+          "end": 329.22,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "The meeting room is the last one on the right, and I'm afraid there's no natural daylight in the room.",
+          "start": 329.32,
+          "end": 336.96,
+          "q_refs": [
+            18
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Then you'll need to know where some of the offices are.",
+          "start": 337.06,
+          "end": 341.58
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "The human resources department is at the front of this building, so you head to the left along the corridor from reception.",
+          "start": 341.68,
+          "end": 349.66,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "And it's the second room you come to, it looks out onto the main road.",
+          "start": 349.76,
+          "end": 355.0,
+          "q_refs": [
+            19
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "And finally the board room where you'll be meeting sometimes.",
+          "start": 355.1,
+          "end": 359.76
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "That has quite a pleasant view, as it looks out onto the trees.",
+          "start": 359.86,
+          "end": 364.17
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Go along the corridor past the courtyard, right to the end.",
+          "start": 364.27,
+          "end": 368.69,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "The boardroom is on the left.",
+          "start": 368.79,
+          "end": 370.85,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "Next to the factory.",
+          "start": 370.95,
+          "end": 372.39,
+          "q_refs": [
+            20
+          ]
+        },
+        {
+          "speaker": "JULIA SIMMONS",
+          "text": "OK, now are there any questions before we...",
+          "start": 372.49,
+          "end": 376.71
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 2.",
+          "start": 380.34,
+          "end": 382.06
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 2.",
+          "start": 382.94,
+          "end": 386.66
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "11-14",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 11,
+              "text": "Stevenson's was founded in",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "1923."
+                },
+                {
+                  "letter": "B",
+                  "text": "1924."
+                },
+                {
+                  "letter": "C",
+                  "text": "1926."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "He set up this company when he finished his apprenticeship, in 1926, although he actually started making plans two years earlier, in 1924. He was a very determined young man!"
+            },
+            {
+              "number": 12,
+              "text": "Originally, Stevenson's manufactured goods for",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the healthcare industry."
+                },
+                {
+                  "letter": "B",
+                  "text": "the automotive industry."
+                },
+                {
+                  "letter": "C",
+                  "text": "the machine tools industry."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "And other players in the health care industry, so that's what we did for the first five years."
+            },
+            {
+              "number": 13,
+              "text": "What does the speaker say about the company premises?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "The company has recently moved."
+                },
+                {
+                  "letter": "B",
+                  "text": "The company has no plans to move."
+                },
+                {
+                  "letter": "C",
+                  "text": "The company is going to move shortly."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "We were lucky that the site is big enough, so moving to a new location has never been necessary."
+            },
+            {
+              "number": 14,
+              "text": "The programme for the work experience group includes",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "time to do research."
+                },
+                {
+                  "letter": "B",
+                  "text": "meetings with a teacher."
+                },
+                {
+                  "letter": "C",
+                  "text": "talks by staff."
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Most mornings you'll have a presentation from one of the managers."
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "map_labelling",
+          "question_range": "15-20",
+          "instructions": "Label the map below.\nPlan of Stevenson's site\nChoose the correct letter, A–J, next to Questions 15–20.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "option_range": [
+            "A",
+            "J"
+          ],
+          "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a16t1l2.jpg",
+          "questions": [
+            {
+              "number": 15,
+              "text": "coffee room",
+              "answer": "H",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "And that'll be where you meet each morning."
+            },
+            {
+              "number": 16,
+              "text": "warehouse",
+              "answer": "C",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "You can get to the warehouse by crossing to the far side of the courtyard, and then the door is on your right."
+            },
+            {
+              "number": 17,
+              "text": "staff canteen",
+              "answer": "G",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "This is right next to reception."
+            },
+            {
+              "number": 18,
+              "text": "meeting room",
+              "answer": "B",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "The meeting room is the last one on the right, and I'm afraid there's no natural daylight in the room."
+            },
+            {
+              "number": 19,
+              "text": "human resources",
+              "answer": "I",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "And it's the second room you come to, it looks out onto the main road."
+            },
+            {
+              "number": 20,
+              "text": "boardroom",
+              "answer": "A",
+              "acceptable_answers": [],
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "Next to the factory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-1-part-3.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t1l3.mp3",
+      "audio_duration": 401.19195,
+      "transcript": "Discussing an Art Project on Birds\n\nANNOUNCER: Part 3, you will hear two students called Jess and Tom discussing their art projects. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\n\nJESS: How are you getting on with your art project, Tom?\n\nTOM: OK, like they gave us the theme of birds to base our project on, and I'm not really all that interested in wildlife. But I'm starting to get into it. I've pretty well finished the introductory stage.\n\nJESS: So have I. {{When they gave us all those handouts with details of books and websites to look at, I was really put off.}}[[21]] {{But the more I read, the more interested I got.}}[[22]]\n\nTOM: Hmm. Me too. I found I could research so many different aspects of birds in art - color, movement, texture. So I was looking forward to the bird park visit.\n\nJESS: What a letdown. It poured with rain, and we hardly saw a single bird. Much less use than the trip to the Natural History Museum.\n\nTOM: Yeah. I liked all the stuff about evolution there. The workshop sessions with Dr Fletcher were good too, especially the brainstorming sessions.\n\nJESS: Oh. I missed those because I was ill. I wish we could have seen the projects last year's students did.\n\nTOM: Hmm. I suppose they want us to do our own thing, not copy.\n\nJESS: Have you drafted your proposal yet?\n\nTOM: Yes, but I haven't handed it in. I need to amend some parts. {{I've realized the notes from my research are almost all just descriptions.}}[[23]] {{I haven't actually evaluated anything, so I'll have to fix that.}}[[24]]\n\nJESS: Oh, I didn't know we had to do that. I'll have to look at that too. Did you do a timeline for the project?\n\nTOM: Yes, and a mind map.\n\nJESS: Yeah, so did I. I quite enjoyed that. But it was hard having to explain the basis for my decisions in my action plan.\n\nTOM: What?\n\nJESS: You know, give a rationale.\n\nTOM: I didn't realize we had to do that. OK, I can add it now, and I've done the video diary presentation, and worked out what I want my outcome to be in the project.\n\nJESS: Someone told me it's best not to be too precise about your actual outcome at this stage, so you have more scope to explore your ideas later on. So I'm going to go back to my proposal to make it a bit more vague.\n\nTOM: Really? OK, I'll change that too then.\n\nANNOUNCER: Before you hear the rest of the discussion, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\n\nTOM: One part of the project I'm unsure about is where we choose some paintings of birds, and say what they mean to us. Like, I chose a painting of a falcon by Landseer. I like it because the bird's standing there with his head turned to one side, but he seems to be staring straight at you. But I can't just say it's a bit scary, can I?\n\nJESS: {{Hmm. You could talk about the possible danger suggested by the bird's look.}}[[25]]\n\nTOM: Oh, OK.\n\nJESS: There's a picture of a fish hawk by Audubon I like. It's swooping over the water with a fish in its talons, and with great black wings which take up most of the picture.\n\nTOM: So you could discuss it in relation to predators and food chains.\n\nJESS: {{Well, actually, I think I'll concentrate on the impression of rapid motion it gives.}}[[26]]\n\nTOM: Right.\n\nJESS: Do you know that picture of a kingfisher by van Gosh? It's perching on a reed growing near a stream.\n\nTOM: Yes, it's got these beautiful blue and red and black shades.\n\nJESS: Hmm. I've actually chosen it because I saw a real kingfisher once, when I was little. {{I was out walking with my grandfather, and I've never forgotten it.}}[[27]]\n\nTOM: Oh, so we can use a personal link?\n\nJESS: Sure.\n\nTOM: OK. There's a portrait called William Wells. I can't remember the artist, but it's a middle aged man who's just shot a bird, and his expression, and the way he's holding the bird in his hand, suggests he's not sure about what he's done. {{To me, it's about how ambiguous people are in the way they exploit the natural world.}}[[28]]\n\nJESS: Interesting. There's Gauguin's picture Vairumati. He did it in Tahiti. It's a woman with a White Bird behind her that is eating a lizard, and what I'm interested in is what idea this bird refers to. {{Apparently, it's a reference to the never ending cycle of existence.}}[[29]]\n\nTOM: Wow. I chose a portrait of a little boy, Giovanni de Medici. He's holding a tiny bird in one fist. {{I like the way he's holding it carefully, so he doesn't hurt it.}}[[30]]\n\nJESS: Uh. Right.\n\nANNOUNCER: That is the end of part 3. You now have half a minute to check your answers to part 3.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 3, you will hear two students called Jess and Tom discussing their art projects.",
+          "start": 0.25,
+          "end": 6.89
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 21 to 24.",
+          "start": 8.05,
+          "end": 12.01
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 21 to 24.",
+          "start": 32.78,
+          "end": 37.687
+        },
+        {
+          "speaker": "JESS",
+          "text": "How are you getting on with your art project, Tom?",
+          "start": 37.687,
+          "end": 43.14
+        },
+        {
+          "speaker": "TOM",
+          "text": "OK, like they gave us the theme of birds to base our project on, and I'm not really all that interested in wildlife.",
+          "start": 43.24,
+          "end": 51.54
+        },
+        {
+          "speaker": "TOM",
+          "text": "But I'm starting to get into it.",
+          "start": 51.64,
+          "end": 53.89
+        },
+        {
+          "speaker": "TOM",
+          "text": "I've pretty well finished the introductory stage.",
+          "start": 53.99,
+          "end": 56.57
+        },
+        {
+          "speaker": "JESS",
+          "text": "So have I.",
+          "start": 56.67,
+          "end": 57.93
+        },
+        {
+          "speaker": "JESS",
+          "text": "When they gave us all those handouts with details of books and websites to look at, I was really put off.",
+          "start": 58.03,
+          "end": 64.41,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "JESS",
+          "text": "But the more I read, the more interested I got.",
+          "start": 64.51,
+          "end": 67.94,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Hmm. Me too.",
+          "start": 68.04,
+          "end": 68.82
+        },
+        {
+          "speaker": "TOM",
+          "text": "I found I could research so many different aspects of birds in art - color, movement, texture.",
+          "start": 68.92,
+          "end": 75.86
+        },
+        {
+          "speaker": "TOM",
+          "text": "So I was looking forward to the bird park visit.",
+          "start": 75.96,
+          "end": 78.91
+        },
+        {
+          "speaker": "JESS",
+          "text": "What a letdown.",
+          "start": 79.01,
+          "end": 80.71
+        },
+        {
+          "speaker": "JESS",
+          "text": "It poured with rain, and we hardly saw a single bird.",
+          "start": 80.81,
+          "end": 84.99
+        },
+        {
+          "speaker": "JESS",
+          "text": "Much less use than the trip to the Natural History Museum.",
+          "start": 85.09,
+          "end": 89.07,
+          "q_refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Yeah.",
+          "start": 89.17,
+          "end": 89.55
+        },
+        {
+          "speaker": "TOM",
+          "text": "I liked all the stuff about evolution there.",
+          "start": 89.65,
+          "end": 92.53
+        },
+        {
+          "speaker": "TOM",
+          "text": "The workshop sessions with Dr Fletcher were good too, especially the brainstorming sessions.",
+          "start": 92.63,
+          "end": 98.41
+        },
+        {
+          "speaker": "JESS",
+          "text": "Oh. I missed those because I was ill.",
+          "start": 98.51,
+          "end": 100.97
+        },
+        {
+          "speaker": "JESS",
+          "text": "I wish we could have seen the projects last year's students did.",
+          "start": 101.07,
+          "end": 105.0
+        },
+        {
+          "speaker": "TOM",
+          "text": "Hmm. I suppose they want us to do our own thing, not copy.",
+          "start": 105.1,
+          "end": 109.04
+        },
+        {
+          "speaker": "JESS",
+          "text": "Have you drafted your proposal yet?",
+          "start": 109.14,
+          "end": 111.68
+        },
+        {
+          "speaker": "TOM",
+          "text": "Yes, but I haven't handed it in.",
+          "start": 111.78,
+          "end": 114.4
+        },
+        {
+          "speaker": "TOM",
+          "text": "I need to amend some parts.",
+          "start": 114.5,
+          "end": 116.44
+        },
+        {
+          "speaker": "TOM",
+          "text": "I've realized the notes from my research are almost all just descriptions.",
+          "start": 116.54,
+          "end": 122.0,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "I haven't actually evaluated anything, so I'll have to fix that.",
+          "start": 122.1,
+          "end": 126.36,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "JESS",
+          "text": "Oh, I didn't know we had to do that.",
+          "start": 126.46,
+          "end": 128.92
+        },
+        {
+          "speaker": "JESS",
+          "text": "I'll have to look at that too.",
+          "start": 129.02,
+          "end": 130.9
+        },
+        {
+          "speaker": "JESS",
+          "text": "Did you do a timeline for the project?",
+          "start": 131.0,
+          "end": 134.18
+        },
+        {
+          "speaker": "TOM",
+          "text": "Yes, and a mind map.",
+          "start": 134.28,
+          "end": 136.22
+        },
+        {
+          "speaker": "JESS",
+          "text": "Yeah, so did I.",
+          "start": 136.32,
+          "end": 137.82
+        },
+        {
+          "speaker": "JESS",
+          "text": "I quite enjoyed that.",
+          "start": 137.92,
+          "end": 139.46
+        },
+        {
+          "speaker": "JESS",
+          "text": "But it was hard having to explain the basis for my decisions in my action plan.",
+          "start": 139.56,
+          "end": 144.35
+        },
+        {
+          "speaker": "TOM",
+          "text": "What?",
+          "start": 144.45,
+          "end": 145.27
+        },
+        {
+          "speaker": "JESS",
+          "text": "You know, give a rationale.",
+          "start": 145.37,
+          "end": 147.07
+        },
+        {
+          "speaker": "TOM",
+          "text": "I didn't realize we had to do that.",
+          "start": 147.17,
+          "end": 149.47
+        },
+        {
+          "speaker": "TOM",
+          "text": "OK, I can add it now, and I've done the video diary presentation, and worked out what I want my outcome to be in the project.",
+          "start": 149.57,
+          "end": 159.71
+        },
+        {
+          "speaker": "JESS",
+          "text": "Someone told me it's best not to be too precise about your actual outcome at this stage, so you have more scope to explore your ideas later on.",
+          "start": 159.81,
+          "end": 168.92
+        },
+        {
+          "speaker": "JESS",
+          "text": "So I'm going to go back to my proposal to make it a bit more vague.",
+          "start": 169.02,
+          "end": 173.52,
+          "q_refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Really?",
+          "start": 173.62,
+          "end": 174.08
+        },
+        {
+          "speaker": "TOM",
+          "text": "OK, I'll change that too then.",
+          "start": 174.18,
+          "end": 176.67
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+          "start": 180.21,
+          "end": 185.89
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen and answer questions 25 to 30.",
+          "start": 216.53,
+          "end": 220.09
+        },
+        {
+          "speaker": "TOM",
+          "text": "One part of the project I'm unsure about is where we choose some paintings of birds, and say what they mean to us.",
+          "start": 223.93,
+          "end": 230.05
+        },
+        {
+          "speaker": "TOM",
+          "text": "Like, I chose a painting of a falcon by Landseer.",
+          "start": 230.15,
+          "end": 234.01
+        },
+        {
+          "speaker": "TOM",
+          "text": "I like it because the bird's standing there with his head turned to one side, but he seems to be staring straight at you.",
+          "start": 234.11,
+          "end": 241.74
+        },
+        {
+          "speaker": "TOM",
+          "text": "But I can't just say it's a bit scary, can I?",
+          "start": 241.84,
+          "end": 245.98,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "JESS",
+          "text": "Hmm. You could talk about the possible danger suggested by the bird's look.",
+          "start": 246.08,
+          "end": 251.9,
+          "q_refs": [
+            25
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Oh, OK.",
+          "start": 252.0,
+          "end": 253.1
+        },
+        {
+          "speaker": "JESS",
+          "text": "There's a picture of a fish hawk by Audubon I like.",
+          "start": 253.2,
+          "end": 257.94
+        },
+        {
+          "speaker": "JESS",
+          "text": "It's swooping over the water with a fish in its talons, and with great black wings which take up most of the picture.",
+          "start": 258.04,
+          "end": 266.169
+        },
+        {
+          "speaker": "TOM",
+          "text": "So you could discuss it in relation to predators and food chains.",
+          "start": 266.269,
+          "end": 270.889
+        },
+        {
+          "speaker": "JESS",
+          "text": "Well, actually, I think I'll concentrate on the impression of rapid motion it gives.",
+          "start": 270.989,
+          "end": 276.21,
+          "q_refs": [
+            26
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Right.",
+          "start": 276.31,
+          "end": 276.89
+        },
+        {
+          "speaker": "JESS",
+          "text": "Do you know that picture of a kingfisher by van Gosh?",
+          "start": 276.99,
+          "end": 280.85
+        },
+        {
+          "speaker": "JESS",
+          "text": "It's perching on a reed growing near a stream.",
+          "start": 280.95,
+          "end": 284.0
+        },
+        {
+          "speaker": "TOM",
+          "text": "Yes, it's got these beautiful blue and red and black shades.",
+          "start": 284.1,
+          "end": 288.6
+        },
+        {
+          "speaker": "JESS",
+          "text": "Hmm. I've actually chosen it because I saw a real kingfisher once, when I was little.",
+          "start": 288.7,
+          "end": 294.4,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "JESS",
+          "text": "I was out walking with my grandfather, and I've never forgotten it.",
+          "start": 294.5,
+          "end": 299.12,
+          "q_refs": [
+            27
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Oh, so we can use a personal link?",
+          "start": 299.22,
+          "end": 302.0
+        },
+        {
+          "speaker": "JESS",
+          "text": "Sure.",
+          "start": 302.1,
+          "end": 302.57
+        },
+        {
+          "speaker": "TOM",
+          "text": "OK.",
+          "start": 302.57,
+          "end": 303.04
+        },
+        {
+          "speaker": "TOM",
+          "text": "There's a portrait called William Wells.",
+          "start": 303.14,
+          "end": 306.44
+        },
+        {
+          "speaker": "TOM",
+          "text": "I can't remember the artist, but it's a middle aged man who's just shot a bird, and his expression, and the way he's holding the bird in his hand, suggests he's not sure about what he's done.",
+          "start": 306.54,
+          "end": 319.0,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "To me, it's about how ambiguous people are in the way they exploit the natural world.",
+          "start": 319.1,
+          "end": 325.74,
+          "q_refs": [
+            28
+          ]
+        },
+        {
+          "speaker": "JESS",
+          "text": "Interesting.",
+          "start": 325.84,
+          "end": 326.66
+        },
+        {
+          "speaker": "JESS",
+          "text": "There's Gauguin's picture Vairumati.",
+          "start": 326.76,
+          "end": 330.14
+        },
+        {
+          "speaker": "JESS",
+          "text": "He did it in Tahiti.",
+          "start": 330.24,
+          "end": 332.0
+        },
+        {
+          "speaker": "JESS",
+          "text": "It's a woman with a White Bird behind her that is eating a lizard, and what I'm interested in is what idea this bird refers to.",
+          "start": 332.1,
+          "end": 342.36,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "JESS",
+          "text": "Apparently, it's a reference to the never ending cycle of existence.",
+          "start": 342.46,
+          "end": 346.37,
+          "q_refs": [
+            29
+          ]
+        },
+        {
+          "speaker": "TOM",
+          "text": "Wow.",
+          "start": 346.47,
+          "end": 347.37
+        },
+        {
+          "speaker": "TOM",
+          "text": "I chose a portrait of a little boy, Giovanni de Medici.",
+          "start": 347.47,
+          "end": 352.01
+        },
+        {
+          "speaker": "TOM",
+          "text": "He's holding a tiny bird in one fist.",
+          "start": 352.11,
+          "end": 355.33
+        },
+        {
+          "speaker": "TOM",
+          "text": "I like the way he's holding it carefully, so he doesn't hurt it.",
+          "start": 355.43,
+          "end": 359.93,
+          "q_refs": [
+            30
+          ]
+        },
+        {
+          "speaker": "JESS",
+          "text": "Uh. Right.",
+          "start": 360.03,
+          "end": 361.01
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 3.",
+          "start": 364.83,
+          "end": 366.51
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have half a minute to check your answers to part 3.",
+          "start": 367.39,
+          "end": 371.19
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g4",
+          "type": "mcq_multiple",
+          "question_range": "21-22",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "numbers": [
+                21,
+                22
+              ],
+              "text": "Which TWO parts of the introductory stage to their art projects do Jess and Tom agree were useful?",
+              "answer": [
+                "C",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the Bird Park visit"
+                },
+                {
+                  "letter": "B",
+                  "text": "the workshop sessions"
+                },
+                {
+                  "letter": "C",
+                  "text": "the Natural History Museum visit"
+                },
+                {
+                  "letter": "D",
+                  "text": "the projects done in previous years"
+                },
+                {
+                  "letter": "E",
+                  "text": "the handouts with research sources"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "When they gave us all those handouts with details of books and websites to look at, I was really put off."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g5",
+          "type": "mcq_multiple",
+          "question_range": "23-24",
+          "instructions": "Choose TWO letters, A–E.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "numbers": [
+                23,
+                24
+              ],
+              "text": "Which TWO ways do both Jess and Tom decide to change their proposals?",
+              "answer": [
+                "B",
+                "E"
+              ],
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "by giving a rationale for their action plans"
+                },
+                {
+                  "letter": "B",
+                  "text": "by being less specific about the outcome"
+                },
+                {
+                  "letter": "C",
+                  "text": "by adding a video diary presentation"
+                },
+                {
+                  "letter": "D",
+                  "text": "by providing a timeline and a mind map"
+                },
+                {
+                  "letter": "E",
+                  "text": "by making their notes more evaluative"
+                }
+              ],
+              "image_url": null,
+              "explanation": "",
+              "answer_location": "I've realized the notes from my research are almost all just descriptions."
+            }
+          ],
+          "limit": 2
+        },
+        {
+          "group_id": "g6",
+          "type": "matching_information",
+          "question_range": "25-30",
+          "instructions": "Which personal meaning do the students decide to give to each of the following pictures?\nPersonal meanings\nChoose the correct letter, A–H, next to Questions 25–30.",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "a childhood memory"
+            },
+            {
+              "letter": "B",
+              "text": "hope for the future"
+            },
+            {
+              "letter": "C",
+              "text": "fast movement"
+            },
+            {
+              "letter": "D",
+              "text": "a potential threat"
+            },
+            {
+              "letter": "E",
+              "text": "the power of colour"
+            },
+            {
+              "letter": "F",
+              "text": "the continuity of life"
+            },
+            {
+              "letter": "G",
+              "text": "protection of nature"
+            },
+            {
+              "letter": "H",
+              "text": "a confused attitude to nature"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 25,
+              "text": "Falcon (Landseer)",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Hmm. You could talk about the possible danger suggested by the bird's look."
+            },
+            {
+              "number": 26,
+              "text": "Fish hawk (Audubon)",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Well, actually, I think I'll concentrate on the impression of rapid motion it gives."
+            },
+            {
+              "number": 27,
+              "text": "Kingfisher (van Gogh)",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I was out walking with my grandfather, and I've never forgotten it."
+            },
+            {
+              "number": 28,
+              "text": "Portrait of William Wells",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "To me, it's about how ambiguous people are in the way they exploit the natural world."
+            },
+            {
+              "number": 29,
+              "text": "Vairumati (Gauguin)",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "Apparently, it's a reference to the never ending cycle of existence."
+            },
+            {
+              "number": 30,
+              "text": "Portrait of Giovanni de Medici",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "I like the way he's holding it carefully, so he doesn't hurt it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "audio_url": "/static/audio/listening_uploads/cambridge-ielts-16-academic-listening-test-1-part-4.mp3",
+      "source_audio_url": "https://oss.jumpinto.com/resource/exam/ielts/audio/a16/a16t1l4.mp3",
+      "audio_duration": 490.491519,
+      "transcript": "The Significance and Influence of Stoicism Throughout History\n\nANNOUNCER: Part 4, you will hear a professor of philosophy giving a talk on the ancient philosophy of Stoicism. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\n\nSPEAKER: Ancient philosophy is not just about talking or lecturing, or even reading long dense books. In fact, it is something people have used throughout history. To solve their problems and to achieve their greatest triumphs. Specifically, I am referring to Stoicism, which in my opinion is the most {{practical}}[[31]] of all philosophies, and therefore the most appealing. Stoicism was founded in ancient Greece by Zeno of Citium in the early 3rd century BC, but was practiced by the likes of Epictetus. Cato, Seneca, and Marcus Aurelius. Amazingly, we still have access to these ideas, despite the fact that the most famous Stoics never wrote anything down for {{publication}}[[32]]. Cato definitely didn't, Marcus Aurelius never intended his Meditations to be anything but personal, Seneca's letters were, well, letters. And Epictetus' thoughts come to us by way of a note-taking student. Stoic principles were based on the idea that its followers could have an unshakable happiness in this life, and the key to achieving this was virtue. The road to virtue in turn lay in understanding that destructive emotions like anger and jealousy are under our conscious control. They don't have to control us, because we can learn to control them. In the words of Epictetus, external events I cannot control, but the {{choices}}[[33]] I make with regard to them, I do control. The modern day philosopher and writer, Nassim Nicholas Taleb, defines a Stoic as someone who has a different perspective on experiences, which most of us would see as wholly {{negative}}[[34]]. A Stoic \"transforms fear into caution, pain into transformation, mistakes into initiation, and desire into undertaking\". Using this definition as a model, we can see that throughout the centuries Stoicism has been practiced in more recent history by kings. Presidents, artists, writers, and entrepreneurs. The founding fathers of the United States were inspired by the philosophy. George Washington was introduced to Stoicism by his neighbors at age 17. And later put on a {{play}}[[35]] based on the life of Cato to inspire his men. Thomas Jefferson kept a copy of Seneca beside his bed. Writers and artists have also been inspired by the Stoics, Eugène Delacroix, the renowned French Romantic artist, known best for his painting Liberty Leading the People, was an ardent Stoic, referring to it as his consoling religion. The economist Adam Smith's theories on {{capitalism}}[[36]] were significantly influenced by the Stoicism that he studied as a schoolboy, under a teacher who had translated Marcus Aurelius' works. Today's political leaders are no different, with many finding their inspiration from the ancient texts. Former US President Bill Clinton rereads Marcus Aurelius every single year, and many have compared former President Obama's calm leadership style to that of Cato. Wen Jiabao, the former prime minister of China, claims that Meditations is one of two books he travels with, and that he has read it more than 100 times over the course of his life. Stoicism had a profound influence on Albert Ellis, who invented cognitive behavior therapy, which is used to help people manage their problems, by changing the way that they think and behave. It's most commonly used to treat {{depression}}[[37]]. The idea is that we can take control of our lives by challenging the irrational beliefs that create our faulty thinking symptoms and behaviors by using {{logic}}[[38]] instead. Stoicism has also become popular in the world of business. Stoic principles can build the resilience and state of mind required to overcome setbacks, because Stoics teach turning obstacles into {{opportunity}}[[39]]. A lesson every business entrepreneur needs to learn. I would argue that studying Stoicism is as relevant today as it was 2,000 years ago, thanks to its brilliant insights into how to lead a good life. At the very root of the thinking, there is a very simple way of living. Control what you can, and accept what you can't. This is not as easy as it sounds, and will require considerable {{practice}}[[40]]. It can take a lifetime to master. The Stoics also believed the most important foundation for a good and happy life is not money, fame, power or pleasure, but having a disciplined and principled character. Something which seems to resonate with many people today.\n\nANNOUNCER: That is the end of part 4. You now have one minute to check your answers to part 4.",
+      "transcript_segments": [
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Part 4, you will hear a professor of philosophy giving a talk on the ancient philosophy of Stoicism.",
+          "start": 0.4,
+          "end": 7.44
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "First, you have some time to look at questions 31 to 40.",
+          "start": 9.47,
+          "end": 13.22
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "Now listen carefully and answer questions 31 to 40.",
+          "start": 64.13,
+          "end": 68.09
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Ancient philosophy is not just about talking or lecturing, or even reading long dense books.",
+          "start": 72.02,
+          "end": 78.78
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In fact, it is something people have used throughout history.",
+          "start": 78.88,
+          "end": 83.82
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "To solve their problems and to achieve their greatest triumphs.",
+          "start": 83.92,
+          "end": 88.99
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Specifically, I am referring to Stoicism, which in my opinion is the most practical of all philosophies, and therefore the most appealing.",
+          "start": 89.09,
+          "end": 100.43,
+          "q_refs": [
+            31
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Stoicism was founded in ancient Greece by Zeno of Citium in the early 3rd century BC, but was practiced by the likes of Epictetus.",
+          "start": 100.53,
+          "end": 111.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Cato, Seneca, and Marcus Aurelius.",
+          "start": 111.66,
+          "end": 115.26
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Amazingly, we still have access to these ideas, despite the fact that the most famous Stoics never wrote anything down for publication.",
+          "start": 115.36,
+          "end": 124.9,
+          "q_refs": [
+            32
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Cato definitely didn't, Marcus Aurelius never intended his Meditations to be anything but personal, Seneca's letters were, well, letters.",
+          "start": 125.0,
+          "end": 136.22
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And Epictetus' thoughts come to us by way of a note-taking student.",
+          "start": 136.32,
+          "end": 142.65
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Stoic principles were based on the idea that its followers could have an unshakable happiness in this life, and the key to achieving this was virtue.",
+          "start": 142.75,
+          "end": 154.56
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The road to virtue in turn lay in understanding that destructive emotions like anger and jealousy are under our conscious control.",
+          "start": 154.66,
+          "end": 166.52
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "They don't have to control us, because we can learn to control them.",
+          "start": 166.62,
+          "end": 172.2
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "In the words of Epictetus, external events I cannot control, but the choices I make with regard to them, I do control.",
+          "start": 172.3,
+          "end": 181.98,
+          "q_refs": [
+            33
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The modern day philosopher and writer, Nassim Nicholas Taleb, defines a Stoic as someone who has a different perspective on experiences,",
+          "start": 182.08,
+          "end": 193.6,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "which most of us would see as wholly negative.",
+          "start": 193.7,
+          "end": 197.15,
+          "q_refs": [
+            34
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A Stoic \"transforms fear into caution, pain into transformation, mistakes into initiation, and desire into undertaking\". Using this definition as a model, we can see that throughout the centuries Stoicism has been practiced in more recent history by kings.",
+          "start": 197.25,
+          "end": 221.57
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Presidents, artists, writers, and entrepreneurs.",
+          "start": 221.67,
+          "end": 226.73
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The founding fathers of the United States were inspired by the philosophy.",
+          "start": 226.83,
+          "end": 235.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "George Washington was introduced to Stoicism by his neighbors at age 17.",
+          "start": 235.78,
+          "end": 241.68
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "And later put on a play based on the life of Cato to inspire his men.",
+          "start": 241.78,
+          "end": 247.23,
+          "q_refs": [
+            35
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Thomas Jefferson kept a copy of Seneca beside his bed.",
+          "start": 247.33,
+          "end": 251.87
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Writers and artists have also been inspired by the Stoics, Eugène Delacroix, the renowned French Romantic artist, known best for his painting Liberty Leading the People, was an ardent Stoic, referring to it as his consoling religion.",
+          "start": 251.97,
+          "end": 271.34
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The economist Adam Smith's theories on capitalism were significantly influenced by the Stoicism that he studied as a schoolboy, under a teacher who had translated Marcus Aurelius' works.",
+          "start": 271.44,
+          "end": 285.96,
+          "q_refs": [
+            36
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Today's political leaders are no different, with many finding their inspiration from the ancient texts.",
+          "start": 286.06,
+          "end": 293.85
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Former US President Bill Clinton rereads Marcus Aurelius every single year, and many have compared former President Obama's calm leadership style to that of Cato.",
+          "start": 293.95,
+          "end": 306.98
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Wen Jiabao, the former prime minister of China, claims that Meditations is one of two books he travels with, and that he has read it more than 100 times over the course of his life.",
+          "start": 307.08,
+          "end": 321.921
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Stoicism had a profound influence on Albert Ellis, who invented cognitive behavior therapy, which is used to help people manage their problems,",
+          "start": 321.921,
+          "end": 331.46
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "by changing the way that they think and behave.",
+          "start": 331.56,
+          "end": 334.8
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It's most commonly used to treat depression.",
+          "start": 334.9,
+          "end": 338.6,
+          "q_refs": [
+            37
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The idea is that we can take control of our lives by challenging the irrational beliefs",
+          "start": 338.7,
+          "end": 344.72
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "that create our faulty thinking symptoms and behaviors by using logic instead.",
+          "start": 344.82,
+          "end": 351.23,
+          "q_refs": [
+            38
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Stoicism has also become popular in the world of business.",
+          "start": 351.33,
+          "end": 356.19
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Stoic principles can build the resilience and state of mind required to overcome setbacks, because Stoics teach turning obstacles into opportunity.",
+          "start": 356.29,
+          "end": 366.95,
+          "q_refs": [
+            39
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "A lesson every business entrepreneur needs to learn.",
+          "start": 367.05,
+          "end": 371.3
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "I would argue that studying Stoicism is as relevant today as it was 2,000 years ago, thanks to its brilliant insights into how to lead a good life.",
+          "start": 371.4,
+          "end": 384.42
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "At the very root of the thinking, there is a very simple way of living.",
+          "start": 384.52,
+          "end": 389.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Control what you can, and accept what you can't.",
+          "start": 389.65,
+          "end": 394.55
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "This is not as easy as it sounds, and will require considerable practice.",
+          "start": 394.65,
+          "end": 400.47,
+          "q_refs": [
+            40
+          ]
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "It can take a lifetime to master.",
+          "start": 400.57,
+          "end": 403.03
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "The Stoics also believed the most important foundation for a good and happy life is not money, fame, power or pleasure, but having a disciplined and principled character.",
+          "start": 403.13,
+          "end": 417.93
+        },
+        {
+          "speaker": "SPEAKER",
+          "text": "Something which seems to resonate with many people today.",
+          "start": 418.03,
+          "end": 422.94
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "That is the end of part 4.",
+          "start": 424.61,
+          "end": 426.25
+        },
+        {
+          "speaker": "ANNOUNCER",
+          "text": "You now have one minute to check your answers to part 4.",
+          "start": 426.97,
+          "end": 430.49
+        }
+      ],
+      "question_groups": [
+        {
+          "group_id": "g7",
+          "type": "note_completion",
+          "question_range": "31-40",
+          "instructions": "Complete the notes below.",
+          "constraint": "Write ONE WORD ONLY for each answer.",
+          "context_html": "<h4>Stoicism</h4>\n<ul>\n<li>Stoicism is still relevant today because of its [[31]] appeal.</li>\n<li>Stoicism was founded over 2,000 years ago in Greece.                                  The Stoics' ideas are surprisingly well known, despite not being intended for [[32]].</li>\n<li>Happiness could be achieved by leading a virtuous life.                                                            Controlling emotions was essential.                                                                                Epictetus said that external events cannot be controlled but the [[33]] people make in response can be controlled.A Stoic is someone who has a different view on experiences which others would consider as [[34]].                 </li>\n<li>George Washington organised a [[35]] about Cato to motivate The French artist Delacroix was a Stoic.                     Adam Smith's ideas on [[36]] were influenced by Stoicism.   Some of today's political leaders are inspired by the Stoics.the treatment for [[37]] is based on ideas from Stoicismpeople learn to base their thinking on [[38]].          In business, people benefit from Stoicism by identifying obstacles as [[39]].</li>\n<li>It requires a lot of [[40]] but Stoicism can help people to lead a good life.        It teaches people that having a strong character is more important than anything else.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 31,
+              "text": "",
+              "answer": "practical",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "practical"
+            },
+            {
+              "number": 32,
+              "text": "",
+              "answer": "publication",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "publication"
+            },
+            {
+              "number": 33,
+              "text": "",
+              "answer": "choices",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "choices"
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "negative",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "negative"
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "play",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "play"
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "capitalism",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "capitalism"
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "depression",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "depression"
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "logic",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "logic"
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "opportunity",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [],
+              "answer_location": "opportunity"
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "practice",
+              "options": null,
+              "image_url": null,
+              "explanation": "",
+              "acceptable_answers": [
+                "practise"
+              ],
+              "answer_location": "practice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

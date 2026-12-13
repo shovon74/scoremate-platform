@@ -17,6 +17,9 @@ Usage:
 
     # Single test:
     python scripts/engnovate_scraper/2_upload.py --slug cambridge-ielts-20-academic-reading-test-4
+
+    # Listening tests (from scripts/jumpinto_scraper/output/scraped_listening/):
+    python scripts/engnovate_scraper/2_upload.py --module listening
 """
 import argparse
 import json
@@ -31,6 +34,13 @@ warnings.filterwarnings("ignore")   # suppress LibreSSL urllib3 warning
 BASE_DIR    = Path(__file__).parent
 SCRAPED_DIR = BASE_DIR / "output" / "scraped"
 LOG_FILE    = BASE_DIR / "output" / "upload_log.json"
+MODULE      = "reading"   # "reading" | "listening"; set by --module
+
+MODULE_PATHS = {
+    "reading":   (BASE_DIR / "output" / "scraped", BASE_DIR / "output" / "upload_log.json"),
+    "listening": (BASE_DIR.parent / "jumpinto_scraper" / "output" / "scraped_listening",
+                  BASE_DIR / "output" / "upload_log_listening.json"),
+}
 
 SCOREMATE_URL  = "http://127.0.0.1:5000"
 ADMIN_EMAIL    = "test_admin@example.com"
@@ -88,7 +98,7 @@ class ScoreMateClient:
         try:
             with file_path.open("rb") as f:
                 r = self.sess.post(
-                    self._url("/admin/reading/upload-image"),
+                    self._url(f"/admin/{MODULE}/upload-image"),
                     files={"image": (file_path.name, f)},
                     timeout=30,
                 )
@@ -112,7 +122,7 @@ class ScoreMateClient:
         """
         # 1. Published tests (student API)
         try:
-            r = self.sess.get(self._url(f"/api/reading/tests/{slug}"), timeout=10)
+            r = self.sess.get(self._url(f"/api/{MODULE}/tests/{slug}"), timeout=10)
             if r.status_code == 200:
                 data = r.json()
                 if data.get("success") or "test" in data:
@@ -123,7 +133,13 @@ class ScoreMateClient:
 
         # 2. Scrape the admin list page for the test ID
         try:
-            r = self.sess.get(self._url("/admin/reading/"), timeout=10)
+            r = self.sess.get(self._url(f"/admin/{MODULE}/"), timeout=10)
+            # The listening admin list is JSON: {"tests": [{"id", "slug", ...}]}
+            if r.headers.get("content-type", "").startswith("application/json"):
+                for t in r.json().get("tests", []):
+                    if t.get("slug") == slug:
+                        return {"id": t["id"], "slug": slug}
+                return None
             # Look for slug in the page HTML
             m = re.search(
                 rf'data-test-id="([^"]+)"[^>]*data-slug="{re.escape(slug)}"'
@@ -133,7 +149,7 @@ class ScoreMateClient:
             if not m:
                 # Also try: /admin/reading/<id> where the slug appears in a link
                 m2 = re.search(
-                    rf'/admin/reading/([a-f0-9\-]{{36}})/edit[^"]*"[^>]*>\s*{re.escape(slug)}',
+                    rf'/admin/{MODULE}/([a-f0-9\-]{{36}})/edit[^"]*"[^>]*>\s*{re.escape(slug)}',
                     r.text
                 )
                 if m2:
@@ -148,10 +164,10 @@ class ScoreMateClient:
 
     def create_test(self, payload: dict) -> dict:
         if self.dry:
-            print("    [DRY-RUN] POST /admin/reading/save")
+            print(f"    [DRY-RUN] POST /admin/{MODULE}/save")
             return {"success": True, "id": "DRY-RUN-ID"}
         r = self.sess.post(
-            self._url("/admin/reading/save"),
+            self._url(f"/admin/{MODULE}/save"),
             json=payload,
             timeout=30,
         )
@@ -159,10 +175,10 @@ class ScoreMateClient:
 
     def update_test(self, test_id: str, payload: dict) -> dict:
         if self.dry:
-            print(f"    [DRY-RUN] PUT /admin/reading/{test_id}")
+            print(f"    [DRY-RUN] PUT /admin/{MODULE}/{test_id}")
             return {"success": True}
         r = self.sess.put(
-            self._url(f"/admin/reading/{test_id}"),
+            self._url(f"/admin/{MODULE}/{test_id}"),
             json=payload,
             timeout=30,
         )
@@ -230,7 +246,8 @@ def upload_test(client: ScoreMateClient, json_path: Path) -> dict:
         "category": test_data.get("category", "academic"),
         "source_book": test_data.get("source_book", ""),
         "total_questions": test_data.get("total_questions", 40),
-        "time_limit": test_data.get("time_limit", 60),
+        "time_limit": test_data.get("time_limit", 30 if MODULE == "listening" else 60),
+        "has_transcript": bool(test_data.get("has_transcript", False)),
         "test_json": {
             "parts": test_data.get("parts", [])
         },
@@ -275,7 +292,14 @@ def main():
     parser = argparse.ArgumentParser(description="Upload scraped tests to ScoreMate")
     parser.add_argument("--dry-run", action="store_true", help="Simulate — no writes")
     parser.add_argument("--slug", help="Upload only this slug")
+    parser.add_argument("--module", choices=sorted(MODULE_PATHS), default="reading",
+                        help="Which test type to upload (default: reading)")
+    parser.add_argument("--url", default=SCOREMATE_URL, help=f"ScoreMate base URL (default: {SCOREMATE_URL})")
     args = parser.parse_args()
+
+    global MODULE, SCRAPED_DIR, LOG_FILE
+    MODULE = args.module
+    SCRAPED_DIR, LOG_FILE = MODULE_PATHS[MODULE]
 
     if not SCRAPED_DIR.exists():
         print(f"❌  {SCRAPED_DIR} not found. Run 1_scrape.py first.")
@@ -295,19 +319,20 @@ def main():
         sys.exit(1)
 
     def sort_key(p: Path):
-        m = re.search(r'cambridge-ielts-(\d+)-academic-reading-test-(\d+)', p.stem)
+        m = re.search(r'cambridge-ielts-(\d+)-academic-\w+-test-(\d+)', p.stem)
         return (-int(m.group(1)), int(m.group(2))) if m else (0, 0)
 
     files = sorted(files, key=sort_key)
 
     print("ScoreMate Uploader")
     print(f"{'='*60}")
+    print(f"  Module  : {MODULE}")
     print(f"  Files   : {len(files)}")
-    print(f"  Target  : {SCOREMATE_URL}")
+    print(f"  Target  : {args.url}")
     print(f"  Dry run : {args.dry_run}")
     print(f"{'='*60}")
 
-    client = ScoreMateClient(SCOREMATE_URL, dry_run=args.dry_run)
+    client = ScoreMateClient(args.url, dry_run=args.dry_run)
     print("\n🔐  Logging in …")
     if not client.login():
         sys.exit(1)
