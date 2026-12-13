@@ -413,6 +413,12 @@ function handleHashRoute(hash) {
         showSection('listening', false);
     } else if (hash === 'reading_hub') {
         showSection('reading_hub', false);
+    } else if (hash === 'academic-hub') {
+        showSection('academic_hub', false);
+    } else if (hash === 'general-hub') {
+        showSection('general_hub', false);
+    } else if (hash === 'speaking-hub') {
+        showSection('speaking_hub', false);
     } else if (hash === 'landing') {
         showSection('landing', false);
     } else {

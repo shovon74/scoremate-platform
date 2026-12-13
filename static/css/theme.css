@@ -432,6 +432,9 @@ a.sm-card:hover,
     border-radius: 9px;
     cursor: pointer;
     white-space: nowrap;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
 }
 .sm-segmented__btn:hover { color: var(--sm-ink); }
 
@@ -500,6 +503,64 @@ a.sm-card:hover,
     box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
     background: var(--sm-surface);
 }
+
+/* ── Page layout: breadcrumb + page head ──────────────────── */
+/* showSection() sets display:block on sections, so spacing uses
+   sibling margins, not flex gap. Side padding lines the page up with
+   the header (.container has 20px, .sm-wrap has 32px). */
+.sm-page {
+    padding: 32px 12px 72px;
+    text-align: left;
+}
+.sm-page > * + * { margin-top: 24px; }
+
+.sm-crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--sm-muted);
+}
+.sm-crumbs a { color: var(--sm-muted); text-decoration: none; }
+.sm-crumbs a:hover { color: var(--sm-primary); }
+.sm-crumbs [aria-current] { color: var(--sm-ink); font-weight: 500; }
+
+.sm-pagehead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.sm-pagehead__title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.sm-pagehead__text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Grid of large link cards (skill hubs) */
+.sm-tile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.sm-tile {
+    padding: 28px;
+    border-radius: 18px;
+    gap: 18px;
+}
+.sm-tile__body { display: flex; flex-direction: column; gap: 6px; }
+.sm-tile__name { font-family: var(--sm-font-heading); font-size: 22px; font-weight: 700; color: var(--sm-ink); }
+.sm-tile__desc { font-size: 15px; line-height: 1.55; color: var(--sm-text); }
+.sm-tile .sm-link { margin-top: auto; }
 
 /* ── Small screens ────────────────────────────────────────── */
 @media (max-width: 760px) {

@@ -11,9 +11,11 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/reading.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/listening.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/reading_renderer.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_audio.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_session.js') }}" defer></script>
@@ -23,217 +25,226 @@
 <body>
     {% include 'navbar.html' %}
 
+    {% from 'partials/icons.html' import skill_icon, icon %}
+
+    <!-- ══════════════════════════════════════════
+         Landing (Main.dc.html). Sits outside .container so the
+         skills band can run full width. Shown by showSection('landing').
+    ══════════════════════════════════════════ -->
+    <section id="landingSection" class="sm-landing">
+
+        <div class="sm-wrap lp-hero">
+            <div class="lp-hero__copy">
+                <span class="sm-badge sm-badge--brand">Academic &amp; General Training</span>
+                <h1 class="lp-hero__title">Know your IELTS band before exam day.</h1>
+                <p class="lp-hero__lead">Get examiner-style AI feedback on your writing and speaking, take full Cambridge reading and listening tests, and watch every score move toward your target band.</p>
+                <div class="lp-hero__ctas">
+                    <a href="#task2" class="sm-btn sm-btn--primary sm-btn--lg">Check my essay free</a>
+                    <button type="button" class="sm-btn sm-btn--outline sm-btn--lg" data-scroll-to="lpSkills">Browse practice tests</button>
+                </div>
+                <div class="lp-hero__ticks">
+                    <span>{{ icon('check') }}Band scores for all 4 criteria</span>
+                    <span>{{ icon('check') }}Results saved to your dashboard</span>
+                </div>
+            </div>
+
+            <div class="lp-hero__visual">
+                <div class="sm-card sm-card--lg sm-card--float is-writing" aria-label="Example of Writing Task 2 feedback">
+                    <div class="lp-sample__top">
+                        <div class="lp-sample__title">
+                            <span class="sm-eyebrow sm-eyebrow--skill lp-sample__eyebrow">Writing Task 2 · Sample feedback</span>
+                            <span class="lp-sample__q">“Some people think cities should ban cars…”</span>
+                        </div>
+                        <div class="lp-ring"><span class="sm-num">6.5</span><small>overall</small></div>
+                    </div>
+                    <div class="lp-crits">
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Task Response</span><b>6.5</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 72%"></div></div></div>
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Coherence &amp; Cohesion</span><b>6.0</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 66%"></div></div></div>
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Lexical Resource</span><b>7.0</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 78%"></div></div></div>
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Grammatical Range</span><b>6.5</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 72%"></div></div></div>
+                    </div>
+                    <div class="lp-tip">
+                        {{ icon('bulb', 18) }}
+                        <span><b>Next step to 7.0:</b> your body paragraphs repeat “moreover”. Try varied linking such as “by contrast” or “as a result”.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lp-band" id="lpSkills">
+            <div class="sm-wrap lp-band__inner">
+                <div class="lp-band__head">
+                    <div class="lp-band__intro">
+                        <h2 class="sm-h2">Practise every module</h2>
+                        <p class="sm-lead">Pick a skill. Everything inside works for both Academic and General Training.</p>
+                    </div>
+                    <div class="sm-segmented" role="group" aria-label="Test type" id="lpTrack">
+                        <button type="button" class="sm-segmented__btn" data-track="academic" aria-pressed="true">Academic</button>
+                        <button type="button" class="sm-segmented__btn" data-track="general" aria-pressed="false">General Training</button>
+                    </div>
+                </div>
+
+                <div class="sm-tile-grid">
+                    <a href="#academic-hub" id="lpWritingCard" class="sm-card sm-card--link sm-tile is-writing">
+                        <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Writing</span><span class="sm-tile__desc">Task 1 and Task 2 evaluation with band scores per criterion, plus a model-answer generator.</span></div>
+                        <span class="sm-link">Evaluate an essay →</span>
+                    </a>
+                    <a href="#speaking-hub" class="sm-card sm-card--link sm-tile is-speaking">
+                        <span class="sm-icon-tile">{{ skill_icon('speaking') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Speaking</span><span class="sm-tile__desc">Record answers for Parts 1, 2 and 3 and get fluency, vocabulary, grammar and pronunciation scores.</span></div>
+                        <span class="sm-link">Start speaking →</span>
+                    </a>
+                    <a href="#reading_hub" class="sm-card sm-card--link sm-tile is-reading">
+                        <span class="sm-icon-tile">{{ skill_icon('reading') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Reading</span><span class="sm-tile__desc">Full timed tests from the Cambridge IELTS books, marked instantly with answer review.</span></div>
+                        <span class="sm-link">Take a reading test →</span>
+                    </a>
+                    <a href="#listening" class="sm-card sm-card--link sm-tile is-listening">
+                        <span class="sm-icon-tile">{{ skill_icon('listening') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Listening</span><span class="sm-tile__desc">Full practice tests with audio, 40 questions each, scored to a band automatically.</span></div>
+                        <span class="sm-link">Take a listening test →</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="sm-wrap lp-steps-wrap">
+            <h2 class="sm-h2">How ScoreMate works</h2>
+            <div class="lp-steps">
+                <div class="lp-step"><span class="lp-step__num">01</span><span class="lp-step__title">Practise under real timing</span><span class="lp-step__desc">Every task runs with the exam’s own time limit, so practice feels like test day.</span></div>
+                <div class="lp-step"><span class="lp-step__num">02</span><span class="lp-step__title">Get a band and the reasons</span><span class="lp-step__desc">AI feedback scores each IELTS criterion and points to the exact sentences to fix.</span></div>
+                <div class="lp-step"><span class="lp-step__num">03</span><span class="lp-step__title">Close the gap to your target</span><span class="lp-step__desc">Your dashboard tracks every module against your target band and shows what to do next.</span></div>
+            </div>
+        </div>
+
+        <div class="sm-wrap lp-promo-wrap">
+            <div class="lp-promo">
+                <div class="lp-promo__text">
+                    <span class="lp-promo__eyebrow">Free tool</span>
+                    <h2>Band score calculator</h2>
+                    <p>Turn raw reading and listening scores into bands, or work out the overall band you need.</p>
+                </div>
+                <a href="#calculators" class="sm-btn sm-btn--white sm-btn--lg">Open calculator</a>
+            </div>
+        </div>
+
+        <footer class="lp-footer">
+            <div class="sm-wrap lp-footer__inner">
+                <span>© 2026 ScoreMate</span>
+                <div class="lp-footer__links">
+                    <a href="javascript:void(0)">Tips</a>
+                    <a href="javascript:void(0)">Privacy</a>
+                    <a href="javascript:void(0)">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </section>
+
     <div class="container">
-        <!-- Landing Section: Learning Tools -->
-        <section id="landingSection" class="tools-section">
-            <div class="section-title">
-                <h2>IELTS Preparation Hub</h2>
-                <p>Choose your preparation stream or calculate your target scores.</p>
+        <!-- ══════════════════════════════════════════
+             Writing hub: Academic. Toggle switches to #general-hub.
+        ══════════════════════════════════════════ -->
+        <section id="academicHubSection" class="sm-page is-writing" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="#landing">Practice</a><span>/</span><span>Writing</span><span>/</span><span aria-current="page">Academic</span></nav>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1">Writing</h1>
+                        <span class="sm-sub">Academic · Task 1 report and Task 2 essay · scored on 4 criteria</span>
+                    </div>
+                </div>
+                <div class="sm-segmented" role="group" aria-label="Test type">
+                    <a href="#academic-hub" class="sm-segmented__btn is-active" aria-current="page" data-track="academic">Academic</a>
+                    <a href="#general-hub" class="sm-segmented__btn" data-track="general">General Training</a>
+                </div>
             </div>
-
-            <div class="tools-grid">
-                <!-- Card 1: Calculator -->
-                <div class="tool-card highlighted">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/calculator_icon.png') }}" alt="Calculator Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('calculators')" class="tool-link">Band Score
-                        <br>Calculator</a>
-                </div>
-
-                <!-- Card 2: Academic stream -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Academic Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('academic_hub')" class="tool-link">Academic Test
-                        <br>Evaluation</a>
-                </div>
-
-                <!-- Card 3: General Stream -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="General Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('general_hub')" class="tool-link">General Test
-                        <br>Evaluation</a>
-                </div>
-
-                <!-- Card 4: Speaking Evaluator -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/speaking_icon.png') }}" alt="Speaking Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('speaking_hub')" class="tool-link">Speaking Test
-                        <br>Evaluator</a>
-                </div>
-
-                <!-- Card 5: Reading Practice Tests -->
-                <div class="tool-card">
-                    <div class="tool-icon" style="display:flex;align-items:center;justify-content:center;width:64px;height:64px">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-                        </svg>
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('reading_hub')" class="tool-link">Reading Practice
-                        <br>Tests</a>
-                </div>
-
-                <!-- Card 6: Listening Practice Tests -->
-                <div class="tool-card">
-                    <div class="tool-icon" style="display:flex;align-items:center;justify-content:center;width:64px;height:64px">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>
-                        </svg>
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('listening')" class="tool-link">Listening Practice
-                        <br>Tests</a>
-                </div>
+            <div class="sm-tile-grid">
+                <a href="#task1_academic" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 · Report</span><span class="sm-tile__desc">Describe a chart, graph, table, map or process in at least 150 words. 20 minutes.</span></div>
+                    <span class="sm-link">Evaluate a report →</span>
+                </a>
+                <a href="#task2" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 · Essay</span><span class="sm-tile__desc">Answer an essay question in at least 250 words. 40 minutes.</span></div>
+                    <span class="sm-link">Evaluate an essay →</span>
+                </a>
+                <a href="#task1_academic_generator" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 generator</span><span class="sm-tile__desc">Get a band 9 model report for any Task 1 question to study from.</span></div>
+                    <span class="sm-link">Generate a report →</span>
+                </a>
+                <a href="#task2_generator" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 generator</span><span class="sm-tile__desc">Get a band 9 model essay for any Task 2 question to study from.</span></div>
+                    <span class="sm-link">Generate an essay →</span>
+                </a>
             </div>
         </section>
 
-        <section id="academicHubSection" class="tools-section" style="display: none;">
-            <header class="section-title">
-                <h1>IELTS Academic Stream</h1>
-                <p>Comprehensive AI tools for Academic Writing and Speaking success</p>
-                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 15px;">
-                    <i data-lucide="arrow-left"></i> Back
-                </button>
-            </header>
-
-            <div class="tools-grid">
-                <!-- Academic Task 1 -->
-                <div class="tool-card highlighted">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Evaluation Icon">
+        <!-- ══════════════════════════════════════════
+             Writing hub: General Training. Toggle switches to #academic-hub.
+        ══════════════════════════════════════════ -->
+        <section id="generalHubSection" class="sm-page is-writing" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="#landing">Practice</a><span>/</span><span>Writing</span><span>/</span><span aria-current="page">General Training</span></nav>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1">Writing</h1>
+                        <span class="sm-sub">General Training · Task 1 letter and Task 2 essay · scored on 4 criteria</span>
                     </div>
-                    <a href="javascript:void(0)" onclick="showSection('task1_academic')" class="tool-link">Task 1
-                        (Report)
-                        <br>Evaluation</a>
                 </div>
-
-                <!-- Task 2 -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Evaluation Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('task2')" class="tool-link">Task 2 (Essay)
-                        <br>Evaluation</a>
+                <div class="sm-segmented" role="group" aria-label="Test type">
+                    <a href="#academic-hub" class="sm-segmented__btn" data-track="academic">Academic</a>
+                    <a href="#general-hub" class="sm-segmented__btn is-active" aria-current="page" data-track="general">General Training</a>
                 </div>
-
-                <!-- Writing Task 1 Generator -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Generator Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('task1_academic_generator')"
-                        class="tool-link">Task 1
-                        <br>Generator</a>
-                </div>
-
-                <!-- Writing Task 2 Generator -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Generator Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('task2_generator')" class="tool-link">Task 2
-                        <br>Generator</a>
-                </div>
+            </div>
+            <div class="sm-tile-grid">
+                <a href="#task1_general" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 · Letter</span><span class="sm-tile__desc">Write a letter for a given situation in at least 150 words. 20 minutes.</span></div>
+                    <span class="sm-link">Evaluate a letter →</span>
+                </a>
+                <a href="#task2" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 · Essay</span><span class="sm-tile__desc">Answer an essay question in at least 250 words. 40 minutes.</span></div>
+                    <span class="sm-link">Evaluate an essay →</span>
+                </a>
+                <a href="#task1_general_generator" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 generator</span><span class="sm-tile__desc">Get a band 9 model letter for any Task 1 question to study from.</span></div>
+                    <span class="sm-link">Generate a letter →</span>
+                </a>
+                <a href="#task2_generator" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 generator</span><span class="sm-tile__desc">Get a band 9 model essay for any Task 2 question to study from.</span></div>
+                    <span class="sm-link">Generate an essay →</span>
+                </a>
             </div>
         </section>
 
-        <!-- App Section: General Hub -->
-        <section id="generalHubSection" class="tools-section" style="display: none;">
-            <header class="section-title">
-                <h1>IELTS General Stream</h1>
-                <p>Specialized AI tools for General Training Writing and Speaking</p>
-                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 15px;">
-                    <i data-lucide="arrow-left"></i> Back
-                </button>
-            </header>
-
-            <div class="tools-grid">
-                <!-- General Task 1 -->
-                <div class="tool-card highlighted">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Evaluation Icon">
+        <!-- ══════════════════════════════════════════
+             Speaking hub
+        ══════════════════════════════════════════ -->
+        <section id="speakingHubSection" class="sm-page is-speaking" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="#landing">Practice</a><span>/</span><span aria-current="page">Speaking</span></nav>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('speaking') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1">Speaking</h1>
+                        <span class="sm-sub">The same three parts for Academic and General Training · scored on 4 criteria</span>
                     </div>
-                    <a href="javascript:void(0)" onclick="showSection('task1_general')" class="tool-link">Task 1
-                        (Letter)
-                        <br>Evaluation</a>
-                </div>
-
-                <!-- Task 2 -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Evaluation Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('task2')" class="tool-link">Task 2 (Essay)
-                        <br>Evaluation</a>
-                </div>
-
-                <!-- Writing Task 1 Generator -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Generator Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('task1_general_generator')" class="tool-link">Task
-                        1
-                        <br>Generator</a>
-                </div>
-
-                <!-- Writing Task 2 Generator -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/evaluation_icon.png') }}" alt="Generator Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('task2_generator')" class="tool-link">Task 2
-                        <br>Generator</a>
                 </div>
             </div>
-        </section>
-
-        <!-- App Section: Speaking Hub -->
-        <section id="speakingHubSection" class="tools-section" style="display: none;">
-            <header class="section-title">
-                <h1>IELTS Speaking Evaluator</h1>
-                <p>Pratice all three parts of the IELTS Speaking test with real-time AI feedback</p>
-                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 15px;">
-                    <i data-lucide="arrow-left"></i> Back
-                </button>
-            </header>
-
-            <div class="tools-grid">
-                <!-- Speaking Part 1 -->
-                <div class="tool-card card-bard-theme" id="speaking-card-part1">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/speaking_icon.png') }}" alt="Speaking Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('speaking_part1')" class="tool-link">Speaking Part
-                        1
-                        <br>Evaluator</a>
-                </div>
-
-                <!-- Speaking Part 2 -->
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/speaking_icon.png') }}" alt="Speaking Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('speaking_part2')" class="tool-link">Speaking Part
-                        2
-                        <br>Evaluator</a>
-                </div>
-
-                <!-- Speaking Part 3 -->
-                <div class="tool-card card-bard-theme" id="speaking-card-part3">
-                    <div class="tool-icon">
-                        <img src="{{ url_for('static', filename='images/speaking_icon.png') }}" alt="Speaking Icon">
-                    </div>
-                    <a href="javascript:void(0)" onclick="showSection('speaking_part3')" class="tool-link">Speaking Part
-                        3
-                        <br>Evaluator</a>
-                </div>
+            <div class="sm-tile-grid">
+                <a href="#speaking_part1" class="sm-card sm-card--link sm-tile" id="speaking-card-part1">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Part 1 · Interview</span><span class="sm-tile__desc">Short answers to questions about familiar topics such as home, work and hobbies.</span></div>
+                    <span class="sm-link">Start Part 1 →</span>
+                </a>
+                <a href="#speaking_part2" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Part 2 · Long turn</span><span class="sm-tile__desc">Speak for one to two minutes on a cue card topic after one minute to prepare.</span></div>
+                    <span class="sm-link">Start Part 2 →</span>
+                </a>
+                <a href="#speaking_part3" class="sm-card sm-card--link sm-tile" id="speaking-card-part3">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Part 3 · Discussion</span><span class="sm-tile__desc">Discuss broader, more abstract questions linked to the Part 2 topic.</span></div>
+                    <span class="sm-link">Start Part 3 →</span>
+                </a>
             </div>
         </section>
 
