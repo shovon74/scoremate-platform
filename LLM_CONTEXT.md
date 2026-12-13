@@ -245,6 +245,7 @@ Cookie name: `assessment_access_token`, domain: `www.jumpinto.com`
 3. **SPA pattern** — `index.html` has multiple `.section` divs; one visible at a time, toggled by `showSection()` in `main.js`
 4. **Answers always stripped** — both reading and listening APIs deep-copy + strip `answer`, `acceptable_answers`, `explanation`, `answer_location` before sending to students
 5. **Band score** — both reading and listening use the same IELTS raw→band table (0–40 → 0–9). See `reading_api.py` and `listening_api.py`
+   - Listening answer checking lives in `blueprints/listening/scoring.py` (pure functions; tests in `tests/test_listening_scoring.py`, run `python -m pytest tests` after `pip install -r requirements-dev.txt`). Rules: answers are normalised for case, accents, spacing and edge punctuation; `|` separates variants; `(words)` are optional; `mcq_multiple` with `numbers` gives one mark per correct letter, and only the first `len(numbers)` letters count.
 6. **`test_json` is a SQLAlchemy JSON column** — Python dict in backend, JSON in frontend
 7. **Sidebar active state** — pass `active_page='key'` from Flask route; `sidebar.html` checks it
 8. **Student API response structure** — reading test JSON is nested: `response.test.data.parts[...]`

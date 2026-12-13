@@ -1,8 +1,12 @@
 import copy
+import re
 from flask import Blueprint, request, jsonify
 from flask_login import login_required, current_user
 from models import db
 from models.listening import ListeningTest, ListeningAttempt
+from blueprints.listening.scoring import score_test
+
+_MARKUP_RE = re.compile(r'\{\{(.*?)\}\}\[\[(\d+)\]\]', re.DOTALL)
 
 listening_api_bp = Blueprint('listening_api', __name__)
 
@@ -125,7 +129,8 @@ def submit_test(slug):
     """
     POST /api/listening/tests/<slug>/submit
 
-    Body: { "answers": {"1": "kings", "11": ["B","C"]}, "time_taken": 1234 }
+    Body: { "answers": {"1": "kings", "21": ["B","D"]}, "time_taken": 1234,
+            "mode": "practice"|"mock", "restart_count": 0 }
 
     Returns:
       score, total, band_score, time_taken,
@@ -141,72 +146,45 @@ def submit_test(slug):
     if not body:
         return jsonify({'success': False, 'error': 'Request body required'}), 400
 
-    user_answers = body.get('answers', {})       # {str(q_number): answer}
-    time_taken   = int(body.get('time_taken', 0))
+    user_answers = body.get('answers') or {}     # {str(q_number): answer}
+    if not isinstance(user_answers, dict):
+        return jsonify({'success': False, 'error': 'answers must be an object'}), 400
+    try:
+        time_taken = max(int(body.get('time_taken', 0)), 0)
+    except (TypeError, ValueError):
+        time_taken = 0
+    mode = body.get('mode') if body.get('mode') in ('practice', 'mock') else 'practice'
+    try:
+        restart_count = max(int(body.get('restart_count', 0)), 0) if mode == 'mock' else 0
+    except (TypeError, ValueError):
+        restart_count = 0
 
     # ── Parse {{...}}[[N]] transcript markup → per-question answer location ──
-    # Build map: {question_number: "highlighted text"} from all part transcripts
-    import re as _re
-    _markup_re = _re.compile(r'\{\{(.*?)\}\}\[\[(\d+)\]\]', _re.DOTALL)
     answer_location_map = {}   # int(q_num) -> "the text span"
+    transcripts = {}           # {part_number: transcript with markup intact}
     for part in test.test_json.get('parts', []):
         transcript = part.get('transcript', '')
-        if transcript:
-            for match in _markup_re.finditer(transcript):
-                span_text = match.group(1)
-                q_num     = int(match.group(2))
-                # Keep first occurrence if a question is marked multiple times
-                if q_num not in answer_location_map:
-                    answer_location_map[q_num] = span_text
-
-    # ── Collect correct answers + metadata from test_json ──────────────────
-    results     = []
-    score       = 0
-    transcripts = {}  # {part_number: "transcript text with {{}}[[]] markup intact"}
-
-    for part in test.test_json.get('parts', []):
-        part_num = part.get('part_number')
-
-        # Collect per-part transcript (markup preserved for frontend rendering)
         if test.has_transcript:
-            transcripts[str(part_num)] = part.get('transcript', '')
+            transcripts[str(part.get('part_number'))] = transcript
+        for match in _MARKUP_RE.finditer(transcript or ''):
+            # Keep first occurrence if a question is marked multiple times
+            answer_location_map.setdefault(int(match.group(2)), match.group(1))
 
-        for group in part.get('question_groups', []):
-            q_type = group.get('type')
-
-            for q in group.get('questions', []):
-                q_num         = str(q['number'])
-                correct       = q.get('answer', '')
-                acceptable    = q.get('acceptable_answers', [])
-                explanation   = q.get('explanation', '')
-                # Prefer transcript-markup derived location over old per-question field
-                answer_loc    = answer_location_map.get(int(q_num), q.get('answer_location', ''))
-                user_ans      = user_answers.get(q_num, '')
-
-                is_correct = _check_answer(q_type, user_ans, correct, acceptable)
-                if is_correct:
-                    score += 1
-
-                results.append({
-                    'number':          int(q_num),
-                    'user_answer':     user_ans,
-                    'correct_answer':  correct,
-                    'is_correct':      is_correct,
-                    'explanation':     explanation,
-                    'answer_location': answer_loc,
-                })
-
-    total      = test.total_questions
+    score, total, results = score_test(test.test_json, user_answers, answer_location_map)
     band_score = raw_to_band(score)
 
     # ── Save attempt ───────────────────────────────────────────────────────
     attempt = ListeningAttempt(
-        user_id      = current_user.id,
-        test_id      = test.id,
-        answers_json = user_answers,
-        score        = score,
-        band_score   = band_score,
-        time_taken   = time_taken,
+        user_id       = current_user.id,
+        test_id       = test.id,
+        answers_json  = user_answers,
+        score         = score,
+        band_score    = band_score,
+        time_taken    = time_taken,
+        mode          = mode,
+        restart_count = restart_count,
+        results_json  = [{k: r[k] for k in ('number', 'user_answer', 'correct_answer', 'is_correct')}
+                         for r in results],
     )
     db.session.add(attempt)
     db.session.commit()
@@ -217,50 +195,12 @@ def submit_test(slug):
         'total':          total,
         'band_score':     band_score,
         'time_taken':     time_taken,
+        'mode':           mode,
+        'restart_count':  restart_count,
         'results':        results,
         'has_transcript': test.has_transcript,
         'transcripts':    transcripts,
     })
-
-
-def _check_answer(q_type, user_ans, correct, acceptable):
-    """
-    Type-aware answer checking.
-
-    - mcq_multiple: user_ans is a list like ["B","C"]; correct is a list or slash-separated string
-    - all others: case-insensitive string comparison; acceptable_answers also checked
-    """
-    if q_type == 'mcq_multiple':
-        # Normalise both to sorted uppercase lists
-        if isinstance(user_ans, list):
-            user_set = set(a.strip().upper() for a in user_ans)
-        else:
-            user_set = set(user_ans.strip().upper().split(',')) if user_ans else set()
-
-        if isinstance(correct, list):
-            correct_set = set(a.strip().upper() for a in correct)
-        else:
-            # Support "B/C" or "B,C" stored answers
-            correct_set = set(a.strip().upper() for a in correct.replace('/', ',').split(','))
-
-        return user_set == correct_set
-
-    # All text-based types (form_completion, note_completion, sentence_completion,
-    # map_labelling) — exact case-insensitive match
-    user_str = str(user_ans).strip().lower() if user_ans else ''
-    if not user_str:
-        return False
-
-    correct_str = str(correct).strip().lower()
-    if user_str == correct_str:
-        return True
-
-    # Check acceptable alternatives
-    for alt in acceptable:
-        if user_str == str(alt).strip().lower():
-            return True
-
-    return False
 
 
 # ── Attempt history ────────────────────────────────────────────────────────────
