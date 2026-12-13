@@ -1,0 +1,513 @@
+/* ═══════════════════════════════════════════════════════════
+   theme.css — ScoreMate "Clean Blue" design system
+
+   Load after every other stylesheet. All classes use the "sm-"
+   prefix so they never collide with the older .card / .btn /
+   .badge rules in style.css, reading.css and listening.css.
+
+   Skill colours: add .is-writing / .is-speaking / .is-reading /
+   .is-listening to any element; components inside it read
+   --skill, --skill-tint and --skill-ink.
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    /* Type */
+    --sm-font-heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+    --sm-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+    --sm-font-essay: Georgia, 'Times New Roman', serif;
+    --sm-text-base: 16px;
+
+    /* Brand */
+    --sm-primary: #2563EB;
+    --sm-primary-hover: #1D4ED8;
+    --sm-primary-tint: #EFF6FF;
+
+    /* Neutrals */
+    --sm-ink: #0F172A;
+    --sm-text: #475569;
+    --sm-muted: #64748B;
+    --sm-faint: #94A3B8;
+    --sm-bg: #F7F8FB;
+    --sm-surface: #FFFFFF;
+    --sm-surface-alt: #F9FAFB;
+    --sm-track: #F1F5F9;
+    --sm-segment-bg: #EEF0F4;
+    --sm-border: #E5E7EB;
+    --sm-border-strong: #D1D5DB;
+    --sm-border-hover: #CBD5E1;
+
+    /* Status */
+    --sm-success: #16A34A;
+    --sm-success-tint: #DCFCE7;
+    --sm-success-ink: #166534;
+
+    /* Skills */
+    --sm-writing: #B45309;
+    --sm-writing-tint: #FEF3C7;
+    --sm-writing-ink: #92400E;
+    --sm-speaking: #6D28D9;
+    --sm-speaking-tint: #EDE9FE;
+    --sm-speaking-ink: #5B21B6;
+    --sm-reading: #1D4ED8;
+    --sm-reading-tint: #DBEAFE;
+    --sm-reading-ink: #1E40AF;
+    --sm-listening: #0F766E;
+    --sm-listening-tint: #CCFBF1;
+    --sm-listening-ink: #115E59;
+
+    /* Shape */
+    --sm-radius-sm: 10px;
+    --sm-radius-md: 12px;
+    --sm-radius-lg: 16px;
+    --sm-radius-xl: 20px;
+    --sm-radius-pill: 999px;
+    --sm-shadow-hover: 0 8px 24px rgba(15, 23, 42, .06);
+    --sm-shadow-float: 0 24px 60px rgba(15, 23, 42, .08);
+    --sm-shadow-segment: 0 1px 2px rgba(0, 0, 0, .08);
+
+    /* Layout */
+    --sm-header-h: 72px;
+    --sm-wrap: 1200px;
+
+    /* Default skill = brand blue */
+    --skill: var(--sm-primary);
+    --skill-tint: var(--sm-primary-tint);
+    --skill-ink: var(--sm-primary-hover);
+}
+
+.is-writing   { --skill: var(--sm-writing);   --skill-tint: var(--sm-writing-tint);   --skill-ink: var(--sm-writing-ink); }
+.is-speaking  { --skill: var(--sm-speaking);  --skill-tint: var(--sm-speaking-tint);  --skill-ink: var(--sm-speaking-ink); }
+.is-reading   { --skill: var(--sm-reading);   --skill-tint: var(--sm-reading-tint);   --skill-ink: var(--sm-reading-ink); }
+.is-listening { --skill: var(--sm-listening); --skill-tint: var(--sm-listening-tint); --skill-ink: var(--sm-listening-ink); }
+
+/* ── Base ─────────────────────────────────────────────────── */
+body {
+    font-family: var(--sm-font-body);
+    font-size: var(--sm-text-base);
+    color: var(--sm-ink);
+    background: var(--sm-bg);
+    background-image: none;
+}
+
+h1, h2, h3,
+.sm-heading {
+    font-family: var(--sm-font-heading);
+}
+
+.sm-wrap {
+    max-width: var(--sm-wrap);
+    margin: 0 auto;
+    padding: 0 32px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.sm-h1 { margin: 0; font-family: var(--sm-font-heading); font-size: 34px; line-height: 1.15; letter-spacing: -0.6px; font-weight: 700; color: var(--sm-ink); }
+.sm-h2 { margin: 0; font-family: var(--sm-font-heading); font-size: 40px; line-height: 1.15; letter-spacing: -0.8px; font-weight: 700; color: var(--sm-ink); }
+.sm-h3 { margin: 0; font-family: var(--sm-font-body); font-size: 18px; font-weight: 600; color: var(--sm-ink); }
+.sm-lead { margin: 0; font-size: 17px; line-height: 1.6; color: var(--sm-text); }
+.sm-sub  { font-size: 15px; color: var(--sm-text); }
+.sm-meta { font-size: 13px; color: var(--sm-muted); }
+
+/* Small uppercase label, e.g. "QUESTION", "RECOMMENDED NEXT" */
+.sm-eyebrow {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: var(--sm-text);
+}
+.sm-eyebrow--skill { color: var(--skill); }
+
+/* Big Space Grotesk number, e.g. a band score */
+.sm-num {
+    font-family: var(--sm-font-heading);
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ── Header ───────────────────────────────────────────────── */
+.sm-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--sm-header-h);
+    background: var(--sm-surface);
+    border-bottom: 1px solid var(--sm-border);
+    z-index: 1000;
+    font-family: var(--sm-font-body);
+    /* style.css has a bare `header {}` rule (centred, animated); undo it here */
+    margin: 0;
+    text-align: left;
+    animation: none;
+    transform: none;
+}
+
+.sm-header__inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.sm-header__left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    height: 100%;
+}
+
+.sm-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--sm-ink);
+    text-decoration: none;
+}
+.sm-logo:hover { color: var(--sm-ink); }
+
+.sm-logo__mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--sm-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+}
+
+.sm-logo__name {
+    font-family: var(--sm-font-heading);
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.sm-nav {
+    display: flex;
+    align-items: stretch;
+    gap: 28px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sm-nav > li {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+}
+
+.sm-nav__link {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: 500 15px var(--sm-font-body);
+    color: var(--sm-text);
+    text-decoration: none;
+    cursor: pointer;
+}
+.sm-nav__link:hover { color: var(--sm-ink); }
+
+.sm-nav__link.is-active {
+    color: var(--sm-ink);
+    box-shadow: inset 0 -2px 0 var(--sm-primary);
+}
+
+.sm-header__right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Dropdown menus (Practice, account) */
+.sm-menu {
+    position: absolute;
+    top: calc(100% - 6px);
+    left: -16px;
+    min-width: 260px;
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+    background: var(--sm-surface);
+    border: 1px solid var(--sm-border);
+    border-radius: var(--sm-radius-lg);
+    box-shadow: var(--sm-shadow-float);
+    display: none;
+    z-index: 1001;
+}
+.sm-menu--right { left: auto; right: 0; top: calc(100% + 8px); min-width: 200px; }
+
+.sm-has-menu.is-open > .sm-menu,
+.sm-has-menu:hover > .sm-menu,
+.sm-has-menu:focus-within > .sm-menu {
+    display: block;
+}
+
+.sm-menu__group {
+    padding: 10px 12px 4px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: var(--skill);
+}
+
+.sm-menu__item {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--sm-ink);
+    text-decoration: none;
+}
+.sm-menu__item:hover { background: var(--sm-track); color: var(--sm-ink); }
+
+.sm-menu__divider {
+    height: 1px;
+    margin: 6px 4px;
+    background: var(--sm-border);
+}
+
+.sm-menu__who {
+    padding: 10px 12px 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--sm-ink);
+}
+.sm-menu__who span { display: block; font-size: 13px; font-weight: 400; color: var(--sm-muted); }
+
+.sm-avatar {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #E0E7FF;
+    color: #3730A3;
+    font: 700 13px var(--sm-font-body);
+    cursor: pointer;
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.sm-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 20px;
+    border: 1px solid transparent;
+    border-radius: var(--sm-radius-md);
+    font: 600 15px var(--sm-font-body);
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color .15s, border-color .15s, color .15s;
+}
+.sm-btn:disabled { opacity: .5; cursor: not-allowed; }
+.sm-btn:focus-visible,
+.sm-nav__link:focus-visible,
+.sm-avatar:focus-visible,
+.sm-segmented__btn:focus-visible {
+    outline: 2px solid var(--sm-primary);
+    outline-offset: 2px;
+}
+
+.sm-btn--primary { background: var(--sm-primary); color: #FFFFFF; }
+.sm-btn--primary:hover:not(:disabled) { background: var(--sm-primary-hover); color: #FFFFFF; }
+
+.sm-btn--outline { background: var(--sm-surface); color: var(--sm-ink); border-color: var(--sm-border-strong); }
+.sm-btn--outline:hover:not(:disabled) { border-color: var(--sm-faint); color: var(--sm-ink); }
+
+.sm-btn--ghost { background: transparent; color: var(--sm-text); font-weight: 500; padding: 0 12px; }
+.sm-btn--ghost:hover:not(:disabled) { color: var(--sm-ink); background: var(--sm-track); }
+
+.sm-btn--dark { background: var(--sm-ink); color: #FFFFFF; }
+.sm-btn--dark:hover:not(:disabled) { background: #1E293B; color: #FFFFFF; }
+
+.sm-btn--white { background: #FFFFFF; color: var(--sm-ink); }
+.sm-btn--white:hover:not(:disabled) { background: var(--sm-track); color: var(--sm-ink); }
+
+.sm-btn--lg { min-height: 52px; padding: 0 26px; font-size: 16px; }
+.sm-btn--sm { min-height: 36px; padding: 0 14px; font-size: 14px; border-radius: var(--sm-radius-sm); }
+.sm-btn--icon { width: 44px; padding: 0; border-radius: var(--sm-radius-sm); }
+
+/* Text link with arrow, coloured by skill: "Start test →" */
+.sm-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--skill);
+    text-decoration: none;
+}
+.sm-link:hover { color: var(--skill-ink); }
+
+/* ── Cards ────────────────────────────────────────────────── */
+.sm-card {
+    background: var(--sm-surface);
+    border: 1px solid var(--sm-border);
+    border-radius: var(--sm-radius-lg);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--sm-ink);
+}
+.sm-card--lg { border-radius: var(--sm-radius-xl); padding: 28px; gap: 22px; }
+.sm-card--dashed { border-style: dashed; border-color: var(--sm-border-hover); }
+.sm-card--tint { background: var(--skill-tint); border-color: transparent; }
+.sm-card--float { box-shadow: var(--sm-shadow-float); }
+
+a.sm-card,
+.sm-card--link {
+    text-decoration: none;
+    transition: border-color .15s, box-shadow .15s;
+}
+a.sm-card:hover,
+.sm-card--link:hover {
+    color: var(--sm-ink);
+    border-color: var(--sm-border-hover);
+    box-shadow: var(--sm-shadow-hover);
+}
+
+/* Square tile holding a skill icon */
+.sm-icon-tile {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: var(--skill-tint);
+    color: var(--skill);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+}
+.sm-icon-tile svg { width: 26px; height: 26px; stroke: currentColor; }
+.sm-icon-tile--sm { width: 36px; height: 36px; border-radius: 10px; }
+.sm-icon-tile--sm svg { width: 18px; height: 18px; }
+
+/* ── Badges ───────────────────────────────────────────────── */
+.sm-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: var(--sm-radius-pill);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    background: var(--sm-track);
+    color: var(--sm-text);
+}
+.sm-badge--band     { background: var(--sm-success-tint); color: var(--sm-success-ink); }
+.sm-badge--progress { background: var(--sm-reading-tint); color: var(--sm-reading-ink); }
+.sm-badge--idle     { background: var(--sm-track); color: var(--sm-text); }
+.sm-badge--skill    { background: var(--skill-tint); color: var(--skill-ink); }
+.sm-badge--brand    { background: var(--sm-primary-tint); color: var(--sm-primary-hover); padding: 7px 12px; font-size: 13px; }
+
+/* ── Segmented toggle (Academic / General Training, Task 1 / Task 2) ── */
+.sm-segmented {
+    display: inline-flex;
+    background: var(--sm-segment-bg);
+    padding: 4px;
+    border-radius: var(--sm-radius-md);
+}
+
+.sm-segmented__btn {
+    border: 0;
+    background: transparent;
+    font: 500 14px var(--sm-font-body);
+    color: var(--sm-text);
+    padding: 12px 18px;
+    border-radius: 9px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.sm-segmented__btn:hover { color: var(--sm-ink); }
+
+.sm-segmented__btn.is-active,
+.sm-segmented__btn[aria-selected="true"],
+.sm-segmented__btn[aria-pressed="true"] {
+    background: var(--sm-surface);
+    color: var(--sm-ink);
+    font-weight: 600;
+    box-shadow: var(--sm-shadow-segment);
+}
+
+/* ── Progress bar ─────────────────────────────────────────── */
+.sm-progress {
+    position: relative;
+    height: 8px;
+    background: var(--sm-track);
+    border-radius: var(--sm-radius-pill);
+    overflow: visible;
+}
+.sm-progress__fill {
+    height: 100%;
+    width: 0;
+    background: var(--skill);
+    border-radius: var(--sm-radius-pill);
+    transition: width .3s ease;
+}
+.sm-progress--thin { height: 6px; }
+.sm-progress--thick { height: 12px; }
+
+/* Target marker on a progress bar */
+.sm-progress__marker {
+    position: absolute;
+    top: -6px;
+    width: 3px;
+    height: calc(100% + 12px);
+    background: var(--sm-ink);
+    border-radius: 2px;
+    transform: translateX(-50%);
+}
+
+/* ── Forms ────────────────────────────────────────────────── */
+.sm-label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: var(--sm-text);
+}
+
+.sm-input,
+.sm-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid var(--sm-border);
+    border-radius: var(--sm-radius-sm);
+    padding: 12px;
+    font: 400 15px/1.6 var(--sm-font-body);
+    color: var(--sm-ink);
+    background: var(--sm-surface-alt);
+}
+.sm-input:focus,
+.sm-textarea:focus {
+    outline: none;
+    border-color: var(--sm-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
+    background: var(--sm-surface);
+}
+
+/* ── Small screens ────────────────────────────────────────── */
+@media (max-width: 760px) {
+    .sm-wrap { padding: 0 16px; }
+    .sm-header__left { gap: 20px; }
+    .sm-nav { gap: 18px; }
+    .sm-nav__hide-sm { display: none !important; }
+    .sm-header__cta { display: none; }
+    .sm-h1 { font-size: 28px; }
+    .sm-h2 { font-size: 30px; }
+}

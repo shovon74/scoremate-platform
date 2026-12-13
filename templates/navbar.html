@@ -1,45 +1,145 @@
-<nav class="navbar">
-    <div class="nav-container">
-        <div class="nav-left">
-            <a href="{{ url_for('index') }}#landing" class="logo">
-                <i data-lucide="graduation-cap"></i>
-                <span>ScoreMate</span>
+{# Shared site header ("Clean Blue"). Styles live in static/css/theme.css.
+   Pages that include it may set `active_page` ('dashboard'); on the index
+   page the active link follows the URL hash (see the script below). #}
+{% set index_url = url_for('index') %}
+<header class="sm-header" id="smHeader" data-active-page="{{ active_page | default('') }}">
+    <div class="sm-wrap sm-header__inner">
+        <div class="sm-header__left">
+            <a href="{{ index_url }}#landing" class="sm-logo" aria-label="ScoreMate home">
+                <span class="sm-logo__mark">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+                </span>
+                <span class="sm-logo__name">ScoreMate</span>
             </a>
-            <ul class="nav-links">
-                <li><a href="{{ url_for('index') }}#calculators">Calculators</a></li>
-                <li><a href="javascript:void(0)">Tips</a></li>
-                <li class="dropdown">
-                    <a href="javascript:void(0)">Tests <i data-lucide="chevron-down"></i></a>
-                    <ul class="dropdown-menu">
-                        <li><a href="{{ url_for('index') }}#task1_academic">IELTS Academic Writing Task 1 Evaluation</a></li>
-                        <li><a href="{{ url_for('index') }}#task1_general">IELTS General Writing Task 1 Evaluation</a></li>
-                        <li><a href="{{ url_for('index') }}#task2">IELTS Writing Task 2 Evaluation</a></li>
-                        <li><a href="{{ url_for('index') }}#speaking_part1">IELTS Speaking Part 1 Evaluator</a></li>
-                        <li><a href="{{ url_for('index') }}#speaking_part2">IELTS Speaking Part 2 Evaluator</a></li>
-                        <li><a href="{{ url_for('index') }}#speaking_part3">IELTS Speaking Part 3 Evaluator</a></li>
-                        <li class="divider"></li>
-                        <li><a href="{{ url_for('index') }}#task2_generator">IELTS Writing Task 2 Generator</a></li>
-                        <li><a href="{{ url_for('index') }}#task1_academic_generator">IELTS Academic Task 1 Generator</a></li>
-                        <li><a href="{{ url_for('index') }}#task1_general_generator">IELTS General Task 1 Generator</a></li>
-                        <li class="divider"></li>
-                        <li><a href="{{ url_for('index') }}#reading_hub">Reading Practice Hub</a></li>
-                        <li><a href="{{ url_for('index') }}#listening">Listening Practice Hub</a></li>
-                        <li class="divider"></li>
-                        <li><a href="{{ url_for('index') }}#reading-test/preview-test" id="triggerReadingTestBtn" style="color:var(--primary); font-weight:bold;">Reading Test Preview</a></li>
+
+            <ul class="sm-nav" aria-label="Main">
+                {% if current_user.is_authenticated %}
+                <li class="sm-nav__hide-sm">
+                    <a href="{{ url_for('dashboard') }}" class="sm-nav__link" data-nav="dashboard">Dashboard</a>
+                </li>
+                {% endif %}
+
+                <li class="sm-has-menu">
+                    <button type="button" class="sm-nav__link" data-nav="practice"
+                            aria-haspopup="true" aria-expanded="false">
+                        Practice
+                        <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <ul class="sm-menu" role="menu">
+                        <li class="sm-menu__group is-writing">Writing</li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_academic">Task 1 Academic: report</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_general">Task 1 General Training: letter</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task2">Task 2: essay</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task2_generator">Task 2 generator</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_academic_generator">Task 1 Academic generator</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_general_generator">Task 1 General Training generator</a></li>
+
+                        <li class="sm-menu__divider" role="separator"></li>
+                        <li class="sm-menu__group is-speaking">Speaking</li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#speaking_part1">Part 1</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#speaking_part2">Part 2</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#speaking_part3">Part 3</a></li>
+
+                        <li class="sm-menu__divider" role="separator"></li>
+                        <li class="sm-menu__group is-reading">Reading</li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#reading_hub">Reading practice tests</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#reading-test/preview-test" id="triggerReadingTestBtn">Reading test preview</a></li>
+
+                        <li class="sm-menu__divider" role="separator"></li>
+                        <li class="sm-menu__group is-listening">Listening</li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#listening">Listening practice tests</a></li>
                     </ul>
+                </li>
+
+                <li>
+                    <a href="{{ index_url }}#calculators" class="sm-nav__link" data-nav="tools">Tools</a>
+                </li>
+                <li class="sm-nav__hide-sm">
+                    <a href="javascript:void(0)" class="sm-nav__link" data-nav="tips">Tips</a>
                 </li>
             </ul>
         </div>
-        <div class="nav-right">
 
+        <div class="sm-header__right">
             {% if current_user.is_authenticated %}
-            {% if current_user.role in ['super_admin', 'teacher'] %}
-            <a href="{{ url_for('admin.user_list') }}" class="btn btn-secondary btn-sm">Admin</a>
-            {% endif %}
-            <a href="{{ url_for('dashboard') }}" class="btn btn-primary btn-sm">Dashboard</a>
+            <div class="sm-has-menu" style="position: relative;">
+                <button type="button" class="sm-avatar" aria-label="Account menu"
+                        aria-haspopup="true" aria-expanded="false">{{ current_user.initials }}</button>
+                <ul class="sm-menu sm-menu--right" role="menu">
+                    <li class="sm-menu__who">{{ current_user.full_name }}<span>Target band {{ current_user.target_band }}</span></li>
+                    <li class="sm-menu__divider" role="separator"></li>
+                    <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('dashboard') }}">Dashboard</a></li>
+                    {% if current_user.role in ['super_admin', 'teacher'] %}
+                    <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('admin.user_list') }}">Admin</a></li>
+                    {% endif %}
+                    <li class="sm-menu__divider" role="separator"></li>
+                    <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('auth.logout') }}">Log out</a></li>
+                </ul>
+            </div>
             {% else %}
-            <a href="{{ url_for('auth.login') }}" class="btn btn-primary btn-sm">Login</a>
+            <a href="{{ url_for('auth.login') }}" class="sm-btn sm-btn--ghost" style="color: var(--sm-ink);">Log in</a>
+            <a href="{{ index_url }}#landing" class="sm-btn sm-btn--primary sm-header__cta">Start practising</a>
             {% endif %}
         </div>
     </div>
-</nav>
+</header>
+
+<script>
+/* Header behaviour: active link and click-to-open menus.
+   Self-contained so it works on pages that do not load main.js. */
+(function () {
+    var header = document.getElementById('smHeader');
+    if (!header) return;
+
+    function setActive() {
+        var page = header.getAttribute('data-active-page');
+        var hash = window.location.hash.replace('#', '');
+        var active;
+        if (page === 'dashboard') active = 'dashboard';
+        else if (hash === 'calculators') active = 'tools';
+        else active = 'practice';
+
+        header.querySelectorAll('[data-nav]').forEach(function (el) {
+            var on = el.getAttribute('data-nav') === active;
+            el.classList.toggle('is-active', on);
+            if (on) el.setAttribute('aria-current', 'page');
+            else el.removeAttribute('aria-current');
+        });
+    }
+
+    function closeMenus(except) {
+        header.querySelectorAll('.sm-has-menu.is-open').forEach(function (m) {
+            if (m === except) return;
+            m.classList.remove('is-open');
+            var b = m.querySelector('[aria-expanded]');
+            if (b) b.setAttribute('aria-expanded', 'false');
+        });
+    }
+
+    header.querySelectorAll('.sm-has-menu > button').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var menu = btn.parentElement;
+            var open = !menu.classList.contains('is-open');
+            closeMenus(menu);
+            menu.classList.toggle('is-open', open);
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+    });
+
+    header.querySelectorAll('.sm-menu a').forEach(function (a) {
+        a.addEventListener('click', function () {
+            closeMenus();
+            if (document.activeElement) document.activeElement.blur();
+        });
+    });
+
+    document.addEventListener('click', function () { closeMenus(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMenus();
+    });
+
+    window.addEventListener('hashchange', setActive);
+    setActive();
+})();
+</script>

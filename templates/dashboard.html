@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/navbar.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
     <!-- Anti-FOUC -->
     <script>
         (function () {
@@ -31,6 +32,7 @@
 <body class="dashboard-body">
 
     <!-- ── TOP NAVBAR ── -->
+    {% set active_page = 'dashboard' %}
     {% include 'navbar.html' %}
 
     <!-- ── MAIN LAYOUT ── -->
