@@ -1898,7 +1898,10 @@ window._cleanupListeningTest = function _cleanupListeningTest() {
 /* ═══════════════════════════════════════════════════════════
    HUB — Load + render test listing
    ═══════════════════════════════════════════════════════════ */
+let _lhLoadId = 0;
+
 window.loadListeningTests = async function (category = 'all') {
+  const loadId  = ++_lhLoadId; // a newer call makes this one's response stale
   const list    = document.getElementById('lh-grid');
   const loading = document.getElementById('lh-loading');
   const empty   = document.getElementById('lh-empty');
@@ -1910,11 +1913,13 @@ window.loadListeningTests = async function (category = 'all') {
   if (empty)   empty.style.display   = 'none';
 
   try {
+    // The API pages at 20 by default; ask for all published tests
     const url = category === 'all'
-      ? '/api/listening/tests'
-      : `/api/listening/tests?category=${category}`;
+      ? '/api/listening/tests?per_page=100'
+      : `/api/listening/tests?category=${category}&per_page=100`;
     const res  = await fetch(url);
     const data = await res.json();
+    if (loadId !== _lhLoadId) return;
 
     if (loading) loading.style.display = 'none';
 
@@ -1923,6 +1928,7 @@ window.loadListeningTests = async function (category = 'all') {
       return;
     }
 
+    list.innerHTML = '';
     data.tests.forEach(t => {
       const card = document.createElement('div');
       card.className = 'lh-card';
@@ -1944,6 +1950,7 @@ window.loadListeningTests = async function (category = 'all') {
 
     list.style.display = 'grid';
   } catch (err) {
+    if (loadId !== _lhLoadId) return;
     if (loading) loading.style.display = 'none';
     if (empty) {
       empty.style.display  = 'block';

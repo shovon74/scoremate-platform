@@ -379,8 +379,14 @@ window.exitReadingTest = function () {
 };
 
 // Handle browser Back/Forward navigation
+// Entries made by showSection() carry a state. Entries made by plain
+// <a href="#..."> links have none: the hashchange handler routes those, so
+// skip them here. Routing them twice loaded test lists twice (duplicate
+// cards) and briefly showed the landing page, which could trigger the
+// "timer is running" prompt.
 window.addEventListener('popstate', (event) => {
-    const section = (event.state && event.state.section) ? event.state.section : 'landing';
+    if (!event.state || !event.state.section) return;
+    const section = event.state.section;
 
     // Always attempt to reset calculators when navigating via browser history
     if (window.resetCalculators) {
@@ -1570,36 +1576,17 @@ if (t1CopyBtn) {
     });
 }
 // Handle browser back/forward buttons
-window.onpopstate = function (event) {
-    if (event.state && event.state.section) {
-        showSection(event.state.section, false);
-    } else {
-        // Fallback to hash if state is missing
-        const sectionId = window.location.hash.replace('#', '') || 'landing';
-        // Map hash back to internal section IDs if necessary
-        const sectionMap = {
-            'academic-hub': 'academic_hub',
-            'general-hub': 'general_hub',
-            'speaking-hub': 'speaking_hub',
-            'speaking-part1': 'speaking_part1',
-            'speaking-part2': 'speaking_part2',
-            'speaking-part3': 'speaking_part3',
-            'task1-academic': 'task1_academic',
-            'task1-general': 'task1_general',
-            'task2': 'task2',
-            'calculators': 'calculators',
-            'task2-generator': 'task2_generator',
-            'task1-academic-generator': 'task1_academic_generator',
-            'task1-general-generator': 'task1_general_generator'
-        };
-        showSection(sectionMap[sectionId] || sectionId, false);
-    }
-};
+// (A second, window.onpopstate router used to live here. It duplicated the
+// popstate and hashchange handlers above, so every Back/Forward and every
+// hash link ran showSection() twice. Removed.)
 
 // Reading Hub
 let _rhAllTests = null;
 
+let _rhLoadId = 0;
+
 async function loadReadingTests(category = 'all') {
+    const loadId = ++_rhLoadId; // a newer call makes this one's response stale
     const loading = document.getElementById('rhLoading');
     const empty   = document.getElementById('rhEmpty');
     const grid    = document.getElementById('rhGrid');
@@ -1619,6 +1606,7 @@ async function loadReadingTests(category = 'all') {
             : `/api/reading/tests?category=${category}&per_page=50`;
         const res  = await fetch(url);
         const json = await res.json();
+        if (loadId !== _rhLoadId) return;
 
         if (loading) loading.style.display = 'none';
 
