@@ -1,6 +1,7 @@
 import copy
 from flask import Blueprint, request, jsonify
 from flask_login import login_required, current_user
+from utils.attempts import latest_attempts_by_test
 from models.reading import ReadingTest, ReadingAttempt
 
 reading_api_bp = Blueprint('reading_api', __name__)
@@ -91,6 +92,8 @@ def list_tests():
 
     query = query.order_by(ReadingTest.created_at.desc())
     pagination = query.paginate(page=page, per_page=per_page, error_out=False)
+    # The signed-in student's own latest result per test (empty for guests)
+    mine = latest_attempts_by_test(ReadingAttempt, [t.id for t in pagination.items])
 
     tests = [{
         'title': t.title,
@@ -99,6 +102,7 @@ def list_tests():
         'source_book': t.source_book,
         'total_questions': t.total_questions,
         'time_limit': t.time_limit,
+        'mine': mine.get(t.id),
     } for t in pagination.items]
 
     return jsonify({

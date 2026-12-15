@@ -1898,65 +1898,9 @@ window._cleanupListeningTest = function _cleanupListeningTest() {
 /* ═══════════════════════════════════════════════════════════
    HUB — Load + render test listing
    ═══════════════════════════════════════════════════════════ */
-let _lhLoadId = 0;
-
-window.loadListeningTests = async function (category = 'all') {
-  const loadId  = ++_lhLoadId; // a newer call makes this one's response stale
-  const list    = document.getElementById('lh-grid');
-  const loading = document.getElementById('lh-loading');
-  const empty   = document.getElementById('lh-empty');
-  if (!list) return;
-
-  list.innerHTML   = '';
-  list.style.display = 'none';
-  if (loading) loading.style.display = 'block';
-  if (empty)   empty.style.display   = 'none';
-
-  try {
-    // The API pages at 20 by default; ask for all published tests
-    const url = category === 'all'
-      ? '/api/listening/tests?per_page=100'
-      : `/api/listening/tests?category=${category}&per_page=100`;
-    const res  = await fetch(url);
-    const data = await res.json();
-    if (loadId !== _lhLoadId) return;
-
-    if (loading) loading.style.display = 'none';
-
-    if (!data.success || !data.tests.length) {
-      if (empty) empty.style.display = 'block';
-      return;
-    }
-
-    list.innerHTML = '';
-    data.tests.forEach(t => {
-      const card = document.createElement('div');
-      card.className = 'lh-card';
-      card.innerHTML = `
-        <div>
-          <span class="lh-card-badge">${_esc(t.category)}</span>
-        </div>
-        <h3 class="lh-card-title">${_esc(t.title)}</h3>
-        <div class="lh-card-meta">
-          <span>🎧 ${t.total_questions || 40} questions</span>
-          <span>⏱ ${t.time_limit || 30} min</span>
-          ${t.source_book ? `<span>📖 ${_esc(t.source_book)}</span>` : ''}
-        </div>
-        <button class="lh-card-action" onclick="startListeningTest('${_esc(t.slug)}')">
-          ▶ Start Test
-        </button>`;
-      list.appendChild(card);
-    });
-
-    list.style.display = 'grid';
-  } catch (err) {
-    if (loadId !== _lhLoadId) return;
-    if (loading) loading.style.display = 'none';
-    if (empty) {
-      empty.style.display  = 'block';
-      empty.textContent    = 'Failed to load tests. Please refresh.';
-    }
-  }
+// The list itself is drawn by static/js/test_lists.js
+window.loadListeningTests = function () {
+  if (window.smTestLists) window.smTestLists.load('listening');
 };
 
 window.startListeningTest = function (slug) {

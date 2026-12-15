@@ -14,10 +14,12 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/writing.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/speaking.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/test_lists.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/writing.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/reading_renderer.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_audio.js') }}" defer></script>
@@ -885,62 +887,93 @@
         </section>
 
         <!-- ══════════════════════════════════════════
-             Reading Tests Hub — student test listing
+             Reading and Listening test lists (static/js/test_lists.js)
         ══════════════════════════════════════════ -->
-        <section id="readingHubSection" class="app-section" style="display: none;">
-            <div id="readingHubSection__inner">
-                <div class="rh-page-header">
-                    <button class="rh-back-btn" onclick="history.back()">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
-                        </svg>
-                        Back
-                    </button>
-                    <h1 style="margin-top:16px">Reading Practice Tests</h1>
-                    <p>Select a full IELTS reading test to begin. Your results are saved to your dashboard.</p>
-                </div>
+        <section id="readingHubSection" class="app-section sm-page tl-page is-reading" data-skill="reading" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb">
+                <a href="#landing">Practice</a><span aria-hidden="true">/</span><span aria-current="page">Reading practice tests</span>
+            </nav>
 
-                <!-- Category filter -->
-                <div class="rh-filter-tabs" id="rhFilterTabs">
-                    <button class="rh-tab active" data-cat="all">All</button>
-                    <button class="rh-tab" data-cat="academic">Academic</button>
-                    <button class="rh-tab" data-cat="general">General Training</button>
+            <div class="sm-pagehead__title">
+                <span class="sm-icon-tile">{{ skill_icon('reading') }}</span>
+                <div class="sm-pagehead__text">
+                    <h1 class="tl-title">Reading practice tests</h1>
+                    <span class="tl-sub">Full timed tests · 40 questions · 60 minutes · results saved to your dashboard</span>
                 </div>
-
-                <!-- States -->
-                <div id="rhLoading" class="rh-loading">Loading tests…</div>
-                <div id="rhEmpty"   class="rh-empty"   style="display:none">
-                    No reading tests are available yet.
-                </div>
-                <div id="rhGrid" class="rh-grid" style="display:none"></div>
             </div>
+
+            <!-- Filled from this browser's saved drafts (Listening only) -->
+            <div class="tl-continue" id="rhContinue" hidden></div>
+
+            <div class="tl-toolbar">
+                <div class="sm-segmented" role="group" aria-label="Test type" id="rhFilterTabs">
+                    <button type="button" class="sm-segmented__btn" data-track="academic" aria-pressed="true">Academic</button>
+                    <button type="button" class="sm-segmented__btn" data-track="general" aria-pressed="false">General Training</button>
+                </div>
+                <div class="tl-filters">
+                    <label class="tl-select">
+                        <span class="sr-only">Book</span>
+                        <select id="rhBook"><option value="">All books</option></select>
+                    </label>
+                    <label class="tl-select">
+                        <span class="sr-only">Status</span>
+                        <select id="rhStatus">
+                            <option value="">All tests</option>
+                            <option value="todo">Not started</option>
+                            <option value="progress">In progress</option>
+                            <option value="done">Completed</option>
+                        </select>
+                    </label>
+                </div>
+            </div>
+
+            <div id="rhLoading" class="tl-state">Loading tests…</div>
+            <div id="rhEmpty" class="tl-state sm-card sm-card--dashed" style="display:none">No reading tests are available yet.</div>
+            <div id="rhGrid" class="tl-books" style="display:none"></div>
         </section>
 
-        <!-- ══════════════════════════════════════════
-             Listening Hub — student test listing
-        ══════════════════════════════════════════ -->
-        <section id="listeningSection" class="app-section" style="display: none;">
-          <div class="lh-header">
-            <button class="lh-back-btn" onclick="history.back()">
-              &#8592; Back
-            </button>
-            <h1>IELTS Listening Tests</h1>
-            <p>Real exam-style listening tests with instant Band scoring.</p>
-          </div>
+        <section id="listeningSection" class="app-section sm-page tl-page is-listening" data-skill="listening" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb">
+                <a href="#landing">Practice</a><span aria-hidden="true">/</span><span aria-current="page">Listening practice tests</span>
+            </nav>
 
-          <!-- Category filter -->
-          <div class="lh-filter-tabs" id="lhFilterTabs">
-            <button class="lh-tab active" data-cat="all">All</button>
-            <button class="lh-tab" data-cat="academic">Academic</button>
-            <button class="lh-tab" data-cat="general">General Training</button>
-          </div>
+            <div class="sm-pagehead__title">
+                <span class="sm-icon-tile">{{ skill_icon('listening') }}</span>
+                <div class="sm-pagehead__text">
+                    <h1 class="tl-title">Listening practice tests</h1>
+                    <span class="tl-sub">Full tests with real recordings · 40 questions · 30 minutes · results saved to your dashboard</span>
+                </div>
+            </div>
 
-          <!-- States -->
-          <div id="lh-loading" class="lh-loading">Loading tests…</div>
-          <div id="lh-empty"   class="lh-empty"   style="display:none">No listening tests available yet.</div>
-          <div id="lh-grid"   class="lh-grid"    style="display:none"></div>
+            <!-- Filled from this browser's saved drafts (Listening only) -->
+            <div class="tl-continue" id="lhContinue" hidden></div>
+
+            <div class="tl-toolbar">
+                <div class="sm-segmented" role="group" aria-label="Test type" id="lhFilterTabs">
+                    <button type="button" class="sm-segmented__btn" data-track="academic" aria-pressed="true">Academic</button>
+                    <button type="button" class="sm-segmented__btn" data-track="general" aria-pressed="false">General Training</button>
+                </div>
+                <div class="tl-filters">
+                    <label class="tl-select">
+                        <span class="sr-only">Book</span>
+                        <select id="lhBook"><option value="">All books</option></select>
+                    </label>
+                    <label class="tl-select">
+                        <span class="sr-only">Status</span>
+                        <select id="lhStatus">
+                            <option value="">All tests</option>
+                            <option value="todo">Not started</option>
+                            <option value="progress">In progress</option>
+                            <option value="done">Completed</option>
+                        </select>
+                    </label>
+                </div>
+            </div>
+
+            <div id="lh-loading" class="tl-state">Loading tests…</div>
+            <div id="lh-empty" class="tl-state sm-card sm-card--dashed" style="display:none">No listening tests are available yet.</div>
+            <div id="lh-grid" class="tl-books" style="display:none"></div>
         </section>
-
 
     </div><!-- /.container -->
 
@@ -1150,16 +1183,7 @@
             }
             // Boot resize handle (must run after DOM is ready)
             if (window.initReadingResize) window.initReadingResize();
-
-            // Listening hub: filter tab click handlers
-            const filterTabs = document.querySelectorAll('#lhFilterTabs .lh-tab');
-            filterTabs.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    filterTabs.forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
-                    if (window.loadListeningTests) window.loadListeningTests(btn.dataset.cat);
-                });
-            });
+            // (The Listening list's Academic / General Training toggle is handled in test_lists.js.)
         });
     </script>
 </body>

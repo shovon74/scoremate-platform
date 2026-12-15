@@ -292,7 +292,7 @@ window.showSection = function (sectionId, updateState = true) {
             lSection.style.display = 'block';
             window.scrollTo({ top: 0, behavior: 'smooth' });
             // Load tests list
-            if (window.loadListeningTests) window.loadListeningTests('all');
+            if (window.loadListeningTests) window.loadListeningTests();
         }
         if (updateState) {
             try {
@@ -1570,69 +1570,7 @@ if (t1CopyBtn) {
 // popstate and hashchange handlers above, so every Back/Forward and every
 // hash link ran showSection() twice. Removed.)
 
-// Reading Hub
-let _rhAllTests = null;
-
-let _rhLoadId = 0;
-
-async function loadReadingTests(category = 'all') {
-    const loadId = ++_rhLoadId; // a newer call makes this one's response stale
-    const loading = document.getElementById('rhLoading');
-    const empty   = document.getElementById('rhEmpty');
-    const grid    = document.getElementById('rhGrid');
-    if (!loading || !grid) return;
-
-    loading.style.display = 'block';
-    empty.style.display   = 'none';
-    grid.style.display    = 'none';
-
-    document.querySelectorAll('#rhFilterTabs .rh-tab').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.cat === category);
-    });
-
-    try {
-        const url = category === 'all'
-            ? '/api/reading/tests?per_page=50'
-            : `/api/reading/tests?category=${category}&per_page=50`;
-        const res  = await fetch(url);
-        const json = await res.json();
-        if (loadId !== _rhLoadId) return;
-
-        if (loading) loading.style.display = 'none';
-
-        const tests = (json && json.tests) ? json.tests : [];
-
-        if (!tests.length) {
-            if (empty) empty.style.display = 'block';
-            return;
-        }
-
-        grid.innerHTML = tests.map(t => {
-            const cat      = t.category || 'academic';
-            const catLabel = cat === 'academic' ? 'Academic' : 'General Training';
-            return `<div class="rh-card">
-              <div class="rh-card-top">
-                <span class="rh-badge ${cat}">${catLabel}</span>
-              </div>
-              <h3 class="rh-card-title">${t.title}</h3>
-              ${t.source_book ? `<p class="rh-card-source">${t.source_book}</p>` : ''}
-              <div class="rh-card-meta">
-                <span>📋 ${t.total_questions} questions</span>
-                <span>⏱ ${t.time_limit} min</span>
-              </div>
-              <button class="rh-start-btn" onclick="showSection('reading_test', true, '${t.slug}')">
-                Start Test →
-              </button>
-            </div>`;
-        }).join('');
-        grid.style.display = 'grid';
-    } catch (err) {
-        loading.textContent = 'Failed to load tests. Please try again.';
-    }
+// Reading Hub: the list is drawn by static/js/test_lists.js
+function loadReadingTests() {
+    if (window.smTestLists) window.smTestLists.load('reading');
 }
-
-document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('#rhFilterTabs .rh-tab').forEach(btn => {
-        btn.addEventListener('click', () => loadReadingTests(btn.dataset.cat));
-    });
-});

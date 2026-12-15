@@ -1,0 +1,168 @@
+/* ═══════════════════════════════════════════════════════════
+   tests.css — Reading and Listening practice test lists
+   (Reading.dc.html). Markup in index.html, cards drawn by
+   static/js/test_lists.js. Skill colour comes from .is-reading /
+   .is-listening on the section.
+   ═══════════════════════════════════════════════════════════ */
+
+/* Legacy style.css sizes #readingHubSection by id; use the shared page box */
+#readingHubSection.tl-page,
+#listeningSection.tl-page {
+    max-width: none;
+    margin: 0;
+    padding: 32px 12px 72px;
+}
+
+.tl-page .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.tl-title {
+    margin: 0;
+    font-size: 34px;
+    letter-spacing: -0.6px;
+}
+
+.tl-sub { font-size: 15px; color: var(--sm-text); }
+
+/* ── Continue where you left off ─────────────────────────── */
+.tl-continue {
+    background: var(--skill);
+    color: #FFFFFF;
+    border-radius: 18px;
+    padding: 24px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.tl-continue[hidden] { display: none; }
+
+.tl-continue__text { display: flex; flex-direction: column; gap: 6px; }
+
+.tl-continue__label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    opacity: .8;
+}
+.tl-continue__title { font-size: 20px; font-weight: 600; }
+.tl-continue__meta { font-size: 14px; opacity: .9; }
+.tl-continue .sm-btn--white { color: var(--skill); }
+
+/* ── Toolbar: track toggle and filters ───────────────────── */
+.tl-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tl-filters { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.tl-select select {
+    height: 44px;
+    border: 1px solid var(--sm-border-strong, #D1D5DB);
+    background: var(--sm-surface);
+    font: 500 14px var(--sm-font-body);
+    color: var(--sm-ink);
+    padding: 0 36px 0 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+}
+.tl-select select:hover { border-color: var(--sm-border-hover); }
+.tl-select select:focus-visible { outline: 2px solid var(--sm-primary); outline-offset: 2px; }
+
+.tl-state { color: var(--sm-muted); font-size: 15px; }
+.tl-state.sm-card { padding: 32px; text-align: center; }
+
+/* ── Books and cards ─────────────────────────────────────── */
+.tl-books {
+    flex-direction: column;
+    gap: 32px;
+}
+
+.tl-book { display: flex; flex-direction: column; gap: 16px; }
+
+.tl-book__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+.tl-book__title { margin: 0; font-size: 20px; font-weight: 600; }
+.tl-book__count { font-size: 14px; color: var(--sm-muted); }
+
+.tl-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.tl-card {
+    appearance: none;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+    background: var(--sm-surface);
+    border: 1px solid var(--sm-border);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-height: 150px;
+    color: var(--sm-ink);
+    transition: border-color .15s ease, box-shadow .15s ease;
+}
+.tl-card:hover {
+    border-color: var(--skill);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .06);
+}
+.tl-card:focus-visible { outline: 2px solid var(--sm-primary); outline-offset: 2px; }
+.tl-card.is-progress { border-color: var(--skill); }
+
+.tl-card__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.tl-card__name {
+    font-family: var(--sm-font-heading);
+    font-size: 22px;
+    font-weight: 700;
+}
+.tl-card__meta { font-size: 14px; color: var(--sm-muted); }
+.tl-card__cta {
+    margin-top: auto;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--skill);
+}
+
+.tl-more {
+    align-self: center;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 12px 20px;
+}
+
+@media (max-width: 640px) {
+    .tl-title { font-size: 28px; }
+    .tl-continue { padding: 20px; }
+}

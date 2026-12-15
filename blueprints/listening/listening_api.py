@@ -2,6 +2,7 @@ import copy
 import re
 from flask import Blueprint, request, jsonify
 from flask_login import login_required, current_user
+from utils.attempts import latest_attempts_by_test
 from models import db
 from models.listening import ListeningTest, ListeningAttempt
 from blueprints.listening.scoring import score_test
@@ -72,6 +73,8 @@ def list_tests():
 
     query      = query.order_by(ListeningTest.created_at.desc())
     pagination = query.paginate(page=page, per_page=per_page, error_out=False)
+    # The signed-in student's own latest result per test (empty for guests)
+    mine = latest_attempts_by_test(ListeningAttempt, [t.id for t in pagination.items])
 
     tests = [{
         'title':           t.title,
@@ -81,6 +84,7 @@ def list_tests():
         'total_questions': t.total_questions,
         'time_limit':      t.time_limit,
         'has_transcript':  t.has_transcript,
+        'mine':            mine.get(t.id),
     } for t in pagination.items]
 
     return jsonify({
