@@ -178,7 +178,8 @@
 
 /* Hide the placeholder while scoring and once results show */
 .wr-page .loading[style*="flex"] ~ .wr-placeholder,
-.wr-page .result-area.show ~ .wr-placeholder {
+.wr-page .result-area.show ~ .wr-placeholder,
+.wr-page .result-area[style*="block"] ~ .wr-placeholder {
     display: none;
 }
 

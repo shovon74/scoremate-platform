@@ -200,37 +200,38 @@ window.showSection = function (sectionId, updateState = true) {
             const header = document.getElementById('speakingHeader');
             const subheader = document.getElementById('speakingSubheader');
             const topicInput = document.getElementById('speakingTopic');
-            const submitBtn = document.getElementById('checkSpeechBtn');
-            const inputCard = document.getElementById('speaking-input-card');
 
-            // Set basic content
-            header.textContent = `IELTS Speaking Part ${part} Answer Checker`;
+            // Per-part texts: title, subtitle, topic label, time guidance
+            const PARTS = {
+                '1': { name: 'Interview', sub: '4–5 minutes in the exam · short answers · scored on 4 criteria',
+                       label: 'Question', placeholder: 'Type the Part 1 question you are answering…',
+                       aim: 'Aim for 20–30 seconds per answer' },
+                '2': { name: 'Long turn', sub: '1 minute to prepare · speak for 1–2 minutes · scored on 4 criteria',
+                       label: 'Cue card', placeholder: 'Type the cue card topic and its bullet points…',
+                       aim: 'Aim for 1–2 minutes' },
+                '3': { name: 'Discussion', sub: '4–5 minutes in the exam · longer answers · scored on 4 criteria',
+                       label: 'Question', placeholder: 'Type the Part 3 question you are answering…',
+                       aim: 'Aim for 30–60 seconds per answer' },
+            };
+            const info = PARTS[part] || PARTS['1'];
+
             document.getElementById('speakingPart').value = part;
-
-            // Reset specialized themes and apply standard ones
-            if (header) {
-                header.classList.add('speaking-header-red');
-                header.classList.remove('text-bard-theme');
-                header.style.fontSize = '';
-            }
-            if (submitBtn) {
-                submitBtn.classList.add('btn-check-speech');
-                submitBtn.classList.remove('btn-bard-theme');
-            }
-            if (inputCard) {
-                inputCard.classList.remove('card-bard-theme');
-            }
-
-            if (part == '1') {
-                subheader.textContent = "Instantly and precisely evaluate your IELTS speaking part 1 answer with detailed feedback";
-                topicInput.placeholder = "Enter a speaking part 1 question (topic)...";
-            } else if (part == '2') {
-                subheader.textContent = "Instantly and precisely evaluate your IELTS speaking part 2 answer with detailed feedback";
-                topicInput.placeholder = "Enter a speaking part 2 cue card topic...";
-            } else if (part == '3') {
-                subheader.textContent = "Instantly and precisely evaluate your IELTS speaking part 3 answer with detailed feedback";
-                topicInput.placeholder = "Enter a speaking part 3 question (topic)...";
-            }
+            speakingSection.dataset.part = part;
+            if (header) header.textContent = `Speaking Part ${part} — ${info.name}`;
+            if (subheader) subheader.textContent = info.sub;
+            if (topicInput) topicInput.placeholder = info.placeholder;
+            const topicLabel = document.getElementById('speakingTopicLabel');
+            if (topicLabel) topicLabel.textContent = info.label;
+            const aim = document.getElementById('speakingAim');
+            if (aim) aim.textContent = info.aim;
+            const crumb = document.getElementById('speakingCrumbPart');
+            if (crumb) crumb.textContent = `Part ${part}`;
+            speakingSection.querySelectorAll('[data-part-tab]').forEach(tab => {
+                const on = tab.dataset.partTab === String(part);
+                tab.classList.toggle('is-active', on);
+                if (on) tab.setAttribute('aria-current', 'page');
+                else tab.removeAttribute('aria-current');
+            });
 
             // Reset UI state
             if (window.resetSpeakingUI) window.resetSpeakingUI();
@@ -1050,11 +1051,16 @@ document.addEventListener('DOMContentLoaded', () => {
         speakingIsRecording = false;
         micBtnLarge.classList.remove('recording');
         clearInterval(speakingTimerInterval);
+        if (speakingTimer) speakingTimer.classList.remove('is-recording');
         if (recognition) recognition.stop();
     }
 
     function updateSpeakingTimerDisplay() {
-        if (speakingTimer) speakingTimer.textContent = `${speakingTimeElapsed}s`;
+        if (!speakingTimer) return;
+        const m = Math.floor(speakingTimeElapsed / 60);
+        const s = String(speakingTimeElapsed % 60).padStart(2, '0');
+        speakingTimer.textContent = `${m}:${s}`;
+        speakingTimer.classList.toggle('is-recording', speakingIsRecording);
     }
 
     window.resetSpeakingUI = function () {
@@ -1174,6 +1180,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    const checkSpeechLabel = checkSpeechBtn ? checkSpeechBtn.innerHTML : '';
+
     if (checkSpeechBtn) {
         checkSpeechBtn.addEventListener('click', async () => {
             const transcript = liveTranscript ? liveTranscript.textContent.trim() : '';
@@ -1192,7 +1200,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (speakingIsRecording) stopSpeakingRecording();
 
             checkSpeechBtn.disabled = true;
-            checkSpeechBtn.textContent = 'Analyzing your speech...';
+            checkSpeechBtn.textContent = 'Scoring…';
             if (speakingLoading) speakingLoading.style.display = 'flex';
             if (speakingEvalArea) {
                 speakingEvalArea.style.display = 'none';
@@ -1202,7 +1210,7 @@ document.addEventListener('DOMContentLoaded', () => {
             await evaluateSpeaking(transcript, topic, audioFile);
 
             checkSpeechBtn.disabled = false;
-            checkSpeechBtn.textContent = 'Check My Speech';
+            checkSpeechBtn.innerHTML = checkSpeechLabel;
             if (speakingLoading) speakingLoading.style.display = 'none';
         });
     }
@@ -1211,8 +1219,6 @@ document.addEventListener('DOMContentLoaded', () => {
     async function evaluateSpeaking(transcript, topic, audioFile) {
         const part = document.getElementById('speakingPart').value;
         const overallBand = document.getElementById('speakingOverallBand');
-        const accuracyValue = document.getElementById('accuracyValue');
-        const accuracyGauge = document.getElementById('accuracyGauge');
         const polishedText = document.getElementById('polishedTranscript');
 
         try {
@@ -1272,18 +1278,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     }
                 }
 
-                // Simulate word-by-word accuracy viz
-                renderActualTranscript(transcript || evalData.polished_transcript, evalData.polished_transcript);
-
-                // Set accuracy gauge
-                let score = evalData.pronunciation_score || evalData.overall_band || 6;
-                const accuracy = Math.min(98, Math.max(45, (score * 10) + (Math.random() * 5)));
-                if (accuracyValue) accuracyValue.textContent = `${Math.round(accuracy)}%`;
-                if (accuracyGauge) {
-                    accuracyGauge.style.setProperty('--accuracy-deg', `${(accuracy / 100) * 360}deg`);
-                    // Force a re-render of conic gradient if needed (though CSS variables usually handle it)
-                    accuracyGauge.style.background = `conic-gradient(var(--error) ${(accuracy / 100) * 360}deg, var(--surface) 0deg)`;
-                }
+                // Show what the browser transcribed. (An "Accuracy" gauge and
+                // per-word confidence percentages used to be drawn here from
+                // Math.random(); nothing measured them, so they were removed.)
+                renderActualTranscript(transcript);
 
                 if (speakingEvalArea) {
                     console.log('Displaying results area with data:', evalData);
@@ -1305,29 +1303,21 @@ document.addEventListener('DOMContentLoaded', () => {
             alert('Network or server error. Please try again.');
         } finally {
             checkSpeechBtn.disabled = false;
-            checkSpeechBtn.textContent = 'Check My Speech';
+            checkSpeechBtn.innerHTML = checkSpeechLabel;
             if (speakingLoading) speakingLoading.style.display = 'none';
         }
     }
 
 
-    function renderActualTranscript(original, polished) {
+    // Plain transcript from browser speech recognition. Hidden when there is
+    // none (an uploaded file is sent as audio only).
+    function renderActualTranscript(transcript) {
         const div = document.getElementById('actualTranscript');
-        div.innerHTML = '';
-        const words = original.split(' ');
-
-        words.forEach(word => {
-            const confidence = 40 + Math.random() * 60;
-            const colorClass = confidence > 85 ? 'word-good' : (confidence > 60 ? 'word-avg' : 'word-bad');
-
-            const wordSpan = document.createElement('span');
-            wordSpan.className = `word-item ${colorClass}`;
-            wordSpan.innerHTML = `
-                <span class="conf-score">${Math.round(confidence)}%</span>
-                ${word}
-            `;
-            div.appendChild(wordSpan);
-        });
+        if (!div) return;
+        const text = (transcript || '').trim();
+        div.textContent = text;
+        const section = div.closest('.actual-transcript-section');
+        if (section) section.style.display = text ? '' : 'none';
     }
 
     window.speakText = function (gender) {

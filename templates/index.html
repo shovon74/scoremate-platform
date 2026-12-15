@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/writing.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/speaking.css') }}">
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
@@ -513,152 +514,157 @@
                 <span class="wr-placeholder__text">You’ll get an overall band, a score for each of the four criteria, and tips on what to fix first.</span>
             </section>
         </section>
-        <!-- App Section: Speaking Tool -->
-        <section id="speakingSection" class="app-section" style="display: none;">
-            <header>
-                <h1 id="speakingHeader" class="speaking-header-red">Speaking Part 1</h1>
-                <p id="speakingSubheader">Answer the questions naturally. Your speech will be recorded and analyzed.
-                </p>
-                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 10px;">
-                    <i data-lucide="arrow-left"></i> Back
+        <!-- ══════════════════════════════════════════
+             Speaking Parts 1-3: same layout as Writing, recorder in place
+             of the essay box. showSection() sets data-part and the texts.
+        ══════════════════════════════════════════ -->
+        <section id="speakingSection" class="app-section sm-page is-speaking wr-page sp-page" data-part="1" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb">
+                <a href="#landing">Practice</a><span>/</span>
+                <a href="#speaking-hub">Speaking</a><span>/</span>
+                <span aria-current="page" id="speakingCrumbPart">Part 1</span>
+            </nav>
+
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('speaking') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1" id="speakingHeader">Speaking Part 1 — Interview</h1>
+                        <span class="sm-sub" id="speakingSubheader">4–5 minutes in the exam · short answers · scored on 4 criteria</span>
+                    </div>
+                </div>
+                <div class="sm-segmented" role="group" aria-label="Part">
+                    <a href="#speaking_part1" class="sm-segmented__btn is-active" aria-current="page" data-part-tab="1">Part 1</a>
+                    <a href="#speaking_part2" class="sm-segmented__btn" data-part-tab="2">Part 2</a>
+                    <a href="#speaking_part3" class="sm-segmented__btn" data-part-tab="3">Part 3</a>
+                </div>
+            </div>
+
+            <!-- Slim bar: speaking time + submit -->
+            <div class="wr-bar">
+                <div class="wr-bar__left">
+                    <div class="wr-timer">
+                        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+                        <span class="wr-timer__time" id="speakingTimer" role="timer">0:00</span>
+                        <span class="wr-timer__label">recorded</span>
+                    </div>
+                    <div class="wr-bar__divider" aria-hidden="true"></div>
+                    <span class="sp-aim" id="speakingAim">Aim for 20–30 seconds per answer</span>
+                </div>
+                <button type="button" id="checkSpeechBtn" class="sm-btn sm-btn--primary wr-submit">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2Z"/></svg>Get my band score
                 </button>
-            </header>
+            </div>
 
-            <main class="speaking-grid" id="speakingGrid">
-                <!-- Record Area -->
-                <div class="glass-panel speaking-main-panel" id="speaking-input-card">
+            <div class="wr-layout" id="speakingGrid">
+                <aside class="wr-aside">
+                    <div class="sm-card">
+                        <label for="speakingTopic" class="sm-label" id="speakingTopicLabel">Question</label>
+                        <textarea id="speakingTopic" class="sm-textarea" rows="7"
+                            placeholder="Type the Part 1 question you are answering…"></textarea>
+                    </div>
+
+                    <div class="sm-card wr-checklist">
+                        <span class="sm-label">While you answer</span>
+                        <label class="wr-check only-part1"><input type="checkbox">Answer the question directly</label>
+                        <label class="wr-check only-part1"><input type="checkbox">Add a reason or an example</label>
+                        <label class="wr-check only-part1"><input type="checkbox">Keep it to two or three sentences</label>
+                        <label class="wr-check only-part2"><input type="checkbox">Cover every point on the cue card</label>
+                        <label class="wr-check only-part2"><input type="checkbox">Keep talking for the full two minutes</label>
+                        <label class="wr-check only-part2"><input type="checkbox">Tell it in a clear order</label>
+                        <label class="wr-check only-part3"><input type="checkbox">Give your opinion clearly</label>
+                        <label class="wr-check only-part3"><input type="checkbox">Explain why, with an example</label>
+                        <label class="wr-check only-part3"><input type="checkbox">Consider another point of view</label>
+                    </div>
+                </aside>
+
+                <!-- Recorder (in place of the essay box) -->
+                <div class="sm-card wr-essay sp-recorder" id="speaking-input-card">
                     <input type="hidden" id="speakingPart" value="1">
-
-                    <!-- Topic Input -->
-                    <div class="input-wrap boxed-speaking">
-                        <label for="speakingTopic">Topic</label>
-                        <textarea id="speakingTopic"
-                            placeholder="Enter a speaking part 1 question (topic)..."></textarea>
-                    </div>
-
-                    <!-- Answer / Recording Area -->
-                    <div class="input-wrap boxed-speaking">
-                        <label>Answer</label>
-                        <div class="recording-container">
-                            <p id="recordingPlaceholder" class="recording-placeholder">Click the mic icon to start
-                                recording...</p>
-
-                            <div id="transcriptPreviewArea" class="transcript-preview-area" style="display: none;">
-                                <p id="liveTranscript"></p>
-                            </div>
-
-                            <div class="mic-controls">
-                                <button id="micBtnLarge" class="mic-btn-large">
-                                    <i data-lucide="mic"></i>
-                                </button>
-
-                                <label for="audioUpload" class="btn btn-upload-audio">
-                                    Or upload an audio file <i data-lucide="upload-cloud"></i>
-                                    <input type="file" id="audioUpload" accept="audio/*" hidden>
-                                </label>
-                            </div>
+                    <span class="sm-label">Your answer</span>
+                    <div class="recording-container">
+                        <p id="recordingPlaceholder" class="recording-placeholder">Press the microphone and answer out loud.</p>
+                        <div id="transcriptPreviewArea" class="transcript-preview-area" style="display: none;">
+                            <p id="liveTranscript"></p>
+                        </div>
+                        <div class="mic-controls">
+                            <button type="button" id="micBtnLarge" class="mic-btn-large" aria-label="Start or stop recording">
+                                <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+                            </button>
+                            <label for="audioUpload" class="sp-upload">
+                                Or upload an audio file
+                                <input type="file" id="audioUpload" accept="audio/*" hidden>
+                            </label>
                         </div>
                     </div>
-
-                    <div class="speaking-meta-row">
-                        <span class="speaking-time">Speaking Time: <span id="speakingTimer">0s</span></span>
-                    </div>
-
-                    <div class="speaking-submit-container">
-                        <button id="checkSpeechBtn" class="btn btn-check-speech">
-                            <i data-lucide="sparkles"></i> Check My Speech
-                        </button>
-                    </div>
+                    <span class="sm-meta">Your words appear here as you speak. Live transcription uses your browser’s speech recognition.</span>
                 </div>
+            </div>
 
-                <!-- Loading State -->
-                <div id="speaking-loading" class="loading" style="display: none;">
-                    <div class="shimmer"></div>
-                    <p>Analyzing your speech...</p>
-                </div>
+            <div id="speaking-loading" class="loading wr-loading" style="display: none;">
+                <div class="shimmer"></div>
+                <p>Scoring your answer…</p>
+            </div>
 
-
-                <!-- Evaluation Results -->
-                <div id="speakingEvalArea" class="result-area" style="display: none;">
-                    <div class="glass-panel speaking-result-card">
-                        <div class="speaking-result-header">
-                            <div class="accuracy-gauge-container">
-                                <div class="accuracy-gauge" id="accuracyGauge">
-                                    <div class="gauge-inner">
-                                        <span id="accuracyValue">0%</span>
-                                    </div>
-                                </div>
-                                <span class="gauge-label">Accuracy</span>
-                            </div>
-                            <div class="band-indicator">
-                                <span class="band-label">Overall Band Score</span>
-                                <span class="band-value" id="speakingOverallBand">0.0</span>
+            <div id="speakingEvalArea" class="result-area wr-results" style="display: none;">
+                <div class="sm-card sm-card--lg speaking-result-card">
+                    <div class="wr-result">
+                        <div class="wr-result__top sp-result-top">
+                            <div class="wr-ring"><span class="sm-num" id="speakingOverallBand">0.0</span><small>overall</small></div>
+                            <div>
+                                <h2 class="sm-h3">Your band score</h2>
+                                <span class="sm-meta">Scored on 4 criteria · saved to your dashboard when you’re signed in</span>
                             </div>
                         </div>
 
-                        <div class="speaking-feedback-tabs">
-
-                            <!-- 1. Detailed Criteria Analysis -->
-                            <div class="feedback-grid">
-                                <div class="feedback-item">
-                                    <div class="feedback-header">
-                                        <h5>Fluency & Coherence</h5>
-                                        <span class="score-badge" id="fluencyScore">0.0</span>
-                                    </div>
-                                    <div id="fluencyContent"></div>
-                                </div>
-                                <div class="feedback-item">
-                                    <div class="feedback-header">
-                                        <h5>Lexical Resource</h5>
-                                        <span class="score-badge" id="lexicalScore">0.0</span>
-                                    </div>
-                                    <div id="lexicalContent"></div>
-                                </div>
-                                <div class="feedback-item">
-                                    <div class="feedback-header">
-                                        <h5>Grammatical Range</h5>
-                                        <span class="score-badge" id="grammarScore">0.0</span>
-                                    </div>
-                                    <div id="grammarContent"></div>
-                                </div>
-                                <div class="feedback-item">
-                                    <div class="feedback-header">
-                                        <h5>Pronunciation</h5>
-                                        <span class="score-badge" id="pronunciationScore">0.0</span>
-                                    </div>
-                                    <div id="pronunciationContent"></div>
-                                </div>
+                        <div class="wr-crits feedback-grid">
+                            <div class="wr-crit feedback-item">
+                                <div class="wr-crit__row"><span>Fluency &amp; Coherence</span><span id="fluencyScore">0.0</span></div>
+                                <p class="wr-crit__text" id="fluencyContent"></p>
                             </div>
-
-                            <!-- 2. Actual Transcript -->
-                            <div class="actual-transcript-section">
-                                <h4>Actual audio transcript (What native speakers are likely to hear):</h4>
-                                <div id="actualTranscript" class="word-confidence-display"></div>
+                            <div class="wr-crit feedback-item">
+                                <div class="wr-crit__row"><span>Lexical Resource</span><span id="lexicalScore">0.0</span></div>
+                                <p class="wr-crit__text" id="lexicalContent"></p>
                             </div>
-
-                            <!-- 3. Repetitive Words Analysis -->
-                            <div class="repetitive-section">
-                                <h4>Repetitive Words Analysis:</h4>
-                                <p class="description-text">Words or phrases you overused contextually:</p>
-                                <div id="repetitiveWordsList" class="tags-container"></div>
+                            <div class="wr-crit feedback-item">
+                                <div class="wr-crit__row"><span>Grammatical Range</span><span id="grammarScore">0.0</span></div>
+                                <p class="wr-crit__text" id="grammarContent"></p>
                             </div>
+                            <div class="wr-crit feedback-item">
+                                <div class="wr-crit__row"><span>Pronunciation</span><span id="pronunciationScore">0.0</span></div>
+                                <p class="wr-crit__text" id="pronunciationContent"></p>
+                            </div>
+                        </div>
 
-                            <!-- 4. Polished Transcript -->
-                            <div class="polished-section">
-                                <h4>Polished transcript:</h4>
+                        <div class="sp-block actual-transcript-section">
+                            <h3 class="sp-block__title">Your answer, as transcribed</h3>
+                            <p id="actualTranscript" class="sp-transcript"></p>
+                        </div>
+
+                        <div class="sp-block repetitive-section">
+                            <h3 class="sp-block__title">Words you repeat</h3>
+                            <p class="sp-block__text">Words or phrases you used more than needed:</p>
+                            <div id="repetitiveWordsList" class="tags-container"></div>
+                        </div>
+
+                        <div class="sp-block polished-section">
+                            <div class="sp-block__head">
+                                <h3 class="sp-block__title">Polished answer</h3>
                                 <div class="tts-controls">
-                                    <button class="btn btn-outline btn-sm" onclick="speakText('male')"><i
-                                            data-lucide="volume-2"></i> Male</button>
-                                    <button class="btn btn-outline btn-sm" onclick="speakText('female')"><i
-                                            data-lucide="volume-2"></i> Female</button>
+                                    <button type="button" class="sm-btn sm-btn--outline sm-btn--sm" onclick="speakText('male')">▶ Male voice</button>
+                                    <button type="button" class="sm-btn sm-btn--outline sm-btn--sm" onclick="speakText('female')">▶ Female voice</button>
                                 </div>
-                                <p id="polishedTranscript" class="polished-text"></p>
                             </div>
+                            <p id="polishedTranscript" class="polished-text"></p>
                         </div>
-
                     </div>
                 </div>
-            </main>
+            </div>
+
+            <section class="sm-card wr-placeholder" aria-live="polite">
+                <span class="wr-placeholder__title">Your band scores will appear here</span>
+                <span class="wr-placeholder__text">You’ll get an overall band, a score for each of the four criteria, the words you repeat, and a polished version of your answer.</span>
+            </section>
         </section>
 
         <!-- Calculators Section -->
