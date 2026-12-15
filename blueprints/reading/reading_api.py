@@ -6,18 +6,34 @@ from models.reading import ReadingTest, ReadingAttempt
 
 reading_api_bp = Blueprint('reading_api', __name__)
 
-BAND_MAP = [
-    (0, 0), (1, 0), (2, 0), (3, 1.0), (4, 1.5), (5, 2.0), (6, 2.5), (7, 3.0),
-    (8, 3.5), (9, 4.0), (10, 4.0), (11, 4.5), (12, 4.5), (13, 5.0), (14, 5.0),
-    (15, 5.0), (16, 5.5), (17, 5.5), (18, 6.0), (19, 6.0), (20, 6.0), (21, 6.0),
-    (22, 6.5), (23, 6.5), (24, 6.5), (25, 6.5), (26, 7.0), (27, 7.0), (28, 7.0),
-    (29, 7.5), (30, 7.5), (31, 7.5), (32, 8.0), (33, 8.0), (34, 8.0), (35, 8.5),
-    (36, 8.5), (37, 9.0), (38, 9.0), (39, 9.0), (40, 9.0)
-]
+# Raw score out of 40 -> IELTS band: (lowest raw score, band), highest first.
+# Academic and General Training use different tables. These match the band
+# score calculator (static/js/main.js, mapRawToBand), so a test result and
+# the calculator always agree. Any raw score from 1 up to the lowest row
+# is 2.5; a raw score of 0 is 0.
+BAND_TABLES = {
+    'academic': [
+        (39, 9.0), (37, 8.5), (35, 8.0), (33, 7.5), (30, 7.0), (27, 6.5),
+        (23, 6.0), (19, 5.5), (15, 5.0), (13, 4.5), (10, 4.0), (7, 3.5),
+        (5, 3.0),
+    ],
+    'general': [
+        (40, 9.0), (39, 8.5), (37, 8.0), (36, 7.5), (34, 7.0), (32, 6.5),
+        (30, 6.0), (27, 5.5), (23, 5.0), (19, 4.5), (15, 4.0), (12, 3.5),
+        (9, 3.0),
+    ],
+}
 
-def raw_to_band(score):
-    if score >= 40: return 9.0
-    return BAND_MAP[score][1]
+
+def raw_to_band(score, category='academic'):
+    """Convert a raw Reading score (0-40) to a band for the test's category."""
+    if not score or score <= 0:
+        return 0.0
+    table = BAND_TABLES.get(category or 'academic', BAND_TABLES['academic'])
+    for threshold, band in table:
+        if score >= threshold:
+            return band
+    return 2.5
 
 def _check_answer(q_type, user_answer, correct_answer, acceptable_answers):
     """
@@ -194,7 +210,7 @@ def submit_test(slug):
                     'answer_location': answer_loc,
                 })
 
-    band_score = raw_to_band(score)
+    band_score = raw_to_band(score, test.category)
 
     from models import db
     attempt = ReadingAttempt(
