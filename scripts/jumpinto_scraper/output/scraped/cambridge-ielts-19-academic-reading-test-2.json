@@ -47,7 +47,7 @@
             {
               "number": 1,
               "text": "",
-              "answer": "food",
+              "answer": "piston",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -63,7 +63,7 @@
             {
               "number": 3,
               "text": "",
-              "answer": "cotton",
+              "answer": "workshops",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -71,7 +71,7 @@
             {
               "number": 4,
               "text": "",
-              "answer": "steam",
+              "answer": "labour | labor",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -79,7 +79,7 @@
             {
               "number": 5,
               "text": "",
-              "answer": "factories",
+              "answer": "quality",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -87,7 +87,7 @@
             {
               "number": 6,
               "text": "",
-              "answer": "workers",
+              "answer": "railway | railways",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -95,7 +95,7 @@
             {
               "number": 7,
               "text": "",
-              "answer": "railways",
+              "answer": "sanitation",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -115,7 +115,7 @@
             {
               "number": 8,
               "text": "Britain's canal network grew rapidly so that more goods could be transported around the country.",
-              "answer": "FALSE",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -123,7 +123,7 @@
             {
               "number": 9,
               "text": "Costs in the iron industry rose when the technique of smelting iron ore with cokewas introduced.",
-              "answer": "NOT GIVEN",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -131,7 +131,7 @@
             {
               "number": 10,
               "text": "Samuel Morse's communication system was more reliable than that developed by William Cooke and Charles Wheatstone.",
-              "answer": "TRUE",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -139,7 +139,7 @@
             {
               "number": 11,
               "text": "The economic benefits of industrialisation were limited to certain sectors of society.",
-              "answer": "FALSE",
+              "answer": "TRUE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -155,7 +155,7 @@
             {
               "number": 13,
               "text": "There was some sympathy among local people for the Luddites who were arrested near Huddersfield.",
-              "answer": "TRUE",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -255,7 +255,7 @@
             {
               "number": 14,
               "text": "reference to two chemical compounds which impact on performance",
-              "answer": "F",
+              "answer": "D",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -263,7 +263,7 @@
             {
               "number": 15,
               "text": "examples of strategies for minimising the effects of stress",
-              "answer": "C",
+              "answer": "F",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -279,7 +279,7 @@
             {
               "number": 17,
               "text": "study results indicating links between stress responses and performance",
-              "answer": "D",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -287,7 +287,7 @@
             {
               "number": 18,
               "text": "mention of people who can influence how athletes perceive their stress responses",
-              "answer": "G",
+              "answer": "F",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -316,7 +316,7 @@
             {
               "number": 20,
               "text": "",
-              "answer": "performance",
+              "answer": "serves",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -324,7 +324,7 @@
             {
               "number": 21,
               "text": "",
-              "answer": "anticipation",
+              "answer": "excitement",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -332,7 +332,7 @@
             {
               "number": 22,
               "text": "",
-              "answer": "control",
+              "answer": "Visualisation | Visualization",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -352,7 +352,7 @@
             {
               "number": 23,
               "text": "Which TWO facts about Emma Raducanu's withdrawal from the Wimbledon tournament are mentioned in the text?",
-              "answer": "A / C",
+              "answer": "B / D",
               "options": [
                 {
                   "letter": "A",
@@ -381,7 +381,7 @@
             {
               "number": 24,
               "text": "Which TWO facts about Emma Raducanu's withdrawal from the Wimbledon tournament are mentioned in the text?",
-              "answer": "A / C",
+              "answer": "B / D",
               "options": [
                 {
                   "letter": "A",
@@ -422,7 +422,7 @@
             {
               "number": 25,
               "text": "Which TWO facts about anxiety are mentioned in Paragraph E of the text?",
-              "answer": "B / E",
+              "answer": "A / E",
               "options": [
                 {
                   "letter": "A",
@@ -451,7 +451,7 @@
             {
               "number": 26,
               "text": "Which TWO facts about anxiety are mentioned in Paragraph E of the text?",
-              "answer": "B / E",
+              "answer": "A / E",
               "options": [
                 {
                   "letter": "A",
@@ -582,7 +582,7 @@
             {
               "number": 29,
               "text": "",
-              "answer": "G",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -590,7 +590,7 @@
             {
               "number": 30,
               "text": "",
-              "answer": "D",
+              "answer": "B",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -606,7 +606,7 @@
             {
               "number": 32,
               "text": "",
-              "answer": "C",
+              "answer": "I",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -642,7 +642,7 @@
             {
               "number": 35,
               "text": "It is difficult to reach agreement on whether some children are actually born gifted.",
-              "answer": "NO",
+              "answer": "YES",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -658,7 +658,7 @@
             {
               "number": 37,
               "text": "Einstein put his success down to the speed at which he dealt with scientific questions.",
-              "answer": "YES",
+              "answer": "NO",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -678,7 +678,7 @@
             {
               "number": 38,
               "text": "What does Eyre believe is needed for children to equal 'gifted' standards?",
-              "answer": "B",
+              "answer": "C",
               "options": [
                 {
                   "letter": "A",
@@ -703,7 +703,7 @@
             {
               "number": 39,
               "text": "What is the result of Ericsson's research?",
-              "answer": "A",
+              "answer": "B",
               "options": [
                 {
                   "letter": "A",
@@ -728,7 +728,7 @@
             {
               "number": 40,
               "text": "In the penultimate paragraph, it is stated the key to some deprived children's success is",
-              "answer": "C",
+              "answer": "D",
               "options": [
                 {
                   "letter": "A",

@@ -2,6 +2,7 @@ import copy
 from flask import Blueprint, request, jsonify
 from flask_login import login_required, current_user
 from utils.attempts import latest_attempts_by_test
+from blueprints.listening.scoring import check_text
 from models.reading import ReadingTest, ReadingAttempt
 
 reading_api_bp = Blueprint('reading_api', __name__)
@@ -46,7 +47,10 @@ def _check_answer(q_type, user_answer, correct_answer, acceptable_answers):
         Scoring: 1 mark per question → student gets 1/2 for one correct letter,
         2/2 for both, 0/2 for none. This matches IELTS Choose TWO marking.
 
-    - all others: case-insensitive string match; acceptable_answers also checked
+    - all others: same rules as Listening (blueprints/listening/scoring.py):
+        case, accents, spacing and edge punctuation are ignored; the stored answer
+        may list variants separated by "|" ("colour | color"); words in
+        parentheses are optional; acceptable_answers adds more variants.
     """
     if q_type in ('mcq_choose_2', 'mcq_choose_3'):
         # Build the correct set from the stored answer (e.g. 'A / C' → {'A', 'C'})
@@ -62,16 +66,9 @@ def _check_answer(q_type, user_answer, correct_answer, acceptable_answers):
         u = str(user_answer).strip().upper() if user_answer else ''
         return bool(u) and u in correct_set
 
-    # All text / select / radio types — case-insensitive exact match
-    u = str(user_answer).strip().lower() if user_answer else ''
-    if not u:
-        return False
-    c = str(correct_answer).strip().lower()
-    if u == c:
-        return True
-    if acceptable_answers and isinstance(acceptable_answers, list):
-        return any(u == str(a).strip().lower() for a in acceptable_answers)
-    return False
+    # All text / select / radio types
+    acceptable = acceptable_answers if isinstance(acceptable_answers, list) else None
+    return check_text(user_answer, correct_answer, acceptable)
 
 def strip_answers(test_json):
     """

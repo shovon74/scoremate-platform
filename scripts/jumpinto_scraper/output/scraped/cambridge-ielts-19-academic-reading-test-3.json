@@ -45,7 +45,7 @@
             {
               "number": 1,
               "text": "Archaeological research had taken place on the island of Obi before the arrival of Ceri Shipton and his colleagues.",
-              "answer": "TRUE",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -53,7 +53,7 @@
             {
               "number": 2,
               "text": "At the Kelo sites, the researchers found the first clam shell axes ever to be discovered in the region.",
-              "answer": "NOT GIVEN",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -61,7 +61,7 @@
             {
               "number": 3,
               "text": "The size of Obi today is less than it was 18,000 years ago.",
-              "answer": "FALSE",
+              "answer": "TRUE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -69,7 +69,7 @@
             {
               "number": 4,
               "text": "A change in the climate around 11,700 years ago had a greater impact on Obi than on the surrounding islands.",
-              "answer": "FALSE",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -93,7 +93,7 @@
             {
               "number": 7,
               "text": "It is thought that the Kelo shelters were occupied continuously until about 1,000 years ago.",
-              "answer": "TRUE",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -121,7 +121,7 @@
             {
               "number": 9,
               "text": "",
-              "answer": "clam",
+              "answer": "stone",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -278,7 +278,7 @@
             {
               "number": 14,
               "text": "reference to the need to ensure that inhabitants of wetland regions continue to benefit from them",
-              "answer": "D",
+              "answer": "G",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -286,7 +286,7 @@
             {
               "number": 15,
               "text": "the proportion of wetlands which have already been lost",
-              "answer": "G",
+              "answer": "A",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -294,7 +294,7 @@
             {
               "number": 16,
               "text": "reference to the idea that people are beginning to appreciate the value of wetlands",
-              "answer": "A",
+              "answer": "H",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -302,7 +302,7 @@
             {
               "number": 17,
               "text": "mention of the cultural significance of wetlands",
-              "answer": "F",
+              "answer": "B",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -323,7 +323,7 @@
             {
               "number": 18,
               "text": "",
-              "answer": "food",
+              "answer": "carbon",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -331,7 +331,7 @@
             {
               "number": 19,
               "text": "",
-              "answer": "pollution",
+              "answer": "fires",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -339,7 +339,7 @@
             {
               "number": 20,
               "text": "",
-              "answer": "water",
+              "answer": "biodiversity",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -347,7 +347,7 @@
             {
               "number": 21,
               "text": "",
-              "answer": "wildlife",
+              "answer": "ditches",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -355,7 +355,7 @@
             {
               "number": 22,
               "text": "",
-              "answer": "health",
+              "answer": "subsidence",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -392,7 +392,7 @@
             {
               "number": 23,
               "text": "Communities living in wetland regions must be included in discussions about the future of these areas.",
-              "answer": "C",
+              "answer": "A",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -400,7 +400,7 @@
             {
               "number": 24,
               "text": "Official policies towards wetlands vary from one nation to the next.",
-              "answer": "A",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -465,7 +465,7 @@
             {
               "number": 27,
               "text": "What does the reader learn about the conversation in the first paragraph?",
-              "answer": "C",
+              "answer": "D",
               "options": [
                 {
                   "letter": "A",
@@ -515,7 +515,7 @@
             {
               "number": 29,
               "text": "When referring to The Hitchhiker's Guide to the Galaxy, the writer suggests that",
-              "answer": "B",
+              "answer": "C",
               "options": [
                 {
                   "letter": "A",
@@ -540,7 +540,7 @@
             {
               "number": 30,
               "text": "What does the writer say about sharing earpieces?",
-              "answer": "D",
+              "answer": "B",
               "options": [
                 {
                   "letter": "A",
@@ -566,7 +566,7 @@
         },
         {
           "group_id": "g2",
-          "type": "matching_features",
+          "type": "matching_sentence_endings",
           "question_range": "31-34",
           "instructions": "<p>Complete each sentence with the correct ending, A-F, below.</p>",
           "constraint": "",
@@ -602,7 +602,7 @@
             {
               "number": 31,
               "text": "Speech translation methods are developing fast in Japan",
-              "answer": "D",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -610,7 +610,7 @@
             {
               "number": 32,
               "text": "TV interviews that use translation voiceover methods are successful",
-              "answer": "A",
+              "answer": "E",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -618,7 +618,7 @@
             {
               "number": 33,
               "text": "Future translation systems should address people appropriately",
-              "answer": "C",
+              "answer": "F",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -663,7 +663,7 @@
             {
               "number": 37,
               "text": "Automated translation could make life more difficult for immigrant families.",
-              "answer": "NOT GIVEN",
+              "answer": "NO",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -671,7 +671,7 @@
             {
               "number": 38,
               "text": "Visual aspects of language translation are being considered by scientists.",
-              "answer": "NO",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -679,7 +679,7 @@
             {
               "number": 39,
               "text": "International scientists have found English easier to translate into other languages than Latin.",
-              "answer": "YES",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -687,7 +687,7 @@
             {
               "number": 40,
               "text": "As far as language is concerned, there is a difference between people's social and practical needs.",
-              "answer": "NOT GIVEN",
+              "answer": "YES",
               "options": null,
               "image_url": null,
               "explanation": ""

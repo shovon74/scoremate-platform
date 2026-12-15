@@ -53,8 +53,11 @@ AUTH_COOKIE = dict(
     httpOnly=True, secure=True, sameSite="Strict",
 )
 
-# ── Cambridge 19 known answers (official answer key) ───────────────────────
-# Source: Cambridge IELTS 19 Academic official answer key
+# ── Cambridge 19 answers (hand-typed, UNRELIABLE) ───────────────────────────
+# WARNING: many entries below are wrong (checked 2026-12-15 against answers
+# captured from jumpinto). The correct keys are in
+# output/scraped/cambridge-ielts-19-academic-reading-test-*.json, produced by
+# 3_scrape.py. Do not rebuild Cambridge 19 from this table.
 OFFICIAL_ANSWERS: dict[str, dict[int, str]] = {
     "19_1_1": {1:"FALSE",2:"TRUE",3:"NOT GIVEN",4:"FALSE",5:"TRUE",6:"NOT GIVEN",7:"FALSE",
                8:"gut",9:"tension",10:"flexibility",11:"speed",12:"rules",13:"wood"},
@@ -75,7 +78,7 @@ OFFICIAL_ANSWERS: dict[str, dict[int, str]] = {
                33:"YES",34:"NOT GIVEN",35:"NO",36:"NOT GIVEN",37:"YES",
                38:"B",39:"A",40:"C"},
     "19_3_1": {1:"TRUE",2:"NOT GIVEN",3:"FALSE",4:"FALSE",5:"TRUE",6:"NOT GIVEN",7:"TRUE",
-               8:"caves",9:"clam",10:"bones",11:"beads",12:"pottery",13:"spices"},
+               8:"caves",9:"stone",10:"bones",11:"beads",12:"pottery",13:"spices"},
     "19_3_2": {14:"D",15:"G",16:"A",17:"F",
                18:"food",19:"pollution",20:"water",21:"wildlife",22:"health",
                23:"C",24:"A",25:"D",26:"B"},
