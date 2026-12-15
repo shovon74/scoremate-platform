@@ -1,0 +1,140 @@
+/* ═══════════════════════════════════════════════════════════
+   calculator.css — Band score calculator (Tools)
+   Markup in index.html (#calculatorsSection), logic in main.js.
+   The Overall tab uses the brand blue; the Reading and Listening
+   tabs use their skill colour.
+   ═══════════════════════════════════════════════════════════ */
+
+.cx-page {
+    --skill: var(--sm-primary);
+    --skill-tint: var(--sm-primary-tint);
+    --skill-ink: var(--sm-primary-hover);
+}
+
+.cx-title {
+    margin: 0;
+    font-size: 34px;
+    letter-spacing: -0.6px;
+}
+.cx-sub { font-size: 15px; color: var(--sm-text); }
+
+.cx-tile svg { stroke: currentColor; }
+
+/* Legacy style.css styles .calc-tab and .calc-tabs; main.js needs the class names */
+.cx-page .calc-tabs {
+    display: inline-flex;
+    gap: 0;
+    margin-bottom: 0;
+    justify-content: flex-start;
+}
+.cx-page .calc-tab {
+    border: 0;
+    background: transparent;
+    color: var(--sm-text);
+    font: 500 14px var(--sm-font-body);
+    padding: 12px 18px;
+    border-radius: 9px;
+    box-shadow: none;
+    transition: none;
+}
+.cx-page .calc-tab:hover { color: var(--sm-ink); border: 0; }
+.cx-page .calc-tab.active {
+    background: var(--sm-surface);
+    color: var(--sm-ink);
+    font-weight: 600;
+    box-shadow: var(--sm-shadow-segment);
+}
+
+/* ── Layout: inputs card, result card ────────────────────── */
+.cx-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.cx-card {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.cx-card__title { margin: 0; font-size: 20px; font-weight: 600; }
+.cx-card__hint { margin: 0 0 18px; font-size: 14px; color: var(--sm-muted); }
+
+.cx-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+}
+.cx-fields--two { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+.cx-field { display: flex; flex-direction: column; gap: 8px; }
+
+.cx-field__name {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--sm-ink);
+}
+
+.cx-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--skill);
+}
+.cx-field.is-writing   { --skill: var(--sm-writing); }
+.cx-field.is-speaking  { --skill: var(--sm-speaking); }
+.cx-field.is-reading   { --skill: var(--sm-reading); }
+.cx-field.is-listening { --skill: var(--sm-listening); }
+
+.cx-input {
+    height: 52px;
+    font-family: var(--sm-font-heading);
+    font-size: 20px;
+    font-weight: 600;
+    background: var(--sm-surface);
+}
+select.cx-input {
+    font: 500 15px var(--sm-font-body);
+    cursor: pointer;
+}
+
+/* ── Result ──────────────────────────────────────────────── */
+.cx-result {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    background: var(--skill-tint);
+    border-color: transparent;
+}
+.cx-result__value {
+    font-family: var(--sm-font-heading);
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -1px;
+    color: var(--skill-ink);
+}
+.cx-result__note {
+    margin: auto 0 0;
+    padding-top: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--sm-text);
+}
+
+@media (max-width: 820px) {
+    .cx-layout { grid-template-columns: 1fr; }
+    .cx-title { font-size: 28px; }
+}
+
+@media (max-width: 480px) {
+    .cx-fields:not(.cx-fields--two) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cx-card, .cx-result { padding: 22px; }
+}

@@ -8,9 +8,11 @@ window.sessionState = {
 window.showSection = function (sectionId, updateState = true) {
     console.log('Showing section:', sectionId);
 
-    // If we are leaving the calculators section, reset all values
-    const currentHash = window.location.hash;
-    if (currentHash === '#calculators' && sectionId !== 'calculators') {
+    // If we are leaving the calculators section, reset all values.
+    // (Checks what is on screen: after a plain <a href="#..."> link the
+    // hash already names the new section.)
+    const calcOpen = document.getElementById('calculatorsSection');
+    if (calcOpen && calcOpen.style.display !== 'none' && sectionId !== 'calculators') {
         if (window.resetCalculators) window.resetCalculators();
     }
 

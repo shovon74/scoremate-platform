@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/writing.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/speaking.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/calculator.css') }}">
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
@@ -669,71 +670,103 @@
             </section>
         </section>
 
-        <!-- Calculators Section -->
-        <section id="calculatorsSection" class="app-section" style="display: none;">
-            <header>
-                <h1>IELTS Score Calculators</h1>
-                <p>Calculate your overall band score or module-specific results accurately.</p>
-                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 10px;">
-                    <i data-lucide="arrow-left"></i> Back
-                </button>
-            </header>
+        <!-- Band score calculator (Tools). Logic in main.js: tabs switch .calc-content by data-tab -->
+        <section id="calculatorsSection" class="app-section sm-page cx-page" style="display: none;">
+            <nav class="sm-crumbs" aria-label="Breadcrumb">
+                <span>Tools</span><span aria-hidden="true">/</span><span aria-current="page">Band score calculator</span>
+            </nav>
 
-            <div class="calculator-container">
-                <div class="calc-tabs">
-                    <button class="calc-tab active" data-tab="overall">Overall</button>
-                    <button class="calc-tab" data-tab="reading">Reading</button>
+            <div class="sm-pagehead__title">
+                <span class="sm-icon-tile cx-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8"/></svg>
+                </span>
+                <div class="sm-pagehead__text">
+                    <h1 class="cx-title">Band score calculator</h1>
+                    <span class="cx-sub">Turn raw reading and listening scores into bands, or work out your overall band.</span>
                 </div>
+            </div>
 
-                <div class="calc-content" id="calc-overall">
-                    <div class="glass-panel">
-                        <h3>Overall Band Score</h3>
-                        <div class="calc-grid">
-                            <div class="calc-input-group">
-                                <label>Listening</label>
-                                <input type="number" id="overall-listening" min="0" max="9" step="0.5" value="0.0">
-                            </div>
-                            <div class="calc-input-group">
-                                <label>Reading</label>
-                                <input type="number" id="overall-reading" min="0" max="9" step="0.5" value="0.0">
-                            </div>
-                            <div class="calc-input-group">
-                                <label>Writing</label>
-                                <input type="number" id="overall-writing" min="0" max="9" step="0.5" value="0.0">
-                            </div>
-                            <div class="calc-input-group">
-                                <label>Speaking</label>
-                                <input type="number" id="overall-speaking" min="0" max="9" step="0.5" value="0.0">
-                            </div>
-                        </div>
-                        <div class="calc-result-box">
-                            <span class="label">Estimated Band Score:</span>
-                            <span class="value" id="overall-result">0.0</span>
+            <div class="sm-segmented calc-tabs" role="group" aria-label="Calculator">
+                <button type="button" class="sm-segmented__btn calc-tab active" data-tab="overall">Overall band</button>
+                <button type="button" class="sm-segmented__btn calc-tab" data-tab="reading">Reading</button>
+                <button type="button" class="sm-segmented__btn calc-tab" data-tab="listening">Listening</button>
+            </div>
+
+            <div class="calc-content" id="calc-overall">
+                <div class="cx-layout">
+                    <div class="sm-card cx-card">
+                        <h2 class="cx-card__title">Your four band scores</h2>
+                        <p class="cx-card__hint">Enter each band from 0 to 9, in steps of 0.5.</p>
+                        <div class="cx-fields">
+                        <label class="cx-field is-listening">
+                            <span class="cx-field__name"><span class="cx-dot" aria-hidden="true"></span>Listening</span>
+                            <input type="number" id="overall-listening" class="sm-input cx-input" min="0" max="9" step="0.5" value="0.0" inputmode="decimal">
+                        </label>
+                        <label class="cx-field is-reading">
+                            <span class="cx-field__name"><span class="cx-dot" aria-hidden="true"></span>Reading</span>
+                            <input type="number" id="overall-reading" class="sm-input cx-input" min="0" max="9" step="0.5" value="0.0" inputmode="decimal">
+                        </label>
+                        <label class="cx-field is-writing">
+                            <span class="cx-field__name"><span class="cx-dot" aria-hidden="true"></span>Writing</span>
+                            <input type="number" id="overall-writing" class="sm-input cx-input" min="0" max="9" step="0.5" value="0.0" inputmode="decimal">
+                        </label>
+                        <label class="cx-field is-speaking">
+                            <span class="cx-field__name"><span class="cx-dot" aria-hidden="true"></span>Speaking</span>
+                            <input type="number" id="overall-speaking" class="sm-input cx-input" min="0" max="9" step="0.5" value="0.0" inputmode="decimal">
+                        </label>
                         </div>
                     </div>
+                    <div class="sm-card cx-result" aria-live="polite">
+                        <span class="sm-label">Overall band</span>
+                        <span class="cx-result__value" id="overall-result">0.0</span>
+                        <p class="cx-result__note">The average of the four bands, rounded to the nearest half band. An average of 6.25 becomes 6.5, and 6.75 becomes 7.0.</p>
+                    </div>
                 </div>
+            </div>
 
-
-                <div class="calc-content" id="calc-reading" style="display: none;">
-                    <div class="glass-panel">
-                        <h3>Reading Raw to Band</h3>
-                        <div class="calc-grid">
-                            <div class="calc-input-group">
-                                <label>IELTS Type</label>
-                                <select id="reading-type">
+            <div class="calc-content" id="calc-reading" style="display: none;">
+                <div class="cx-layout">
+                    <div class="sm-card cx-card is-reading">
+                        <h2 class="cx-card__title">Reading: correct answers to band</h2>
+                        <p class="cx-card__hint">Academic and General Training use different conversion tables.</p>
+                        <div class="cx-fields cx-fields--two">
+                            <label class="cx-field">
+                                <span class="cx-field__name">Test type</span>
+                                <select id="reading-type" class="sm-input cx-input">
                                     <option value="academic">Academic</option>
                                     <option value="general">General Training</option>
                                 </select>
-                            </div>
-                            <div class="calc-input-group">
-                                <label>Correct Answers (out of 40)</label>
-                                <input type="number" id="reading-raw" min="0" max="40" value="0">
-                            </div>
+                            </label>
+                            <label class="cx-field">
+                                <span class="cx-field__name">Correct answers (out of 40)</span>
+                                <input type="number" id="reading-raw" class="sm-input cx-input" min="0" max="40" value="0" inputmode="numeric">
+                            </label>
                         </div>
-                        <div class="calc-result-box">
-                            <span class="label">Estimated Band Score:</span>
-                            <span class="value" id="reading-band">0.0</span>
+                    </div>
+                    <div class="sm-card cx-result is-reading" aria-live="polite">
+                        <span class="sm-label">Reading band</span>
+                        <span class="cx-result__value" id="reading-band">0.0</span>
+                        <p class="cx-result__note">An estimate. The exact table changes a little from test to test.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calc-content" id="calc-listening" style="display: none;">
+                <div class="cx-layout">
+                    <div class="sm-card cx-card is-listening">
+                        <h2 class="cx-card__title">Listening: correct answers to band</h2>
+                        <p class="cx-card__hint">Academic and General Training take the same Listening test.</p>
+                        <div class="cx-fields cx-fields--two">
+                            <label class="cx-field">
+                                <span class="cx-field__name">Correct answers (out of 40)</span>
+                                <input type="number" id="listening-raw" class="sm-input cx-input" min="0" max="40" value="0" inputmode="numeric">
+                            </label>
                         </div>
+                    </div>
+                    <div class="sm-card cx-result is-listening" aria-live="polite">
+                        <span class="sm-label">Listening band</span>
+                        <span class="cx-result__value" id="listening-band">0.0</span>
+                        <p class="cx-result__note">An estimate. The exact table changes a little from test to test.</p>
                     </div>
                 </div>
             </div>
