@@ -169,7 +169,7 @@ function _stripPassageMarkup(text) {
 
 /**
  * Passage layout (T-Reading.dc.html):
- *   "Passage N · Questions 1–13 · spend about 20 minutes", serif title,
+ *   "PASSAGE N", "You should spend about 20 minutes on …", centred title,
  *   subtitle, lettered paragraphs (section.label) with the letter in the margin, glossary.
  */
 function _renderPassage(passage, part) {
@@ -177,9 +177,11 @@ function _renderPassage(passage, part) {
   const n = part?.part_number || '';
   const range = _partRange(part).replace('-', '–');
 
-  const meta = [n ? `Passage ${n}` : '', range ? `Questions ${range}` : '', 'spend about 20 minutes']
-    .filter(Boolean).join(' · ');
-  let html = `<span class="passage-meta">${_esc(meta)}</span>`;
+  let html = '<header class="passage-head">';
+  if (n) html += `<h2 class="passage-label">Passage ${_esc(n)}</h2>`;
+  html += `<p class="passage-meta">You should spend about 20 minutes on ` +
+    (range ? `Questions ${_esc(range)}` : 'the questions') +
+    (n ? `, which are based on Reading Passage ${_esc(n)}.` : '.') + `</p></header>`;
   if (passage.title) {
     html += `<h1 class="passage-title">${_esc(_stripPassageMarkup(passage.title))}</h1>`;
   }
@@ -484,7 +486,7 @@ function _renderRadio(group) {
     }).join('');
 
     html += `
-      <div class="question-item${fixedOpts ? ' is-pills' : ''}" id="q-${q.number}">
+      <div class="question-item${fixedOpts ? ' is-fixed-choice' : ''}" id="q-${q.number}">
         <div class="question-text-inline">
           <span class="question-number">${q.number}</span>
           <span class="question-stem">${_esc(q.text || '')}</span>

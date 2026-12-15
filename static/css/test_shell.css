@@ -22,7 +22,6 @@
     --ts-primary-ink: #1D4ED8;
     --ts-answered-border: #93C5FD;
     --ts-answered-fill: #EFF6FF;
-    --ts-serif: 'Source Serif 4', Georgia, serif;
     --ts-num: 'Space Grotesk', 'Inter', sans-serif;
     --ts-ui: 'Inter', system-ui, sans-serif;
     --ts-split: 50%;
@@ -185,7 +184,7 @@
     outline: none;
 }
 .ts-pane--left { flex: 0 0 var(--ts-split); padding: 40px 56px; }
-.ts-pane--right { flex: 1 1 0; background: var(--ts-pane); padding: 40px; }
+.ts-pane--right { flex: 1 1 0; background: #FFFFFF; padding: 40px 48px; }
 
 .ts-divider {
     flex: none;
@@ -374,47 +373,53 @@
 .ts-score__label { font-size: 13px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; color: var(--ts-muted); }
 
 /* ── Passage (left pane) ────────────────────────────────── */
+/* Plain exam-paper look: sans text, "PASSAGE N", centred title. */
 .ts-passage {
-    max-width: 640px;
+    max-width: 680px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 16px;
 }
-.passage-meta { font-size: 14px; color: var(--ts-muted); }
-.passage-title {
+.passage-head { display: flex; flex-direction: column; gap: 4px; }
+.passage-label {
     margin: 0;
-    font-family: var(--ts-serif);
-    font-size: 34px;
-    font-weight: 600;
+    font-size: 24px;
+    font-weight: 700;
     line-height: 1.2;
+    text-transform: uppercase;
     letter-spacing: 0;
+    color: var(--ts-ink);
+}
+.passage-meta { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ts-muted); }
+.passage-title {
+    margin: 8px 0 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    letter-spacing: 0;
+    color: var(--ts-ink);
 }
 .passage-subtitle {
     margin: 0;
-    font-family: var(--ts-serif);
-    font-size: 19px;
+    font-size: 16px;
+    font-style: italic;
     line-height: 1.6;
     color: var(--ts-text);
 }
-.passage-section-label {
-    font-family: var(--ts-serif);
-    font-size: 20px;
-    font-weight: 600;
-}
+.passage-section-label { font-size: 18px; font-weight: 700; }
 .passage-text p {
-    margin: 0 0 20px;
-    font-family: var(--ts-serif);
-    font-size: 18px;
-    line-height: 1.8;
+    margin: 0 0 16px;
+    font-size: 16px;
+    line-height: 1.65;
 }
 .passage-text p:last-child { margin-bottom: 0; }
-.passage-lettered { display: grid; grid-template-columns: 32px 1fr; }
+.passage-lettered { display: grid; grid-template-columns: 28px 1fr; }
 .passage-para-letter {
-    font-family: var(--ts-serif);
-    font-size: 18px;
-    font-weight: 600;
-    line-height: 1.8;
-    color: var(--ts-muted);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.65;
+    color: var(--ts-ink);
 }
 .passage-glossary, .passage-footer {
     border-top: 1px solid var(--ts-border);
@@ -435,45 +440,41 @@ mark.ts-hl {
 .ts[data-skimming="true"] .ts-pane--right .ts-questions { opacity: .35; pointer-events: none; transition: opacity .2s; }
 
 /* ── Question groups (right pane) ───────────────────────── */
-.ts-questions { display: flex; flex-direction: column; gap: 32px; }
+/* Flat: no cards, plain text, the inputs carry the colour. */
+.ts-questions { display: flex; flex-direction: column; gap: 36px; max-width: 720px; }
 
-.question-section { display: flex; flex-direction: column; gap: 16px; }
+.question-section { display: flex; flex-direction: column; gap: 14px; }
 .question-section-header { display: contents; }
-.question-section-title { margin: 0; font-family: var(--ts-ui); font-size: 18px; font-weight: 600; letter-spacing: 0; color: var(--ts-ink); }
+.question-section-title { margin: 0; font-family: var(--ts-ui); font-size: 16px; font-weight: 700; letter-spacing: 0; color: var(--ts-ink); }
 .question-section-instruction {
-    margin-top: -12px;
-    font-size: 15px;
-    line-height: 1.55;
-    color: var(--ts-text);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ts-ink);
 }
-.question-section-instruction p { margin: 0 0 4px; }
+.question-section-instruction p { margin: 0 0 10px; }
 .question-section-instruction p:last-child { margin-bottom: 0; }
 .question-section-instruction b,
-.question-section-instruction strong { color: var(--ts-ink); }
-.instr-defs { border-collapse: collapse; margin: 6px 0 2px; }
-.instr-defs td { padding: 2px 16px 2px 0; vertical-align: top; }
-.instr-def-key { font-weight: 600; color: var(--ts-ink); white-space: nowrap; }
+.question-section-instruction strong { font-weight: 700; }
+.instr-defs { border-collapse: collapse; margin: 4px 0 2px 8px; font-style: italic; }
+.instr-defs td { padding: 2px 32px 2px 0; vertical-align: top; }
+.instr-def-key { font-weight: 700; white-space: nowrap; }
 
-/* The white answer card */
 .question-group-body {
-    background: #FFFFFF;
-    border: 1px solid var(--ts-border);
-    border-radius: 14px;
-    padding: 20px 24px;
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 22px;
+    margin-top: 6px;
     font-size: 16px;
     line-height: 1.6;
 }
 
-.question-item { display: flex; flex-direction: column; gap: 10px; }
-.question-text-inline { display: flex; gap: 14px; align-items: flex-start; }
+.question-item { display: flex; flex-direction: column; gap: 8px; }
+.question-text-inline { display: flex; gap: 10px; align-items: flex-start; }
 .question-number {
     flex: none;
     min-width: 20px;
-    font-weight: 600;
-    color: var(--ts-muted);
+    font-weight: 700;
+    color: var(--ts-ink);
 }
 .question-stem { flex: 1 1 260px; font-size: 16px; line-height: 1.55; }
 .rq-question-image { max-width: 100%; border-radius: 8px; }
@@ -482,14 +483,14 @@ mark.ts-hl {
 .completion-input,
 .select-answer,
 .pool-blank-select {
-    height: 40px;
+    height: 38px;
     box-sizing: border-box;
-    border: 1px solid var(--ts-border-input);
-    border-radius: 8px;
-    padding: 0 12px;
+    border: 1px solid var(--ts-border-strong);
+    border-radius: 6px;
+    padding: 0 10px;
     background: #FFFFFF;
     color: var(--ts-ink);
-    font-size: 16px;
+    font-size: 15px;
     vertical-align: middle;
 }
 .completion-input { width: 150px; }
@@ -499,7 +500,7 @@ mark.ts-hl {
 .pool-blank-select:focus {
     outline: none;
     border: 2px solid var(--ts-primary);
-    padding: 0 11px;
+    padding: 0 9px;
 }
 .completion-input.is-filled,
 .select-answer.is-filled,
@@ -512,11 +513,21 @@ mark.ts-hl {
 .pool-blank-select.is-filled:focus { border-color: var(--ts-primary); }
 
 /* ── Gap fill (notes, summary, sentences, table, flow chart, diagram) ── */
-.completion-context-box { font-size: 16px; line-height: 2.6; }
+/* The notes / summary sit in a plain ruled box with a centred title. */
+.completion-context-box {
+    border: 1px solid var(--ts-border-strong);
+    border-radius: 6px;
+    padding: 16px 20px;
+    font-size: 16px;
+    line-height: 2.6;
+}
 .completion-context-box p { margin: 0; }
+.completion-context-box h4 { text-align: center; font-size: 18px; }
 .completion-context-box h4,
 .table-completion-wrapper h4,
-.flowchart-container h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; line-height: 1.6; }
+.flowchart-container h4 { margin: 0 0 4px; font-weight: 700; line-height: 1.6; }
+.table-completion-wrapper h4,
+.flowchart-container h4 { font-size: 16px; }
 .completion-context-box ul, .completion-context-box ol { margin: 0; padding-left: 22px; }
 .blank-wrap { display: inline-flex; align-items: center; margin: 0 4px; vertical-align: middle; line-height: 1; }
 .blank-num { display: none; } /* the question number is the input's placeholder */
@@ -524,152 +535,134 @@ mark.ts-hl {
 .table-completion-wrapper { overflow-x: auto; }
 .table-completion-wrapper table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
 .table-completion-wrapper th,
-.table-completion-wrapper td { border: 1px solid var(--ts-border); padding: 10px 12px; text-align: left; vertical-align: middle; }
-.table-completion-wrapper th { background: var(--ts-pane); font-weight: 600; }
+.table-completion-wrapper td { border: 1px solid var(--ts-border-strong); padding: 10px 12px; text-align: left; vertical-align: middle; }
+.table-completion-wrapper th { font-weight: 700; }
 .table-completion-wrapper td ul { margin: 0; padding-left: 18px; }
 
 .flowchart-container { display: flex; flex-direction: column; align-items: center; }
 .flowchart-box {
     width: 100%;
-    max-width: 420px;
+    max-width: 440px;
     box-sizing: border-box;
-    background: var(--ts-pane);
-    border: 1px solid var(--ts-border);
-    border-radius: 10px;
+    border: 1px solid var(--ts-border-strong);
+    border-radius: 6px;
     padding: 12px 16px;
     text-align: center;
     line-height: 2.4;
 }
 .flowchart-arrow { color: var(--ts-muted); font-size: 20px; line-height: 1; padding: 6px 0; user-select: none; }
 
-.short-answer-input-row { padding-left: 34px; }
+.short-answer-input-row { padding-left: 30px; }
 .short-answer-input-row .completion-input { width: 240px; }
 
 /* Word list box (A–H) above a summary or matching questions */
 .pool-option-box,
 .named-list-box {
     align-self: flex-start;
-    border: 1px solid var(--ts-border);
-    border-radius: 10px;
-    background: var(--ts-pane);
+    border: 1px solid var(--ts-border-strong);
+    border-radius: 6px;
     padding: 12px 16px;
     font-size: 15px;
     line-height: 1.6;
 }
-.named-list-title { font-weight: 600; margin-bottom: 6px; }
-.named-list-row, .pool-box-row { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; }
-.named-list-key, .pool-box-letter { font-weight: 600; color: var(--ts-text); }
+.named-list-title { font-weight: 700; margin-bottom: 6px; }
+.named-list-row, .pool-box-row { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; }
+.named-list-key, .pool-box-letter { font-weight: 700; color: var(--ts-ink); }
 .pool-blank-wrap { display: inline-flex; align-items: center; margin: 0 4px; vertical-align: middle; }
 .pool-blank-num { display: none; }
-.pool-blank-select { min-width: 76px; }
+.pool-blank-select { min-width: 72px; }
 
 /* Matching: compact select after the statement */
 .matching-inline-row .question-stem,
-.matching-inline-row .question-number { line-height: 2.5; }
-.select-inline { min-width: 76px; margin-left: 6px; }
+.matching-inline-row .question-number { line-height: 2.4; }
+.select-inline { min-width: 72px; margin-left: 6px; }
 
 /* Diagram */
 .diagram-image-wrapper { text-align: center; }
-.diagram-image { max-width: 100%; height: auto; border-radius: 8px; }
+.diagram-image { max-width: 100%; height: auto; border-radius: 6px; }
 .diagram-caption { font-size: 14px; color: var(--ts-muted); }
-.diagram-placeholder { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 32px; color: var(--ts-muted); border: 1px dashed var(--ts-border-input); border-radius: 10px; }
+.diagram-placeholder { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 32px; color: var(--ts-muted); border: 1px dashed var(--ts-border-input); border-radius: 6px; }
 .diagram-labels { display: flex; flex-direction: column; gap: 12px; }
 .diagram-label-row .question-text-inline { align-items: center; flex-wrap: wrap; }
 
-/* ── True / False / Not given and Yes / No / Not given: pills ── */
-.question-item.is-pills { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 14px; }
-.question-item.is-pills .question-text-inline { flex: 1 1 260px; }
-.question-item.is-pills .radio-group { display: flex; flex-direction: row; gap: 6px; flex-wrap: wrap; }
-.question-item.is-pills .radio-option { position: relative; }
-.question-item.is-pills .radio-option input {
-    position: absolute;
-    opacity: 0;
-    width: 1px;
-    height: 1px;
-    margin: 0;
-}
-.question-item.is-pills .option-letter { display: none; }
-.question-item.is-pills .option-label {
-    height: 44px;
-    box-sizing: border-box;
-    display: inline-flex;
-    align-items: center;
-    padding: 0 14px;
-    border: 1px solid var(--ts-border-input);
-    background: #FFFFFF;
-    border-radius: 10px;
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--ts-ink);
-    cursor: pointer;
-    white-space: nowrap;
-}
-/* TRUE / NOT GIVEN in the data; "True" / "Not given" on screen */
-.question-item.is-pills .option-text { display: inline-block; text-transform: lowercase; }
-.question-item.is-pills .option-text::first-letter { text-transform: uppercase; }
-.question-item.is-pills .option-label:hover { border-color: var(--ts-answered-border); }
-.question-item.is-pills input:checked + .option-label {
-    border-color: var(--ts-primary);
-    background: var(--ts-answered-fill);
-    font-weight: 600;
-    color: var(--ts-primary-ink);
-}
-.question-item.is-pills input:focus-visible + .option-label { outline: 2px solid var(--ts-answered-border); outline-offset: 2px; }
-
-/* ── Multiple choice: full-width rows (radio or checkbox, letter, text) ── */
-.radio-group, .checkbox-group { display: flex; flex-direction: column; gap: 10px; }
-.question-item:not(.is-pills) .radio-option,
-.checkbox-option {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 44px;
-    padding: 0 14px;
-    border: 1px solid var(--ts-border-input);
-    border-radius: 10px;
-    background: #FFFFFF;
-    font-size: 15px;
-}
-.question-item:not(.is-pills) .radio-option:hover,
-.checkbox-option:hover:not(.checkbox-disabled) { border-color: var(--ts-answered-border); }
-.question-item:not(.is-pills) .radio-option:has(input:checked),
-.checkbox-option:has(input:checked) { border-color: var(--ts-primary); background: var(--ts-answered-fill); }
-.question-item:not(.is-pills) .radio-option input,
-.checkbox-option input { width: 18px; height: 18px; margin: 0; flex: none; accent-color: var(--ts-primary); }
+/* ── Radio and checkbox lists ───────────────────────────────
+   One option per line under the question: small circle (or box),
+   then the text. Multiple choice shows "A." first; True / False /
+   Not given (.is-fixed-choice) shows only the word, in capitals. */
+.radio-group, .checkbox-group { display: flex; flex-direction: column; gap: 2px; padding-left: 14px; }
+.radio-option, .checkbox-option { display: flex; align-items: flex-start; }
 .option-label {
     flex: 1;
     display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 44px;
-    padding: 8px 0;
+    align-items: flex-start;
+    gap: 10px;
+    min-height: 36px;
+    padding: 7px 0;
     box-sizing: border-box;
-    cursor: pointer;
+    font-size: 15px;
     line-height: 1.45;
+    color: var(--ts-ink);
+    cursor: pointer;
 }
-.option-letter { flex: none; width: 14px; font-weight: 700; color: var(--ts-muted); }
+.radio-option > input,
+.checkbox-option input {
+    appearance: none;
+    -webkit-appearance: none;
+    flex: none;
+    width: 17px;
+    height: 17px;
+    margin: 9px 10px 0 0;
+    border: 1.5px solid var(--ts-border-input);
+    background: #FFFFFF;
+    cursor: pointer;
+}
+.radio-option > input { border-radius: 50%; }
+.checkbox-option input { border-radius: 4px; }
+.radio-option:hover > input,
+.checkbox-option:hover:not(.checkbox-disabled) input { border-color: var(--ts-primary); }
+.radio-option > input:checked {
+    border-color: var(--ts-primary);
+    background: var(--ts-primary);
+    box-shadow: inset 0 0 0 3px #FFFFFF;
+}
+.checkbox-option input:checked {
+    border-color: var(--ts-primary);
+    background: var(--ts-primary) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+.radio-option > input:focus-visible,
+.checkbox-option input:focus-visible { outline: 2px solid var(--ts-answered-border); outline-offset: 2px; }
+.radio-option:has(input:checked) .option-label,
+.checkbox-option:has(input:checked) .option-label { color: var(--ts-primary-ink); }
+
+.option-letter { flex: none; font-weight: 600; }
+.option-letter::after { content: "."; }
 .option-text-group { display: flex; flex-direction: column; }
 .option-subtext { font-size: 13px; color: var(--ts-muted); }
+
+/* True / False / Not given: no letter, the word in capitals */
+.is-fixed-choice .option-letter { display: none; }
+.is-fixed-choice .option-label { font-size: 14px; font-weight: 500; text-transform: uppercase; }
+
 /* Choose TWO: checkbox, letter, text (the markup puts the letter first) */
-.checkbox-option .option-label input { order: -1; }
-.checkbox-disabled { opacity: .55; }
-.checkbox-disabled .option-label { cursor: not-allowed; }
+.checkbox-option .option-label input { order: -1; margin: 2px 0 0; }
+.checkbox-disabled { opacity: .5; }
+.checkbox-disabled .option-label, .checkbox-disabled input { cursor: not-allowed; }
 .mcq-choose-group .question-text-inline { gap: 8px; }
 .mcq-choose-group .question-number + .question-number::before { content: "–"; margin-right: 8px; }
-.mcq-choose-error { padding: 12px 14px; border-radius: 10px; background: #FFFBEB; color: #92400E; font-size: 14px; }
+.mcq-choose-error { padding: 12px 14px; border-radius: 8px; background: #FFFBEB; color: #92400E; font-size: 14px; }
 
 /* ── Review mode ─────────────────────────────────────────── */
 .ts.is-reviewing .ts-divider__grip { display: inline-block; }
 .rs-review-passage-body { max-width: 640px; }
 .rs-passage-part-header {
-    font-family: var(--ts-serif);
-    font-size: 30px;
-    font-weight: 600;
-    line-height: 1.2;
-    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    margin-bottom: 16px;
 }
-.rs-passage-section-heading { font-family: var(--ts-serif); font-size: 20px; font-weight: 600; margin: 0 0 12px; }
-.rs-passage-paragraph { margin: 0 0 20px; font-family: var(--ts-serif); font-size: 18px; line-height: 1.8; }
+.rs-passage-section-heading { font-size: 18px; font-weight: 700; margin: 0 0 12px; }
+.rs-passage-paragraph { margin: 0 0 16px; font-size: 16px; line-height: 1.65; }
 
 mark.rs-loc-highlight { border-radius: 3px; padding: 1px 3px; color: inherit; cursor: pointer; }
 mark.rs-loc-highlight.correct { background: rgba(22, 163, 74, .14); }
@@ -691,12 +684,8 @@ mark.rs-loc-highlight.correct .rs-loc-badge { background: #16A34A; }
 mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
 
 .rs-review-right-body { display: flex; flex-direction: column; }
-.rs-review-part-section { display: flex; flex-direction: column; gap: 24px; }
+.rs-review-part-section { display: flex; flex-direction: column; gap: 36px; max-width: 720px; }
 .rs-review-group {
-    background: #FFFFFF;
-    border: 1px solid var(--ts-border);
-    border-radius: 14px;
-    padding: 20px 24px;
     display: flex;
     flex-direction: column;
     gap: 12px;
@@ -784,7 +773,7 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
     .ts-bottom { padding: 10px 16px; position: sticky; bottom: 0; background: #FFFFFF; z-index: 5; }
     .ts-tabs { order: 3; width: 100%; overflow-x: auto; }
     .ts-tab { flex: 1; }
-    .passage-title { font-size: 28px; }
+    .passage-label, .passage-title { font-size: 22px; }
 }
 
 @media (max-width: 560px) {
@@ -795,5 +784,4 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
     .ts-nav__qs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
     .ts-q { flex: none; }
     .ts-summary { grid-template-columns: 1fr; }
-    .question-item.is-pills .option-label { padding: 0 10px; }
 }
