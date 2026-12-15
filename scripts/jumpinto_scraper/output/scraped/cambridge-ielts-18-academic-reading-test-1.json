@@ -71,7 +71,7 @@
           "question_range": "4-7",
           "instructions": "",
           "constraint": "ONE WORD ONLY",
-          "context_html": "<h4>Intensive farming versus aeroponic urban farming</h4>\n<table class=\"completion-table\">\n<tr><th>         </th><th>Growth   </th><th>Selection</th><th>Sale     </th></tr>\n<tr><td>Intensive farming</td><td><ul><li>wide range of [[4]] used</li><li>techniques pollute air    </li></ul></td><td><ul><li>quality not good                                                      </li><li>varieties of fruit and vegetables chosen that can survive long [[5]]</li></ul></td><td><ul><li>[[6]] receive very little of overall income</li></ul></td></tr>\n<tr><td>Aeroponic urban farming</td><td><ul><li>no soil used                               </li><li>nutrients added to water, which is recycled</li></ul></td><td><ul><li>produce chosen because of its [[7]]</li></ul></td><td></td></tr>\n</table>",
+          "context_html": "<h4>Intensive farming versus aeroponic urban farming</h4>\n<table class=\"completion-table\">\n<tr><th></th><th>Growth</th><th>Selection</th><th>Sale</th></tr>\n<tr><td>Intensive farming</td><td><ul><li>wide range of [[4]] used</li><li>techniques pollute air</li></ul></td><td><ul><li>quality not good</li><li>varieties of fruit and vegetables chosen that can survive long [[5]]</li></ul></td><td><ul><li>[[6]] receive very little of overall income</li></ul></td></tr>\n<tr><td>Aeroponic urban farming</td><td><ul><li>no soil used</li><li>nutrients added to water, which is recycled</li></ul></td><td><ul><li>produce chosen because of its [[7]]</li></ul></td><td></td></tr>\n</table>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [

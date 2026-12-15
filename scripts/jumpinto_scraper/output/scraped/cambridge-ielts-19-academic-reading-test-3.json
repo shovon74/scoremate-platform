@@ -106,7 +106,7 @@
           "question_range": "8-13",
           "instructions": "",
           "constraint": "ONE WORD ONLY",
-          "context_html": "<h4>Archaeological findings on Obi</h4>\n<p><strong>Excavations of rock shelters inside <input> near the village of Kelo revealed:</strong></p>\n<ul>\n<li>axes from around 14,000 years ago, probably used to make canoes</li>\n<li>axes made out of [[8]], dating from around 11,700 years ago</li>\n<li>[[9]] of an animal: evidence of what ancient islanders ate</li>\n<li>obsidian: a material that is not found naturally on Obi[[10]] which resembled ones found on other islands.</li>\n</ul>\n<p><strong>It is thought that from 8,000 years ago, Obi islanders:</strong></p>\n<ul>\n<li>may have switched from hunting to fishing</li>\n<li>had [[11]] as well as items made out of metal</li>\n<li>probably took part in the production and sale of [[12]].</li>\n</ul>",
+          "context_html": "<h4>Archaeological findings on Obi</h4>\n<p><strong>Excavations of rock shelters inside [[8]] near the village of Kelo revealed:</strong></p>\n<ul>\n<li>axes from around 14,000 years ago, probably used to make canoes</li>\n<li>axes made out of [[9]], dating from around 11,700 years ago</li>\n<li>[[10]] of an animal: evidence of what ancient islanders ate</li>\n<li>evidence of travel between islands:<ul><li>obsidian: a material that is not found naturally on Obi</li><li>[[11]] which resembled ones found on other islands.</li></ul></li>\n</ul>\n<p><strong>It is thought that from 8,000 years ago, Obi islanders:</strong></p>\n<ul>\n<li>may have switched from hunting to fishing</li>\n<li>had [[12]] as well as items made out of metal</li>\n<li>probably took part in the production and sale of [[13]].</li>\n</ul>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [
@@ -121,7 +121,7 @@
             {
               "number": 9,
               "text": "",
-              "answer": "pottery",
+              "answer": "clam",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -137,7 +137,7 @@
             {
               "number": 11,
               "text": "",
-              "answer": "trade",
+              "answer": "beads",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -145,7 +145,7 @@
             {
               "number": 12,
               "text": "",
-              "answer": "painting",
+              "answer": "pottery",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -153,7 +153,7 @@
             {
               "number": 13,
               "text": "",
-              "answer": "burial",
+              "answer": "spices",
               "options": null,
               "image_url": null,
               "explanation": ""

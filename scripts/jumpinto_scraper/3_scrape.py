@@ -327,13 +327,43 @@ def _summary_html(body: dict, q_start: int) -> str:
     return (f"<h4>{title}</h4>" if title else "") + f"<p>{text}</p>"
 
 
+def _li_html(item, replacer) -> str:
+    """One bullet. A {"prefix": ..., "items": [...]} entry becomes a bullet holding
+    its prefix and a nested list, e.g. "the bats" followed by three sub-bullets."""
+    if isinstance(item, dict) and isinstance(item.get("items"), list):
+        prefix = re.sub(r"<input>", replacer, (item.get("prefix") or "").strip())
+        inner = "".join(_li_html(i, replacer) for i in item["items"])
+        # No prefix: the items are plain sibling bullets
+        return f"<li>{prefix}<ul>{inner}</ul></li>" if prefix else inner
+    text = item.strip() if isinstance(item, str) else _collect_raw_text(item)
+    return f"<li>{re.sub(r'<input>', replacer, text)}</li>"
+
+
 def _cell_html(cell, replacer) -> str:
-    """Table cell: a string, or a list of strings rendered as bullets."""
+    """Table cell: a string, a {"title": ...} row label, or a list rendered as bullets."""
     if isinstance(cell, list):
-        lis = "".join(f"<li>{re.sub(r'<input>', replacer, str(c))}</li>" for c in cell)
-        return f"<ul>{lis}</ul>"
+        return "<ul>" + "".join(_li_html(c, replacer) for c in cell) + "</ul>"
+    if isinstance(cell, dict) and "title" in cell:
+        cell = cell["title"]
     text = cell if isinstance(cell, str) else _collect_raw_text(cell)
-    return re.sub(r"<input>", replacer, text)
+    return re.sub(r"<input>", replacer, text.strip())
+
+
+def _table_row_html(row, r_idx: int, replacer) -> str:
+    """A row is a list of cells, or {"type": "td", "items": [cells]}. A row that starts
+    with a {"title": ...} label gets that label as a row header; otherwise the first
+    row is the column header row."""
+    if isinstance(row, dict):
+        row = row.get("items", [])
+    has_label = any(isinstance(c, dict) and "title" in c for c in row)
+    cells = []
+    for c in row:
+        if has_label:
+            tag = "th" if isinstance(c, dict) and "title" in c else "td"
+        else:
+            tag = "th" if r_idx == 0 else "td"
+        cells.append(f"<{tag}>{_cell_html(c, replacer)}</{tag}>")
+    return f"<tr>{''.join(cells)}</tr>"
 
 
 def build_question_group(q_block: dict, answers_by_number: dict,
@@ -466,17 +496,37 @@ def build_question_group(q_block: dict, answers_by_number: dict,
         if top_title:
             html_parts.append(f"<h4>{top_title}</h4>")
 
-        if isinstance(rows, list) and rows and isinstance(rows[0], dict) and "items" in rows[0]:
-            # Titled sub-sections, each its own bullet list — e.g.:
-            # [{"title": "Family and early life", "items": ["...<input>...", ...]}, ...]
-            for section in rows:
-                sec_title = section.get("title", "")
-                if sec_title:
-                    html_parts.append(f"<p><strong>{sec_title}</strong></p>")
-                html_parts.append("<ul>")
-                for raw_item in section.get("items", []):
-                    item_text = raw_item.strip() if isinstance(raw_item, str) else _collect_raw_text(raw_item)
-                    html_parts.append(f"<li>{_replace_inputs(item_text)}</li>")
+        if isinstance(rows, list) and rows and isinstance(rows[0], dict) and "title" in rows[0]:
+            # Headings and titled sub-sections, mixed with bullet lists — e.g.:
+            # [{"title": "Construction"},                       heading only
+            #  {"title": "Stage 1:", "items": ["...<input>..."]}, titled bullets
+            #  ["...<input>..."]]                                 bare bullets
+            # A section may also carry a "prefix" that leads its bullets.
+            # A title can hold a blank too ("Excavations of rock shelters inside <input> ...").
+            open_ul = False
+            for row in rows:
+                is_titled = isinstance(row, dict) and "title" in row
+                if is_titled:
+                    if open_ul:
+                        html_parts.append("</ul>"); open_ul = False
+                    sec_title = (row.get("title") or "").strip()
+                    if sec_title:
+                        html_parts.append(f"<p><strong>{_replace_inputs(sec_title)}</strong></p>")
+                    items = row.get("items")
+                    if items is None:
+                        continue
+                    if (row.get("prefix") or "").strip():
+                        # "Discovery" + prefix "Qumran, 1946/7": the prefix leads the bullets
+                        items = [{"prefix": row["prefix"], "items": items}]
+                else:
+                    items = row if isinstance(row, list) else [row]
+                if not open_ul:
+                    html_parts.append("<ul>"); open_ul = True
+                for raw_item in items:
+                    html_parts.append(_li_html(raw_item, replacer))
+                if is_titled:
+                    html_parts.append("</ul>"); open_ul = False
+            if open_ul:
                 html_parts.append("</ul>")
         elif isinstance(rows, list) and rows and isinstance(rows[0], list):
             # items is a list of rows, each row a list of strings (table-like notes)
@@ -490,8 +540,7 @@ def build_question_group(q_block: dict, answers_by_number: dict,
             # Flat list of bullet strings
             html_parts.append("<ul>")
             for item in rows:
-                item_text = item.strip() if isinstance(item, str) else _collect_raw_text(item)
-                html_parts.append(f"<li>{_replace_inputs(item_text)}</li>")
+                html_parts.append(_li_html(item, replacer))
             html_parts.append("</ul>")
 
         group["context_html"] = "\n".join(html_parts)
@@ -649,9 +698,7 @@ def build_question_group(q_block: dict, answers_by_number: dict,
             html.append(f"<h4>{title}</h4>")
         html.append('<table class="completion-table">')
         for r_idx, row in enumerate(rows):
-            tag = "th" if r_idx == 0 else "td"
-            cells = "".join(f"<{tag}>{_cell_html(c, replacer)}</{tag}>" for c in row)
-            html.append(f"<tr>{cells}</tr>")
+            html.append(_table_row_html(row, r_idx, replacer))
         html.append("</table>")
         group["context_html"] = "\n".join(html)
         for num in range(q_start, q_end + 1):

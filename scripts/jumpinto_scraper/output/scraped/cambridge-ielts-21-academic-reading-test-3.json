@@ -38,7 +38,7 @@
           "question_range": "1-7",
           "instructions": "",
           "constraint": "ONE WORD ONLY",
-          "context_html": "<h4>The saiga</h4>\n<p><strong>Adaptations</strong></p>\n<ul>\n<li>keep [[1]] outlower the temperature of its [[2]] in summerwarm the air entering its lungs in winter</li>\n<li>grows a thick [[3]] in winter, which it loses in spring</li>\n</ul>\n<p><strong>Reasons for population decline</strong></p>\n<ul>\n<li>poaching, especially for the [[4]] of male saiga</li>\n<li>reduction in the size of the saiga's [[5]]loss of access to the [[6]] which they use for migration</li>\n<li>various forms of disease, leading to mass mortality events</li>\n<li>climate change, causing the disappearance of [[7]] which the saiga relied on</li>\n</ul>",
+          "context_html": "<h4>The saiga</h4>\n<p><strong>Adaptations</strong></p>\n<ul>\n<li>has a large bulbous nose with swollen nostrils that<ul><li>keep [[1]] out</li><li>lower the temperature of its [[2]] in summer</li><li>warm the air entering its lungs in winter</li></ul></li>\n<li>grows a thick [[3]] in winter, which it loses in spring</li>\n</ul>\n<p><strong>Reasons for population decline</strong></p>\n<ul>\n<li>poaching, especially for the [[4]] of male saiga</li>\n<li>expansion of farms and settlements, causing<ul><li>reduction in the size of the saiga's [[5]]</li><li>loss of access to the [[6]] which they use for migration</li></ul></li>\n<li>various forms of disease, leading to mass mortality events</li>\n<li>climate change, causing the disappearance of [[7]] which the saiga relied on</li>\n</ul>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [

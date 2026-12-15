@@ -75,7 +75,7 @@ OFFICIAL_ANSWERS: dict[str, dict[int, str]] = {
                33:"YES",34:"NOT GIVEN",35:"NO",36:"NOT GIVEN",37:"YES",
                38:"B",39:"A",40:"C"},
     "19_3_1": {1:"TRUE",2:"NOT GIVEN",3:"FALSE",4:"FALSE",5:"TRUE",6:"NOT GIVEN",7:"TRUE",
-               8:"caves",9:"pottery",10:"bones",11:"trade",12:"painting",13:"burial"},
+               8:"caves",9:"clam",10:"bones",11:"beads",12:"pottery",13:"spices"},
     "19_3_2": {14:"D",15:"G",16:"A",17:"F",
                18:"food",19:"pollution",20:"water",21:"wildlife",22:"health",
                23:"C",24:"A",25:"D",26:"B"},

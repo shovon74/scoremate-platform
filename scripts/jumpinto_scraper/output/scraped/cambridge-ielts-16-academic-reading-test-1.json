@@ -105,7 +105,7 @@
           "question_range": "8-13",
           "instructions": "",
           "constraint": "ONE WORD ONLY",
-          "context_html": "<h4>Reasons why polar bears should be protected</h4>\n<ul>\n<li>People think of bears as unintelligent and [[8]].</li>\n<li>In Tennoji Zoo, a bear has been seen using a branch as a [[9]]. This allowed him to knock down some [[10]].    A wild polar bear worked out a method of reaching a platform where a [[11]] was located.                        Polar bears have displayed behaviour such as conscious manipulation of objects and activity similar to a [[12]].</li>\n<li>They may make movements suggesting [[13]] if disappointed when hunting.They may form relationships with other species.                         </li>\n</ul>",
+          "context_html": "<h4>Reasons why polar bears should be protected</h4>\n<ul>\n<li>People think of bears as unintelligent and [[8]].</li>\n<li>In Tennoji Zoo, a bear has been seen using a branch as a [[9]]. This allowed him to knock down some [[10]].</li><li>A wild polar bear worked out a method of reaching a platform where a [[11]] was located.</li><li>Polar bears have displayed behaviour such as conscious manipulation of objects and activity similar to a [[12]].</li>\n<li>They may make movements suggesting [[13]] if disappointed when hunting.</li><li>They may form relationships with other species.</li>\n</ul>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [
