@@ -137,4 +137,6 @@ select.cx-input {
 @media (max-width: 480px) {
     .cx-fields:not(.cx-fields--two) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .cx-card, .cx-result { padding: 22px; }
+    .cx-page .calc-tabs { display: flex; }
+    .cx-page .calc-tab { flex: 1; padding: 12px 8px; }
 }

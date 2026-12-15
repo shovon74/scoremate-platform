@@ -572,3 +572,13 @@ a.sm-card:hover,
     .sm-h1 { font-size: 28px; }
     .sm-h2 { font-size: 30px; }
 }
+
+/* Phones: logo + Practice + Tools + Log in must fit in 320px. The logo keeps
+   its mark and aria-label; the word "ScoreMate" is hidden. */
+@media (max-width: 480px) {
+    .sm-header__inner { gap: 12px; }
+    .sm-header__left { gap: 16px; }
+    .sm-nav { gap: 16px; }
+    .sm-logo__name { display: none; }
+    .sm-header__right .sm-btn { padding: 0 12px; }
+}
