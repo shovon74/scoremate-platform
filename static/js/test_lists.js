@@ -7,11 +7,11 @@
    - Tests grouped by book, newest book first.
    - Each card shows the student's real state:
        done        latest band and score from /api/<skill>/tests ("mine")
-       in progress Listening drafts saved in this browser (LTSession)
+       in progress drafts saved in this browser: Reading by the test shell
+                   ("sm-test:reading:<slug>"), Listening by LTSession
        not started neither of the above
    - Book and status filters, and a "Continue where you left off" banner
-     for the newest Listening draft.
-   Reading saves no drafts, so a Reading test is only done or not started.
+     for the newest draft.
    ═══════════════════════════════════════════════════════════ */
 (function () {
     const SHOWN_BOOKS = 3; // books shown before "Show more books"
@@ -24,7 +24,8 @@
                    book: 'rhBook', status: 'rhStatus', cont: 'rhContinue' },
             noun: 'reading',
             minutes: 60,
-            start: slug => window.showSection('reading_test', true, slug),
+            draftKey: slug => `sm-test:reading:${slug}`, // static/js/test_shell.js
+            start: slug => { window.location.href = `/test/reading/${encodeURIComponent(slug)}`; },
         },
         listening: {
             section: 'listeningSection',
@@ -69,8 +70,26 @@
         return d.toLocaleDateString('en-US', opts);
     }
 
-    // Newest unexpired Listening draft for a test, from either mode
+    // A Reading draft saved by the test shell (same format and 7-day expiry as TestShell.Drafts)
+    function shellDraft(key) {
+        try {
+            const d = JSON.parse(localStorage.getItem(key) || 'null');
+            if (!d || d.v !== 1 || Date.now() - (d.savedAt || 0) > 7 * 24 * 60 * 60 * 1000) return null;
+            return d;
+        } catch (e) {
+            return null;
+        }
+    }
+
+    // Newest unexpired draft for a test: Reading (test shell) or Listening (either mode)
     function draftFor(conf, test) {
+        if (conf.draftKey) {
+            const d = shellDraft(conf.draftKey(test.slug));
+            if (!d) return null;
+            d.answered = Object.values(d.answers || {}).filter(v =>
+                Array.isArray(v) ? v.length : String(v == null ? '' : v).trim() !== '').length;
+            return d;
+        }
         if (!conf.drafts || !window.LTSession) return null;
         let best = null;
         ['practice', 'mock'].forEach(mode => {
@@ -98,16 +117,22 @@
         };
     }
 
+    // Listening drafts have a mode; Reading drafts do not
+    function _modeLabel(draft) {
+        if (!draft.mode) return '';
+        return draft.mode === 'mock' ? 'Mock test' : 'Practice';
+    }
+
     function cardHtml(conf, t) {
         const name = t.testNo != null ? `Test ${t.testNo}` : t.title;
         let badge, meta, cta, extra = '';
 
         if (t.status === 'progress') {
             const pct = Math.min(100, Math.round(100 * t.draft.answered / t.total));
-            const mode = t.draft.mode === 'mock' ? 'Mock test' : 'Practice';
+            const mode = _modeLabel(t.draft);
             badge = '<span class="sm-badge sm-badge--skill">In progress</span>';
             extra = `<span class="sm-progress sm-progress--thin" aria-hidden="true"><span class="sm-progress__fill" style="width:${pct}%"></span></span>`;
-            meta = `${mode} · ${t.draft.answered} of ${t.total} answered`;
+            meta = `${mode ? mode + ' · ' : ''}${t.draft.answered} of ${t.total} answered`;
             cta = 'Resume →';
         } else if (t.status === 'done') {
             const m = t.mine;
@@ -136,11 +161,11 @@
 
     function continueHtml(t) {
         const name = t.testNo != null ? `${t.book} · Test ${t.testNo}` : t.title;
-        const mode = t.draft.mode === 'mock' ? 'Mock test' : 'Practice';
+        const mode = _modeLabel(t.draft);
         return `<div class="tl-continue__text">
                 <span class="tl-continue__label">Continue where you left off</span>
                 <span class="tl-continue__title">${esc(name)}</span>
-                <span class="tl-continue__meta">${esc(mode)} · ${t.draft.answered} of ${t.total} answered</span>
+                <span class="tl-continue__meta">${mode ? esc(mode) + ' · ' : ''}${t.draft.answered} of ${t.total} answered</span>
             </div>
             <button type="button" class="sm-btn sm-btn--white" data-slug="${esc(t.slug)}">Resume test</button>`;
     }

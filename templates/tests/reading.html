@@ -1,0 +1,34 @@
+{#- Reading test page (T-Reading.dc.html). Route: /test/reading/<slug>.
+    Passage and questions are drawn by static/js/reading_renderer.js from the
+    test JSON below (answers stripped on the server). -#}
+{% extends 'test_shell.html' %}
+
+{% block primary %}
+<button type="button" class="ts-primary" id="tsPrimary">Submit test</button>
+{% endblock %}
+
+{% block left %}
+<article class="ts-passage" id="readingPassagePanel">
+    <p class="ts-loading">Loading passage…</p>
+</article>
+{% endblock %}
+
+{% block right %}
+<div class="ts-questions" id="readingQuestionPanel">
+    <p class="ts-loading">Loading questions…</p>
+</div>
+{% endblock %}
+
+{% block bottom_right %}
+<label class="ts-switch" title="Dim the questions so you can skim the passage first">
+    <input type="checkbox" id="skimmingToggle">
+    Skim mode
+</label>
+{{ super() }}
+{% endblock %}
+
+{% block scripts %}
+<script type="application/json" id="readingTestData">{{ test | tojson }}</script>
+<script type="application/json" id="readingParts">{{ parts | tojson }}</script>
+<script src="{{ url_for('static', filename='js/reading_renderer.js') }}"></script>
+{% endblock %}

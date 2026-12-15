@@ -38,7 +38,6 @@ window.showSection = function (sectionId, updateState = true) {
     const speakingHubSection = document.getElementById('speakingHubSection');
     const task2GeneratorSection = document.getElementById('task2GeneratorSection');
     const task1GeneratorSection = document.getElementById('task1GeneratorSection');
-    const readingTestSection = document.getElementById('readingTestSection');
     const listeningTestSection = document.getElementById('listeningTestSection');
 
 
@@ -56,8 +55,6 @@ window.showSection = function (sectionId, updateState = true) {
     if (listeningSection) listeningSection.style.display = 'none';
     const readingHubSection = document.getElementById('readingHubSection');
     if (readingHubSection) readingHubSection.style.display = 'none';
-    // Reading test uses class toggle instead of display (it's fixed-position)
-    if (readingTestSection) readingTestSection.classList.remove('reading-active');
     // Listening test: hide section AND stop its background timer
     if (listeningTestSection) listeningTestSection.classList.remove('lt-active');
     if (sectionId !== 'listening_test' && window._cleanupListeningTest) {
@@ -350,36 +347,12 @@ window.showSection = function (sectionId, updateState = true) {
         loadReadingTests();
 
     } else if (sectionId === 'reading_test') {
-        // ── Reading Test section ──────────────────────────────
+        // The Reading test has its own page (templates/tests/reading.html)
         const slug = arguments[2] || null;
-        if (readingTestSection) {
-            readingTestSection.classList.add('reading-active');
-        }
-        if (updateState) {
-            try {
-                history.pushState({ section: 'reading_test', slug }, '', slug ? `#reading-test/${slug}` : '#reading-test');
-            } catch (e) {
-                console.warn('History pushState failed:', e);
-            }
-        }
-        // Boot the reading test renderer
-        if (window.initReadingTest) window.initReadingTest(slug);
+        if (slug) window.location.href = `/test/reading/${encodeURIComponent(slug)}`;
     }
 
 }
-
-// Exit reading test — go back to landing
-window.exitReadingTest = function () {
-    _showModal(
-        'Exit the test? Your current progress will be lost.',
-        () => {
-            if (window.ReadingTest) clearInterval(window.ReadingTest.timerInterval);
-            showSection('landing');
-        },
-        null,   // cancel = do nothing, stay on test
-        { okLabel: 'Exit Test', okClass: 'modal-btn-danger' }
-    );
-};
 
 // Handle browser Back/Forward navigation
 // Entries made by showSection() carry a state. Entries made by plain
@@ -407,8 +380,13 @@ function handleHashRoute(hash) {
     }
     
     if (hash.startsWith('reading-test/')) {
+        // Old link: the Reading test now has its own page
         const slug = hash.split('/')[1];
-        showSection('reading_test', false, slug);
+        if (slug) {
+            window.location.replace(`/test/reading/${encodeURIComponent(slug)}`);
+            return;
+        }
+        showSection('reading_hub', false);
     } else if (hash.startsWith('listening-test/')) {
         const slug = hash.split('/')[1];
         showSection('listening_test', false, slug);

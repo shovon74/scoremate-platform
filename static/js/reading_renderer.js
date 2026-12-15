@@ -1,126 +1,163 @@
 /**
- * ScoreMate Reading Module — reading_renderer.js
- * Handles: layout init, draggable resize, timer, part/tab switching,
- *          question pill generation, and (later) question rendering.
+ * ScoreMate Reading test — reading_renderer.js
+ * Page: /test/reading/<slug> (templates/tests/reading.html on test_shell.html).
+ *
+ * This file draws the passage and every question type, keeps the answers,
+ * submits them for scoring and shows the review. The frame around it
+ * (tabs, timer, navigator, Review marks, divider, Exit, dialogs, drafts)
+ * is window.TestShell (static/js/test_shell.js).
+ *
+ * Timer: 60 minutes, quiet amber at 5 minutes, auto-submit at 0.
+ * Drafts: answers, highlights, Skim mode and the shell state are saved in
+ * this browser ("sm-test:reading:<slug>") so the test can be resumed.
  */
 
 /* ────────────────────────────────────────────────────────────
    Module State
 ──────────────────────────────────────────────────────────── */
 const ReadingTest = {
-  testData: null,   // full test JSON from API
-  currentPart: 0,      // 0-indexed part
+  testData: null,     // { title, slug, category, total_questions, time_limit, data }
+  parts: [],          // [{ key, label, questions }] from the page
+  currentPart: 0,     // 0-indexed part
   timeLimitSecs: 60 * 60,
-  timeRemaining: 60 * 60,
-  timerInterval: null,
-  answers: {},     // { q_number: user_answer }
-  startTime: null,
+  answers: {},        // { q_number: user_answer }
+  highlights: {},     // { part_number: [{ s, e }] } text offsets in the passage
+  skim: false,
+  shell: null,
+  highlighter: null,
   // Review-mode state
   submitted: false,
-  _results: null,   // array from submit API
-  _resultsMap: null,   // { q_number: result_object }
+  _results: null,     // array from submit API
+  _resultsMap: null,  // { q_number: result_object }
   _band: null,
 };
 
 /* ────────────────────────────────────────────────────────────
-   Boot — called by showSection('reading_test', slug)
+   Boot
 ──────────────────────────────────────────────────────────── */
-window.initReadingTest = async function (slug) {
-  const section = document.getElementById('readingTestSection');
-  if (!section) return;
+function _bootReadingTest() {
+  const dataEl = document.getElementById('readingTestData');
+  if (!dataEl || !window.TestShell) return;
 
-  // Reset state
-  Object.assign(ReadingTest, {
-    testData: null, currentPart: 0, answers: {},
-    timeRemaining: 60 * 60, startTime: Date.now(),
-    submitted: false, _results: null, _resultsMap: null, _band: null,
+  const test = JSON.parse(dataEl.textContent);
+  ReadingTest.testData = test;
+  ReadingTest.parts = JSON.parse(document.getElementById('readingParts').textContent);
+  ReadingTest.timeLimitSecs = (test.time_limit || 60) * 60;
+
+  const shell = window.TestShell.create({
+    skill: 'reading',
+    id: test.slug,
+    parts: ReadingTest.parts,
+    timer: { limit: ReadingTest.timeLimitSecs, warn: 300, atZero: 'submit', onZero: _handleTimeUp },
+    collect: () => ({
+      answers: ReadingTest.answers,
+      highlights: ReadingTest.highlights,
+      skim: ReadingTest.skim,
+    }),
+    onPart: key => _switchPart(_partIndex(key)),
+    onSubmit: () => submitReadingTest(),
+    exit: {
+      title: 'Leave the test?',
+      body: '<p>Your answers are saved on this device. You can resume this test from the Reading tests list.</p>',
+    },
   });
-  clearInterval(ReadingTest.timerInterval);
+  ReadingTest.shell = shell;
 
-  // Show shell immediately
-  section.classList.add('reading-active');
-  _setPassage('<p class="passage-loading">Loading passage…</p>');
-  _setQuestions('<p class="questions-loading">Loading questions…</p>');
-  _buildPills([]);
-
-  // Fetch test data
-  try {
-    const res = await fetch(`/api/reading/tests/${slug}`);
-
-    // If server returned HTML (e.g. login redirect), it means user is not authenticated
-    const contentType = res.headers.get('content-type') || '';
-    if (!contentType.includes('application/json')) {
-      throw new Error('You must be logged in to take this test. Please <a href="/auth/login">log in</a> and try again.');
-    }
-
-    if (!res.ok) throw new Error(res.statusText);
-    const json = await res.json();
-    if (!json.success) throw new Error(json.error || 'Failed to load test');
-    if (!json.test) throw new Error('Test data not found in API response');
-    if (!json.test.data) throw new Error('Test content (data) missing from API response. Please contact support.');
-
-    ReadingTest.testData = json.test;
-    ReadingTest.timeLimitSecs = (json.test.time_limit || 60) * 60;
-    ReadingTest.timeRemaining = ReadingTest.timeLimitSecs;
-
-    // Update title
-    const titleEl = document.getElementById('readingTestTitle');
-    if (titleEl) titleEl.textContent = json.test.title || 'Reading Test';
-
-    _buildPartTabs();
-    _switchPart(0);
-    _startTimer();
-  } catch (err) {
-    _setPassage(`<p class="passage-loading" style="color:#dc2626">Error: ${err.message}</p>`);
-    _setQuestions('');
+  // Resume a saved draft
+  const draft = shell.draft;
+  if (draft) {
+    ReadingTest.answers = draft.answers || {};
+    ReadingTest.highlights = draft.highlights || {};
+    ReadingTest.skim = !!draft.skim;
   }
-};
+  Object.entries(ReadingTest.answers).forEach(([n, v]) => shell.setAnswered(n, _hasValue(v)));
 
-
-/* ────────────────────────────────────────────────────────────
-   Part Tabs
-──────────────────────────────────────────────────────────── */
-function _buildPartTabs() {
-  const parts = ReadingTest.testData?.data?.parts || [];
-  const headerTabs = document.getElementById('readingPartTabs');
-  const bottomTabs = document.getElementById('readingBottomPartTabs');
-
-  [headerTabs, bottomTabs].forEach(container => {
-    if (!container) return;
-    container.innerHTML = '';
-    parts.forEach((p, i) => {
-      const btn = document.createElement('button');
-      btn.className = container === headerTabs ? 'reading-part-tab' : 'bottom-part-tab';
-      btn.textContent = `Part ${p.part_number}`;
-      btn.dataset.part = i;
-      btn.setAttribute('id', `${container.id}-part${i}`);
-      btn.addEventListener('click', () => _switchPart(i));
-      container.appendChild(btn);
-    });
+  // Highlighting in the passage
+  const passageEl = document.getElementById('readingPassagePanel');
+  ReadingTest.highlighter = new window.TestShell.Highlighter(passageEl, {
+    get: () => ReadingTest.highlights[_currentPartNumber()] || [],
+    set: ranges => {
+      ReadingTest.highlights[_currentPartNumber()] = ranges;
+      shell.saveSoon();
+    },
   });
+
+  // Skim mode: dims the questions so the passage can be read first
+  const skim = document.getElementById('skimmingToggle');
+  if (skim) {
+    skim.checked = ReadingTest.skim;
+    _applySkim();
+    skim.addEventListener('change', () => {
+      ReadingTest.skim = skim.checked;
+      _applySkim();
+      shell.saveSoon();
+    });
+  }
+
+  shell.start();
 }
 
+function _applySkim() {
+  const root = document.getElementById('testShell');
+  if (root) root.dataset.skimming = ReadingTest.skim ? 'true' : 'false';
+}
+
+function _partIndex(key) {
+  const parts = ReadingTest.testData?.data?.parts || [];
+  const i = parts.findIndex(p => String(p.part_number) === String(key));
+  return i < 0 ? 0 : i;
+}
+
+function _currentPartNumber() {
+  const part = (ReadingTest.testData?.data?.parts || [])[ReadingTest.currentPart];
+  return part ? part.part_number : ReadingTest.currentPart + 1;
+}
+
+function _hasValue(v) {
+  return Array.isArray(v) ? v.length > 0 : String(v ?? '').trim() !== '';
+}
+
+/* ────────────────────────────────────────────────────────────
+   Part switching (called by the shell's tabs and navigator)
+──────────────────────────────────────────────────────────── */
 function _switchPart(partIndex) {
   ReadingTest.currentPart = partIndex;
   const parts = ReadingTest.testData?.data?.parts || [];
   const part = parts[partIndex];
   if (!part) return;
 
-  // Update active class on all tabs
-  document.querySelectorAll('.reading-part-tab, .bottom-part-tab').forEach(btn => {
-    btn.classList.toggle('active', parseInt(btn.dataset.part) === partIndex);
-  });
-
   _renderPassage(part.passage, part);
   _renderQuestionGroups(part.question_groups || [], part.part_number);
+  _restoreAnswers();
+  if (ReadingTest.highlighter) ReadingTest.highlighter.apply();
+}
 
-  // Build question pills for this part
-  const allNums = _getAllQuestionNumbers(part.question_groups || []);
-  _buildPills(allNums);
+/** Put saved answers back into the freshly drawn inputs of this part. */
+function _restoreAnswers() {
+  const panel = document.getElementById('readingQuestionPanel');
+  if (!panel) return;
+  const a = ReadingTest.answers;
 
-  // Scroll both panels to top
-  document.getElementById('readingPassagePanel')?.scrollTo(0, 0);
-  document.getElementById('readingQuestionPanel')?.scrollTo(0, 0);
+  panel.querySelectorAll('input[type="radio"][data-qnum]').forEach(el => {
+    el.checked = String(a[el.dataset.qnum] ?? '') === el.value;
+  });
+  panel.querySelectorAll('select[data-qnum], input[type="text"][data-qnum]').forEach(el => {
+    const v = a[el.dataset.qnum];
+    if (v != null && v !== '') el.value = v;
+    el.classList.toggle('is-filled', _hasValue(v));
+  });
+
+  // Choose TWO / THREE: one set of checkboxes answers several questions
+  const groups = {};
+  panel.querySelectorAll('input[type="checkbox"][data-qnums]').forEach(el => {
+    (groups[el.dataset.groupid] = groups[el.dataset.groupid] || []).push(el);
+  });
+  Object.values(groups).forEach(boxes => {
+    const nums = boxes[0].dataset.qnums.split(',').map(n => n.trim());
+    const picked = new Set(nums.map(n => a[n]).filter(Boolean));
+    boxes.forEach(cb => { cb.checked = picked.has(cb.value); });
+    if (picked.size) window._onCheckboxChange(boxes[0]);
+  });
 }
 
 /* ────────────────────────────────────────────────────────────
@@ -131,24 +168,20 @@ function _stripPassageMarkup(text) {
 }
 
 /**
- * Passage layout (Cambridge / jumpinto style):
- *   PASSAGE N + time hint, centred title, bold-italic subtitle,
- *   lettered paragraphs (section.label) with the letter in the margin, glossary.
+ * Passage layout (T-Reading.dc.html):
+ *   "Passage N · Questions 1–13 · spend about 20 minutes", serif title,
+ *   subtitle, lettered paragraphs (section.label) with the letter in the margin, glossary.
  */
 function _renderPassage(passage, part) {
   if (!passage) { _setPassage(''); return; }
   const n = part?.part_number || '';
-  const range = _partRange(part);
+  const range = _partRange(part).replace('-', '–');
 
-  let html = '';
-  if (n) {
-    html += `<div class="passage-header">
-      <div class="passage-part-label">PASSAGE ${_esc(n)}</div>
-      ${range ? `<div class="passage-time-hint">You should spend about 20 minutes on Questions ${_esc(range)}, which are based on Reading Passage ${_esc(n)}.</div>` : ''}
-    </div>`;
-  }
+  const meta = [n ? `Passage ${n}` : '', range ? `Questions ${range}` : '', 'spend about 20 minutes']
+    .filter(Boolean).join(' · ');
+  let html = `<span class="passage-meta">${_esc(meta)}</span>`;
   if (passage.title) {
-    html += `<h2 class="passage-title">${_esc(_stripPassageMarkup(passage.title))}</h2>`;
+    html += `<h1 class="passage-title">${_esc(_stripPassageMarkup(passage.title))}</h1>`;
   }
   if (passage.subtitle) {
     html += `<p class="passage-subtitle">${_esc(_stripPassageMarkup(passage.subtitle))}</p>`;
@@ -224,6 +257,12 @@ function _groupRange(group) {
   if (!nums.length) return '';
   const lo = Math.min(...nums), hi = Math.max(...nums);
   return lo === hi ? String(lo) : `${lo}-${hi}`;
+}
+
+/** "Questions 1–4" or "Question 6" for a group heading. */
+function _groupTitle(group) {
+  const range = _groupRange(group);
+  return range.includes('-') ? `Questions ${_esc(range.replace('-', '–'))}` : `Question ${_esc(range)}`;
 }
 
 function _letterSpan(letters) {
@@ -344,7 +383,7 @@ function _renderQuestionGroups(groups, partNumber) {
     html += `
       <div class="question-section" data-group-type="${_esc(group.type || '')}">
         <div class="question-section-header">
-          <h2 class="question-section-title">Questions ${_esc(_groupRange(group))}</h2>
+          <h2 class="question-section-title">${_groupTitle(group)}</h2>
         </div>
         ${instructions ? `<div class="question-section-instruction">${instructions}</div>` : ''}
         <div class="question-group-body" data-group-id="${_esc(group.group_id || '')}">
@@ -386,7 +425,7 @@ window.renderQuestionGroup = function (group) {
     case 'diagram_labeling':
       return _renderDiagram(group);
     default:
-      return `<p style="color:var(--reading-text-secondary);font-style:italic">Renderer for type "${_esc(group.type)}" coming soon.</p>`;
+      return `<p style="color:var(--ts-muted);font-style:italic">Renderer for type "${_esc(group.type)}" coming soon.</p>`;
   }
 };
 
@@ -445,42 +484,13 @@ function _renderRadio(group) {
     }).join('');
 
     html += `
-      <div class="question-item" id="q-${q.number}">
+      <div class="question-item${fixedOpts ? ' is-pills' : ''}" id="q-${q.number}">
         <div class="question-text-inline">
           <span class="question-number">${q.number}</span>
           <span class="question-stem">${_esc(q.text || '')}</span>
         </div>
         ${q.image_url ? `<img src="${_esc(q.image_url)}" class="rq-question-image" alt="">` : ''}
-        <div class="radio-group">${optionsHtml}</div>
-      </div>`;
-  });
-  return html;
-}
-
-/* ─ Stub Renderers (placeholder until Step 5) ─────────────── */
-function _renderRadioStub(group) {
-  const labels = group.type === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN']
-    : group.type === 'ynng' ? ['YES', 'NO', 'NOT GIVEN']
-      : null; // mcq_single uses group.questions[].options
-
-  let html = '';
-  (group.questions || []).forEach(q => {
-    const opts = labels || (q.options || []).map(o => `${o.letter}. ${o.text}`);
-    html += `
-      <div class="question-item" id="q-${q.number}">
-        <div class="question-text-inline">
-          <span class="question-number">${q.number}</span>
-          <span class="question-stem">${q.text || ''}</span>
-        </div>
-        <div class="radio-group" style="margin-left:38px">
-          ${opts.map((opt, idx) => `
-            <label class="radio-option">
-              <input type="radio" name="q_${q.number}" value="${_esc(String(opt).split('.')[0].trim())}"
-                     data-qnum="${q.number}" onchange="ReadingAnswers.set(${q.number}, this.value)">
-              <span class="option-letter">${String.fromCharCode(65 + idx)}</span>
-              <span class="option-text">${_esc(String(opt))}</span>
-            </label>`).join('')}
-        </div>
+        <div class="radio-group" role="radiogroup" aria-label="Question ${q.number}">${optionsHtml}</div>
       </div>`;
   });
   return html;
@@ -664,7 +674,7 @@ function _buildDropdownHtml(group, qNum) {
   }).join('');
 
   return `
-    <select class="select-answer select-inline" data-qnum="${qNum}"
+    <select class="select-answer select-inline" data-qnum="${qNum}" aria-label="Question ${qNum}"
             onchange="ReadingAnswers.set(${qNum}, this.value)">
       <option value=""></option>
       ${options}
@@ -694,23 +704,6 @@ function _renderDropdown(group) {
 
   // jumpinto order: the option list box always sits above the questions
   return listBox + rows;
-}
-
-function _renderTextInputStub(group) {
-  let html = '';
-  (group.questions || []).forEach(q => {
-    html += `
-      <div class="question-item" id="q-${q.number}">
-        <div class="question-text-inline">
-          <span class="question-number">${q.number}</span>
-          <span class="question-stem">${q.text || ''}</span>
-          <input type="text" class="text-answer" placeholder="…"
-                 data-qnum="${q.number}"
-                 oninput="ReadingAnswers.set(${q.number}, this.value)">
-        </div>
-      </div>`;
-  });
-  return html;
 }
 
 /* ────────────────────────────────────────────────────────────
@@ -783,8 +776,8 @@ function _renderDiagram(group) {
                </select>`;
     } else {
       input = `<input type="text" class="completion-input diagram-input"
-                      data-qnum="${q.number}"
-                      placeholder="answer"
+                      data-qnum="${q.number}" autocomplete="off"
+                      placeholder="${q.number}" aria-label="Question ${q.number}"
                       oninput="ReadingAnswers.set(${q.number}, this.value)">`;
     }
 
@@ -814,7 +807,8 @@ function _replaceBlankMarkers(html) {
   return html.replace(/\[\[(\d+)\]\]/g, (_, n) =>
     `<span class="blank-wrap" id="q-${n}"><span class="blank-num">${n}</span>` +
     `<input type="text" class="completion-input" data-qnum="${n}" autocomplete="off" ` +
-    `spellcheck="false" oninput="ReadingAnswers.set(${n}, this.value)"></span>`
+    `spellcheck="false" placeholder="${n}" aria-label="Question ${n}" ` +
+    `oninput="ReadingAnswers.set(${n}, this.value)"></span>`
   );
 }
 
@@ -831,7 +825,7 @@ function _replaceBlankMarkersWithSelect(html, pool) {
   return html.replace(/\[\[(\d+)\]\]/g, (_, n) =>
     `<span class="pool-blank-wrap" id="q-${n}">` +
     `<span class="pool-blank-num">${n}</span>` +
-    `<select class="pool-blank-select" data-qnum="${n}" ` +
+    `<select class="pool-blank-select" data-qnum="${n}" aria-label="Question ${n}" ` +
     `onchange="ReadingAnswers.set(${n}, this.value)">${optionsHtml}</select>` +
     `</span>`
   );
@@ -929,7 +923,8 @@ function _renderShortAnswer(group) {
         ${q.image_url ? `<img src="${_esc(q.image_url)}" class="rq-question-image" alt="">` : ''}
         <div class="short-answer-input-row">
           <input type="text" class="completion-input"
-                 data-qnum="${q.number}" placeholder="answer"
+                 data-qnum="${q.number}" placeholder="${q.number}" autocomplete="off"
+                 aria-label="Question ${q.number}"
                  oninput="ReadingAnswers.set(${q.number}, this.value)">
         </div>
       </div>`;
@@ -942,99 +937,52 @@ function _renderShortAnswer(group) {
 ──────────────────────────────────────────────────────────── */
 window.ReadingAnswers = {
   set(qNum, value) {
+    if (ReadingTest.submitted) return;
     ReadingTest.answers[String(qNum)] = value;
-    _updatePill(qNum, value !== '');
+    const filled = _hasValue(value);
+    document.querySelectorAll(`#readingQuestionPanel [data-qnum="${qNum}"]`).forEach(el => {
+      if (el.type !== 'radio') el.classList.toggle('is-filled', filled);
+    });
+    if (ReadingTest.shell) {
+      ReadingTest.shell.setAnswered(qNum, filled);
+      ReadingTest.shell.saveSoon();
+    }
   }
 };
 
 function _attachAnswerListeners() {
-  // Checkbox answer-saving is handled inline via _onCheckboxChange (data-qnums).
-  // No additional listener needed here.
+  // Answers are saved by the inline handlers (ReadingAnswers.set, _onCheckboxChange).
 }
 
-/* ────────────────────────────────────────────────────────────
-   Question Pills
-──────────────────────────────────────────────────────────── */
 function _getAllQuestionNumbers(groups) {
   const nums = [];
   groups.forEach(g => (g.questions || []).forEach(q => nums.push(q.number)));
   return nums;
 }
 
-function _buildPills(numbers) {
-  const container = document.getElementById('readingQuestionPills');
-  if (!container) return;
-  container.innerHTML = numbers.map(n =>
-    `<span class="q-pill" id="pill-${n}" data-qnum="${n}"
-           onclick="_scrollToQuestion(${n})">${n}</span>`
-  ).join('');
-}
-
-function _updatePill(qNum, answered) {
-  const pill = document.getElementById(`pill-${qNum}`);
-  if (pill) pill.classList.toggle('answered', answered);
-}
-
-window._scrollToQuestion = function (qNum) {
-  const el = document.getElementById(`q-${qNum}`);
-  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-};
-
 /* ────────────────────────────────────────────────────────────
-   Timer
+   Time up and Submit
 ──────────────────────────────────────────────────────────── */
-function _startTimer() {
-  clearInterval(ReadingTest.timerInterval);
-  _renderTimer();
-  ReadingTest.timerInterval = setInterval(() => {
-    ReadingTest.timeRemaining--;
-    _renderTimer();
-    if (ReadingTest.timeRemaining <= 0) {
-      clearInterval(ReadingTest.timerInterval);
-      _handleTimeUp();
-    }
-  }, 1000);
-}
-
-function _renderTimer() {
-  const el = document.getElementById('readingTimer');
-  if (!el) return;
-  const t = ReadingTest.timeRemaining;
-  const m = Math.floor(t / 60).toString().padStart(2, '0');
-  const s = (t % 60).toString().padStart(2, '0');
-  el.textContent = `${m}:${s}`;
-  el.className = 'reading-timer';
-  if (t <= 300) el.classList.add('critical');
-  else if (t <= 600) el.classList.add('warning');
-}
-
 function _handleTimeUp() {
-  _showModal(
-    'Time is up! Your answers will be submitted now.',
-    () => _submitTest(),   // OK
-    null,                  // no cancel — time really is up
-    { okLabel: 'Submit Now', showCancel: false }
-  );
+  // Exam rule: at 0 the answers are submitted as they are.
+  if (ReadingTest.shell) ReadingTest.shell.closeDialog();
+  _submitTest({ timeUp: true });
 }
 
-/* ────────────────────────────────────────────────────────────
-   Submit
-──────────────────────────────────────────────────────────── */
 window.submitReadingTest = async function () {
-  if (!ReadingTest.testData) return;
-  _showModal(
-    'Submit your answers now? You cannot change them afterwards.',
-    () => _submitTest(),
-    null,
-    { okLabel: 'Submit Test', okClass: 'modal-btn-success' }
-  );
+  if (!ReadingTest.testData || ReadingTest.submitted) return;
+  if (await ReadingTest.shell.confirmSubmit({ noun: 'test' })) _submitTest();
 };
 
-async function _submitTest() {
+async function _submitTest({ timeUp = false } = {}) {
   if (ReadingTest.submitted) return;
+  const shell = ReadingTest.shell;
   ReadingTest.submitted = true;
-  clearInterval(ReadingTest.timerInterval);
-  const timeTaken = Math.round((Date.now() - ReadingTest.startTime) / 1000);
+  shell.stopTimer();
+  shell.save(); // keep the latest answers if the request fails
+  const timeTaken = Math.min(shell.elapsed(), ReadingTest.timeLimitSecs);
+  const primary = document.getElementById('tsPrimary');
+  if (primary) { primary.disabled = true; primary.textContent = 'Submitting…'; }
 
   try {
     const res = await fetch(`/api/reading/tests/${ReadingTest.testData.slug}/submit`, {
@@ -1043,137 +991,54 @@ async function _submitTest() {
       body: JSON.stringify({ answers: ReadingTest.answers, time_taken: timeTaken })
     });
     const data = await res.json();
-    if (data.success) {
-      // Store results for review mode
-      ReadingTest._results = data.results || [];
-      ReadingTest._band = data.band_score;
-      const rMap = {};
-      (data.results || []).forEach(r => { rMap[r.number] = r; });
-      ReadingTest._resultsMap = rMap;
+    if (!data.success) throw new Error(data.error || 'Unknown error');
 
-      _showScoreOverlay(data);
-    } else {
-      ReadingTest.submitted = false;
-      _showModal(`Submission failed: ${data.error || 'Unknown error'}`, null, null, { showCancel: false });
-    }
+    // Store results for review mode
+    ReadingTest._results = data.results || [];
+    ReadingTest._band = data.band_score;
+    const rMap = {};
+    (data.results || []).forEach(r => { rMap[r.number] = r; });
+    ReadingTest._resultsMap = rMap;
+
+    shell.finish(); // the draft is no longer needed
+    _showScore(data, timeUp);
   } catch (err) {
     ReadingTest.submitted = false;
-    _showModal('Network error during submission. Please try again.', null, null, { showCancel: false });
+    if (primary) { primary.disabled = false; primary.textContent = 'Submit test'; }
+    const again = await shell.dialog({
+      title: 'Your answers were not submitted',
+      body: `<p>${_esc(err.message || 'Network error')}. Your answers are still saved on this device.</p>`,
+      actions: [{ label: 'Try again', value: 'retry', kind: 'primary' }],
+      dismissible: !timeUp,
+    });
+    if (again === 'retry') _submitTest({ timeUp });
   }
 }
 
-function _showScoreOverlay(result) {
-  const overlay = document.getElementById('readingScoreOverlay');
-  if (!overlay) return;
+async function _showScore(result, timeUp) {
   const { score, total, band_score, time_taken } = result;
-  const pct = Math.round((score / (total || 1)) * 100);
-
-  overlay.querySelector('.rs-score-num').textContent = score;
-  overlay.querySelector('.rs-score-denom').textContent = `/ ${total}`;
-  overlay.querySelector('.rs-band-val').textContent = (band_score || 0).toFixed(1);
-  overlay.querySelector('.rs-pct-val').textContent = `${pct}%`;
   const t = time_taken || 0;
-  overlay.querySelector('.rs-time-val').textContent = `${Math.floor(t / 60)}m ${t % 60}s`;
-
-  // Animate the score ring
-  const ring = overlay.querySelector('.rs-score-ring');
-  if (ring) ring.style.setProperty('--pct', `${pct}%`);
-
-  overlay.classList.add('open');
+  const pct = Math.round((score / (total || 1)) * 100);
+  const v = await ReadingTest.shell.dialog({
+    title: timeUp ? 'Time’s up: your test is submitted' : 'Test submitted',
+    body: `
+      <div class="ts-score">
+        <span class="ts-score__band">${(band_score || 0).toFixed(1)}</span>
+        <span class="ts-score__label">Reading band</span>
+      </div>
+      <ul class="ts-summary">
+        <li><b>${score}/${total}</b><span>correct</span></li>
+        <li><b>${pct}%</b><span>score</span></li>
+        <li><b>${Math.floor(t / 60)}m ${t % 60}s</b><span>time taken</span></li>
+      </ul>`,
+    actions: [
+      { label: 'Back to tests', value: 'exit', kind: 'outline' },
+      { label: 'Review answers', value: 'review', kind: 'primary' },
+    ],
+  });
+  if (v === 'exit') ReadingTest.shell.leave();
+  else _enterReadingReviewMode();
 }
-
-window.reviewReadingAnswers = function () {
-  document.getElementById('readingScoreOverlay')?.classList.remove('open');
-  _enterReadingReviewMode();
-};
-
-window.exitReadingTest = function () {
-  clearInterval(ReadingTest.timerInterval);
-  // Hide score overlay if open
-  document.getElementById('readingScoreOverlay')?.classList.remove('open');
-  // Reset full state
-  Object.assign(ReadingTest, {
-    testData: null, currentPart: 0, answers: {}, submitted: false,
-    _results: null, _resultsMap: null, _band: null,
-    timeRemaining: 60 * 60, startTime: null,
-  });
-  // Remove review wrapper if present
-  document.getElementById('rs-review-wrap')?.remove();
-  // Restore original test shell elements visibility
-  ['readingTestContainer', 'reading-header', 'reading-bottom-nav'].forEach(id => {
-    const el = document.getElementById(id) || document.querySelector('.' + id);
-    if (el) el.style.display = '';
-  });
-  // Hide the section and navigate
-  const section = document.getElementById('readingTestSection');
-  if (section) section.classList.remove('reading-active');
-  if (window.showSection) window.showSection('reading_hub');
-};
-
-/* ────────────────────────────────────────────────────────────
-   Skimming Mode Toggle
-──────────────────────────────────────────────────────────── */
-window.toggleSkimmingMode = function (checked) {
-  const section = document.getElementById('readingTestSection');
-  if (section) section.dataset.skimming = checked ? 'true' : 'false';
-};
-
-/* ────────────────────────────────────────────────────────────
-   Draggable Resize Handle
-──────────────────────────────────────────────────────────── */
-window.initReadingResize = function () {
-  const handle = document.getElementById('readingResizeHandle');
-  const container = document.getElementById('readingTestContainer');
-  if (!handle || !container) return;
-
-  let dragging = false;
-  let startX, startCols;
-
-  handle.addEventListener('mousedown', e => {
-    dragging = true;
-    startX = e.clientX;
-    const cols = getComputedStyle(container).gridTemplateColumns.split(' ');
-    startCols = parseFloat(cols[0]);   // px width of left panel
-    handle.classList.add('dragging');
-    document.body.style.cursor = 'col-resize';
-    document.body.style.userSelect = 'none';
-  });
-
-  document.addEventListener('mousemove', e => {
-    if (!dragging) return;
-    const total = container.offsetWidth - 8; // minus handle
-    const delta = e.clientX - startX;
-    let leftPx = Math.min(Math.max(startCols + delta, total * 0.2), total * 0.8);
-    container.style.gridTemplateColumns = `${leftPx}px 8px 1fr`;
-  });
-
-  document.addEventListener('mouseup', () => {
-    if (!dragging) return;
-    dragging = false;
-    handle.classList.remove('dragging');
-    document.body.style.cursor = '';
-    document.body.style.userSelect = '';
-  });
-
-  // Touch support
-  handle.addEventListener('touchstart', e => {
-    dragging = true;
-    startX = e.touches[0].clientX;
-    const cols = getComputedStyle(container).gridTemplateColumns.split(' ');
-    startCols = parseFloat(cols[0]);
-    handle.classList.add('dragging');
-  }, { passive: true });
-
-  document.addEventListener('touchmove', e => {
-    if (!dragging) return;
-    const total = container.offsetWidth - 8;
-    const delta = e.touches[0].clientX - startX;
-    let leftPx = Math.min(Math.max(startCols + delta, total * 0.2), total * 0.8);
-    container.style.gridTemplateColumns = `${leftPx}px 8px 1fr`;
-  }, { passive: true });
-
-  document.addEventListener('touchend', () => { dragging = false; handle.classList.remove('dragging'); });
-};
 
 /* ────────────────────────────────────────────────────────────
    Helpers
@@ -1201,178 +1066,60 @@ function _decodeHtml(str) {
   return d.textContent;
 }
 
-/* ────────────────────────────────────────────────────────────
-   Custom Modal (replaces window.confirm / window.alert)
-   Renders inside #readingTestSection so it is never blocked.
-──────────────────────────────────────────────────────────── */
-/**
- * Show a non-blocking confirmation modal.
- * @param {string}   message    - HTML message string
- * @param {Function} onOk       - called when user clicks OK / primary button
- * @param {Function} [onCancel] - called when user clicks Cancel (optional)
- * @param {Object}   [opts]     - { okLabel, okClass, showCancel }
- */
-function _showModal(message, onOk, onCancel, opts = {}) {
-  const okLabel = opts.okLabel ?? 'OK';
-  const okClass = opts.okClass ?? 'modal-btn-primary';
-  const showCancel = opts.showCancel ?? true;
-
-  // Remove any existing modal
-  document.getElementById('readingModal')?.remove();
-
-  const overlay = document.createElement('div');
-  overlay.id = 'readingModal';
-  overlay.className = 'reading-modal-overlay';
-  overlay.innerHTML = `
-    <div class="reading-modal-box" role="dialog" aria-modal="true">
-      <div class="reading-modal-body">${message}</div>
-      <div class="reading-modal-actions">
-        ${showCancel ? `<button class="modal-btn modal-btn-cancel" id="modalCancelBtn">Cancel</button>` : ''}
-        <button class="modal-btn ${okClass}" id="modalOkBtn">${okLabel}</button>
-      </div>
-    </div>`;
-
-  // Append inside the reading section so it inherits z-index stacking
-  const section = document.getElementById('readingTestSection') || document.body;
-  section.appendChild(overlay);
-
-  const close = () => overlay.remove();
-
-  overlay.querySelector('#modalOkBtn').addEventListener('click', () => {
-    close();
-    if (typeof onOk === 'function') onOk();
-  });
-
-  const cancelBtn = overlay.querySelector('#modalCancelBtn');
-  if (cancelBtn) {
-    cancelBtn.addEventListener('click', () => {
-      close();
-      if (typeof onCancel === 'function') onCancel();
-    });
-  }
-
-  // Close on backdrop click (only if cancel is available)
-  if (showCancel) {
-    overlay.addEventListener('click', e => {
-      if (e.target === overlay) { close(); if (typeof onCancel === 'function') onCancel(); }
-    });
-  }
-
-  // Focus the primary button
-  requestAnimationFrame(() => overlay.querySelector('#modalOkBtn')?.focus());
-}
-
 /* ═══════════════════════════════════════════════════════════
-   PHASE 4 — Post-Submit Split-Panel Review Mode
-   Mirrors listening_renderer.js _enterReviewMode() exactly.
-   Left = passage (with answer highlights), Right = questions decorated.
+   Review mode — inside the shell after submitting.
+   Left = passage with answer locations, right = decorated questions,
+   navigator = right / wrong per question, tabs switch passages.
    ═══════════════════════════════════════════════════════════ */
 
 function _enterReadingReviewMode() {
   if (!ReadingTest._results) return;
-  const section = document.getElementById('readingTestSection');
-  if (!section) return;
-
+  const shell = ReadingTest.shell;
   const resultMap = ReadingTest._resultsMap || {};
-  const parts = ReadingTest.testData?.data?.parts || [];
+  if (ReadingTest.highlighter) ReadingTest.highlighter.disabled = true;
   const totalCorrect = ReadingTest._results.filter(r => r.is_correct).length;
-  const totalWrong = ReadingTest._results.filter(r => !r.is_correct).length;
+  const total = ReadingTest._results.length;
 
-  // ── Build bottom nav HTML ─────────────────────────────────
-  const partNavItems = parts.map(part => {
-    const qs = (part.question_groups || []).flatMap(g => g.questions || []);
-    const bubbles = qs.map(q => {
-      const r = resultMap[q.number];
-      const cls = r ? (r.is_correct ? 'correct' : 'wrong') : 'pending';
-      return `<span class="rs-rnav-bubble ${cls}">${q.number}</span>`;
-    }).join('');
-    return `<button class="rs-rnav-part-btn" data-part="${part.part_number}">
-      <span class="rs-rnav-part-label">Part ${part.part_number}: ${qs.length} questions</span>
-      <span class="rs-rnav-bubbles">${bubbles}</span>
-    </button>`;
-  }).join('');
+  // Top bar: band in place of the timer, "Back to tests" in place of Submit
+  const timer = document.getElementById('tsTimerBox');
+  if (timer) {
+    timer.classList.remove('is-low');
+    timer.classList.add('is-band');
+    timer.innerHTML = `Band <b>${(ReadingTest._band || 0).toFixed(1)}</b>`;
+  }
+  const primary = document.getElementById('tsPrimary');
+  if (primary) {
+    const fresh = primary.cloneNode(false); // drops the Submit handler
+    fresh.disabled = false;
+    fresh.textContent = 'Back to tests';
+    fresh.addEventListener('click', () => shell.leave());
+    primary.replaceWith(fresh);
+  }
+  const end = document.querySelector('.ts-bottom__end');
+  if (end) end.innerHTML = `<span class="ts-review-stats"><b>${totalCorrect}</b> of ${total} correct</span>`;
 
-  // ── Replace entire section content with review layout ─────
-  section.innerHTML = `
-    <div class="rs-review-wrap" id="rs-review-wrap">
-
-      <!-- Top header -->
-      <div class="rs-review-topbar" id="rs-review-topbar">
-        <div class="rs-review-topbar-left">
-          <span class="rs-review-band-chip">Band: <strong>${(ReadingTest._band || 0).toFixed ? (ReadingTest._band || 0).toFixed(1) : ReadingTest._band || 0}</strong></span>
-          <span class="rs-stat-correct">✓ ${totalCorrect} correct</span>
-          <span class="rs-stat-wrong">✗ ${totalWrong} wrong</span>
-        </div>
-        <button class="rs-exit-btn rs-exit-btn-top" onclick="exitReadingTest()">✕ Exit</button>
-      </div>
-
-      <!-- Split panel -->
-      <div class="rs-review-layout" id="rs-review-layout">
-        <!-- Left: passage -->
-        <div class="rs-review-left" id="rs-review-left">
-          <div class="rs-review-left-header">
-            <span>📄 Passage</span>
-          </div>
-          <div class="rs-review-passage-body" id="rs-review-passage-body"></div>
-        </div>
-
-        <!-- Resize handle -->
-        <div class="rs-review-divider" id="rs-review-divider"></div>
-
-        <!-- Right: question review list -->
-        <div class="rs-review-right" id="rs-review-right">
-          <div class="rs-review-right-header">
-            <span id="rs-review-part-label">Answer Review</span>
-          </div>
-          <div class="rs-review-right-body" id="rs-review-right-body"></div>
-        </div>
-      </div>
-
-      <!-- Bottom part navigation -->
-      <div class="rs-review-nav" id="rs-review-nav">
-        ${partNavItems}
-      </div>
-
-    </div>`;
-
-  // ── Pre-render all parts ──────────────────────────────────
+  document.getElementById('readingPassagePanel').innerHTML =
+    '<div id="rs-review-passage-body" class="rs-review-passage-body"></div>';
+  document.getElementById('readingQuestionPanel').innerHTML =
+    '<div id="rs-review-right-body" class="rs-review-right-body"></div>';
   _renderAllPartsForReadingReview(resultMap);
 
-  // ── Activate first part ───────────────────────────────────
-  if (parts.length > 0) _switchReadingReviewPart(parts[0].part_number);
-
-  // ── Part nav click handlers ───────────────────────────────
-  document.querySelectorAll('.rs-rnav-part-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      _switchReadingReviewPart(parseInt(btn.dataset.part, 10));
-    });
+  shell.showResults(resultMap, {
+    onPart: key => _switchReadingReviewPart(Number(key)),
+    focusQuestion: n => {
+      const card = document.getElementById(`rs-review-card-${n}`);
+      if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    },
   });
-
-  // ── Resize handle ─────────────────────────────────────────
-  _initReadingReviewResize();
 }
 
 /* Switch both panels to show only the given part number */
 function _switchReadingReviewPart(partNum) {
-  const label = document.getElementById('rs-review-part-label');
-  if (label) label.textContent = `Part ${partNum} — Answer Review`;
-
   document.querySelectorAll('.rs-passage-block').forEach(b => {
     b.style.display = parseInt(b.dataset.part, 10) === partNum ? '' : 'none';
   });
   document.querySelectorAll('.rs-review-part-section').forEach(s => {
     s.style.display = parseInt(s.dataset.part, 10) === partNum ? '' : 'none';
-  });
-
-  // Reset scroll to top
-  const pb = document.getElementById('rs-review-passage-body');
-  if (pb) pb.scrollTop = 0;
-  const rb = document.getElementById('rs-review-right-body');
-  if (rb) rb.scrollTop = 0;
-
-  // Update active button
-  document.querySelectorAll('.rs-rnav-part-btn').forEach(btn => {
-    btn.classList.toggle('active', parseInt(btn.dataset.part, 10) === partNum);
   });
 }
 
@@ -1394,7 +1141,7 @@ function _renderAllPartsForReadingReview(resultMap) {
     if (part.passage) {
       const hdr = document.createElement('div');
       hdr.className = 'rs-passage-part-header';
-      hdr.textContent = `Part ${part.part_number} — ${part.passage.title ? _stripPassageMarkup(part.passage.title) : 'Passage'}`;
+      hdr.textContent = part.passage.title ? _stripPassageMarkup(part.passage.title) : `Passage ${part.part_number}`;
       passageBlock.appendChild(hdr);
 
       // Build passage HTML, then highlight answer locations
@@ -1431,6 +1178,10 @@ function _renderAllPartsForReadingReview(resultMap) {
       const completionTypes = ['sentence_completion', 'note_completion', 'summary_completion', 'table_completion', 'flow_chart_completion', 'diagram_labeling'];
       const groupWrap = document.createElement('div');
       groupWrap.className = 'rs-review-group';
+      const groupTitle = document.createElement('h2');
+      groupTitle.className = 'question-section-title';
+      groupTitle.innerHTML = _groupTitle(group);
+      groupWrap.appendChild(groupTitle);
 
       if (completionTypes.includes(group.type) && group.context_html) {
         // Render context with inline answer markers
@@ -1456,7 +1207,7 @@ function _renderAllPartsForReadingReview(resultMap) {
           const r = resultMap[parseInt(n)];
           if (!r) return `<span class="rs-review-blank-empty">[Q${n}]</span>`;
           const ok = r.is_correct;
-          return `<span class="rs-review-blank ${ok ? 'correct' : 'wrong'}">`
+          return `<span class="rs-review-blank ${ok ? 'correct' : 'wrong'}" id="rs-review-card-${n}">`
             + `<span class="rs-review-qbubble ${ok ? 'correct' : 'wrong'}">${n}</span>`
             + (ok ? '' : '<span class="rs-wrong-x">✕</span>')
             + `<span class="rs-review-blank-answer">${_esc(String(r.user_answer || ''))}</span>`
@@ -1641,39 +1392,4 @@ window.scrollToReadingReviewCard = function (qNum) {
   if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
 };
 
-/** Draggable resize between left/right review panes */
-function _initReadingReviewResize() {
-  const layout = document.getElementById('rs-review-layout');
-  const divider = document.getElementById('rs-review-divider');
-  const leftPane = document.getElementById('rs-review-left');
-  const rightPane = document.getElementById('rs-review-right');
-  if (!divider || !layout || !leftPane || !rightPane) return;
-
-  let startX, startLeftW;
-
-  divider.addEventListener('mousedown', e => {
-    startX = e.clientX;
-    startLeftW = leftPane.getBoundingClientRect().width;
-    divider.classList.add('dragging');
-    document.body.style.cursor = 'col-resize';
-    document.body.style.userSelect = 'none';
-
-    const onMove = ev => {
-      const dx = ev.clientX - startX;
-      const totalW = layout.getBoundingClientRect().width;
-      const newLeft = Math.min(Math.max(startLeftW + dx, 220), totalW - 8 - 300);
-      const newRight = totalW - 8 - newLeft;
-      layout.style.gridTemplateColumns = `${newLeft}px 8px ${newRight}px`;
-    };
-    const onUp = () => {
-      divider.classList.remove('dragging');
-      document.body.style.cursor = '';
-      document.body.style.userSelect = '';
-      window.removeEventListener('mousemove', onMove);
-      window.removeEventListener('mouseup', onUp);
-    };
-    window.addEventListener('mousemove', onMove);
-    window.addEventListener('mouseup', onUp);
-    e.preventDefault();
-  });
-}
+_bootReadingTest();

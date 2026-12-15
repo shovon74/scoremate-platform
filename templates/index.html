@@ -8,7 +8,6 @@
     <!-- CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/navbar.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/reading.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/listening.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
@@ -22,7 +21,6 @@
     <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/test_lists.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/writing.js') }}" defer></script>
-    <script src="{{ url_for('static', filename='js/reading_renderer.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_audio.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_session.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/listening_renderer.js') }}" defer></script>
@@ -935,7 +933,7 @@
                 </div>
             </div>
 
-            <!-- Filled from this browser's saved drafts (Listening only) -->
+            <!-- Filled from this browser's saved drafts (test_lists.js) -->
             <div class="tl-continue" id="rhContinue" hidden></div>
 
             <div class="tl-toolbar">
@@ -978,7 +976,7 @@
                 </div>
             </div>
 
-            <!-- Filled from this browser's saved drafts (Listening only) -->
+            <!-- Filled from this browser's saved drafts (test_lists.js) -->
             <div class="tl-continue" id="lhContinue" hidden></div>
 
             <div class="tl-toolbar">
@@ -1009,112 +1007,6 @@
         </section>
 
     </div><!-- /.container -->
-
-    <!-- ═══════════════════════════════════════════════════════
-         READING TEST — Full-screen section (outside .container)
-         Shown/hidden by showSection('reading_test', slug)
-    ═══════════════════════════════════════════════════════ -->
-    <section id="readingTestSection">
-
-      <!-- Header Bar -->
-      <header class="reading-header">
-        <div class="reading-header-left">
-          <button class="reading-back-btn" onclick="exitReadingTest()">
-            &#8592; Exit Test
-          </button>
-          <h1 class="reading-title" id="readingTestTitle">IELTS Reading Test</h1>
-        </div>
-
-        <!-- Part Tabs -->
-        <div class="reading-part-tabs" id="readingPartTabs">
-          <!-- Populated by reading_renderer.js -->
-        </div>
-
-        <div class="reading-header-right">
-          <!-- Skimming Toggle -->
-          <label class="skimming-toggle">
-            <input type="checkbox" id="skimmingToggle"
-                   onchange="toggleSkimmingMode(this.checked)">
-            Practice Skimming
-          </label>
-          <!-- Timer -->
-          <div class="reading-timer" id="readingTimer">60:00</div>
-        </div>
-      </header>
-
-      <!-- Split Panel -->
-      <div class="reading-test-container" id="readingTestContainer">
-
-        <!-- Left: Passage -->
-        <div class="reading-passage-panel" id="readingPassagePanel">
-          <p class="passage-loading">Select a test to begin&hellip;</p>
-        </div>
-
-        <!-- Draggable handle -->
-        <div class="reading-resize-handle" id="readingResizeHandle"></div>
-
-        <!-- Right: Questions -->
-        <div class="reading-question-panel" id="readingQuestionPanel">
-          <p class="questions-loading">Questions will appear here&hellip;</p>
-        </div>
-
-      </div><!-- /.reading-test-container -->
-
-      <!-- Bottom Navigation -->
-      <nav class="reading-bottom-nav">
-        <!-- Part tabs (mirrors header) -->
-        <div class="bottom-part-tabs" id="readingBottomPartTabs">
-          <!-- Populated by reading_renderer.js -->
-        </div>
-
-        <!-- Question-number pills -->
-        <div class="bottom-pills" id="readingQuestionPills">
-          <!-- Populated per-part by reading_renderer.js -->
-        </div>
-
-        <!-- Submit -->
-        <button class="reading-submit-btn" onclick="submitReadingTest()">
-          Submit Test
-        </button>
-      </nav>
-
-    </section><!-- /#readingTestSection -->
-
-    <!-- Reading Score Overlay (inside readingTestSection would be ideal, but mirrors lt-score-overlay pattern) -->
-    <div class="rs-score-overlay" id="readingScoreOverlay">
-      <div class="rs-score-card">
-        <h2 class="rs-score-title">🎉 Test Complete!</h2>
-
-        <!-- Ring score -->
-        <div class="rs-score-ring">
-          <div class="rs-score-inner">
-            <span class="rs-score-num">0</span>
-            <span class="rs-score-denom">/ 40</span>
-          </div>
-        </div>
-
-        <!-- Band + % chips -->
-        <div class="rs-band-row">
-          <div class="rs-band-chip">
-            <span class="val rs-band-val">0.0</span>
-            <span class="lbl">Band Score</span>
-          </div>
-          <div class="rs-band-chip">
-            <span class="val rs-pct-val">0%</span>
-            <span class="lbl">Score %</span>
-          </div>
-          <div class="rs-band-chip">
-            <span class="val rs-time-val">0m 0s</span>
-            <span class="lbl">Time Taken</span>
-          </div>
-        </div>
-
-        <div class="rs-score-actions">
-          <button class="rs-btn-exit" onclick="exitReadingTest()">Exit</button>
-          <button class="rs-btn-review" onclick="reviewReadingAnswers()">Review Answers</button>
-        </div>
-      </div>
-    </div>
 
     <!-- ══════════════════════════════════════════════════
          LISTENING TEST — Full-screen section (outside .container)
@@ -1214,8 +1106,6 @@
             if (window.lucide) {
                 lucide.createIcons();
             }
-            // Boot resize handle (must run after DOM is ready)
-            if (window.initReadingResize) window.initReadingResize();
             // (The Listening list's Academic / General Training toggle is handled in test_lists.js.)
         });
     </script>

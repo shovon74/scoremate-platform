@@ -1,0 +1,123 @@
+{#- Shared full-screen test frame (TEST_SHELL.md, T-*.dc.html mockups).
+
+    ┌ top bar ── Exit │ skill icon, SKILL / test name │ tabs │ timer, primary ┐
+    ├ left pane (what you read or hear) ┃ right pane (where you answer)       ┤
+    └ bottom bar ── navigator or skill progress      │ skill controls        ┘
+
+    The page route passes:
+      skill        'reading' | 'listening' | 'writing' | 'speaking'
+      skill_label  'Reading' …
+      test_name    "Cambridge 18 · Academic Test 2"
+      parts        [{key, label, questions: [numbers]}]  (tabs and navigator)
+      time_limit   seconds
+      exit_url     where Exit goes
+    Behaviour lives in static/js/test_shell.js (window.TestShell); each skill
+    page fills the blocks below and adds its own script. No site header here.
+-#}
+{% from 'partials/icons.html' import skill_icon %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ skill_label }} · {{ test_name }} · ScoreMate{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/test_shell.css') }}">
+    {% block head %}{% endblock %}
+</head>
+<body class="ts-body">
+<div class="ts is-{{ skill }}" id="testShell"
+     data-skill="{{ skill }}"
+     data-exit-url="{{ exit_url }}"
+     data-time-limit="{{ time_limit }}">
+
+    <header class="ts-top">
+        <div class="ts-top__start">
+            <button type="button" class="ts-exit" id="tsExit">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+                Exit
+            </button>
+            <span class="ts-top__rule" aria-hidden="true"></span>
+            <span class="ts-skill-tile" aria-hidden="true">{{ skill_icon(skill, 18) }}</span>
+            <div class="ts-title">
+                <span class="ts-title__skill">{{ skill_label }}</span>
+                <span class="ts-title__name">{% block test_name %}{{ test_name }}{% endblock %}</span>
+            </div>
+        </div>
+
+        {% block tabs %}
+        {% if parts|length > 1 %}
+        <div class="ts-tabs" role="tablist" aria-label="{{ parts[0].label.split(' ')[0] }}s" id="tsTabs">
+            {% for p in parts %}
+            <button type="button" role="tab" class="ts-tab" data-part="{{ p.key }}"
+                    aria-selected="{{ 'true' if loop.first else 'false' }}">{{ p.label }}</button>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% endblock %}
+
+        <div class="ts-top__end">
+            {% block timer %}
+            <span class="ts-timer" id="tsTimerBox" role="timer" aria-live="off">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>
+                <span class="ts-timer__time" id="tsTimer">{{ '%d:%02d' % (time_limit // 60, time_limit % 60) }}</span>
+            </span>
+            {% endblock %}
+            {% block primary %}{% endblock %}
+        </div>
+    </header>
+
+    <div class="ts-main" id="tsMain">
+        <section class="ts-pane ts-pane--left" id="tsLeft" tabindex="-1" aria-label="{% block left_label %}Passage{% endblock %}">
+            {% block left %}{% endblock %}
+        </section>
+
+        <div class="ts-divider" id="tsDivider">
+            <button type="button" class="ts-divider__grip" id="tsDividerGrip"
+                    role="separator" aria-orientation="vertical" aria-label="Drag to resize panels"
+                    aria-valuemin="30" aria-valuemax="70" aria-valuenow="50"></button>
+        </div>
+
+        <section class="ts-pane ts-pane--right" id="tsRight" tabindex="-1" aria-label="{% block right_label %}Questions{% endblock %}">
+            {% block right %}{% endblock %}
+        </section>
+    </div>
+
+    <footer class="ts-bottom">
+        <div class="ts-bottom__start">
+            {% block bottom_left %}
+            <nav class="ts-nav" id="tsNav" aria-label="Questions"></nav>
+            {% endblock %}
+        </div>
+        <div class="ts-bottom__end">
+            {% block bottom_right %}
+            <label class="ts-review">
+                <input type="checkbox" id="tsReview">
+                Review
+            </label>
+            <button type="button" class="ts-icon-btn" id="tsPrev" aria-label="Previous question">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="ts-icon-btn ts-icon-btn--dark" id="tsNext" aria-label="Next question">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            {% endblock %}
+        </div>
+    </footer>
+
+    <dialog class="ts-dialog" id="tsDialog" aria-labelledby="tsDialogTitle">
+        <form method="dialog" class="ts-dialog__box">
+            <h2 class="ts-dialog__title" id="tsDialogTitle"></h2>
+            <div class="ts-dialog__body" id="tsDialogBody"></div>
+            <div class="ts-dialog__actions" id="tsDialogActions"></div>
+        </form>
+    </dialog>
+</div>
+
+<script src="{{ url_for('static', filename='js/test_shell.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

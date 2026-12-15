@@ -53,6 +53,8 @@ def create_app():
     app.register_blueprint(reading_admin_bp, url_prefix='/admin/reading')
     app.register_blueprint(listening_api_bp, url_prefix='/api/listening')
     app.register_blueprint(listening_admin_bp, url_prefix='/admin/listening')
+    from blueprints.pages.tests import test_pages_bp
+    app.register_blueprint(test_pages_bp)
 
     @app.route('/')
     def index():
