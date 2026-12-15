@@ -612,7 +612,7 @@
           "question_range": "6-10",
           "instructions": "Complete the table below.",
           "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
-          "context_html": "<table class=\"completion-table\">\n<tr><th>Location                </th><th>Job title               </th><th>Responsibilities include</th><th>Pay and conditions      </th></tr>\n<tr><td>[[6]] Street      </td><td>Breakfast supervisor</td><td><ul><li>Checking portions, etc. are correct</li><li>Making sure [[7]] is clean       </li></ul></td><td><ul><li>Starting salary £[[8]] per hour</li><li>Start work at 5.30 a.m.          </li></ul></td></tr>\n<tr><td>City Road  </td><td>Junior chef</td><td><ul><li>Supporting senior chefs                 </li><li>Maintaining stock and organising [[9]]</li></ul></td><td><ul><li>Annual salary £23,000        </li><li>No work on a [[10]] once a month</li></ul></td></tr>\n</table>",
+          "context_html": "<table class=\"completion-table\">\n<tr><th>Location</th><th>Job title</th><th>Responsibilities include</th><th>Pay and conditions</th></tr>\n<tr><td>[[6]] Street</td><td>Breakfast supervisor</td><td><ul><li>Checking portions, etc. are correct</li><li>Making sure [[7]] is clean</li></ul></td><td><ul><li>Starting salary £[[8]] per hour</li><li>Start work at 5.30 a.m.</li></ul></td></tr>\n<tr><td>City Road</td><td>Junior chef</td><td><ul><li>Supporting senior chefs</li><li>Maintaining stock and organising [[9]]</li></ul></td><td><ul><li>Annual salary £23,000</li><li>No work on a [[10]] once a month</li></ul></td></tr>\n</table>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [

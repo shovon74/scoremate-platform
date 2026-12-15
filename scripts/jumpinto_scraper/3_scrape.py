@@ -330,6 +330,9 @@ def _summary_html(body: dict, q_start: int) -> str:
 def _li_html(item, replacer) -> str:
     """One bullet. A {"prefix": ..., "items": [...]} entry becomes a bullet holding
     its prefix and a nested list, e.g. "the bats" followed by three sub-bullets."""
+    if isinstance(item, dict) and "prefix" in item and not isinstance(item.get("items"), list):
+        # A prefix on its own: "Definition: an animal or plant that ..."
+        return f"<li>{re.sub(r'<input>', replacer, (item.get('prefix') or '').strip())}</li>"
     if isinstance(item, dict) and isinstance(item.get("items"), list):
         prefix = re.sub(r"<input>", replacer, (item.get("prefix") or "").strip())
         inner = "".join(_li_html(i, replacer) for i in item["items"])
@@ -496,7 +499,7 @@ def build_question_group(q_block: dict, answers_by_number: dict,
         if top_title:
             html_parts.append(f"<h4>{top_title}</h4>")
 
-        if isinstance(rows, list) and rows and isinstance(rows[0], dict) and "title" in rows[0]:
+        if isinstance(rows, list) and any(isinstance(r, dict) and "title" in r for r in rows):
             # Headings and titled sub-sections, mixed with bullet lists — e.g.:
             # [{"title": "Construction"},                       heading only
             #  {"title": "Stage 1:", "items": ["...<input>..."]}, titled bullets

@@ -604,7 +604,7 @@
           "question_range": "5-10",
           "instructions": "Complete the table below.",
           "constraint": "Write NO MORE THAN TWO WORDS for each answer.",
-          "context_html": "<h4>Photography competitions</h4>\n<table class=\"completion-table\">\n<tr><th>Title of competition</th><th>Instructions        </th><th>Feedback to Dan     </th></tr>\n<tr><td>'[[5]]'                              </td><td>A scene in the home                    </td><td>The picture's composition was not good.</td></tr>\n<tr><td>'Beautiful Sunsets'         </td><td>Scene must show some [[6]]</td><td>The [[7]] was wrong.      </td></tr>\n<tr><td>'[[8]]'                     </td><td>Scene must show [[9]]       </td><td>The photograph was too [[10]]</td></tr>\n</table>",
+          "context_html": "<h4>Photography competitions</h4>\n<table class=\"completion-table\">\n<tr><th>Title of competition</th><th>Instructions</th><th>Feedback to Dan</th></tr>\n<tr><td>'[[5]]'</td><td>A scene in the home</td><td>The picture's composition was not good.</td></tr>\n<tr><td>'Beautiful Sunsets'</td><td>Scene must show some [[6]]</td><td>The [[7]] was wrong.</td></tr>\n<tr><td>'[[8]]'</td><td>Scene must show [[9]]</td><td>The photograph was too [[10]]</td></tr>\n</table>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [

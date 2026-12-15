@@ -431,6 +431,20 @@ def build_transcript(text_data, groups):
                     if hit:
                         chosen, span = i, hit
                         break
+                if chosen is None and variants:
+                    # Jumpinto often tags the reply ("No, there's always plenty available.")
+                    # rather than the line that says the answer ("Is there parking?"):
+                    # look up to 2 lines before and 1 after a tagged line, nearest first.
+                    for off in (-1, 1, -2):
+                        for i in idxs:
+                            j = i + off
+                            if 0 <= j < len(segments):
+                                hit = _find_variant(segments[j]["text"], variants)
+                                if hit:
+                                    chosen, span = j, hit
+                                    break
+                        if chosen is not None:
+                            break
                 if chosen is None:
                     chosen = idxs[min(pos, len(idxs) - 1)] if len(numbers) > 1 else idxs[-1]
                     span = (0, len(segments[chosen]["text"]))

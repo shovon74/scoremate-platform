@@ -529,7 +529,7 @@
           "question_range": "1-10",
           "instructions": "Complete the notes below.",
           "constraint": "Write ONE WORD AND/OR A NUMBER for each answer.",
-          "context_html": "<h4>Job details from employment agency</h4>\n<ul>\n<li>Role: [[1]]</li>\n<li>Fordham [[2]] Centre[[3]] Road, Fordham </li>\n<li>dealing with enquiries              making [[4]] and reorganising themmaintaining the internal [[5]]    general administration              </li>\n<li>[[6]] (essential)      a calm and [[7]] mannergood IT skills           </li>\n<li>a [[8]] job - further opportunities may be availablehours: 7.45 a.m. to [[9]] p.m. Monday to Friday      [[10]] is available onsite                           </li>\n</ul>",
+          "context_html": "<h4>Job details from employment agency</h4>\n<ul>\n<li>Role: [[1]]</li>\n</ul>\n<p><strong>Location</strong></p>\n<ul>\n<li>Fordham [[2]] Centre</li>\n<li>[[3]] Road, Fordham</li>\n</ul>\n<p><strong>Work involves</strong></p>\n<ul>\n<li>dealing with enquiries</li>\n<li>making [[4]] and reorganising them</li>\n<li>maintaining the internal [[5]]</li>\n<li>general administration</li>\n</ul>\n<p><strong>Requirements</strong></p>\n<ul>\n<li>[[6]] (essential)</li>\n<li>a calm and [[7]] manner</li>\n<li>good IT skills</li>\n</ul>\n<p><strong>Other information</strong></p>\n<ul>\n<li>a [[8]] job - further opportunities may be available</li>\n<li>hours: 7.45 a.m. to [[9]] p.m. Monday to Friday</li>\n<li>[[10]] is available onsite</li>\n</ul>",
           "option_pool": [],
           "allow_reuse": false,
           "questions": [
