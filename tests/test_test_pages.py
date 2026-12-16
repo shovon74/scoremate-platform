@@ -151,3 +151,37 @@ def test_unknown_or_unpublished_listening_test_is_404(app, student):  # noqa: F8
     _login(client, student)
     assert client.get('/test/listening/c21-l1').status_code == 404
     assert client.get('/test/listening/nope').status_code == 404
+
+
+def _writing_config(html):
+    return json.loads(re.search(r'id="writingTask">(.*?)</script>', html, re.S).group(1))
+
+
+def test_writing_task1_pages_render_for_guests(app):  # noqa: F811
+    client = app.test_client()
+    resp = client.get('/test/writing/task1/academic')
+    assert resp.status_code == 200
+    html = resp.get_data(as_text=True)
+    assert 'id="testShell"' in html and 'is-writing' in html and 'sm-header' not in html
+    assert 'id="tsTimer">20:00<' in html and 'Get my band score' in html
+    assert 'id="wtDrop"' in html  # chart upload for the Academic report
+    assert 'aria-current="page">Task 1' in html and '/test/writing/task2' in html
+    conf = _writing_config(html)
+    assert conf['key'] == 'task1-academic' and conf['min_words'] == 150 and conf['chart'] is True
+
+    html = client.get('/test/writing/task1/general').get_data(as_text=True)
+    assert 'id="wtDrop"' not in html and 'Your letter' in html and 'Situation' in html
+    assert _writing_config(html)['track'] == 'general'
+    assert '#general-hub' in html
+
+    assert client.get('/test/writing/task1/other').status_code == 404
+    resp = client.get('/test/writing/task1')
+    assert resp.status_code == 302 and resp.headers['Location'].endswith('/test/writing/task1/academic')
+
+
+def test_writing_task2_page(app):  # noqa: F811
+    html = app.test_client().get('/test/writing/task2').get_data(as_text=True)
+    assert 'id="tsTimer">40:00<' in html and 'Your essay' in html and '250 words or more' in html
+    assert 'aria-current="page">Task 2' in html
+    conf = _writing_config(html)
+    assert conf['task'] == 2 and conf['track'] is None and conf['min_words'] == 250

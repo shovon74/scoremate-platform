@@ -2,14 +2,18 @@
 
     /test/reading/<slug>     Reading test (login required)
     /test/listening/<slug>   Listening test, Practice or Mock (login required)
+    /test/writing/task1/<track>  Writing Task 1, academic report or general letter
+    /test/writing/task2          Writing Task 2 essay (both tracks)
 
-Writing and Speaking move here in later phases. The old
+Writing is open to guests, as before: the student pastes their own
+question, and a band is saved to the dashboard only when signed in.
+Speaking moves here in a later phase. The old
 "#reading-test/<slug>" and "#listening-test/<slug>" links on the main page
 redirect to these URLs (static/js/main.js, handleHashRoute).
 """
 import re
 
-from flask import Blueprint, abort, render_template, url_for
+from flask import Blueprint, abort, redirect, render_template, url_for
 from flask_login import login_required
 
 from blueprints.listening.listening_api import strip_answers as strip_listening_answers
@@ -107,3 +111,68 @@ def listening(slug):
             'data': data,
         },
     )
+
+
+# Writing: one task per page. The Task 1 / Task 2 tabs link the two pages.
+WRITING_TASKS = {
+    'task1-academic': {
+        'task': 1, 'track': 'academic', 'minutes': 20, 'min_words': 150,
+        'test_name': 'Academic practice', 'question_label': 'Question',
+        'question_placeholder': 'Paste the Task 1 question here…',
+        'answer_label': 'Your report', 'answer_placeholder': 'Write your report here…',
+        'noun': 'report', 'chart': True, 'model_hash': 'task1_academic_generator',
+        'checklist': ['An overview of the main trends', 'Key figures picked out and compared',
+                      'No personal opinion'],
+    },
+    'task1-general': {
+        'task': 1, 'track': 'general', 'minutes': 20, 'min_words': 150,
+        'test_name': 'General Training practice', 'question_label': 'Situation',
+        'question_placeholder': 'Paste the Task 1 situation and bullet points here…',
+        'answer_label': 'Your letter', 'answer_placeholder': 'Write your letter here…',
+        'noun': 'letter', 'chart': False, 'model_hash': 'task1_general_generator',
+        'checklist': ['Purpose clear in the first lines', 'Every bullet point covered',
+                      'Tone fits the reader'],
+    },
+    'task2': {
+        'task': 2, 'track': None, 'minutes': 40, 'min_words': 250,
+        'test_name': 'Practice', 'question_label': 'Question',
+        'question_placeholder': 'Paste the Task 2 question here…',
+        'answer_label': 'Your essay', 'answer_placeholder': 'Write your essay here…',
+        'noun': 'essay', 'chart': False, 'model_hash': 'task2_generator',
+        'checklist': ['Clear position in the introduction', 'One main idea per body paragraph',
+                      'Conclusion restates your view'],
+    },
+}
+
+
+def _writing_page(key):
+    conf = WRITING_TASKS[key]
+    track = conf['track'] or 'academic'  # Task 2: the page script follows the saved track
+    return render_template(
+        'tests/writing.html',
+        skill='writing',
+        skill_label='Writing',
+        test_name=conf['test_name'],
+        parts=[],
+        time_limit=conf['minutes'] * 60,
+        exit_url=url_for('index') + ('#general-hub' if track == 'general' else '#academic-hub'),
+        key=key,
+        conf=conf,
+    )
+
+
+@test_pages_bp.route('/test/writing/task1/<track>')
+def writing_task1(track):
+    if track not in ('academic', 'general'):
+        abort(404)
+    return _writing_page(f'task1-{track}')
+
+
+@test_pages_bp.route('/test/writing/task1')
+def writing_task1_default():
+    return redirect(url_for('test_pages.writing_task1', track='academic'))
+
+
+@test_pages_bp.route('/test/writing/task2')
+def writing_task2():
+    return _writing_page('task2')

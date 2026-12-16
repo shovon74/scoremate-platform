@@ -1,0 +1,112 @@
+{#- Writing test page (T-Writing.dc.html), one task per page.
+    Routes: /test/writing/task1/<track>, /test/writing/task2.
+    Left: the task prompt (the student pastes their own question; Academic
+    Task 1 adds the chart). Right: the answer. Bottom: word count and
+    "Draft saved". The result (band, criteria, spelling and grammar) is
+    shown in the same frame. Behaviour: static/js/writing_test.js. -#}
+{% extends 'test_shell.html' %}
+
+{% block tabs %}
+<nav class="ts-tabs" aria-label="Tasks">
+    <a class="ts-tab" id="wtTab1" href="{{ url_for('test_pages.writing_task1', track=conf.track or 'academic') }}"
+       {% if conf.task == 1 %}aria-current="page"{% endif %}>Task 1</a>
+    <a class="ts-tab" href="{{ url_for('test_pages.writing_task2') }}"
+       {% if conf.task == 2 %}aria-current="page"{% endif %}>Task 2</a>
+</nav>
+{% endblock %}
+
+{% block timer %}
+<span class="ts-timer" id="tsTimerBox" role="timer" aria-live="off">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>
+    <span class="ts-timer__time" id="tsTimer">{{ '%d:%02d' % (time_limit // 60, time_limit % 60) }}</span>
+    <span class="ts-timer__label" id="wtTimerLabel">starts when you write</span>
+</span>
+{% endblock %}
+
+{% block primary %}
+<button type="button" class="ts-primary" id="tsPrimary">Get my band score</button>
+{% endblock %}
+
+{% block left_label %}Task{% endblock %}
+
+{% block left %}
+<article class="wt-prompt" id="wtPrompt">
+    <header class="passage-head">
+        <h2 class="passage-label">Writing Task {{ conf.task }}</h2>
+        <p class="passage-meta">You should spend about {{ conf.minutes }} minutes on this task. Write at least {{ conf.min_words }} words.</p>
+    </header>
+
+    <div class="wt-field" id="wtQuestionField">
+        <div class="wt-field__head">
+            <label for="wtQuestion" class="wt-label">{{ conf.question_label }}</label>
+            <a class="wt-link" id="wtModelLink" href="{{ url_for('index') }}#{{ conf.model_hash }}" target="_blank" rel="noopener">See a model answer</a>
+        </div>
+        <textarea id="wtQuestion" class="wt-question" rows="7" spellcheck="false"
+                  placeholder="{{ conf.question_placeholder }}"></textarea>
+    </div>
+
+    {% if conf.chart %}
+    <div class="wt-field" id="wtChartField">
+        <span class="wt-label">Chart or diagram</span>
+        <div class="wt-upload" id="wtDrop" role="button" tabindex="0" aria-label="Upload the chart or diagram">
+            <input type="file" id="wtImage" accept="image/*" hidden>
+            <div class="wt-upload__empty" id="wtUploadEmpty">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
+                <span>Click to upload, or drag the image here</span>
+                <small>JPG or PNG, up to 5 MB</small>
+            </div>
+            <div class="wt-upload__preview" id="wtPreview" hidden>
+                <img src="" alt="The chart for this task">
+                <button type="button" class="ts-btn wt-upload__remove" id="wtRemoveImg">Remove</button>
+            </div>
+        </div>
+        <p class="wt-note" id="wtImageNote" hidden>Add the chart again: images are not kept in your saved draft.</p>
+    </div>
+    {% endif %}
+
+    <div class="wt-checklist" id="wtChecklist">
+        <span class="wt-label">Before you submit</span>
+        {% for item in conf.checklist %}
+        <label class="wt-check"><input type="checkbox">{{ item }}</label>
+        {% endfor %}
+        <label class="wt-check is-auto"><input type="checkbox" id="wtWordCheck" disabled>{{ conf.min_words }} words or more</label>
+    </div>
+</article>
+{% endblock %}
+
+{% block right_label %}Your answer{% endblock %}
+
+{% block right %}
+<div class="wt-editor" id="wtEditor">
+    <label for="wtAnswer" class="wt-label">{{ conf.answer_label }}</label>
+    <textarea id="wtAnswer" class="wt-answer" spellcheck="false" autocomplete="off"
+              placeholder="{{ conf.answer_placeholder }}"></textarea>
+</div>
+{% endblock %}
+
+{% block bottom_left %}
+<div class="wt-words" id="wtWordBar">
+    <span class="wt-words__count"><b id="wtWords">0</b> <span class="wt-words__of">/ {{ conf.min_words }} words</span></span>
+    <span class="wt-words__bar" aria-hidden="true"><span class="wt-words__fill" id="wtWordFill"></span></span>
+    <span class="wt-words__left" id="wtWordsLeft">{{ conf.min_words }} to go</span>
+</div>
+{% endblock %}
+
+{% block bottom_right %}
+<span class="wt-saved" id="wtSaved" role="status"></span>
+{% endblock %}
+
+{% block scripts %}
+<script type="application/json" id="writingTask">{{ {
+    'key': key, 'task': conf.task, 'track': conf.track, 'minutes': conf.minutes,
+    'min_words': conf.min_words, 'noun': conf.noun, 'chart': conf.chart,
+    'task1_urls': {'academic': url_for('test_pages.writing_task1', track='academic'),
+                   'general': url_for('test_pages.writing_task1', track='general')},
+    'model_urls': {'academic': url_for('index') + '#task1_academic_generator',
+                   'general': url_for('index') + '#task1_general_generator'},
+    'exit_urls': {'academic': url_for('index') + '#academic-hub',
+                  'general': url_for('index') + '#general-hub'},
+} | tojson }}</script>
+<script src="{{ url_for('static', filename='js/writing.js') }}"></script>
+<script src="{{ url_for('static', filename='js/writing_test.js') }}"></script>
+{% endblock %}

@@ -39,13 +39,23 @@
         const writingCard = document.getElementById('lpWritingCard');
         if (writingCard) writingCard.href = hubHash;
 
-        // Task 2 is shared by both tracks: its breadcrumb and Task 1 tab follow the track
-        document.querySelectorAll('[data-track-hub]').forEach(a => { a.href = hubHash; });
-        document.querySelectorAll('[data-track-name]').forEach(el => {
-            el.textContent = track === 'general' ? 'General Training' : 'Academic';
-        });
-        document.querySelectorAll('[data-track-task1]').forEach(a => {
-            a.href = track === 'general' ? '#task1_general' : '#task1_academic';
+        markWritingDrafts();
+    }
+
+    // Writing hub tiles: "Continue your draft" when a task has a saved draft
+    // (saved by the test shell as "sm-test:writing:<task>", 7-day expiry)
+    function markWritingDrafts() {
+        document.querySelectorAll('[data-writing-draft]').forEach(tile => {
+            const link = tile.querySelector('.sm-link');
+            if (!link) return;
+            if (!link.dataset.label) link.dataset.label = link.textContent;
+            let draft = null;
+            try {
+                draft = JSON.parse(localStorage.getItem(`sm-test:writing:${tile.dataset.writingDraft}`) || 'null');
+            } catch (e) { /* private mode */ }
+            const fresh = draft && draft.v === 1 && Date.now() - (draft.savedAt || 0) < 7 * 24 * 60 * 60 * 1000
+                && String(draft.answer || '').trim();
+            link.textContent = fresh ? 'Continue your draft →' : link.dataset.label;
         });
     }
 

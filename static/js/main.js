@@ -28,11 +28,9 @@ window.showSection = function (sectionId, updateState = true) {
     }
 
     const landingSection = document.getElementById('landingSection');
-    const task2Section = document.getElementById('task2Section');
     const academicHubSection = document.getElementById('academicHubSection');
     const generalHubSection = document.getElementById('generalHubSection');
     const listeningSection = document.getElementById('listeningSection');
-    const task1Section = document.getElementById('task1Section');
     const calculatorsSection = document.getElementById('calculatorsSection');
     const speakingSection = document.getElementById('speakingSection');
     const speakingHubSection = document.getElementById('speakingHubSection');
@@ -44,8 +42,6 @@ window.showSection = function (sectionId, updateState = true) {
     if (landingSection) landingSection.style.display = 'none';
     if (academicHubSection) academicHubSection.style.display = 'none';
     if (generalHubSection) generalHubSection.style.display = 'none';
-    if (task2Section) task2Section.style.display = 'none';
-    if (task1Section) task1Section.style.display = 'none';
     if (calculatorsSection) calculatorsSection.style.display = 'none';
     if (speakingSection) speakingSection.style.display = 'none';
     if (speakingHubSection) speakingHubSection.style.display = 'none';
@@ -93,18 +89,8 @@ window.showSection = function (sectionId, updateState = true) {
             }
         }
     } else if (sectionId === 'task2') {
-        if (task2Section) {
-            task2Section.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-        if (updateState) {
-            try {
-                history.pushState({ section: 'task2' }, '', '#task2');
-            } catch (e) {
-                console.warn('History pushState failed:', e);
-                window.location.hash = 'task2';
-            }
-        }
+        // Writing has its own pages (templates/tests/writing.html)
+        window.location.href = '/test/writing/task2';
     } else if (sectionId === 'calculators') {
         if (calculatorsSection) {
             calculatorsSection.style.display = 'block';
@@ -119,60 +105,8 @@ window.showSection = function (sectionId, updateState = true) {
             }
         }
     } else if (sectionId === 'task1_academic' || sectionId === 'task1_general') {
-        if (task1Section) {
-            const isAcademic = sectionId === 'task1_academic';
-            const uploadCol = document.getElementById('task1-upload-col');
-            const submitBtnText = document.getElementById('task1-btn-text');
-            const label1 = document.getElementById('task1-label-1');
-            const label3 = document.getElementById('task1-label-3');
-            const answerInput = document.getElementById('task1-answer');
-
-            document.getElementById('task1Header').textContent = isAcademic
-                ? 'Writing Task 1 — Report'
-                : 'Writing Task 1 — Letter';
-            document.getElementById('task1Subheader').textContent =
-                '20 minutes · at least 150 words · scored on 4 criteria';
-            document.getElementById('task1-type').value = isAcademic ? 'academic' : 'general';
-
-            // Track: breadcrumb, Task 1 tab, track-only checklist items
-            const track = isAcademic ? 'academic' : 'general';
-            task1Section.dataset.track = track;
-            const hubHash = isAcademic ? '#academic-hub' : '#general-hub';
-            const crumbHub = document.getElementById('task1-crumbHub');
-            const crumbTrack = document.getElementById('task1-crumbTrack');
-            const tab1 = document.getElementById('task1-tab1');
-            if (crumbHub) crumbHub.href = hubHash;
-            if (crumbTrack) {
-                crumbTrack.href = hubHash;
-                crumbTrack.textContent = isAcademic ? 'Academic' : 'General Training';
-            }
-            if (tab1) tab1.href = '#' + sectionId;
-            if (window.smTrack) window.smTrack.set(track);
-
-            if (submitBtnText) submitBtnText.textContent = 'Get my band score';
-            if (isAcademic) {
-                if (uploadCol) uploadCol.style.display = 'flex';
-                if (label1) label1.textContent = 'Question';
-                if (label3) label3.textContent = 'Your report';
-                if (answerInput) answerInput.placeholder = 'Write your report here…';
-            } else {
-                if (uploadCol) uploadCol.style.display = 'none';
-                if (label1) label1.textContent = 'Situation';
-                if (label3) label3.textContent = 'Your letter';
-                if (answerInput) answerInput.placeholder = 'Write your letter here…';
-            }
-
-            task1Section.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-        if (updateState) {
-            try {
-                history.pushState({ section: sectionId }, '', '#' + sectionId);
-            } catch (e) {
-                console.warn('History pushState failed:', e);
-                window.location.hash = sectionId;
-            }
-        }
+        window.location.href = sectionId === 'task1_general'
+            ? '/test/writing/task1/general' : '/test/writing/task1/academic';
     } else if (sectionId === 'speaking_hub') {
         if (speakingHubSection) {
             speakingHubSection.style.display = 'block';
@@ -380,13 +314,14 @@ function handleHashRoute(hash) {
         }
         showSection('listening', false);
     } else if (hash === 'task2') {
-        showSection('task2', false);
+        // Old link: Writing has its own pages
+        window.location.replace('/test/writing/task2');
+        return;
     } else if (hash === 'calculators') {
         showSection('calculators', false);
-    } else if (hash === 'task1_academic') {
-        showSection('task1_academic', false);
-    } else if (hash === 'task1_general') {
-        showSection('task1_general', false);
+    } else if (hash === 'task1_academic' || hash === 'task1_general') {
+        window.location.replace(hash === 'task1_general' ? '/test/writing/task1/general' : '/test/writing/task1/academic');
+        return;
     } else if (hash.startsWith('speaking_part')) {
         showSection(hash, false);
     } else if (hash === 'task2_generator') {
@@ -446,92 +381,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Timer state
-    let timerInterval;
-    let timeElapsed = 0;
-    let isRunning = false;
-    const WARNING_TIME = 40 * 60; // Task 2 time limit: the timer counts down from 40:00
-    const LOW_TIME = 5 * 60;      // last five minutes are highlighted
-
-    // Elements
-    const timerDisplay = document.getElementById('timerDisplay');
-    const startBtn = document.getElementById('startBtn');
-    const stopBtn = document.getElementById('stopBtn');
-    const resetBtn = document.getElementById('resetBtn');
-
-    const questionInput = document.getElementById('question');
-    const answerInput = document.getElementById('answer');
-    const wordCountBadge = document.getElementById('wordCount');
-
-    const form = document.getElementById('checkForm');
-    const submitBtn = document.getElementById('submitBtn');
-    const loading = document.getElementById('loading');
-    const resultArea = document.getElementById('resultArea');
-    const feedbackContent = document.getElementById('feedbackContent');
-
-    // Timer Logic
-    function formatTime(seconds) {
-        const mins = Math.floor(seconds / 60);
-        const secs = seconds % 60;
-        return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
-    }
-
-    // Shared by both writing timers: show time left, flag the last minutes,
-    // and switch the label to "time's up" at zero.
-    function showCountdown(display, label, elapsed, limit) {
-        const left = Math.max(0, limit - elapsed);
-        display.textContent = formatTime(left);
-        display.classList.toggle('is-low', left > 0 && left <= LOW_TIME);
-        if (label) label.textContent = left === 0 ? 'time’s up' : 'left';
-        return left;
-    }
-
-    const timerLabel = document.getElementById('timerLabel');
-
-    function updateTimer() {
-        if (showCountdown(timerDisplay, timerLabel, timeElapsed, WARNING_TIME) === 0) {
-            timerDisplay.classList.add('warning');
-            stopTimer();
-            startBtn.disabled = true; // time's up: only Reset is offered
-        }
-    }
-
-    function startTimer() {
-        if (!isRunning && timeElapsed < WARNING_TIME) {
-            isRunning = true;
-            window.sessionState.timerRunning = true;
-            startBtn.disabled = true;
-            stopBtn.disabled = false;
-            timerInterval = setInterval(() => {
-                timeElapsed++;
-                updateTimer();
-            }, 1000);
-        }
-    }
-
-    function stopTimer() {
-        if (isRunning) {
-            isRunning = false;
-            window.sessionState.timerRunning = false;
-            clearInterval(timerInterval);
-            startBtn.disabled = false;
-            stopBtn.disabled = true;
-        }
-    }
-
-    function resetTimer() {
-        stopTimer();
-        startBtn.disabled = false;
-        timeElapsed = 0;
-        updateTimer();
-        timerDisplay.classList.remove('warning');
-    }
-
-    // Event Listeners for Timer
-    startBtn.addEventListener('click', startTimer);
-    stopBtn.addEventListener('click', stopTimer);
-    resetBtn.addEventListener('click', resetTimer);
-
     // Browser beforeunload protection
     window.addEventListener('beforeunload', (e) => {
         if (window.sessionState.timerRunning || window.sessionState.analysisInProgress) {
@@ -541,357 +390,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Word Count Logic
-    answerInput.addEventListener('input', () => {
-        const text = answerInput.value.trim();
-        const words = text ? text.split(/\s+/).length : 0;
-        updateWordMeter(words, 250, wordCountBadge, 'wordFill', 'wordCheck');
-    });
-
-    // Word count, progress bar toward the minimum, and the checklist tick
-    function updateWordMeter(words, target, countEl, fillId, checkId) {
-        if (countEl) countEl.textContent = words;
-        const fill = document.getElementById(fillId);
-        if (fill) fill.style.width = Math.min(100, words / target * 100) + '%';
-        const check = document.getElementById(checkId);
-        if (check) check.checked = words >= target;
-    }
-
-    // Form Submission
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-
-        const question = questionInput.value.trim();
-        const answer = answerInput.value.trim();
-
-        if (!question || !answer) {
-            alert('Please provide both the question and your essay.');
-            return;
-        }
-
-        // UI State: Loading
-        submitBtn.disabled = true;
-        loading.style.display = 'flex';
-        resultArea.classList.remove('show');
-        window.sessionState.analysisInProgress = true;
-
-        try {
-            const response = await fetch('/api/writing/task2/check', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ question, answer })
-            });
-
-            const data = await response.json();
-
-            if (data.success) {
-                // Format feedback: Convert markdown-ish bold to HTML if needed
-                // app.py returns text from Gemini. Gemini usually uses **bold**.
-                let formattedFeedback = data.feedback
-                    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-                    .replace(/\n/g, '<br>');
-
-                feedbackContent.innerHTML = window.smWritingFeedbackHtml
-                    ? window.smWritingFeedbackHtml(data.feedback)
-                    : formattedFeedback;
-
-                // Handle spelling/grammar errors
-                displaySpellingErrors(data.spelling_errors || []);
-
-
-                resultArea.classList.add('show');
-
-                // Scroll to results
-                setTimeout(() => {
-                    resultArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }, 100);
-            } else {
-                alert(data.error || 'Something went wrong.');
-            }
-        } catch (err) {
-            alert('Network error. Please check your connection.');
-        } finally {
-            submitBtn.disabled = false;
-            loading.style.display = 'none';
-            window.sessionState.analysisInProgress = false;
-        }
-    });
-
-    // Spelling/Grammar Section Toggle
-    const spellingToggle = document.getElementById('spellingToggle');
-    const spellingContent = document.getElementById('spellingContent');
-    const chevronIcon = document.getElementById('chevronIcon');
-
-    spellingToggle.addEventListener('click', () => {
-        spellingContent.classList.toggle('open');
-        chevronIcon.classList.toggle('open');
-    });
-
-    // Display Spelling Errors Function
-    function displaySpellingErrors(errors, prefix = '') {
-        const spellingSection = document.getElementById(prefix + 'spellingSection');
-        const errorBadge = document.getElementById(prefix + 'errorBadge');
-        const tableBody = document.getElementById(prefix + 'spellingTableBody');
-
-        if (!spellingSection || !errorBadge || !tableBody) return;
-
-        if (errors.length === 0) {
-            spellingSection.style.display = 'none';
-            return;
-        }
-
-        // Show section and update badge
-        spellingSection.style.display = 'block';
-        errorBadge.textContent = errors.length;
-        errorBadge.className = errors.length > 0 ? 'error-badge' : 'error-badge success';
-
-        // Clear existing rows
-        tableBody.innerHTML = '';
-
-        // Add rows for each error
-        errors.forEach(error => {
-            const row = document.createElement('tr');
-            row.innerHTML = `
-                <td><span class="error-word">${escapeHtml(error.error)}</span></td>
-                <td><span class="correct-word">${escapeHtml(error.correction)}</span></td>
-                <td><span class="type-badge ${error.type}">${error.type}</span></td>
-                <td><span class="pos-tag">${escapeHtml(error.pos)}</span></td>
-                <div class="example-tooltip">
-                    <div class="example-label">Example:</div>
-                    <div class="example-text">${escapeHtml(error.example)}</div>
-                </div>
-            `;
-            tableBody.appendChild(row);
-        });
-    }
-
-    // Helper function to escape HTML
-    function escapeHtml(text) {
-        const div = document.createElement('div');
-        div.textContent = text;
-        return div.innerHTML;
-    }
-
-    // --- Writing Task 1 Logic ---
-    let t1TimerInterval;
-    let t1TimeElapsed = 0;
-    let t1IsRunning = false;
-
-    const t1TimerDisplay = document.getElementById('task1-timerDisplay');
-    const t1StartBtn = document.getElementById('task1-startBtn');
-    const t1StopBtn = document.getElementById('task1-stopBtn');
-    const t1ResetBtn = document.getElementById('task1-resetBtn');
-    const t1AnswerInput = document.getElementById('task1-answer');
-    const t1QuestionInput = document.getElementById('task1-question');
-    const t1WordCountBadge = document.getElementById('task1-wordCount');
-    const t1Form = document.getElementById('task1-checkForm');
-    const t1SubmitBtn = document.getElementById('task1-submitBtn');
-    const t1Loading = document.getElementById('task1-loading');
-    const t1ResultArea = document.getElementById('task1-resultArea');
-    const t1FeedbackContent = document.getElementById('task1-feedbackContent');
-    const t1TypeInput = document.getElementById('task1-type');
-
-    // Image Upload Elements
-    const dropZone = document.getElementById('dropZone');
-    const fileInput = document.getElementById('task1-image');
-    const uploadPlaceholder = document.getElementById('uploadPlaceholder');
-    const imagePreview = document.getElementById('imagePreview');
-    const previewImg = imagePreview.querySelector('img');
-    const removeImgBtn = document.getElementById('removeImg');
-
-    // Image Upload Logic
-    if (dropZone) {
-        dropZone.addEventListener('click', () => fileInput.click());
-
-        fileInput.addEventListener('change', (e) => {
-            const file = e.target.files[0];
-            if (file) handleImageFile(file);
-        });
-
-        dropZone.addEventListener('dragover', (e) => {
-            e.preventDefault();
-            dropZone.style.borderColor = 'var(--primary)';
-        });
-
-        dropZone.addEventListener('dragleave', () => {
-            dropZone.style.borderColor = 'var(--border)';
-        });
-
-        dropZone.addEventListener('drop', (e) => {
-            e.preventDefault();
-            dropZone.style.borderColor = 'var(--border)';
-            const file = e.dataTransfer.files[0];
-            if (file) handleImageFile(file);
-        });
-    }
-
-    function handleImageFile(file) {
-        if (!file.type.startsWith('image/')) {
-            alert('Please upload an image file (JPG/PNG).');
-            return;
-        }
-
-        const reader = new FileReader();
-        reader.onload = (e) => {
-            previewImg.src = e.target.result;
-            uploadPlaceholder.style.display = 'none';
-            imagePreview.style.display = 'block';
-        };
-        reader.readAsDataURL(file);
-    }
-
-    if (removeImgBtn) {
-        removeImgBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            fileInput.value = '';
-            previewImg.src = '';
-            uploadPlaceholder.style.display = 'flex';
-            imagePreview.style.display = 'none';
-        });
-    }
-
-    const T1_LIMIT = 20 * 60; // Task 1 time limit: the timer counts down from 20:00
-    const t1TimerLabel = document.getElementById('task1-timerLabel');
-
-    function stopT1Timer() {
-        t1IsRunning = false;
-        window.sessionState.timerRunning = false;
-        clearInterval(t1TimerInterval);
-        if (t1StartBtn) t1StartBtn.disabled = false;
-        if (t1StopBtn) t1StopBtn.disabled = true;
-    }
-
-    function updateT1Timer() {
-        if (!t1TimerDisplay) return;
-        if (showCountdown(t1TimerDisplay, t1TimerLabel, t1TimeElapsed, T1_LIMIT) === 0) {
-            t1TimerDisplay.classList.add('warning');
-            stopT1Timer();
-            if (t1StartBtn) t1StartBtn.disabled = true; // time's up: only Reset is offered
-        }
-    }
-
-    if (t1StartBtn) {
-        t1StartBtn.addEventListener('click', () => {
-            if (!t1IsRunning && t1TimeElapsed < T1_LIMIT) {
-                t1IsRunning = true;
-                window.sessionState.timerRunning = true;
-                t1StartBtn.disabled = true;
-                t1StopBtn.disabled = false;
-                t1TimerInterval = setInterval(() => {
-                    t1TimeElapsed++;
-                    updateT1Timer();
-                }, 1000);
-            }
-        });
-    }
-
-    if (t1StopBtn) {
-        t1StopBtn.addEventListener('click', () => {
-            if (t1IsRunning) {
-                t1IsRunning = false;
-                window.sessionState.timerRunning = false;
-                clearInterval(t1TimerInterval);
-                t1StartBtn.disabled = false;
-                t1StopBtn.disabled = true;
-            }
-        });
-    }
-
-    if (t1ResetBtn) {
-        t1ResetBtn.addEventListener('click', () => {
-            t1IsRunning = false;
-            window.sessionState.timerRunning = false;
-            clearInterval(t1TimerInterval);
-            t1TimeElapsed = 0;
-            updateT1Timer();
-            if (t1TimerDisplay) t1TimerDisplay.classList.remove('warning');
-            if (t1StartBtn) t1StartBtn.disabled = false;
-            if (t1StopBtn) t1StopBtn.disabled = true;
-        });
-    }
-
-
-    if (t1AnswerInput) {
-        t1AnswerInput.addEventListener('input', () => {
-            const text = t1AnswerInput.value.trim();
-            const words = text ? text.split(/\s+/).length : 0;
-            updateWordMeter(words, 150, t1WordCountBadge, 'task1-wordFill', 'task1-wordCheck');
-        });
-    }
-
-    if (t1Form) {
-        t1Form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const question = t1QuestionInput.value.trim();
-            const answer = t1AnswerInput.value.trim();
-            const taskType = t1TypeInput.value;
-            const imageFile = fileInput.files[0];
-
-            if (!question || !answer) {
-                alert('Please provide both the question/topic and your answer.');
-                return;
-            }
-
-            // Create FormData to send image and text
-            const formData = new FormData();
-            formData.append('question', question);
-            formData.append('answer', answer);
-            formData.append('task_type', taskType);
-            if (imageFile) {
-                formData.append('chart_image', imageFile);
-            }
-
-            t1SubmitBtn.disabled = true;
-            t1Loading.style.display = 'flex';
-            t1ResultArea.classList.remove('show');
-            window.sessionState.analysisInProgress = true;
-
-            try {
-                const response = await fetch('/api/writing/task1/check', {
-                    method: 'POST',
-                    body: formData // Fetch handles FormData automatically
-                });
-
-                const data = await response.json();
-
-                if (data.success) {
-                    let formattedFeedback = data.feedback
-                        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-                        .replace(/\n/g, '<br>');
-
-                    t1FeedbackContent.innerHTML = window.smWritingFeedbackHtml
-                        ? window.smWritingFeedbackHtml(data.feedback)
-                        : formattedFeedback;
-                    displaySpellingErrors(data.spelling_errors || [], 'task1-');
-                    t1ResultArea.classList.add('show');
-                    setTimeout(() => {
-                        t1ResultArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }, 100);
-                } else {
-                    alert(data.error || 'Something went wrong.');
-                }
-            } catch (err) {
-                alert('Network error. Please check your connection.');
-            } finally {
-                t1SubmitBtn.disabled = false;
-                t1Loading.style.display = 'none';
-                window.sessionState.analysisInProgress = false;
-            }
-        });
-    }
-
-
-    const t1SpellingToggle = document.getElementById('task1-spellingToggle');
-    const t1SpellingContent = document.getElementById('task1-spellingContent');
-    const t1ChevronIcon = document.getElementById('task1-chevronIcon');
-
-    if (t1SpellingToggle) {
-        t1SpellingToggle.addEventListener('click', () => {
-            t1SpellingContent.classList.toggle('open');
-            t1ChevronIcon.classList.toggle('open');
-        });
-    }
-
+    // Writing Task 1 and Task 2 have their own pages (templates/tests/writing.html)
 
     // --- Calculator Logic ---
 

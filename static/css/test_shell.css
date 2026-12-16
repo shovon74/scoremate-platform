@@ -4,7 +4,7 @@
 
    Sections: tokens · frame · top bar · panes and divider · bottom bar
    and navigator · dialog · passage · question groups · question types ·
-   review mode · listening · small screens.
+   review mode · listening · writing · small screens.
    Skill colour comes from .is-<skill> in theme.css (--skill, --skill-tint).
    ═══════════════════════════════════════════════════════════ */
 
@@ -122,6 +122,9 @@
     white-space: nowrap;
 }
 .ts-tab:hover { color: var(--ts-ink); }
+/* Writing: the tabs are links between the Task 1 and Task 2 pages */
+a.ts-tab { display: inline-flex; align-items: center; text-decoration: none; }
+.ts-tab[aria-current="page"],
 .ts-tab[aria-selected="true"] {
     background: #FFFFFF;
     color: var(--ts-ink);
@@ -900,6 +903,164 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
 .lt-seg:hover { background: var(--ts-track); }
 .lt-seg.is-active { background: var(--ts-answered-fill); box-shadow: 0 0 0 2px var(--ts-answered-fill); }
 
+/* ── Writing ────────────────────────────────────────────────
+   Left: the prompt the student pastes (plus the chart for Academic
+   Task 1). Right: the answer. Result: band and criteria on the right,
+   the scored answer with issues marked on the left. */
+.wt-prompt { max-width: 680px; display: flex; flex-direction: column; gap: 22px; }
+.wt-field { display: flex; flex-direction: column; gap: 8px; }
+.wt-field__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.wt-label { font-size: 14px; font-weight: 600; color: var(--ts-ink); }
+.wt-link { font-size: 14px; font-weight: 500; color: var(--ts-primary); text-decoration: none; }
+.wt-link:hover { color: var(--ts-primary-ink); text-decoration: underline; }
+.wt-note { margin: 0; font-size: 14px; color: #92400E; }
+.wt-note[hidden] { display: none; }
+
+.wt-question {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 150px;
+    resize: vertical;
+    border: 1px solid var(--ts-border-strong);
+    border-radius: 6px;
+    padding: 14px 16px;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ts-ink);
+    background: #FFFFFF;
+}
+.wt-question:focus, .wt-answer:focus { outline: none; border-color: var(--ts-primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
+.wt-question::placeholder, .wt-answer::placeholder { color: #94A3B8; }
+.wt-question-text { font-size: 16px; line-height: 1.65; white-space: pre-wrap; color: var(--ts-ink); }
+
+.wt-upload {
+    border: 1.5px dashed var(--ts-border-input);
+    border-radius: 6px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    color: var(--ts-muted);
+}
+.wt-upload:hover, .wt-upload.is-over { border-color: var(--ts-primary); background: var(--ts-answered-fill); }
+.wt-upload__empty { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 14px; }
+.wt-upload__empty span { color: var(--ts-ink); }
+.wt-upload__empty[hidden], .wt-upload__preview[hidden] { display: none; }
+.wt-upload__preview { display: flex; flex-direction: column; align-items: center; gap: 10px; cursor: default; }
+.wt-upload__preview img, .wt-result__chart { max-width: 100%; max-height: 420px; border-radius: 6px; }
+.wt-upload__remove { height: 36px; font-size: 14px; }
+.is-timeup .wt-upload { pointer-events: none; opacity: .6; }
+
+.wt-checklist { display: flex; flex-direction: column; gap: 6px; padding-top: 16px; border-top: 1px solid var(--ts-border); }
+.wt-check { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--ts-text); cursor: pointer; }
+.wt-check input { width: 17px; height: 17px; margin: 0; accent-color: var(--ts-primary); }
+.wt-check:has(input:checked) { color: var(--ts-ink); }
+.wt-check.is-auto { cursor: default; }
+
+.wt-editor { height: 100%; min-height: 420px; display: flex; flex-direction: column; gap: 10px; max-width: 820px; }
+.ts.is-result .wt-editor { height: auto; gap: 28px; }
+.wt-answer {
+    flex: 1;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 360px;
+    resize: none;
+    border: 1px solid var(--ts-border-strong);
+    border-radius: 6px;
+    padding: 18px 20px;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--ts-ink);
+    background: #FFFFFF;
+}
+.ts.is-timeup .wt-answer, .ts.is-timeup .wt-question { background: var(--ts-pane); color: var(--ts-text); }
+
+/* Bottom bar: word count and draft state */
+.wt-words { display: flex; align-items: center; gap: 14px; font-size: 14px; color: var(--ts-text); }
+.wt-words__count b { font-family: var(--ts-num); font-size: 18px; color: var(--ts-ink); }
+.wt-words__of { color: var(--ts-muted); }
+.wt-words__bar { width: 160px; height: 6px; border-radius: 999px; background: var(--ts-track); overflow: hidden; }
+.wt-words__fill { display: block; height: 100%; width: 0; background: var(--skill, var(--ts-primary)); transition: width .2s; }
+.wt-words.is-done .wt-words__fill { background: #16A34A; }
+.wt-words.is-done .wt-words__left { color: var(--sm-success-ink, #166534); font-weight: 600; }
+.wt-saved { font-size: 14px; color: var(--ts-muted); }
+.wt-result-actions { display: flex; gap: 10px; }
+
+/* Scoring dialog */
+.wt-scoring { display: flex; align-items: center; gap: 14px; }
+.wt-scoring p { margin: 0; }
+.wt-spinner {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 3px solid var(--ts-track);
+    border-top-color: var(--ts-primary);
+    animation: wt-spin .8s linear infinite;
+}
+@keyframes wt-spin { to { transform: rotate(360deg); } }
+
+/* Result: the scored answer, issues marked */
+.wt-answer-text { font-size: 16px; line-height: 1.75; color: var(--ts-ink); }
+.wt-answer-text p { margin: 0 0 14px; }
+mark.wt-issue {
+    background: #FFF7ED;
+    color: inherit;
+    border-bottom: 2px solid #FB923C;
+    border-radius: 2px;
+    padding: 0 1px;
+    cursor: help;
+}
+mark.wt-issue.is-focus { background: #FED7AA; }
+
+/* Result: band, criteria and tips (markup from static/js/writing.js) */
+.ts .wr-result { display: flex; flex-direction: column; gap: 24px; }
+.ts .wr-result__top { display: flex; align-items: center; gap: 20px; }
+.ts .wr-result__top > div:last-child { display: flex; flex-direction: column; gap: 4px; }
+.ts .wr-ring {
+    flex: none;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    border: 7px solid var(--ts-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+.ts .wr-ring .sm-num { font-family: var(--ts-num); font-size: 28px; font-weight: 700; line-height: 1; }
+.ts .wr-ring small { font-size: 11px; color: var(--ts-muted); }
+.ts .wr-crits { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px 32px; }
+.ts .wr-crit { display: flex; flex-direction: column; gap: 8px; }
+.ts .wr-crit__row { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; font-weight: 600; }
+.ts .wr-crit .sm-progress__fill { background: var(--ts-primary); }
+.ts .wr-crit__text { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ts-text); }
+.ts .wr-tip { background: #FFFBEB; border-radius: 12px; padding: 14px 16px; display: flex; gap: 12px; font-size: 14px; line-height: 1.6; color: #78350F; }
+.ts .wr-tip svg { flex: none; margin-top: 3px; color: var(--skill, #B45309); }
+
+.wt-issues { border-top: 1px solid var(--ts-border); padding-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.wt-issues__title { margin: 0; font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.wt-issues__count { font-size: 13px; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: #FFF7ED; color: #9A3412; }
+.wt-issues__none { margin: 0; font-size: 15px; color: var(--ts-text); }
+.wt-issues__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.wt-issue-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+    padding: 10px 0;
+    border-top: 1px solid var(--ts-track);
+    font-size: 15px;
+    cursor: pointer;
+}
+.wt-issue-row:first-child { border-top: 0; }
+.wt-issue-row:hover .wt-issue-row__err { text-decoration: underline; }
+.wt-issue-row__err { color: #9A3412; text-decoration: line-through; text-decoration-color: rgba(154, 52, 18, .45); }
+.wt-issue-row__arrow { color: var(--ts-muted); }
+.wt-issue-row__fix { color: var(--sm-success-ink, #166534); font-weight: 600; }
+.wt-issue-row__type { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--ts-track); color: var(--ts-text); }
+.wt-issue-row__eg { flex-basis: 100%; font-size: 14px; color: var(--ts-muted); }
+
 /* ── Small screens: stack the panes ─────────────────────── */
 @media (max-width: 900px) {
     .ts { height: auto; min-height: 100vh; }
@@ -915,6 +1076,8 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
     .passage-label, .passage-title { font-size: 22px; }
     .lt-start { padding: 28px 16px; }
     .lt-start__modes { grid-template-columns: 1fr; }
+    .wt-editor { height: auto; }
+    .wt-answer { min-height: 320px; }
 }
 
 @media (max-width: 560px) {
@@ -927,4 +1090,8 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
     .ts-summary { grid-template-columns: 1fr; }
     .lt-player__vol input { display: none; }
     .lt-player__time { min-width: 0; }
+    .wt-words__bar { width: 80px; }
+    .wt-words__left { display: none; }
+    .ts-timer__label { display: none; }
+    .ts-primary { white-space: nowrap; padding: 0 14px; }
 }

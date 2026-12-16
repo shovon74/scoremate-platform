@@ -97,6 +97,8 @@
         const COUNTS = {{ counts | tojson }};
         const TARGET = {{ (current_user.target_band or 7.0) | tojson }};
         const INDEX = {{ url_for('index') | tojson }};
+        // "#listening" is a main-page section; "/test/..." is a page of its own
+        const go = href => href.startsWith('/') ? href : INDEX + href;
 
         /* ── Skill definitions, in card order ── */
         const SKILLS = [
@@ -116,8 +118,8 @@
                 key: 'writing', name: 'Writing', unit: ['task', 'tasks'],
                 modules: ['task1_academic', 'task1_general', 'task2'],
                 hint: 'A Task 2 essay gives you a first band.',
-                link: { href: '#task2', label: 'Write an essay →' },
-                next: { title: 'Write a Task 2 essay', cta: 'Start essay · 40 min', href: '#task2' },
+                link: { href: '/test/writing/task2', label: 'Write an essay →' },
+                next: { title: 'Write a Task 2 essay', cta: 'Start essay · 40 min', href: '/test/writing/task2' },
             },
             {
                 key: 'speaking', name: 'Speaking', unit: ['practice', 'practices'],
@@ -129,9 +131,9 @@
         ];
 
         const MODULE_LABELS = {
-            task1_academic: { test: 'Task 1 · Academic report', action: 'Write another', href: '#task1_academic' },
-            task1_general:  { test: 'Task 1 · General Training letter', action: 'Write another', href: '#task1_general' },
-            task2:          { test: 'Task 2 · Essay', action: 'Write another', href: '#task2' },
+            task1_academic: { test: 'Task 1 · Academic report', action: 'Write another', href: '/test/writing/task1/academic' },
+            task1_general:  { test: 'Task 1 · General Training letter', action: 'Write another', href: '/test/writing/task1/general' },
+            task2:          { test: 'Task 2 · Essay', action: 'Write another', href: '/test/writing/task2' },
             speaking_part1: { test: 'Part 1 · Interview', action: 'Practise again', href: '#speaking_part1' },
             speaking_part2: { test: 'Part 2 · Long turn', action: 'Practise again', href: '#speaking_part2' },
             speaking_part3: { test: 'Part 3 · Discussion', action: 'Practise again', href: '#speaking_part3' },
@@ -252,7 +254,7 @@
             document.getElementById('dashNextBody').textContent = body;
             const cta = document.getElementById('dashNextCta');
             cta.textContent = pick.next.cta;
-            cta.href = INDEX + pick.next.href;
+            cta.href = go(pick.next.href);
         }
 
         /* ── Skill cards ── */
@@ -265,7 +267,7 @@
                     return `<div class="sm-card dash-skill is-empty is-${s.key}">
                         ${head}
                         <span class="dash-skill__empty">No score yet. ${esc(s.hint)}</span>
-                        <a class="sm-link" href="${INDEX}${s.link.href}">${s.link.label}</a>
+                        <a class="sm-link" href="${go(s.link.href)}">${s.link.label}</a>
                     </div>`;
                 }
 
@@ -392,7 +394,7 @@
                 if (r.module) {
                     const m = MODULE_LABELS[r.module];
                     test = m.test;
-                    action = `<a href="${INDEX}${m.href}">${m.action}</a>`;
+                    action = `<a href="${go(m.href)}">${m.action}</a>`;
                 } else {
                     test = esc(r.title);
                     if (r.score != null && r.total) score += ` <span>(${r.score}/${r.total})</span>`;

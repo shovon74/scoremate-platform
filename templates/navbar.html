@@ -27,9 +27,9 @@
                     </button>
                     <ul class="sm-menu" role="menu">
                         <li class="sm-menu__group is-writing">Writing</li>
-                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_academic">Task 1 Academic: report</a></li>
-                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_general">Task 1 General Training: letter</a></li>
-                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task2">Task 2: essay</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('test_pages.writing_task1', track='academic') }}">Task 1 Academic: report</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('test_pages.writing_task1', track='general') }}">Task 1 General Training: letter</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('test_pages.writing_task2') }}">Task 2: essay</a></li>
                         <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task2_generator">Task 2 generator</a></li>
                         <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_academic_generator">Task 1 Academic generator</a></li>
                         <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#task1_general_generator">Task 1 General Training generator</a></li>
