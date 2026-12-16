@@ -1,6 +1,6 @@
 # ScoreMate — LLM Context File
 
-> **Last updated: 2026-09-20**
+> **Last updated: 2026-12-17**
 > This file is the authoritative high-level summary for any LLM/agent working on this project.
 > For full architectural details, schemas, and gotchas → read `GEMINI.md`.
 
@@ -30,7 +30,7 @@
 | Auth | Flask-Login |
 | AI | Google Gemini 2.5 Flash (`google-genai`) |
 | Frontend | Vanilla HTML5 / CSS3 / JS ES6+ — **no framework, no bundler** |
-| Icons | Tabler Icons (`ti ti-*` via CDN) — NOT Lucide |
+| Icons | Admin and sidebar: Tabler Icons (`ti ti-*` via CDN). Student pages: inline SVG (`skill_icon` in `templates/partials/icons.html`) |
 | Deploy | `Procfile` + `requirements.txt` (Heroku-compatible) |
 
 ---
@@ -105,8 +105,8 @@ ScoreMate/
 │   └── decorators.py               # @role_required decorator
 │
 ├── static/css/                     # One CSS file per feature area
-├── static/js/                      # main.js, reading_builder/renderer, listening_builder/renderer
-├── templates/                      # Jinja2 HTML templates
+├── static/js/                      # main.js + home.js + test_lists.js (index), test_shell.js + per-skill test scripts, builders
+├── templates/                      # index.html, test_shell.html, tests/<skill>.html, admin/, auth/
 │
 ├── scripts/
 │   ├── manage_roles.py             # CLI role promotion
@@ -130,8 +130,7 @@ ScoreMate/
 │           └── scraped/            # Final test JSONs (also copied to engnovate_scraper/output/scraped/)
 │
 ├── GEMINI.md                       # Full agent onboarding guide — READ THIS
-├── LLM_CONTEXT.md                  # This file — high-level summary
-└── ScoreMate_CSS_Design_Guide.md   # Reading player CSS spec (pixel-exact values)
+└── LLM_CONTEXT.md                  # This file — high-level summary
 ```
 
 ---
@@ -258,7 +257,7 @@ python scripts/engnovate_scraper/2_upload.py --module listening            # upl
 
 1. **No JS framework** — raw ES6+ only. Never add React, Vue, jQuery, Alpine.js, etc.
 2. **Icons: Tabler Icons only** — `<i class="ti ti-name">`. NOT Lucide, NOT Font Awesome
-3. **SPA pattern** — `index.html` has multiple `.section` divs; one visible at a time, toggled by `showSection()` in `main.js`
+3. **Index page + test pages** — `index.html` shows one `.app-section` at a time via `showSection()` in `main.js` (landing, hubs, test lists, tools). Every test runs on its own full-screen page on `templates/test_shell.html` (`/test/reading/<slug>`, `/test/listening/<slug>`, `/test/writing/...`, `/test/speaking/part<n>`); see `GEMINI.md`, "Student pages"
 4. **Answers always stripped** — both reading and listening APIs deep-copy + strip `answer`, `acceptable_answers`, `explanation`, `answer_location` before sending to students
 5. **Band score** — both reading and listening use the same IELTS raw→band table (0–40 → 0–9). See `reading_api.py` and `listening_api.py`
    - Listening answer checking lives in `blueprints/listening/scoring.py` (pure functions; tests in `tests/test_listening_scoring.py`, run `python -m pytest tests` after `pip install -r requirements-dev.txt`). Rules: answers are normalised for case, accents, spacing and edge punctuation; `|` separates variants; `(words)` are optional; `mcq_multiple` with `numbers` gives one mark per correct letter, and only the first `len(numbers)` letters count.
@@ -310,10 +309,9 @@ The transcript is returned only by the submit endpoint.
 
 The student chooses a mode on a start screen before the test begins.
 
-The player is split across three files:
+The player runs on `/test/listening/<slug>` (`templates/tests/listening.html` on the test shell) and is split across two files:
 - `listening_audio.js`: `LTAudio`, one detached `<audio>` element per test. Re-rendering the page never interrupts playback.
-- `listening_session.js`: `LTSession`, which keeps localStorage drafts under `sm-listening:<slug>:<mode>` for 24 hours.
-- `listening_renderer.js`: the UI and the logic for both modes.
+- `listening_test.js`: the start screen, the UI and the logic for both modes. Drafts are kept by `TestShell` in localStorage under `sm-test:listening:<slug>:<mode>` for 7 days.
 
 **Layout**
 - Practice: two panes. The left pane holds the part title, the audio player and the audioscript; the right pane holds the questions. Each pane scrolls on its own. Below 900px wide the panes stack.
@@ -409,6 +407,11 @@ python scripts/manage_roles.py
 ---
 
 ## 12. Recent Commits & What Changed
+
+### 2026-12-15 to 2026-12-17 — Clean Blue test shell (phases 1–5)
+- Every test moved to its own full-screen page on `templates/test_shell.html` + `static/js/test_shell.js`: Reading, Listening (Practice and Mock), Writing (one task per page), Speaking (one part per page).
+- Old index sections, `reading.css`, `listening.css`, `speaking.css`, `writing.css`, `listening_renderer.js` and `listening_session.js` removed; unused CSS pruned.
+- The pre-redesign Reading specs (`ScoreMate_CSS_Design_Guide.md`, `ScoreMate_Question_Types_Visual_Reference.html`, `ScoreMate_Reading_Module_Dev_Spec.pdf`) were deleted; they are in git history (commit `496ee39`).
 
 ### 2026-09-20 (latest push — commit ae40e29)
 - **New**: `scripts/jumpinto_scraper/` — full pipeline for jumpinto.com scraping

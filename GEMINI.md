@@ -20,7 +20,7 @@
 | AI | Google Gemini 2.5 Flash (`google-genai`) |
 | Frontend | Vanilla HTML5 / CSS3 / JS ES6+ — **no framework, no bundler** |
 | Styling | Custom CSS custom properties, light/dark mode |
-| Icons | Tabler Icons (`ti ti-*` classes via CDN) |
+| Icons | Admin pages and sidebar: Tabler Icons (`ti ti-*` via CDN). Student pages: inline SVG (`skill_icon` in `templates/partials/icons.html`) |
 | Deploy | `Procfile` + `requirements.txt` (Heroku-compatible) |
 
 ---
@@ -61,22 +61,28 @@ ScoreMate/
 │
 ├── static/
 │   ├── css/
-│   │   ├── style.css               # Global CSS vars, SPA section layout
+│   │   ├── theme.css               # Brand tokens and shared components (sm-*), .is-<skill> colours
+│   │   ├── style.css               # Older global styles still used by the index page
+│   │   ├── landing.css, tests.css, calculator.css  # Landing, test lists, band calculator
+│   │   ├── test_shell.css          # Full-screen test pages (all four skills)
 │   │   ├── auth.css                # Login / register pages
 │   │   ├── dashboard.css           # Student dashboard
 │   │   ├── admin.css               # Admin panel base styles
 │   │   ├── navbar.css              # Top navbar styles
 │   │   ├── sidebar.css             # Unified sidebar styles (admin + student)
-│   │   ├── reading.css             # Student reading test player
 │   │   ├── reading_builder.css     # Admin reading quiz builder UI
-│   │   ├── listening.css           # Student listening test player
 │   │   └── listening_builder.css   # Admin listening quiz builder UI
 │   ├── js/
-│   │   ├── main.js                 # SPA section toggle, reading/listening hub loaders
+│   │   ├── main.js                 # Index page: section toggle, hash routes, calculator, generators
+│   │   ├── home.js                 # Landing and hubs: Academic/General choice, draft markers
+│   │   ├── test_lists.js           # Reading and Listening test lists on the index page
+│   │   ├── test_shell.js           # window.TestShell: frame, timer, drafts, dialogs
+│   │   ├── reading_renderer.js     # Reading test page
+│   │   ├── listening_audio.js, listening_test.js  # Listening test page (Practice and Mock)
+│   │   ├── writing.js, writing_test.js            # Writing test pages (feedback card + page)
+│   │   ├── speaking_test.js        # Speaking test pages
 │   │   ├── reading_builder.js      # Admin reading quiz builder — all state + UI logic
-│   │   ├── reading_renderer.js     # Student reading test renderer
-│   │   ├── listening_builder.js    # Admin listening quiz builder — all state + UI logic
-│   │   └── listening_renderer.js   # Student listening test renderer
+│   │   └── listening_builder.js    # Admin listening quiz builder — all state + UI logic
 │   ├── audio/
 │   │   └── listening_uploads/      # Part audio files from admin upload
 │   └── images/
@@ -84,7 +90,10 @@ ScoreMate/
 │       └── listening/              # Diagram images for map_labelling questions
 │
 ├── templates/
-│   ├── index.html                  # Main SPA (writing/speaking/calculators/reading/listening hubs)
+│   ├── index.html                  # Landing, skill hubs, test lists, calculator, generators
+│   ├── test_shell.html             # Base template for every full-screen test page
+│   ├── tests/                      # reading.html, listening.html, writing.html, speaking.html
+│   ├── partials/icons.html         # skill_icon() inline SVG icons
 │   ├── dashboard.html              # Student dashboard (writing/reading/listening history)
 │   ├── navbar.html                 # Top navigation bar (shared partial)
 │   ├── sidebar.html                # Unified sidebar nav (admin + student, shared partial)
@@ -115,8 +124,7 @@ ScoreMate/
 │
 ├── CLAUDE.md                       # Claude Code auto-loads this
 ├── GEMINI.md                       # This file — for Gemini/Antigravity agents
-├── LLM_CONTEXT.md                  # High-level project summary for LLMs
-└── ScoreMate_CSS_Design_Guide.md   # Reading module CSS spec (pixel-exact values)
+└── LLM_CONTEXT.md                  # High-level project summary for LLMs
 ```
 
 ---
@@ -162,8 +170,12 @@ python scripts/manage_roles.py
 ### Student Pages
 | Method | Route | Description |
 |--------|-------|-------------|
-| GET | `/` | Main SPA (index.html) |
+| GET | `/` | Index page (landing, hubs, test lists, tools) |
 | GET | `/dashboard` | Student dashboard (login required) |
+| GET | `/test/reading/<slug>` | Reading test page (login required) |
+| GET | `/test/listening/<slug>` | Listening test page (login required) |
+| GET | `/test/writing/task1/<academic\|general>`, `/test/writing/task2` | Writing test pages |
+| GET | `/test/speaking/part<1\|2\|3>` | Speaking test pages |
 
 ### Writing + Speaking APIs
 | Method | Route | Description |
@@ -236,19 +248,25 @@ python scripts/manage_roles.py
 
 ## Frontend Architecture
 
-### SPA Pattern (`index.html` + `main.js`)
-`index.html` is a single page with multiple `.section` divs. Only one is visible at a time.
+### Student pages: the index page and the test pages
 
-```javascript
-// Toggle sections:
-showSection('sectionId', pushState=true, param=null)
+**`index.html` + `main.js`** hold the landing page, the skill hubs (Academic and General Training writing, Speaking, the Reading and Listening test lists), the band score calculator and the essay/report generators. `showSection(id)` shows one `.app-section` at a time and hash routes select it (`#reading_hub`, `#listening`, `#speaking-hub`, `#academic-hub`, `#calculators`, …). Old test links (`#reading-test/<slug>`, `#listening-test/<slug>`, `#task2`, `#task1_academic`, `#task1_general`, `#speaking_part1`–`3`) redirect to the test pages. The Reading and Listening lists are drawn by `test_lists.js` (`smTestLists.load('reading' | 'listening')`), which also shows "Resume" for saved drafts.
 
-// Special param usage:
-showSection('reading_test', true, slug)    // loads reading test by slug
-showSection('reading_hub', true)           // loads reading test list
-showSection('listening_test', true, slug)  // loads listening test by slug
-showSection('listening_hub', true)         // loads listening test list
-```
+**Every test runs on its own full-screen page** built on `templates/test_shell.html` (no site navbar):
+
+| Route | Template | Script | Login |
+|-------|----------|--------|-------|
+| `/test/reading/<slug>` | `tests/reading.html` | `reading_renderer.js` | required |
+| `/test/listening/<slug>` | `tests/listening.html` | `listening_audio.js`, `listening_test.js` | required |
+| `/test/writing/task1/<academic\|general>`, `/test/writing/task2` | `tests/writing.html` | `writing.js`, `writing_test.js` | guests allowed |
+| `/test/speaking/part<1\|2\|3>` | `tests/speaking.html` | `speaking_test.js` | guests allowed |
+
+Routes live in `blueprints/pages/tests.py` (`WRITING_TASKS`, `SPEAKING_PARTS` hold the per-task settings).
+
+- **Shell** (`static/js/test_shell.js`, `window.TestShell`): top bar (Exit, skill and test name, part tabs, timer, primary button), two resizable panes, bottom bar, dialogs, timer and drafts. Drafts live in localStorage as `sm-test:<skill>:<id>[:<mode>]`, expire after 7 days and are swept on page load.
+- **Timer at 0:00**: Reading submits itself. Listening Mock submits itself; Practice runs into overtime. Writing and Speaking lock the answer and offer "Get my band score": AI scoring never starts on its own.
+- **Results** stay in the same frame: the timer box shows the band, and the primary button becomes "Back to tests".
+- **Styles**: `theme.css` (brand tokens; `.is-<skill>` sets the skill colour) and `test_shell.css` (shell, question components, then per-skill blocks: `lt-*` Listening, `wt-*` Writing, `sp-*` Speaking). The look is flat panes, Inter for passage text, and True/False/Not Given as an uppercase radio list. Use the brand colours only.
 
 ### CSS Variable System & Brand Colors
 
@@ -278,19 +296,7 @@ The website uses a unified and consistent brand color palette across the landing
 *   `--admin-sidebar-bg`, `--admin-header-bg`
 *   `--admin-accent: #6366f1`
 
-**Reading player (`reading.css`, `ScoreMate_CSS_Design_Guide.md`)**:
-```css
---color-primary-blue: #2563eb
---color-primary-blue-dark: #1d4ed8
---color-text-primary: rgb(0,0,0)
---color-text-secondary: #6b7280
---color-border: rgb(211,211,211)
---color-border-section: #e5e7eb
---color-bg-page: #f5f5f5
---color-bg-white: #ffffff
---color-success: #16a34a
---color-error: #dc2626
-```
+**Test pages**: `theme.css` tokens plus `test_shell.css` (see "Student pages" above).
 
 ### Modal Pattern
 All modals: `.modal-overlay` (fixed full-screen backdrop) + `.modal-content` child.
@@ -320,8 +326,8 @@ Admin creates test in builder
 
 Student opens reading hub
   → GET /api/reading/tests → list of published tests
-  → click test → GET /api/reading/tests/<slug> → test_json (answers stripped)
-  → reading_renderer.js renders passage + questions
+  → click test → /test/reading/<slug> (answers stripped server-side)
+  → reading_renderer.js renders passage + questions in the test shell
 
 Student submits answers
   → POST /api/reading/tests/<slug>/submit → {score, band_score, results}
@@ -473,7 +479,7 @@ const B = {
 
 ## Student Reading Renderer
 
-**File**: `static/js/reading_renderer.js`
+**File**: `static/js/reading_renderer.js` (loaded by `templates/tests/reading.html`)
 
 - Handles all supported question types (no changes needed when adding new types IF schema matches)
 - Top-level function: `renderQuestionGroup(group, partIdx, groupIdx)`
@@ -482,39 +488,13 @@ const B = {
 
 ---
 
-## CSS Design Spec (Reading Player)
+## Test Page Design
 
-See `ScoreMate_CSS_Design_Guide.md` for the full reference. Critical values:
-
-### Fixed Dimensions (do not change)
-| Element | Size |
-|---------|------|
-| Text input / select dropdown | 144px wide |
-| Question number box | 30×30px, border-radius 2px |
-| Option letter circle | 30×30px, border-radius 50% |
-| Panel divider | 8px wide |
-| Left indent (content below q-number) | 38px (30px box + 8px gap) |
-
-### Typography
-| Element | Size | Weight | Line-height |
-|---------|------|--------|-------------|
-| Passage text | 18px | 400 | 36px |
-| Question text / stem | 18px | 400 | 27px |
-| Section header | 18px | 700 | 1.2 |
-| Question number | 18px | 700 | — |
-| Option letter | 17px | 700 | — |
-| Constraint text | 18px | 700 | 1.4 (uppercase) |
-
-### Layout
-- Split panel: `grid-template-columns: 1fr 8px 1fr`
-- Height: `calc(100vh - 60px - 50px)` (subtracts header + footer)
-- Both panels scroll independently with styled scrollbars
-
-### Interactive States
-- Hover radio/checkbox row: `background-color: rgba(37,99,235,0.05)`
-- Selected radio letter: fill `#2563eb`, white text
-- Focus on any input: `outline: 2px solid #2563eb; outline-offset: 2px`
-- Selected question bubble: white bg, blue text
+The four test pages share one look, set in `static/css/test_shell.css`:
+- Flat panes: passage or prompt on the left, answers on the right; no cards or pills around questions.
+- Passage text in Inter. True/False/Not Given and Yes/No/Not Given are an uppercase radio list.
+- Brand colours from `theme.css`; each skill's colour comes from `.is-<skill>` on the shell root.
+- Add new test UI as a per-skill block in `test_shell.css` and reuse the existing question classes.
 
 ---
 
@@ -536,8 +516,8 @@ listening_data = [{
 ```
 
 `templates/dashboard.html` renders both as tables: test name | score chip | band chip | date | Retake link.
-- Reading retake: `showSection('reading_test', true, slug)`
-- Listening retake: `showSection('listening_test', true, slug)`
+- Reading retake: `/test/reading/<slug>`
+- Listening retake: `/test/listening/<slug>`
 
 ---
 
@@ -587,7 +567,7 @@ listening_data = [{
 10. **`completionTypes` array** (`['sentence_completion','note_completion','summary_completion','table_completion']`) is used as a single source of truth in 3 places in `reading_builder.js` — if adding new completion types, update all 3
 11. **Admin blueprint prefix** — reading admin at `/admin/reading/*`, listening admin at `/admin/listening/*`
 12. **No framework** — all DOM manipulation is raw JS (`document.getElementById`, `createElement`, etc.). Do not introduce React, Vue, jQuery, or any dependency
-13. **Icons are Tabler Icons** (NOT Lucide) — use `<i class="ti ti-icon-name"></i>` syntax. Do not use Lucide class names.
+13. **Icons** — admin pages and the sidebar use Tabler Icons (`<i class="ti ti-icon-name"></i>`). Student pages use the inline SVG `skill_icon()` macro from `templates/partials/icons.html`.
 14. **Sidebar is a shared partial** — `templates/sidebar.html` is `{% include %}`-ed into both admin and student pages. Active state is driven by `active_page` template variable passed from the route.
 15. **Listening `has_transcript`** — when `True`, the submit API returns `transcripts: {part_number: "text with {{answer}}[[N]] markup"}`. The `{{...}}[[N]]` syntax highlights answer locations: text between `{{` and `}}` is the highlighted span, `[[N]]` is the question number.
 16. **Engnovate scraper** (`scripts/engnovate_scraper/`) uses Playwright (headless=False) to avoid bot detection. Remembered question-type mappings are stored in `output/user_rules.json` across sessions.
@@ -626,8 +606,8 @@ Admin creates listening test in builder
 
 Student opens listening hub
   → GET /api/listening/tests → list of published tests
-  → click test → GET /api/listening/tests/<slug> → test_json (answers stripped)
-  → listening_renderer.js renders audio player + questions
+  → click test → /test/listening/<slug> (answers stripped server-side)
+  → listening_test.js renders the start screen, audio player and questions
 
 Student submits answers
   → POST /api/listening/tests/<slug>/submit → {score, band_score, results, transcripts}
@@ -680,7 +660,7 @@ All question types may have: `acceptable_answers` (list of alternate correct str
 - Admin wraps the answer span in `{{` `}}` and appends `[[N]]` with the question number
 - Example: `"The name is {{Smith}}[[1]] and she is {{25}}[[2]] years old."`
 - `listening_api.py` parses this at submit time to extract `answer_location` text per question
-- Frontend renderer strips markup for display; highlights span after submission if `has_transcript=True`
+- The test page strips markup for display; highlights span after submission if `has_transcript=True`
 
 ### Answer Checking Logic (`listening_api.py`)
 - `mcq_multiple`: compares sorted sets of uppercase letter selections
