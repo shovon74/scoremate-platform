@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Writing test screen</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#2563EB;text-decoration:none}a:hover{color:#1D4ED8}
+button{font-family:Inter,system-ui,sans-serif;cursor:pointer}
+textarea:focus{outline:none}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F172A; background: #FFFFFF; height: 100vh; min-height: 760px; display: flex; flex-direction: column">
+
+<header style="flex: none; min-height: 68px; border-bottom: 1px solid #E5E7EB; padding: 10px 24px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; align-items: center; gap: 16px">
+<button type="button" style="height: 44px; border: 0; background: transparent; color: #475569; font-size: 14px; font-weight: 500; padding: 0 8px; display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>Exit</button>
+<span style="width: 1px; height: 28px; background: #E5E7EB"></span>
+<span style="width: 36px; height: 36px; border-radius: 10px; background: #FEF3C7; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+<div style="display: flex; flex-direction: column"><span style="font-size: 12px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; color: #B45309">Writing</span><span style="font-size: 15px; font-weight: 600">Academic practice</span></div>
+</div>
+<div role="tablist" aria-label="Tasks" style="display: flex; background: #F1F5F9; padding: 4px; border-radius: 12px">
+<button type="button" role="tab" aria-selected="false" style="height: 40px; border: 0; background: transparent; color: #475569; font-size: 14px; font-weight: 500; padding: 0 16px; border-radius: 9px">Task 1</button>
+<button type="button" role="tab" aria-selected="true" style="height: 40px; border: 0; background: #FFFFFF; color: #0F172A; font-size: 14px; font-weight: 600; padding: 0 16px; border-radius: 9px; box-shadow: 0 1px 2px rgba(0,0,0,.08)">Task 2</button>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="display: flex; align-items: center; gap: 8px; padding: 0 12px; height: 44px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E5E7EB"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums">31:42</span></span>
+<button type="button" style="height: 44px; border: 0; background: #2563EB; color: #FFFFFF; font-size: 15px; font-weight: 600; padding: 0 20px; border-radius: 10px">Get my band score</button>
+</div>
+</header>
+
+<div style="flex: 1; min-height: 0; display: flex; flex-wrap: wrap">
+<aside style="flex: 1 1 400px; max-width: 560px; min-width: 0; height: 100%; overflow-y: auto; padding: 40px 48px; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 14px; color: #64748B">Task 2 · spend about 40 minutes · at least 250 words</span>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 21px; line-height: 1.6">Some people think that cities should ban private cars from their centres.</p>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 21px; line-height: 1.6; font-weight: 600">To what extent do you agree or disagree?</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Give reasons for your answer and include any relevant examples from your own knowledge or experience.</p>
+<div style="display: flex; gap: 16px; flex-wrap: wrap; padding-top: 8px; border-top: 1px solid #F1F5F9">
+<a href="#" style="font-size: 14px; font-weight: 500; padding: 12px 0">Use my own question</a>
+<a href="#" style="font-size: 14px; font-weight: 500; padding: 12px 0">Generate a new one</a>
+</div>
+</div>
+</aside>
+
+<div style="flex: none; width: 1px; background: #E5E7EB; position: relative; display: flex; align-items: center; justify-content: center">
+<button type="button" aria-label="Drag to resize panels" style="position: absolute; width: 16px; height: 44px; border: 1px solid #E5E7EB; background: #FFFFFF; border-radius: 8px; padding: 0; cursor: col-resize"></button>
+</div>
+
+<section aria-label="Your answer" style="flex: 999 1 520px; min-width: 0; height: 100%; background: #F8FAFC; padding: 32px 40px; box-sizing: border-box; display: flex; flex-direction: column">
+<div style="flex: 1; min-height: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 28px 32px; display: flex; flex-direction: column; gap: 10px">
+<label for="essay" style="font-size: 13px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; color: #475569">Your essay</label>
+<textarea id="essay" style="flex: 1; min-height: 240px; border: 0; padding: 0; font: 18px/1.8 'Source Serif 4', Georgia, serif; color: #0F172A; resize: none; background: transparent">In recent years, traffic congestion and air pollution have become serious problems in many city centres. Some argue that private cars should be banned from these areas entirely. I largely agree with this view, although some exceptions are necessary.
+
+Firstly, removing private cars would make city centres healthier places to live and work.</textarea>
+</div>
+</section>
+</div>
+
+<footer style="flex: none; border-top: 1px solid #E5E7EB; padding: 10px 24px; min-height: 66px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; align-items: center; gap: 14px; font-size: 14px">
+<span><b>184</b> <span style="color: #64748B">/ 250 words</span></span>
+<div style="width: 220px; height: 8px; background: #F1F5F9; border-radius: 99px"><div style="width: 74%; height: 8px; background: #B45309; border-radius: 99px"></div></div>
+<span style="color: #64748B">66 to go</span>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px; color: #64748B">
+<span style="display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Task 1 done · 163 words</span>
+<span>Draft saved</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

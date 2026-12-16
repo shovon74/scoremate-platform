@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reading test screen</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#2563EB;text-decoration:none}a:hover{color:#1D4ED8}
+button{font-family:Inter,system-ui,sans-serif;cursor:pointer}
+input{font:inherit}
+input:focus{outline:2px solid #93C5FD;border-color:#2563EB}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F172A; background: #FFFFFF; height: 100vh; min-height: 760px; display: flex; flex-direction: column">
+
+<header style="flex: none; min-height: 68px; border-bottom: 1px solid #E5E7EB; padding: 10px 24px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; align-items: center; gap: 16px">
+<button type="button" style="height: 44px; border: 0; background: transparent; color: #475569; font-size: 14px; font-weight: 500; padding: 0 8px; display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>Exit</button>
+<span style="width: 1px; height: 28px; background: #E5E7EB"></span>
+<span style="width: 36px; height: 36px; border-radius: 10px; background: #DBEAFE; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2Z"></path><path d="M22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8Z"></path></svg></span>
+<div style="display: flex; flex-direction: column"><span style="font-size: 12px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; color: #1D4ED8">Reading</span><span style="font-size: 15px; font-weight: 600">Cambridge 18 · Academic Test 2</span></div>
+</div>
+<div role="tablist" aria-label="Passages" style="display: flex; background: #F1F5F9; padding: 4px; border-radius: 12px">
+<button type="button" role="tab" aria-selected="true" style="height: 40px; border: 0; background: #FFFFFF; color: #0F172A; font-size: 14px; font-weight: 600; padding: 0 16px; border-radius: 9px; box-shadow: 0 1px 2px rgba(0,0,0,.08)">Passage 1</button>
+<button type="button" role="tab" aria-selected="false" style="height: 40px; border: 0; background: transparent; color: #475569; font-size: 14px; font-weight: 500; padding: 0 16px; border-radius: 9px">Passage 2</button>
+<button type="button" role="tab" aria-selected="false" style="height: 40px; border: 0; background: transparent; color: #475569; font-size: 14px; font-weight: 500; padding: 0 16px; border-radius: 9px">Passage 3</button>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="display: flex; align-items: center; gap: 8px; padding: 0 12px; height: 44px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E5E7EB"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2 2M9 2h6"></path></svg><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums">42:18</span></span>
+<button type="button" style="height: 44px; border: 0; background: #2563EB; color: #FFFFFF; font-size: 15px; font-weight: 600; padding: 0 20px; border-radius: 10px">Submit test</button>
+</div>
+</header>
+
+<div style="flex: 1; min-height: 0; display: flex; flex-wrap: wrap">
+<article style="flex: 1 1 480px; min-width: 0; height: 100%; overflow-y: auto; padding: 40px 56px; box-sizing: border-box">
+<div style="max-width: 640px; display: flex; flex-direction: column; gap: 20px">
+<span style="font-size: 14px; color: #64748B">Passage 1 · Questions 1–13 · spend about 20 minutes</span>
+<h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 34px; font-weight: 600; line-height: 1.2">The long road to the modern bicycle</h1>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 19px; line-height: 1.6; color: #475569">How a wooden walking machine became one of the most efficient ways to travel ever invented.</p>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.8">The first two-wheeled machine appeared in Germany in 1817. It was built almost entirely of wood and had no pedals: riders sat between the wheels and pushed themselves along the ground with their feet. Although it was fast on smooth paths, <mark style="background: #FEF08A; color: inherit; padding: 0 2px">most roads of the time were far too rough</mark> for it to be practical.</p>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.8">Pedals arrived in the 1860s, fixed directly to the front wheel. Because each turn of the pedals moved the bicycle only as far as the wheel’s circumference, makers began building ever larger front wheels, and riders found themselves perched high above the road. Falls were common and often serious.</p>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.8">The so-called safety bicycle of the 1880s solved the problem with a chain that drove the rear wheel. Both wheels could now be the same modest size, and the addition of air-filled tyres a few years later made the ride far more comfortable. Within a decade, cycling had become popular with women as well as men.</p>
+</div>
+</article>
+
+<div style="flex: none; width: 1px; background: #E5E7EB; position: relative; display: flex; align-items: center; justify-content: center">
+<button type="button" aria-label="Drag to resize panels" style="position: absolute; width: 16px; height: 44px; border: 1px solid #E5E7EB; background: #FFFFFF; border-radius: 8px; padding: 0; cursor: col-resize"></button>
+</div>
+
+<section aria-label="Questions" style="flex: 1 1 480px; min-width: 0; height: 100%; overflow-y: auto; background: #F8FAFC; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-size: 18px; font-weight: 600">Questions 1–4</h2><span style="font-size: 15px; color: #475569">Complete the notes. Write <b style="color: #0F172A">ONE WORD ONLY</b> from the passage.</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.6">
+<span style="font-weight: 600">Early bicycles</span>
+<label style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">The 1817 machine was made of wood and had no <input aria-label="Question 1" value="pedals" style="width: 150px; height: 40px; box-sizing: border-box; border: 1px solid #93C5FD; background: #EFF6FF; border-radius: 8px; padding: 0 12px"></label>
+<label style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">It was unsuitable for most <input aria-label="Question 2" value="roads" style="width: 150px; height: 40px; box-sizing: border-box; border: 1px solid #93C5FD; background: #EFF6FF; border-radius: 8px; padding: 0 12px"> of the period</label>
+<label style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">Large front wheels made <input aria-label="Question 3" placeholder="3" style="width: 150px; height: 40px; box-sizing: border-box; border: 2px solid #2563EB; border-radius: 8px; padding: 0 12px"> common and dangerous</label>
+<label style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">The safety bicycle used a <input aria-label="Question 4" placeholder="4" style="width: 150px; height: 40px; box-sizing: border-box; border: 1px solid #CBD5E1; border-radius: 8px; padding: 0 12px"> to drive the rear wheel</label>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-size: 18px; font-weight: 600">Questions 5–7</h2><span style="font-size: 15px; color: #475569">Do the statements agree with the passage? Choose True, False or Not given.</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 20px 24px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap"><span style="flex: none; font-weight: 600; color: #64748B; width: 20px">5</span><span style="flex: 1 1 260px; font-size: 16px; line-height: 1.55">Pedals were first attached to the rear wheel.</span><div role="radiogroup" aria-label="Question 5" style="display: flex; gap: 6px"><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">True</button><button type="button" role="radio" aria-checked="true" style="height: 44px; padding: 0 14px; border: 1px solid #2563EB; background: #EFF6FF; border-radius: 10px; font-size: 14px; font-weight: 600; color: #1D4ED8">False</button><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">Not given</button></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap"><span style="flex: none; font-weight: 600; color: #64748B; width: 20px">6</span><span style="flex: 1 1 260px; font-size: 16px; line-height: 1.55">Air-filled tyres were invented for bicycles.</span><div role="radiogroup" aria-label="Question 6" style="display: flex; gap: 6px"><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">True</button><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">False</button><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">Not given</button></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap"><span style="flex: none; font-weight: 600; color: #64748B; width: 20px">7</span><span style="flex: 1 1 260px; font-size: 16px; line-height: 1.55">Cycling became popular with women within ten years.</span><div role="radiogroup" aria-label="Question 7" style="display: flex; gap: 6px"><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">True</button><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">False</button><button type="button" role="radio" aria-checked="false" style="height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; background: #FFFFFF; border-radius: 10px; font-size: 14px; font-weight: 500; color: #0F172A">Not given</button></div></div>
+</div>
+</div>
+</section>
+</div>
+
+<footer style="flex: none; border-top: 1px solid #E5E7EB; padding: 10px 24px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<nav aria-label="Questions" style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap">
+<span style="font-size: 13px; font-weight: 600; color: #475569; margin-right: 6px">Passage 1</span>
+<sc-for list="{{ qs }}" as="q" hint-placeholder-count="13">
+<button type="button" aria-label="{{ q.label }}" style="{{ q.style }}">{{ q.n }}</button>
+</sc-for>
+<span style="font-size: 13px; color: #64748B; margin-left: 14px">Passage 2 · 0/13</span>
+<span style="font-size: 13px; color: #64748B; margin-left: 10px">Passage 3 · 0/14</span>
+</nav>
+<div style="display: flex; align-items: center; gap: 8px">
+<label style="height: 44px; box-sizing: border-box; border: 1px solid #D1D5DB; background: #FFFFFF; color: #0F172A; font-size: 14px; font-weight: 500; padding: 0 14px; border-radius: 10px; display: flex; align-items: center; gap: 8px; cursor: pointer"><input type="checkbox" style="width: 18px; height: 18px; margin: 0; accent-color: #B45309">Review</label>
+<button type="button" aria-label="Previous question" style="width: 44px; height: 44px; border: 1px solid #D1D5DB; background: #FFFFFF; border-radius: 10px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="round"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" aria-label="Next question" style="width: 44px; height: 44px; border: 0; background: #0F172A; border-radius: 10px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"></path></svg></button>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+const base = 'width: 44px; height: 44px; border-radius: 8px; font-size: 14px; font-weight: 600; position: relative; ';
+const answered = [1, 2, 5];
+const qs = [];
+for (let n = 1; n <= 13; n++) {
+let style = base + 'border: 1px solid #E5E7EB; background: #FFFFFF; color: #475569;';
+let label = 'Question ' + n;
+if (answered.indexOf(n) > -1) { style = base + 'border: 1px solid #BFDBFE; background: #DBEAFE; color: #1E40AF;'; label += ', answered'; }
+if (n === 3) { style = base + 'border: 2px solid #2563EB; background: #FFFFFF; color: #1D4ED8;'; label += ', current'; }
+if (n === 6) { style = base + 'border: 1px solid #FCD34D; background: #FFFBEB; color: #92400E;'; label += ', marked for review'; }
+qs.push({ n: n, style: style, label: label });
+}
+return { qs: qs };
+}
+}
+</script>
+</body>
+</html>
