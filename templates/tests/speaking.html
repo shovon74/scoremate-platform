@@ -1,0 +1,122 @@
+{#- Speaking test page (T-Speaking.dc.html), one part per page.
+    Route: /test/speaking/part<1|2|3>.
+    Left: the question or cue card (typed by the student) and a checklist.
+    Right: the recorder (live transcript from the browser's speech
+    recognition, or an uploaded audio file). Top bar: recording time left
+    and "Get my band score". Bottom: the status of each part and "Draft
+    saved". The result is shown in the same frame.
+    Behaviour: static/js/speaking_test.js. -#}
+{% extends 'test_shell.html' %}
+
+{% block tabs %}
+<nav class="ts-tabs" aria-label="Parts">
+    {% for n in all_parts %}
+    <a class="ts-tab" href="{{ url_for('test_pages.speaking_part', part=n) }}"
+       {% if n == part %}aria-current="page"{% endif %}>Part {{ n }}</a>
+    {% endfor %}
+</nav>
+{% endblock %}
+
+{% block timer %}
+<span class="ts-timer" id="tsTimerBox" role="timer" aria-live="off">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+    <span class="ts-timer__time" id="tsTimer">{{ '%02d:%02d' % (time_limit // 60, time_limit % 60) }}</span>
+    <span class="ts-timer__label" id="spTimerLabel">starts when you record</span>
+</span>
+{% endblock %}
+
+{% block primary %}
+<button type="button" class="ts-primary" id="tsPrimary">Get my band score</button>
+{% endblock %}
+
+{% block left_label %}Question{% endblock %}
+
+{% block left %}
+<article class="wt-prompt" id="spPrompt">
+    <header class="passage-head">
+        <h2 class="passage-label">Speaking Part {{ part }} · {{ conf.name }}</h2>
+        <p class="passage-meta">{{ conf.meta }}</p>
+    </header>
+
+    <div class="wt-field" id="spTopicField">
+        <label for="spTopic" class="wt-label">{{ conf.topic_label }}</label>
+        <textarea id="spTopic" class="wt-question" rows="{{ 8 if part == 2 else 4 }}" spellcheck="false"
+                  placeholder="{{ conf.topic_placeholder }}"></textarea>
+    </div>
+
+    <div class="wt-checklist">
+        <span class="wt-label">While you answer</span>
+        {% for item in conf.checklist %}
+        <label class="wt-check"><input type="checkbox">{{ item }}</label>
+        {% endfor %}
+    </div>
+</article>
+{% endblock %}
+
+{% block right_label %}Your answer{% endblock %}
+
+{% block right %}
+<div class="sp-rec" id="spRecorder">
+    <div class="sp-rec__card">
+        <span class="sp-rec__status" id="spStatus" role="status">Ready to record</span>
+        <div class="sp-rec__bars" aria-hidden="true">
+            {% for i in range(28) %}<span style="--i: {{ i }}"></span>{% endfor %}
+        </div>
+        <div class="sp-rec__time">
+            <span class="sp-rec__clock" id="spClock">0:00</span>
+            <span class="sp-rec__aim">{{ conf.aim }}</span>
+        </div>
+        <div class="sp-rec__controls">
+            <button type="button" class="ts-btn sp-rec__side" id="spRestart" disabled>Start again</button>
+            <button type="button" class="sp-mic" id="spMic" aria-label="Start recording">
+                <svg class="sp-mic__icon" aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+                <span class="sp-mic__stop" aria-hidden="true"></span>
+            </button>
+            <label class="sp-rec__side sp-upload" for="spAudio">
+                Upload audio instead
+                <input type="file" id="spAudio" accept="audio/*" hidden>
+            </label>
+        </div>
+        <p class="sp-rec__file" id="spFile" hidden>
+            <span id="spFileName"></span>
+            <button type="button" class="sp-rec__remove" id="spRemoveFile">Remove</button>
+        </p>
+        <p class="wt-note" id="spNoSupport" hidden>Live transcription does not work in this browser. Use Chrome or Edge, or upload an audio file.</p>
+    </div>
+
+    <div class="sp-transcript">
+        <span class="wt-label">Transcript</span>
+        <div class="sp-transcript__text" id="spTranscript" aria-live="polite">
+            <span class="sp-transcript__empty" id="spTranscriptEmpty">Press the microphone and answer out loud. Your words appear here as you speak.</span>
+        </div>
+        <span class="sp-transcript__note">Live transcription uses your browser’s speech recognition. The question and transcript are saved on this device; the recording is not.</span>
+    </div>
+</div>
+{% endblock %}
+
+{% block bottom_left %}
+<ul class="sp-parts" id="spParts" aria-label="Parts">
+    {% for n, p in all_parts.items() %}
+    <li class="sp-parts__item{% if n == part %} is-current{% endif %}" data-part="{{ n }}">
+        <span class="sp-parts__dot" aria-hidden="true"></span>
+        <span>Part {{ n }} · <span class="sp-parts__state">{{ 'now' if n == part else 'not started' }}</span></span>
+    </li>
+    {% endfor %}
+</ul>
+{% endblock %}
+
+{% block bottom_right %}
+<span class="wt-saved" id="spSaved" role="status"></span>
+{% if part < 3 %}
+<a class="ts-btn sp-next" id="spNext" href="{{ url_for('test_pages.speaking_part', part=part + 1) }}">Part {{ part + 1 }} next</a>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script type="application/json" id="speakingPart">{{ {
+    'part': part, 'name': conf.name, 'limit': conf.limit, 'warn': conf.warn,
+    'aim_min': conf.aim_min, 'topic_label': conf.topic_label,
+    'parts': all_parts | list,
+} | tojson }}</script>
+<script src="{{ url_for('static', filename='js/speaking_test.js') }}"></script>
+{% endblock %}

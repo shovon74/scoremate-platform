@@ -176,3 +176,53 @@ def writing_task1_default():
 @test_pages_bp.route('/test/writing/task2')
 def writing_task2():
     return _writing_page('task2')
+
+
+# Speaking: one part per page. The student types the question (or cue
+# card), records the answer and asks for a band score. limit = the longest
+# recording for one answer; aim_min = below this the answer is called short.
+SPEAKING_PARTS = {
+    1: {
+        'name': 'Interview', 'limit': 60, 'warn': 15, 'aim_min': 15,
+        'aim': 'Aim for 20–30 seconds',
+        'meta': 'Short answers about familiar topics. Recording stops at 1 minute.',
+        'topic_label': 'Question', 'topic_placeholder': 'Type the Part 1 question you are answering…',
+        'checklist': ['Answer the question directly', 'Add a reason or an example',
+                      'Keep it to two or three sentences'],
+    },
+    2: {
+        'name': 'Long turn', 'limit': 120, 'warn': 30, 'aim_min': 60,
+        'aim': 'Aim for 1 to 2 minutes',
+        'meta': 'Talk about the cue card for 1 to 2 minutes. Recording stops at 2 minutes.',
+        'topic_label': 'Cue card', 'topic_placeholder': 'Type the cue card topic and its bullet points…',
+        'checklist': ['Cover every point on the cue card', 'Keep talking for the full two minutes',
+                      'Tell it in a clear order'],
+    },
+    3: {
+        'name': 'Discussion', 'limit': 90, 'warn': 20, 'aim_min': 20,
+        'aim': 'Aim for 30–60 seconds',
+        'meta': 'Longer answers about wider issues. Recording stops at 1 minute 30 seconds.',
+        'topic_label': 'Question', 'topic_placeholder': 'Type the Part 3 question you are answering…',
+        'checklist': ['Give your opinion clearly', 'Explain why, with an example',
+                      'Consider another point of view'],
+    },
+}
+
+
+@test_pages_bp.route('/test/speaking/part<int:part>')
+def speaking_part(part):
+    conf = SPEAKING_PARTS.get(part)
+    if not conf:
+        abort(404)
+    return render_template(
+        'tests/speaking.html',
+        skill='speaking',
+        skill_label='Speaking',
+        test_name='Practice',
+        parts=[],
+        time_limit=conf['limit'],
+        exit_url=url_for('index') + '#speaking-hub',
+        part=part,
+        conf=conf,
+        all_parts=SPEAKING_PARTS,
+    )

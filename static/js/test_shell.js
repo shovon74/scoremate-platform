@@ -444,7 +444,9 @@
                     if (dlg.open) dlg.close();
                     resolve(value);
                 };
-                const onClose = () => finish(dlg.returnValue || null);
+                // Closing a replaced dialog fires its 'close' event later, while
+                // this one is already open: ignore that one.
+                const onClose = () => { if (!dlg.open) finish(dlg.returnValue || null); };
                 const onCancel = e => { if (!dismissible) e.preventDefault(); else dlg.returnValue = ''; };
                 dlg.addEventListener('close', onClose);
                 dlg.addEventListener('cancel', onCancel);

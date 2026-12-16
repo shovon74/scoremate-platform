@@ -32,7 +32,6 @@ window.showSection = function (sectionId, updateState = true) {
     const generalHubSection = document.getElementById('generalHubSection');
     const listeningSection = document.getElementById('listeningSection');
     const calculatorsSection = document.getElementById('calculatorsSection');
-    const speakingSection = document.getElementById('speakingSection');
     const speakingHubSection = document.getElementById('speakingHubSection');
     const task2GeneratorSection = document.getElementById('task2GeneratorSection');
     const task1GeneratorSection = document.getElementById('task1GeneratorSection');
@@ -43,7 +42,6 @@ window.showSection = function (sectionId, updateState = true) {
     if (academicHubSection) academicHubSection.style.display = 'none';
     if (generalHubSection) generalHubSection.style.display = 'none';
     if (calculatorsSection) calculatorsSection.style.display = 'none';
-    if (speakingSection) speakingSection.style.display = 'none';
     if (speakingHubSection) speakingHubSection.style.display = 'none';
     if (task2GeneratorSection) task2GeneratorSection.style.display = 'none';
     if (task1GeneratorSection) task1GeneratorSection.style.display = 'none';
@@ -121,59 +119,8 @@ window.showSection = function (sectionId, updateState = true) {
             }
         }
     } else if (sectionId.startsWith('speaking_part')) {
-        const speakingSection = document.getElementById('speakingSection');
-        if (speakingSection) {
-            const part = sectionId.split('_part')[1];
-            const header = document.getElementById('speakingHeader');
-            const subheader = document.getElementById('speakingSubheader');
-            const topicInput = document.getElementById('speakingTopic');
-
-            // Per-part texts: title, subtitle, topic label, time guidance
-            const PARTS = {
-                '1': { name: 'Interview', sub: '4–5 minutes in the exam · short answers · scored on 4 criteria',
-                       label: 'Question', placeholder: 'Type the Part 1 question you are answering…',
-                       aim: 'Aim for 20–30 seconds per answer' },
-                '2': { name: 'Long turn', sub: '1 minute to prepare · speak for 1–2 minutes · scored on 4 criteria',
-                       label: 'Cue card', placeholder: 'Type the cue card topic and its bullet points…',
-                       aim: 'Aim for 1–2 minutes' },
-                '3': { name: 'Discussion', sub: '4–5 minutes in the exam · longer answers · scored on 4 criteria',
-                       label: 'Question', placeholder: 'Type the Part 3 question you are answering…',
-                       aim: 'Aim for 30–60 seconds per answer' },
-            };
-            const info = PARTS[part] || PARTS['1'];
-
-            document.getElementById('speakingPart').value = part;
-            speakingSection.dataset.part = part;
-            if (header) header.textContent = `Speaking Part ${part} — ${info.name}`;
-            if (subheader) subheader.textContent = info.sub;
-            if (topicInput) topicInput.placeholder = info.placeholder;
-            const topicLabel = document.getElementById('speakingTopicLabel');
-            if (topicLabel) topicLabel.textContent = info.label;
-            const aim = document.getElementById('speakingAim');
-            if (aim) aim.textContent = info.aim;
-            const crumb = document.getElementById('speakingCrumbPart');
-            if (crumb) crumb.textContent = `Part ${part}`;
-            speakingSection.querySelectorAll('[data-part-tab]').forEach(tab => {
-                const on = tab.dataset.partTab === String(part);
-                tab.classList.toggle('is-active', on);
-                if (on) tab.setAttribute('aria-current', 'page');
-                else tab.removeAttribute('aria-current');
-            });
-
-            // Reset UI state
-            if (window.resetSpeakingUI) window.resetSpeakingUI();
-
-            speakingSection.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-        if (updateState) {
-            try {
-                history.pushState({ section: sectionId }, '', '#' + sectionId);
-            } catch (e) {
-                console.warn('History pushState failed:', e);
-                window.location.hash = sectionId;
-            }
-        }
+        // Speaking parts have their own pages (templates/tests/speaking.html)
+        window.location.href = `/test/speaking/part${sectionId.split('_part')[1] || 1}`;
     } else if (sectionId === 'task1_academic_generator' || sectionId === 'task1_general_generator') {
         const task1GeneratorSection = document.getElementById('task1GeneratorSection');
         if (task1GeneratorSection) {
@@ -322,8 +269,10 @@ function handleHashRoute(hash) {
     } else if (hash === 'task1_academic' || hash === 'task1_general') {
         window.location.replace(hash === 'task1_general' ? '/test/writing/task1/general' : '/test/writing/task1/academic');
         return;
-    } else if (hash.startsWith('speaking_part')) {
-        showSection(hash, false);
+    } else if (/^speaking_part[123]$/.test(hash)) {
+        // Old link: Speaking parts have their own pages
+        window.location.replace(`/test/speaking/part${hash.slice(-1)}`);
+        return;
     } else if (hash === 'task2_generator') {
         showSection('task2_generator', false);
     } else if (hash === 'task1_academic_generator') {
@@ -442,124 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('overall-result').textContent = rounded.toFixed(1);
     }
 
-    // --- Speaking Logic ---
-    const micBtnLarge = document.getElementById('micBtnLarge');
-    const checkSpeechBtn = document.getElementById('checkSpeechBtn');
-    const liveTranscript = document.getElementById('liveTranscript');
-    const transcriptArea = document.getElementById('transcriptPreviewArea');
-    const placeholderText = document.getElementById('recordingPlaceholder');
-    const speakingTimer = document.getElementById('speakingTimer');
-    const speakingLoading = document.getElementById('speaking-loading');
-    const speakingEvalArea = document.getElementById('speakingEvalArea');
-    const audioUpload = document.getElementById('audioUpload');
-
-    let recognition;
-    let finalTranscript = '';
-    let speakingIsRecording = false;
-    let speakingTimeElapsed = 0;
-    let speakingTimerInterval;
-
-    if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
-        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-        recognition = new SpeechRecognition();
-        recognition.continuous = true;
-        recognition.interimResults = true;
-
-        recognition.onresult = (event) => {
-            let interimTranscript = '';
-            for (let i = event.resultIndex; i < event.results.length; ++i) {
-                if (event.results[i].isFinal) {
-                    finalTranscript += event.results[i][0].transcript;
-                } else {
-                    interimTranscript += event.results[i][0].transcript;
-                }
-            }
-            if (liveTranscript) {
-                const fullText = (finalTranscript + interimTranscript).trim();
-                liveTranscript.textContent = fullText;
-                if (fullText.length > 0) {
-                    placeholderText.style.display = 'none';
-                    transcriptArea.style.display = 'block';
-                }
-            }
-        };
-
-        recognition.onerror = (event) => {
-            console.error('Speech recognition error:', event.error);
-            stopSpeakingRecording();
-        };
-    }
-
-    function startSpeakingRecording() {
-        if (!recognition) {
-            alert('Speech recognition is not supported in this browser.');
-            return;
-        }
-
-        speakingIsRecording = true;
-        finalTranscript = '';
-        if (liveTranscript) liveTranscript.textContent = '';
-        if (placeholderText) placeholderText.style.display = 'block';
-        if (transcriptArea) transcriptArea.style.display = 'none';
-
-        micBtnLarge.classList.add('recording');
-
-        // Timer
-        speakingTimeElapsed = 0;
-        updateSpeakingTimerDisplay();
-        speakingTimerInterval = setInterval(() => {
-            speakingTimeElapsed++;
-            updateSpeakingTimerDisplay();
-        }, 1000);
-
-        recognition.start();
-    }
-
-    function stopSpeakingRecording() {
-        speakingIsRecording = false;
-        micBtnLarge.classList.remove('recording');
-        clearInterval(speakingTimerInterval);
-        if (speakingTimer) speakingTimer.classList.remove('is-recording');
-        if (recognition) recognition.stop();
-    }
-
-    function updateSpeakingTimerDisplay() {
-        if (!speakingTimer) return;
-        const m = Math.floor(speakingTimeElapsed / 60);
-        const s = String(speakingTimeElapsed % 60).padStart(2, '0');
-        speakingTimer.textContent = `${m}:${s}`;
-        speakingTimer.classList.toggle('is-recording', speakingIsRecording);
-    }
-
-    window.resetSpeakingUI = function () {
-        stopSpeakingRecording();
-        speakingTimeElapsed = 0;
-        updateSpeakingTimerDisplay();
-        if (liveTranscript) liveTranscript.textContent = '';
-        if (placeholderText) placeholderText.style.display = 'block';
-        if (transcriptArea) transcriptArea.style.display = 'none';
-        if (speakingEvalArea) {
-            speakingEvalArea.style.display = 'none';
-            speakingEvalArea.classList.remove('show');
-        }
-
-        document.getElementById('speakingTopic').value = '';
-        if (audioUpload) audioUpload.value = '';
-    };
-
-    if (audioUpload) {
-        audioUpload.addEventListener('change', (e) => {
-            const file = e.target.files[0];
-            if (file) {
-                if (placeholderText) {
-                    placeholderText.textContent = `File selected: ${file.name}`;
-                    placeholderText.style.color = 'var(--primary)';
-                }
-                // Stop recording if active
-                if (speakingIsRecording) stopSpeakingRecording();
-            }
-        });
-    }
+    // Speaking Parts 1-3 have their own pages (templates/tests/speaking.html)
 
     // --- Essay Generator Logic ---
     const generatorForm = document.getElementById('generatorForm');
@@ -637,174 +469,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-
-    if (micBtnLarge) {
-        micBtnLarge.addEventListener('click', () => {
-            if (speakingIsRecording) {
-                stopSpeakingRecording();
-            } else {
-                startSpeakingRecording();
-            }
-        });
-    }
-
-    const checkSpeechLabel = checkSpeechBtn ? checkSpeechBtn.innerHTML : '';
-
-    if (checkSpeechBtn) {
-        checkSpeechBtn.addEventListener('click', async () => {
-            const transcript = liveTranscript ? liveTranscript.textContent.trim() : '';
-            const topic = document.getElementById('speakingTopic').value.trim();
-            const audioFile = audioUpload ? audioUpload.files[0] : null;
-
-            if (!topic) {
-                alert('Please provide a topic/question first.');
-                return;
-            }
-            if (!transcript && !audioFile) {
-                alert('Please record your answer or upload an audio file first.');
-                return;
-            }
-
-            if (speakingIsRecording) stopSpeakingRecording();
-
-            checkSpeechBtn.disabled = true;
-            checkSpeechBtn.textContent = 'Scoring…';
-            if (speakingLoading) speakingLoading.style.display = 'flex';
-            if (speakingEvalArea) {
-                speakingEvalArea.style.display = 'none';
-                speakingEvalArea.classList.remove('show');
-            }
-
-            await evaluateSpeaking(transcript, topic, audioFile);
-
-            checkSpeechBtn.disabled = false;
-            checkSpeechBtn.innerHTML = checkSpeechLabel;
-            if (speakingLoading) speakingLoading.style.display = 'none';
-        });
-    }
-
-
-    async function evaluateSpeaking(transcript, topic, audioFile) {
-        const part = document.getElementById('speakingPart').value;
-        const overallBand = document.getElementById('speakingOverallBand');
-        const polishedText = document.getElementById('polishedTranscript');
-
-        try {
-            let response;
-            if (audioFile) {
-                const formData = new FormData();
-                formData.append('part', part);
-                formData.append('topic', topic);
-                formData.append('transcript', transcript);
-                formData.append('audio_file', audioFile);
-                response = await fetch('/api/speaking/evaluate', {
-                    method: 'POST',
-                    body: formData
-                });
-            } else {
-                response = await fetch('/api/speaking/evaluate', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ part, topic, transcript })
-                });
-            }
-            const data = await response.json();
-
-            if (data.success) {
-                const evalData = data.evaluation;
-                if (overallBand) overallBand.textContent = evalData.overall_band.toFixed(1);
-                if (polishedText) polishedText.textContent = evalData.polished_transcript;
-
-
-                document.getElementById('fluencyContent').textContent = evalData.fluency_feedback;
-                document.getElementById('lexicalContent').textContent = evalData.lexical_feedback;
-                document.getElementById('grammarContent').textContent = evalData.grammar_feedback;
-                document.getElementById('pronunciationContent').textContent = evalData.pronunciation_feedback;
-
-                // Populate individual scores badges
-                if (document.getElementById('fluencyScore')) document.getElementById('fluencyScore').textContent = evalData.fluency_score.toFixed(1);
-                if (document.getElementById('lexicalScore')) document.getElementById('lexicalScore').textContent = evalData.lexical_score.toFixed(1);
-                if (document.getElementById('grammarScore')) document.getElementById('grammarScore').textContent = evalData.grammar_score.toFixed(1);
-                if (document.getElementById('pronunciationScore')) document.getElementById('pronunciationScore').textContent = evalData.pronunciation_score.toFixed(1);
-
-                // Populate Repetitive Words
-                const repContainer = document.getElementById('repetitiveWordsList');
-                if (repContainer) {
-                    repContainer.innerHTML = '';
-                    if (evalData.repetitive_words && evalData.repetitive_words.length > 0) {
-                        evalData.repetitive_words.forEach(word => {
-                            const tag = document.createElement('span');
-                            tag.className = 'word-tag';
-                            tag.textContent = word;
-                            repContainer.appendChild(tag);
-                        });
-                    } else {
-                        repContainer.innerHTML = '<span class="text-muted">No significant repetition detected. Great job!</span>';
-                        // Simple style for muted text if not in CSS yet
-                        repContainer.firstElementChild.style.color = 'var(--text-secondary)';
-                        repContainer.firstElementChild.style.fontStyle = 'italic';
-                    }
-                }
-
-                // Show what the browser transcribed. (An "Accuracy" gauge and
-                // per-word confidence percentages used to be drawn here from
-                // Math.random(); nothing measured them, so they were removed.)
-                renderActualTranscript(transcript);
-
-                if (speakingEvalArea) {
-                    console.log('Displaying results area with data:', evalData);
-                    speakingEvalArea.style.display = 'block';
-
-                    // Simple scroll
-                    setTimeout(() => {
-                        speakingEvalArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }, 100);
-                }
-                if (window.lucide) lucide.createIcons();
-            } else {
-                console.error('Server returned success: false', data);
-                alert('Analysis error: ' + (data.error || 'Unknown error occurred.'));
-            }
-
-        } catch (err) {
-            console.error('Speaking eval error:', err);
-            alert('Network or server error. Please try again.');
-        } finally {
-            checkSpeechBtn.disabled = false;
-            checkSpeechBtn.innerHTML = checkSpeechLabel;
-            if (speakingLoading) speakingLoading.style.display = 'none';
-        }
-    }
-
-
-    // Plain transcript from browser speech recognition. Hidden when there is
-    // none (an uploaded file is sent as audio only).
-    function renderActualTranscript(transcript) {
-        const div = document.getElementById('actualTranscript');
-        if (!div) return;
-        const text = (transcript || '').trim();
-        div.textContent = text;
-        const section = div.closest('.actual-transcript-section');
-        if (section) section.style.display = text ? '' : 'none';
-    }
-
-    window.speakText = function (gender) {
-        const text = document.getElementById('polishedTranscript').textContent;
-        if (!text) return;
-
-        const utterance = new SpeechSynthesisUtterance(text);
-        const voices = window.speechSynthesis.getVoices();
-
-        // Try to pick a voice based on gender
-        if (gender === 'male') {
-            utterance.voice = voices.find(v => v.name.includes('Male') || v.name.includes('David') || v.name.includes('Daniel')) || voices[0];
-        } else {
-            utterance.voice = voices.find(v => v.name.includes('Female') || v.name.includes('Zira') || v.name.includes('Google UK English Female')) || voices[0];
-        }
-
-        utterance.rate = 0.9;
-        window.speechSynthesis.speak(utterance);
-    };
 
     // Listening Score Calculation
     const listeningRawInput = document.getElementById('listening-raw');

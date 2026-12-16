@@ -39,23 +39,30 @@
         const writingCard = document.getElementById('lpWritingCard');
         if (writingCard) writingCard.href = hubHash;
 
-        markWritingDrafts();
+        markDrafts();
     }
 
-    // Writing hub tiles: "Continue your draft" when a task has a saved draft
-    // (saved by the test shell as "sm-test:writing:<task>", 7-day expiry)
-    function markWritingDrafts() {
-        document.querySelectorAll('[data-writing-draft]').forEach(tile => {
-            const link = tile.querySelector('.sm-link');
-            if (!link) return;
-            if (!link.dataset.label) link.dataset.label = link.textContent;
-            let draft = null;
-            try {
-                draft = JSON.parse(localStorage.getItem(`sm-test:writing:${tile.dataset.writingDraft}`) || 'null');
-            } catch (e) { /* private mode */ }
-            const fresh = draft && draft.v === 1 && Date.now() - (draft.savedAt || 0) < 7 * 24 * 60 * 60 * 1000
-                && String(draft.answer || '').trim();
-            link.textContent = fresh ? 'Continue your draft →' : link.dataset.label;
+    // Writing and Speaking hub tiles: "Continue your draft" when a task or
+    // part has a saved draft (saved by the test shell as
+    // "sm-test:writing:<task>" or "sm-test:speaking:<part>", 7-day expiry)
+    function markDrafts() {
+        const kinds = [
+            ['writingDraft', 'writing', 'answer'],
+            ['speakingDraft', 'speaking', 'transcript'],
+        ];
+        kinds.forEach(([attr, skill, field]) => {
+            document.querySelectorAll(`[data-${skill}-draft]`).forEach(tile => {
+                const link = tile.querySelector('.sm-link');
+                if (!link) return;
+                if (!link.dataset.label) link.dataset.label = link.textContent;
+                let draft = null;
+                try {
+                    draft = JSON.parse(localStorage.getItem(`sm-test:${skill}:${tile.dataset[attr]}`) || 'null');
+                } catch (e) { /* private mode */ }
+                const fresh = draft && draft.v === 1 && Date.now() - (draft.savedAt || 0) < 7 * 24 * 60 * 60 * 1000
+                    && String(draft[field] || '').trim();
+                link.textContent = fresh ? 'Continue your draft →' : link.dataset.label;
+            });
         });
     }
 

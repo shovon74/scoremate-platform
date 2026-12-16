@@ -36,9 +36,9 @@
 
                         <li class="sm-menu__divider" role="separator"></li>
                         <li class="sm-menu__group is-speaking">Speaking</li>
-                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#speaking_part1">Part 1</a></li>
-                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#speaking_part2">Part 2</a></li>
-                        <li><a role="menuitem" class="sm-menu__item" href="{{ index_url }}#speaking_part3">Part 3</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('test_pages.speaking_part', part=1) }}">Part 1</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('test_pages.speaking_part', part=2) }}">Part 2</a></li>
+                        <li><a role="menuitem" class="sm-menu__item" href="{{ url_for('test_pages.speaking_part', part=3) }}">Part 3</a></li>
 
                         <li class="sm-menu__divider" role="separator"></li>
                         <li class="sm-menu__group is-reading">Reading</li>

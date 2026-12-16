@@ -185,3 +185,31 @@ def test_writing_task2_page(app):  # noqa: F811
     assert 'aria-current="page">Task 2' in html
     conf = _writing_config(html)
     assert conf['task'] == 2 and conf['track'] is None and conf['min_words'] == 250
+
+
+def _speaking_config(html):
+    m = re.search(r'<script type="application/json" id="speakingPart">(.*?)</script>', html, re.S)
+    return json.loads(m.group(1))
+
+
+def test_speaking_part_pages_render_for_guests(app):  # noqa: F811
+    client = app.test_client()
+    for part, clock, label in ((1, '01:00', 'Question'), (2, '02:00', 'Cue card'), (3, '01:30', 'Question')):
+        resp = client.get(f'/test/speaking/part{part}')
+        assert resp.status_code == 200
+        html = resp.get_data(as_text=True)
+        assert 'id="testShell"' in html and 'is-speaking' in html and 'sm-header' not in html
+        assert f'id="tsTimer">{clock}<' in html and 'Get my band score' in html
+        assert f'aria-current="page">Part {part}' in html
+        assert 'id="spMic"' in html and 'id="spAudio"' in html and f'>{label}</label>' in html
+        conf = _speaking_config(html)
+        assert conf['part'] == part and conf['parts'] == [1, 2, 3]
+        assert '#speaking-hub' in html
+    assert client.get('/test/speaking/part4').status_code == 404
+
+
+def test_index_links_to_speaking_pages(app):  # noqa: F811
+    html = app.test_client().get('/').get_data(as_text=True)
+    assert 'id="speakingSection"' not in html and 'speaking.css' not in html
+    for part in (1, 2, 3):
+        assert f'href="/test/speaking/part{part}"' in html
