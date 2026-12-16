@@ -132,7 +132,6 @@
     box-shadow: 0 8px 24px rgba(15, 23, 42, .06);
 }
 .tl-card:focus-visible { outline: 2px solid var(--sm-primary); outline-offset: 2px; }
-.tl-card.is-progress { border-color: var(--skill); }
 
 .tl-card__head {
     display: flex;

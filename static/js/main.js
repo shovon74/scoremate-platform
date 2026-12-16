@@ -1,6 +1,6 @@
 // Global state for session protection
+// (The tests run on their own pages; only the generators set this.)
 window.sessionState = {
-    timerRunning: false,
     analysisInProgress: false
 };
 
@@ -17,12 +17,8 @@ window.showSection = function (sectionId, updateState = true) {
     }
 
     // Check if we should warn the user before leaving
-    if (sectionId === 'landing' && (window.sessionState.timerRunning || window.sessionState.analysisInProgress)) {
-        const message = window.sessionState.analysisInProgress
-            ? 'Your essay is currently being analyzed. Leaving now will interrupt the process. Are you sure?'
-            : 'Your timer is running. Leaving now will end your session. Are you sure?';
-
-        if (!confirm(message)) {
+    if (sectionId === 'landing' && window.sessionState.analysisInProgress) {
+        if (!confirm('Your answer is still being written. Leaving now will interrupt it. Are you sure?')) {
             return; // User cancelled, don't navigate
         }
     }
@@ -306,40 +302,18 @@ window.addEventListener('hashchange', () => {
     handleHashRoute(hash);
 });
 
-
-
-
 document.addEventListener('DOMContentLoaded', () => {
-    // Theme Toggle Logic
-    const themeToggle = document.getElementById('themeToggle');
-    const sunIcon = document.getElementById('sunIcon');
-    const moonIcon = document.getElementById('moonIcon');
-    const htmlElement = document.documentElement;
-
-    // Check for saved theme preference or default to light mode
-    const currentTheme = localStorage.getItem('sm-theme') || 'light';
-    htmlElement.setAttribute('data-theme', currentTheme);
-
-    if (themeToggle) {
-        themeToggle.addEventListener('click', () => {
-            const currentTheme = htmlElement.getAttribute('data-theme');
-            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-
-            htmlElement.setAttribute('data-theme', newTheme);
-            localStorage.setItem('sm-theme', newTheme);
-        });
-    }
+    // Saved theme preference (light by default)
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('sm-theme') || 'light');
 
     // Browser beforeunload protection
     window.addEventListener('beforeunload', (e) => {
-        if (window.sessionState.timerRunning || window.sessionState.analysisInProgress) {
+        if (window.sessionState.analysisInProgress) {
             e.preventDefault();
             e.returnValue = ''; // Required for Chrome
             return ''; // Required for some browsers
         }
     });
-
-    // Writing Task 1 and Task 2 have their own pages (templates/tests/writing.html)
 
     // --- Calculator Logic ---
 
@@ -391,14 +365,12 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('overall-result').textContent = rounded.toFixed(1);
     }
 
-    // Speaking Parts 1-3 have their own pages (templates/tests/speaking.html)
 
     // --- Essay Generator Logic ---
     const generatorForm = document.getElementById('generatorForm');
     const genTopic = document.getElementById('gen-topic');
     const genIdeas = document.getElementById('gen-ideas');
 
-    // const genParagraphs = document.getElementById('gen-paragraphs'); // Removed select
     const genSubmitBtn = document.getElementById('genSubmitBtn');
     const genLoading = document.getElementById('gen-loading');
     const genResultArea = document.getElementById('gen-resultArea');

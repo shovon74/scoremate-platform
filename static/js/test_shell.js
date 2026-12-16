@@ -62,7 +62,21 @@
         clear(key) {
             try { localStorage.removeItem(key); } catch (e) { /* private mode */ }
         },
+        // Drop expired drafts and keys left by the old pages: the old
+        // Listening player ("sm-listening:<slug>:<mode>") and the old
+        // theme switch ("theme"). Runs once per page load.
+        sweep() {
+            try {
+                const keys = [];
+                for (let i = 0; i < localStorage.length; i++) keys.push(localStorage.key(i));
+                keys.forEach(k => {
+                    if (k === 'theme' || k.startsWith('sm-listening:')) localStorage.removeItem(k);
+                    else if (k.startsWith('sm-test:')) this.load(k); // load() removes an expired draft
+                });
+            } catch (e) { /* private mode */ }
+        },
     };
+    Drafts.sweep();
 
     const $ = id => document.getElementById(id);
 

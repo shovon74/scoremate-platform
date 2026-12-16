@@ -8,6 +8,18 @@
      returning to the landing first if another section is open.
    ═══════════════════════════════════════════════════════════ */
 (function () {
+    // Remove keys left by the old pages: the old Listening player
+    // ("sm-listening:<slug>:<mode>") and the old theme switch ("theme").
+    // The test pages do the same (TestShell.Drafts.sweep).
+    try {
+        const old = [];
+        for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (k === 'theme' || k.startsWith('sm-listening:')) old.push(k);
+        }
+        old.forEach(k => localStorage.removeItem(k));
+    } catch (e) { /* private mode */ }
+
     const KEY = 'sm-track';
     const TRACKS = ['academic', 'general'];
 
