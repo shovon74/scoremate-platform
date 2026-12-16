@@ -17,7 +17,7 @@
    shell.setAnswered(n, b) navigator state for question n
    shell.save() / shell.saveSoon() / shell.clearDraft()
    shell.dialog({ title, body, actions: [{ label, value, kind }], dismissible })
-   shell.confirmSubmit()   answered / unanswered / marked summary → true | false
+   shell.confirmSubmit({ noun, note })  answered / unanswered / marked summary → true | false
    shell.showResults(map)  review mode: navigator shows right and wrong answers
 
    Inputs in the right pane name their question with data-qnum="N" (or
@@ -460,7 +460,7 @@
             if (this._dialogDone) this._dialogDone(null);
         }
 
-        async confirmSubmit({ noun = 'test' } = {}) {
+        async confirmSubmit({ noun = 'test', note = '' } = {}) {
             const c = this.counts();
             const list = (label, nums) => nums.length
                 ? `<p class="ts-summary__list"><span>${label}:</span> ${nums.join(', ')}</p>` : '';
@@ -472,7 +472,8 @@
                 </ul>
                 ${list('Unanswered', c.unanswered)}
                 ${list('Marked for review', c.marked)}
-                <p>You can't change your answers after you submit.</p>`;
+                <p>You can't change your answers after you submit.</p>
+                ${note ? `<p>${esc(note)}</p>` : ''}`;
             const v = await this.dialog({
                 title: `Submit your ${noun}?`,
                 body,

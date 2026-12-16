@@ -397,8 +397,7 @@
                     test = esc(r.title);
                     if (r.score != null && r.total) score += ` <span>(${r.score}/${r.total})</span>`;
                     if (r.slug) {
-                        const route = r.skill === 'reading' ? 'reading-test' : 'listening-test';
-                        action = `<a href="${INDEX}#${route}/${encodeURIComponent(r.slug)}">Retake</a>`;
+                        action = `<a href="/test/${r.skill === 'reading' ? 'reading' : 'listening'}/${encodeURIComponent(r.slug)}">Retake</a>`;
                     }
                 }
                 return `<tr>

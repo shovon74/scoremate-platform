@@ -69,6 +69,8 @@
         </div>
     </header>
 
+    {% block before_main %}{% endblock %}
+
     <div class="ts-main" id="tsMain">
         <section class="ts-pane ts-pane--left" id="tsLeft" tabindex="-1" aria-label="{% block left_label %}Passage{% endblock %}">
             {% block left %}{% endblock %}

@@ -8,7 +8,6 @@
     <!-- CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/navbar.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/listening.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/writing.css') }}">
@@ -21,9 +20,6 @@
     <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/test_lists.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/writing.js') }}" defer></script>
-    <script src="{{ url_for('static', filename='js/listening_audio.js') }}" defer></script>
-    <script src="{{ url_for('static', filename='js/listening_session.js') }}" defer></script>
-    <script src="{{ url_for('static', filename='js/listening_renderer.js') }}" defer></script>
 </head>
 
 <body>
@@ -1007,98 +1003,6 @@
         </section>
 
     </div><!-- /.container -->
-
-    <!-- ══════════════════════════════════════════════════
-         LISTENING TEST — Full-screen section (outside .container)
-         Activated by showSection('listening_test', slug)
-    ══════════════════════════════════════════════════ -->
-    <section id="listeningTestSection">
-
-      <!-- Header: Exit + Title + Timer only (no submit here) -->
-      <header class="lt-header">
-        <div class="lt-header-left">
-          <button class="lt-exit-btn" onclick="exitListeningTest()">
-            &#8592; Exit Test
-          </button>
-          <span class="lt-test-title" id="lt-test-title">Listening Test</span>
-        </div>
-        <div class="lt-header-right">
-          <div class="lt-timer-wrap">
-            <div class="lt-timer" id="lt-timer">30:00</div>
-            <span class="lt-timer-label">Time Remaining</span>
-          </div>
-        </div>
-      </header>
-
-      <!-- Main: full-width scrollable questions panel -->
-      <div class="lt-questions-panel" id="lt-questions-panel">
-        <!-- Populated by listening_renderer.js (audio bar + groups) -->
-      </div>
-
-      <!-- Bottom Nav: Part tabs + answer palette + submit (mirrors reading) -->
-      <nav class="lt-bottom-nav">
-
-        <!-- Part tabs row -->
-        <div class="lt-bottom-part-tabs" id="lt-part-bar">
-          <!-- Populated by listening_renderer.js -->
-        </div>
-
-        <!-- Progress + palette bubbles -->
-        <div class="lt-bottom-palette-row">
-          <div class="lt-progress-bar-wrap">
-            <div class="lt-progress-bar" id="lt-progress-bar" style="width:0%"></div>
-          </div>
-          <span class="lt-progress-label" id="lt-progress-label">0 / 0 answered</span>
-          <div class="lt-palette" id="lt-palette">
-            <!-- Populated by listening_renderer.js -->
-          </div>
-        </div>
-
-        <!-- Submit -->
-        <button class="lt-submit-btn" id="lt-submit-btn" onclick="submitListeningTest()">
-          Submit Test
-        </button>
-
-      </nav>
-
-    </section><!-- /#listeningTestSection -->
-
-
-    <!-- Score modal (lives outside section so it overlays everything) -->
-    <div class="lt-score-overlay" id="lt-score-overlay">
-      <div class="lt-score-card">
-        <h2 class="lt-score-title">🎉 Test Complete!</h2>
-
-        <!-- Ring score -->
-        <div class="lt-score-ring">
-          <div class="lt-score-inner">
-            <span class="lt-score-num">0</span>
-            <span class="lt-score-denom">/ 40</span>
-          </div>
-        </div>
-
-        <!-- Band + % chips -->
-        <div class="lt-band-row">
-          <div class="lt-band-chip">
-            <span class="val lt-band-val">0.0</span>
-            <span class="lbl">Band Score</span>
-          </div>
-          <div class="lt-band-chip">
-            <span class="val lt-pct-val">0%</span>
-            <span class="lbl">Score %</span>
-          </div>
-          <div class="lt-band-chip">
-            <span class="val lt-time-val">0m 0s</span>
-            <span class="lbl">Time Taken</span>
-          </div>
-        </div>
-
-        <div class="lt-score-actions">
-          <button class="lt-btn-exit" onclick="exitListeningTest()">Exit</button>
-          <button class="lt-btn-review" onclick="reviewListeningAnswers()">Review Answers</button>
-        </div>
-      </div>
-    </div>
 
     <script>
         // Initialize Lucide icons

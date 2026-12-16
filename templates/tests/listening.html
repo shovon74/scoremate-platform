@@ -1,0 +1,33 @@
+{#- Listening test page (T-Listening.dc.html). Route: /test/listening/<slug>.
+    The student first picks Practice or Mock on this page (Mock audio needs
+    that click to start playing). The player, questions, review and drafts
+    are drawn by static/js/listening_test.js from the test JSON below
+    (answers and the marked transcript stripped on the server). -#}
+{% extends 'test_shell.html' %}
+
+{% block primary %}
+<button type="button" class="ts-primary" id="tsPrimary">Submit test</button>
+{% endblock %}
+
+{% block before_main %}
+<section class="lt-start" id="ltStart" aria-labelledby="ltStartTitle">
+    <p class="ts-loading">Loading…</p>
+</section>
+{% endblock %}
+
+{% block left_label %}Recording{% endblock %}
+
+{% block left %}
+<div class="lt-left" id="ltLeft"></div>
+{% endblock %}
+
+{% block right %}
+<div class="ts-questions" id="ltQuestions"></div>
+{% endblock %}
+
+{% block scripts %}
+<script type="application/json" id="listeningTestData">{{ test | tojson }}</script>
+<script type="application/json" id="listeningParts">{{ parts | tojson }}</script>
+<script src="{{ url_for('static', filename='js/listening_audio.js') }}"></script>
+<script src="{{ url_for('static', filename='js/listening_test.js') }}"></script>
+{% endblock %}

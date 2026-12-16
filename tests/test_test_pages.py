@@ -80,3 +80,74 @@ def test_unknown_or_unpublished_test_is_404(app, student):  # noqa: F811
     _login(client, student)
     assert client.get('/test/reading/c18-t2').status_code == 404
     assert client.get('/test/reading/nope').status_code == 404
+
+
+LISTENING_JSON = {'parts': [
+    {'part_number': 1, 'audio_url': '/static/audio/p1.mp3', 'audio_duration': 300,
+     'source_audio_url': 'https://example.test/source.mp3',
+     'transcript': 'WOMAN: Bring a {{towel}}[[1]].',
+     'transcript_segments': [{'speaker': 'WOMAN', 'text': 'Bring a towel.', 'start': 1.0,
+                              'end': 2.0, 'q_refs': [1]}],
+     'question_groups': [{'type': 'note_completion', 'context_html': '<p>Bring a [[1]]</p>',
+                          'questions': [{'number': 1, 'answer': 'towel', 'answer_location': 'towel',
+                                         'acceptable_answers': ['towels'], 'explanation': 'secret-2'}]}]},
+    {'part_number': 2, 'audio_url': '/static/audio/p2.mp3', 'audio_duration': 300,
+     'question_groups': [{'type': 'mcq_multiple', 'limit': 2, 'questions': [
+         {'number': 2, 'numbers': [2, 3], 'text': 'Which TWO?', 'answer': ['B', 'D'],
+          'options': [{'letter': x, 'text': x.lower()} for x in 'ABCDE']}]}]},
+]}
+
+
+def _seed_listening(app, published=True):
+    from models import db
+    from models.listening import ListeningTest
+    with app.app_context():
+        db.session.add(ListeningTest(
+            title='Cambridge IELTS 21 Academic Listening Test 1', slug='c21-l1',
+            category='academic', source_book='Cambridge IELTS 21',
+            test_json=LISTENING_JSON, is_published=published, time_limit=30, has_transcript=True))
+        db.session.commit()
+
+
+def test_listening_page_needs_login(app, student):  # noqa: F811
+    _seed_listening(app)
+    resp = app.test_client().get('/test/listening/c21-l1')
+    assert resp.status_code == 302
+    assert '/auth/login' in resp.headers['Location']
+
+
+def test_listening_page_renders_shell_without_answers(app, student):  # noqa: F811
+    _seed_listening(app)
+    client = app.test_client()
+    _login(client, student)
+    resp = client.get('/test/listening/c21-l1')
+    assert resp.status_code == 200
+    html = resp.get_data(as_text=True)
+
+    assert 'id="testShell"' in html and 'is-listening' in html
+    assert html.count('class="ts-tab"') == 2 and 'Part 2' in html
+    assert 'id="tsTimer">30:00<' in html
+    assert 'id="ltStart"' in html and 'listening_test.js' in html
+    assert 'Cambridge 21 · Academic Test 1' in html
+
+    data = json.loads(re.search(r'id="listeningTestData">(.*?)</script>', html, re.S).group(1))
+    assert data['slug'] == 'c21-l1' and data['has_transcript'] is True
+    blob = json.dumps(data)
+    for secret in ('"answer"', 'acceptable_answers', 'explanation', 'secret-2', 'answer_location',
+                   'q_refs', '{{towel}}', 'source_audio_url'):
+        assert secret not in blob, secret
+    # The Audioscript text and timing stay for Practice mode
+    assert 'Bring a towel.' in blob
+
+    # Choose TWO covers two navigator numbers
+    parts = json.loads(re.search(r'id="listeningParts">(.*?)</script>', html, re.S).group(1))
+    assert parts == [{'key': 1, 'label': 'Part 1', 'questions': [1]},
+                     {'key': 2, 'label': 'Part 2', 'questions': [2, 3]}]
+
+
+def test_unknown_or_unpublished_listening_test_is_404(app, student):  # noqa: F811
+    _seed_listening(app, published=False)
+    client = app.test_client()
+    _login(client, student)
+    assert client.get('/test/listening/c21-l1').status_code == 404
+    assert client.get('/test/listening/nope').status_code == 404

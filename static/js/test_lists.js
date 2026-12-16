@@ -7,8 +7,8 @@
    - Tests grouped by book, newest book first.
    - Each card shows the student's real state:
        done        latest band and score from /api/<skill>/tests ("mine")
-       in progress drafts saved in this browser: Reading by the test shell
-                   ("sm-test:reading:<slug>"), Listening by LTSession
+       in progress drafts saved in this browser by the test shell:
+                   "sm-test:reading:<slug>", "sm-test:listening:<slug>:<mode>"
        not started neither of the above
    - Book and status filters, and a "Continue where you left off" banner
      for the newest draft.
@@ -34,8 +34,9 @@
                    book: 'lhBook', status: 'lhStatus', cont: 'lhContinue' },
             noun: 'listening',
             minutes: 30,
-            drafts: true,
-            start: slug => window.startListeningTest(slug),
+            draftKey: slug => `sm-test:listening:${slug}`, // plus ":practice" / ":mock"
+            draftModes: ['practice', 'mock'],
+            start: slug => { window.location.href = `/test/listening/${encodeURIComponent(slug)}`; },
         },
     };
 
@@ -81,25 +82,18 @@
         }
     }
 
-    // Newest unexpired draft for a test: Reading (test shell) or Listening (either mode)
+    // Newest unexpired draft for a test (Listening: either mode)
     function draftFor(conf, test) {
-        if (conf.draftKey) {
-            const d = shellDraft(conf.draftKey(test.slug));
-            if (!d) return null;
-            d.answered = Object.values(d.answers || {}).filter(v =>
-                Array.isArray(v) ? v.length : String(v == null ? '' : v).trim() !== '').length;
-            return d;
-        }
-        if (!conf.drafts || !window.LTSession) return null;
+        const base = conf.draftKey(test.slug);
         let best = null;
-        ['practice', 'mock'].forEach(mode => {
-            const d = window.LTSession.load(test.slug, mode);
+        (conf.draftModes || [null]).forEach(mode => {
+            const d = shellDraft(mode ? `${base}:${mode}` : base);
             if (d && (!best || (d.savedAt || 0) > (best.savedAt || 0))) best = { ...d, mode };
         });
         if (!best) return null;
-        const answers = best.answers || {};
-        best.answered = Object.values(answers).filter(v =>
-            Array.isArray(v) ? v.length : !!v).length; // same count as the player's resume screen
+        // Choose TWO answers are one array: each letter is one answer
+        best.answered = Object.values(best.answers || {}).reduce((n, v) =>
+            n + (Array.isArray(v) ? v.length : (String(v == null ? '' : v).trim() !== '' ? 1 : 0)), 0);
         return best;
     }
 

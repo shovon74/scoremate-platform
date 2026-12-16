@@ -4,7 +4,7 @@
 
    Sections: tokens · frame · top bar · panes and divider · bottom bar
    and navigator · dialog · passage · question groups · question types ·
-   review mode · small screens.
+   review mode · listening · small screens.
    Skill colour comes from .is-<skill> in theme.css (--skill, --skill-tint).
    ═══════════════════════════════════════════════════════════ */
 
@@ -151,6 +151,11 @@
 /* Quiet amber state for the last minutes */
 .ts-timer.is-low { background: #FFFBEB; border-color: #FCD34D; color: #92400E; }
 .ts-timer.is-low .ts-timer__time { color: #92400E; }
+/* Practice overtime: the clock runs past zero */
+.ts-timer.is-over { background: #FFF7ED; border-color: #FDBA74; color: #9A3412; }
+.ts-timer.is-over .ts-timer__time { color: #9A3412; }
+.ts-timer__label { font-size: 13px; font-weight: 600; white-space: nowrap; }
+.ts-timer__label:empty { display: none; }
 /* Review mode: the band replaces the timer */
 .ts-timer.is-band { font-size: 14px; background: var(--sm-success-tint, #DCFCE7); border-color: transparent; color: var(--sm-success-ink, #166534); }
 .ts-timer.is-band b { font-family: var(--ts-num); font-size: 18px; }
@@ -528,6 +533,7 @@ mark.ts-hl {
 .flowchart-container h4 { margin: 0 0 4px; font-weight: 700; line-height: 1.6; }
 .table-completion-wrapper h4,
 .flowchart-container h4 { font-size: 16px; }
+.table-completion-wrapper h4 { text-align: center; margin-bottom: 10px; }
 .completion-context-box ul, .completion-context-box ol { margin: 0; padding-left: 22px; }
 .blank-wrap { display: inline-flex; align-items: center; margin: 0 4px; vertical-align: middle; line-height: 1; }
 .blank-num { display: none; } /* the question number is the input's placeholder */
@@ -538,6 +544,7 @@ mark.ts-hl {
 .table-completion-wrapper td { border: 1px solid var(--ts-border-strong); padding: 10px 12px; text-align: left; vertical-align: middle; }
 .table-completion-wrapper th { font-weight: 700; }
 .table-completion-wrapper td ul { margin: 0; padding-left: 18px; }
+.table-completion-wrapper .completion-input { width: 110px; }
 
 .flowchart-container { display: flex; flex-direction: column; align-items: center; }
 .flowchart-box {
@@ -761,6 +768,138 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
 .rs-explain-body { display: none; width: 100%; font-size: 14px; line-height: 1.6; color: var(--ts-text); background: var(--ts-pane); border-radius: 10px; padding: 10px 12px; }
 .rs-explain-body.open { display: block; }
 
+/* Choose TWO review: two number bubbles in one card */
+.rs-review-q-nums { display: inline-flex; gap: 4px; }
+
+/* ── Listening ──────────────────────────────────────────────
+   Start screen (Practice or Mock), the audio player, the
+   Audioscript. Questions use the Reading classes above. */
+.lt-start {
+    flex: 1;
+    overflow-y: auto;
+    padding: 48px 24px;
+    box-sizing: border-box;
+    background: var(--ts-pane);
+}
+.lt-start[hidden] { display: none; }
+/* Until a mode is chosen only the top bar and the start screen show */
+.ts:has(.lt-start:not([hidden])) :is(.ts-main, .ts-bottom, .ts-tabs, .ts-timer, .ts-primary) { display: none; }
+.lt-start__inner { max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.lt-start__title { margin: 0; font-family: 'Space Grotesk', var(--ts-ui); font-size: 28px; font-weight: 700; color: var(--ts-ink); }
+.lt-start__meta { margin: 0 0 12px; font-size: 15px; color: var(--ts-muted); }
+.lt-start__modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.lt-mode {
+    background: #FFFFFF;
+    border: 1px solid var(--ts-border);
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.lt-mode__title { margin: 0; font-size: 20px; font-weight: 700; color: var(--ts-ink); }
+.lt-mode__list { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.6; color: var(--ts-text); flex: 1; }
+.lt-mode__list li { margin-bottom: 4px; }
+.lt-mode__saved {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: var(--ts-answered-fill);
+    color: var(--ts-primary-ink);
+    font-size: 14px;
+}
+.lt-mode__actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.lt-start__foot { margin: 8px 0 0; font-size: 14px; color: var(--ts-muted); }
+
+.lt-left { max-width: 680px; display: flex; flex-direction: column; gap: 20px; }
+
+/* Player: one rounded bar, tools underneath */
+.lt-player { display: flex; flex-direction: column; gap: 10px; }
+.lt-player__bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 56px;
+    padding: 8px 16px 8px 8px;
+    box-sizing: border-box;
+    border-radius: 999px;
+    background: var(--ts-track);
+}
+.lt-player.is-mock .lt-player__bar { padding-left: 18px; }
+.lt-player__play {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--ts-primary);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+.lt-player__play:hover { background: var(--ts-primary-ink); }
+.lt-player__time {
+    flex: none;
+    min-width: 86px;
+    font-family: var(--ts-num);
+    font-size: 14px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ts-ink);
+}
+.lt-player__seek { flex: 1; min-width: 60px; accent-color: var(--ts-primary); }
+.lt-player__vol { flex: none; display: flex; align-items: center; gap: 6px; color: var(--ts-text); }
+.lt-player__vol input { width: 72px; accent-color: var(--ts-primary); }
+.lt-player__tools { display: flex; gap: 8px; flex-wrap: wrap; }
+.lt-chip {
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--ts-border-strong);
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: var(--ts-ink);
+    font-size: 14px;
+    font-weight: 500;
+}
+.lt-chip:hover { border-color: #94A3B8; }
+.lt-player__msg { margin: 0; font-size: 14px; color: #9A3412; }
+.lt-player__msg:empty { display: none; }
+.lt-player__note { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ts-text); }
+
+/* Mock: read-only progress */
+.lt-player__live { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ts-border-input); }
+.lt-player__live.is-on { background: #16A34A; box-shadow: 0 0 0 4px rgba(22, 163, 74, .15); }
+.lt-player__state { flex: none; font-size: 14px; font-weight: 600; color: var(--ts-ink); white-space: nowrap; }
+.lt-player__track { flex: 1; min-width: 60px; height: 6px; border-radius: 999px; background: #E2E8F0; overflow: hidden; }
+.lt-player__fill { display: block; height: 100%; width: 0; background: var(--ts-primary); transition: width .4s linear; }
+
+/* Audioscript */
+.lt-script { border-top: 1px solid var(--ts-border); padding-top: 8px; }
+.lt-script__head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 0;
+    background: none;
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ts-ink);
+}
+.lt-script__chev { transition: transform .2s; }
+.lt-script__head[aria-expanded="true"] .lt-script__chev { transform: rotate(180deg); }
+.lt-script__label { margin: 4px 0 12px; font-size: 16px; font-weight: 700; }
+.lt-script__body { font-size: 16px; line-height: 1.7; color: var(--ts-ink); }
+.lt-script__body p { margin: 0 0 14px; }
+.lt-script__title { margin: 0 0 14px; font-size: 18px; font-weight: 700; text-align: center; }
+.lt-script__none { color: var(--ts-muted); font-size: 15px; }
+.lt-seg { cursor: pointer; border-radius: 3px; }
+.lt-seg:hover { background: var(--ts-track); }
+.lt-seg.is-active { background: var(--ts-answered-fill); box-shadow: 0 0 0 2px var(--ts-answered-fill); }
+
 /* ── Small screens: stack the panes ─────────────────────── */
 @media (max-width: 900px) {
     .ts { height: auto; min-height: 100vh; }
@@ -774,6 +913,8 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
     .ts-tabs { order: 3; width: 100%; overflow-x: auto; }
     .ts-tab { flex: 1; }
     .passage-label, .passage-title { font-size: 22px; }
+    .lt-start { padding: 28px 16px; }
+    .lt-start__modes { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 560px) {
@@ -784,4 +925,6 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
     .ts-nav__qs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
     .ts-q { flex: none; }
     .ts-summary { grid-template-columns: 1fr; }
+    .lt-player__vol input { display: none; }
+    .lt-player__time { min-width: 0; }
 }

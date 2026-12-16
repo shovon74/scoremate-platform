@@ -38,7 +38,6 @@ window.showSection = function (sectionId, updateState = true) {
     const speakingHubSection = document.getElementById('speakingHubSection');
     const task2GeneratorSection = document.getElementById('task2GeneratorSection');
     const task1GeneratorSection = document.getElementById('task1GeneratorSection');
-    const listeningTestSection = document.getElementById('listeningTestSection');
 
 
     // Hide all sections first
@@ -55,11 +54,6 @@ window.showSection = function (sectionId, updateState = true) {
     if (listeningSection) listeningSection.style.display = 'none';
     const readingHubSection = document.getElementById('readingHubSection');
     if (readingHubSection) readingHubSection.style.display = 'none';
-    // Listening test: hide section AND stop its background timer
-    if (listeningTestSection) listeningTestSection.classList.remove('lt-active');
-    if (sectionId !== 'listening_test' && window._cleanupListeningTest) {
-        window._cleanupListeningTest();
-    }
 
 
     // Show requested section
@@ -290,8 +284,8 @@ window.showSection = function (sectionId, updateState = true) {
         if (lSection) {
             lSection.style.display = 'block';
             window.scrollTo({ top: 0, behavior: 'smooth' });
-            // Load tests list
-            if (window.loadListeningTests) window.loadListeningTests();
+            // Load tests list (static/js/test_lists.js)
+            if (window.smTestLists) window.smTestLists.load('listening');
         }
         if (updateState) {
             try {
@@ -302,19 +296,9 @@ window.showSection = function (sectionId, updateState = true) {
             }
         }
     } else if (sectionId === 'listening_test') {
-        // ── Listening Test Player ────────────────────────────────
+        // The Listening test has its own page (templates/tests/listening.html)
         const slug = arguments[2] || null;
-        const ltSection = document.getElementById('listeningTestSection');
-        if (ltSection) ltSection.classList.add('lt-active');
-        if (updateState) {
-            try {
-                history.pushState({ section: 'listening_test', slug }, '', slug ? `#listening-test/${slug}` : '#listening-test');
-            } catch (e) {
-                console.warn('History pushState failed:', e);
-            }
-        }
-        // Boot the listening renderer
-        if (window.initListeningTest && slug) window.initListeningTest(slug);
+        if (slug) window.location.href = `/test/listening/${encodeURIComponent(slug)}`;
 
     } else if (sectionId === 'task2_generator') {
         const task2GeneratorSection = document.getElementById('task2GeneratorSection');
@@ -388,8 +372,13 @@ function handleHashRoute(hash) {
         }
         showSection('reading_hub', false);
     } else if (hash.startsWith('listening-test/')) {
+        // Old link: the Listening test now has its own page
         const slug = hash.split('/')[1];
-        showSection('listening_test', false, slug);
+        if (slug) {
+            window.location.replace(`/test/listening/${encodeURIComponent(slug)}`);
+            return;
+        }
+        showSection('listening', false);
     } else if (hash === 'task2') {
         showSection('task2', false);
     } else if (hash === 'calculators') {
