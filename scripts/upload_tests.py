@@ -1,29 +1,35 @@
 """
-2_upload.py — Upload Scraped Tests to ScoreMate
-================================================
-For each scraped JSON in output/scraped/:
+upload_tests.py — Upload built tests to ScoreMate
+=================================================
+Shared by every scraper: it only reads built JSON files, so it does not care
+where a test came from. Formerly scripts/engnovate_scraper/2_upload.py.
+
+  --module reading    scripts/engnovate_scraper/output/scraped/      (Engnovate + Jumpinto reading)
+  --module listening  scripts/jumpinto_scraper/output/scraped_listening/
+  --module writing    scripts/jumpinto_scraper/output/scraped_writing/
+
+For each JSON file:
   1. Login to ScoreMate
   2. Upload LOCAL: images via /admin/reading/upload-image
   3. Create or update the test via the Admin API
   4. Publish the test
 
 Usage:
-    cd /Users/shib.bose/Desktop/ScoreMate
-    source venv/bin/activate
-    python scripts/engnovate_scraper/2_upload.py
+    (from the repo root, with the ScoreMate server running)
+    python scripts/upload_tests.py
 
     # Dry-run (no writes):
-    python scripts/engnovate_scraper/2_upload.py --dry-run
+    python scripts/upload_tests.py --dry-run
 
     # Single test:
-    python scripts/engnovate_scraper/2_upload.py --slug cambridge-ielts-20-academic-reading-test-4
+    python scripts/upload_tests.py --slug cambridge-ielts-20-academic-reading-test-4
 
     # Listening tests (from scripts/jumpinto_scraper/output/scraped_listening/):
-    python scripts/engnovate_scraper/2_upload.py --module listening
+    python scripts/upload_tests.py --module listening
 
     # Writing tests (from scripts/jumpinto_scraper/output/scraped_writing/; chart
     # images from output/images/, fetched by 7_scrape_writing.py):
-    python scripts/engnovate_scraper/2_upload.py --module writing
+    python scripts/upload_tests.py --module writing
 """
 import argparse
 import json
@@ -35,17 +41,18 @@ from pathlib import Path
 warnings.filterwarnings("ignore")   # suppress LibreSSL urllib3 warning
 
 # ── Paths & config ────────────────────────────────────────────────────────
-BASE_DIR    = Path(__file__).parent
-SCRAPED_DIR = BASE_DIR / "output" / "scraped"
-LOG_FILE    = BASE_DIR / "output" / "upload_log.json"
+SCRIPTS_DIR = Path(__file__).parent
+ENGNOVATE   = SCRIPTS_DIR / "engnovate_scraper" / "output"
+JUMPINTO    = SCRIPTS_DIR / "jumpinto_scraper" / "output"
+SCRAPED_DIR = ENGNOVATE / "scraped"
+LOG_FILE    = ENGNOVATE / "upload_log.json"
 MODULE      = "reading"   # "reading" | "listening" | "writing"; set by --module
 
 MODULE_PATHS = {
-    "reading":   (BASE_DIR / "output" / "scraped", BASE_DIR / "output" / "upload_log.json"),
-    "listening": (BASE_DIR.parent / "jumpinto_scraper" / "output" / "scraped_listening",
-                  BASE_DIR / "output" / "upload_log_listening.json"),
-    "writing":   (BASE_DIR.parent / "jumpinto_scraper" / "output" / "scraped_writing",
-                  BASE_DIR / "output" / "upload_log_writing.json"),
+    # (built tests, upload log). The logs stay where they were before the move.
+    "reading":   (ENGNOVATE / "scraped", ENGNOVATE / "upload_log.json"),
+    "listening": (JUMPINTO / "scraped_listening", ENGNOVATE / "upload_log_listening.json"),
+    "writing":   (JUMPINTO / "scraped_writing", ENGNOVATE / "upload_log_writing.json"),
 }
 
 SCOREMATE_URL  = "http://127.0.0.1:5000"
@@ -324,7 +331,7 @@ def main():
     SCRAPED_DIR, LOG_FILE = MODULE_PATHS[MODULE]
 
     if not SCRAPED_DIR.exists():
-        print(f"❌  {SCRAPED_DIR} not found. Run 1_scrape.py first.")
+        print(f"❌  {SCRAPED_DIR} not found. Run the scraper for this module first.")
         sys.exit(1)
 
     # Collect files

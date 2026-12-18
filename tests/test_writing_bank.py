@@ -29,7 +29,7 @@ def admin(app):  # noqa: F811
 
 
 def _payload(book=21, test=1, published=True):
-    """The upload payload 2_upload.py builds from a scraped file."""
+    """The upload payload upload_tests.py builds from a scraped file."""
     d = json.loads((SCRAPED / f'cambridge-ielts-{book}-academic-writing-test-{test}.json').read_text(encoding='utf-8'))
     tasks = copy.deepcopy(d['tasks'])
     for t in tasks:

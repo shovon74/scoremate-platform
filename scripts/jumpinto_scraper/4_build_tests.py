@@ -466,7 +466,7 @@ def main():
     print(f"  {SCRAPED_DIR}")
     print(f"\nUpload step:")
     print(f"  cp {SCRAPED_DIR}/*.json scripts/engnovate_scraper/output/scraped/")
-    print(f"  python scripts/engnovate_scraper/2_upload.py")
+    print(f"  python scripts/upload_tests.py")
     print(f"{'='*55}\n")
 
 

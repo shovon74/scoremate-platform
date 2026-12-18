@@ -18,7 +18,7 @@ for %%b in (%BOOKS%) do (
 
 for %%b in (%BOOKS%) do (
     for %%t in (1 2 3 4) do (
-        .venv\Scripts\python scripts\engnovate_scraper\2_upload.py --slug cambridge-ielts-%%b-academic-reading-test-%%t
+        .venv\Scripts\python scripts\upload_tests.py --slug cambridge-ielts-%%b-academic-reading-test-%%t
     )
 )
 

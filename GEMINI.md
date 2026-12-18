@@ -109,10 +109,10 @@ ScoreMate/
 │
 ├── scripts/
 │   ├── manage_roles.py             # CLI: promote users to admin/superadmin
+│   ├── upload_tests.py             # Uploads built tests (reading, listening, writing) to the admin API
 │   └── engnovate_scraper/          # Automated Reading test ingestion pipeline
 │       ├── 0_list_tests.py         # Discovers test URLs → output/test_list.json
 │       ├── 1_scrape.py             # Playwright scraper → output/scraped/<slug>.json
-│       ├── 2_upload.py             # Uploads scraped JSONs to /admin/reading/save
 │       ├── dom_map.py              # DOM parsing helpers used by 1_scrape.py
 │       ├── test_submit.py          # Validation / testing helper
 │       └── output/
@@ -555,7 +555,7 @@ listening_data = [{
 
 ## Known Gotchas — Read Before Making Changes
 
-1. **`scoremate.db` not in git** — run `python app.py` once before any features work (tables auto-created). On a new machine re-populate with `python scripts/engnovate_scraper/2_upload.py` — all 7 scraped test JSONs are in `scripts/engnovate_scraper/output/scraped/` in the repo.
+1. **`scoremate.db` not in git** — run `python app.py` once before any features work (tables auto-created). On a new machine re-populate with `python scripts/upload_tests.py` — all 7 scraped test JSONs are in `scripts/engnovate_scraper/output/scraped/` in the repo.
 2. **Reading image uploads** → `static/images/reading_uploads/` | **Listening diagram uploads** → `static/images/listening/` | **Audio uploads** → `static/audio/listening_uploads/` — all created automatically on first upload
 3. **`test_json` is a JSON column** in SQLite — Flask-SQLAlchemy handles serialization; treat it as a Python dict in backend code
 4. **Band score mapping** lives in both `reading_api.py` and `listening_api.py` — same IELTS raw→band table (0–40 → 0–9)
@@ -573,7 +573,7 @@ listening_data = [{
 16. **Engnovate scraper** (`scripts/engnovate_scraper/`) uses Playwright (headless=False) to avoid bot detection. Remembered question-type mappings are stored in `output/user_rules.json` across sessions.
 17. **Jumpinto scraper** (`scripts/jumpinto_scraper/`) — jumpinto.com ALSO requires headless=False (Cloudflare). All API responses for Cambridge IELTS 19 are pre-captured in `output/api_responses/`. Run `4_build_tests.py` to rebuild JSONs; official answer keys are hardcoded in `OFFICIAL_ANSWERS` dict.
 18. **Student reading API response** is nested: `response.test.data.parts[...]` — the parts array is under `test.data`, NOT directly under `test`.
-19. **`2_upload.py` credentials** — hardcoded `http://127.0.0.1:5000` and `test_admin@example.com` / `password123`. Edit the constants at the top of the file if needed.
+19. **`upload_tests.py` credentials** — hardcoded `http://127.0.0.1:5000` and `test_admin@example.com` / `password123`. Edit the constants at the top of the file if needed.
 20. **macOS port conflict** — AirPlay Receiver uses port 5000 by default. If Flask fails to start: System Settings → General → AirDrop & Handoff → disable AirPlay Receiver, OR run `flask run --port=5001`.
 
 ---

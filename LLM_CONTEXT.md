@@ -110,10 +110,10 @@ ScoreMate/
 │
 ├── scripts/
 │   ├── manage_roles.py             # CLI role promotion
+│   ├── upload_tests.py             # Uploads built tests (reading, listening, writing) → local ScoreMate admin API
 │   ├── engnovate_scraper/          # Cambridge IELTS scraper (from engnovate.com)
 │   │   ├── 0_list_tests.py
 │   │   ├── 1_scrape.py             # Playwright-based (headless=False, Cloudflare bypass)
-│   │   ├── 2_upload.py             # Uploads JSONs → local ScoreMate admin API
 │   │   ├── dom_map.py
 │   │   └── output/
 │   │       ├── scraped/            # Per-test JSON files (committed to repo)
@@ -177,7 +177,7 @@ cambridge-ielts-20-academic-reading-test-3.json
 python app.py
 
 # 2. Upload everything in one command
-python scripts/engnovate_scraper/2_upload.py
+python scripts/upload_tests.py
 
 # The uploader:
 # - Reads all JSONs from output/scraped/
@@ -203,12 +203,12 @@ python scripts/engnovate_scraper/0_list_tests.py
 python scripts/engnovate_scraper/1_scrape.py --slug cambridge-ielts-20-academic-reading-test-4
 
 # Step 3: upload to ScoreMate (server must be running)
-python scripts/engnovate_scraper/2_upload.py --slug cambridge-ielts-20-academic-reading-test-4
+python scripts/upload_tests.py --slug cambridge-ielts-20-academic-reading-test-4
 ```
 
 **Gotchas:**
 - Requires `headless=False` — Cloudflare blocks headless browsers
-- Admin credentials hardcoded in `2_upload.py`: `test_admin@example.com` / `password123`
+- Admin credentials hardcoded in `scripts/upload_tests.py`: `test_admin@example.com` / `password123`
 - Server URL hardcoded: `http://127.0.0.1:5000`
 
 ### Pipeline B — Jumpinto Scraper (`scripts/jumpinto_scraper/`)
@@ -224,7 +224,7 @@ python scripts/jumpinto_scraper/4_build_tests.py --test 2  # single test
 
 # Then copy and upload:
 cp scripts/jumpinto_scraper/output/scraped/*.json scripts/engnovate_scraper/output/scraped/
-python scripts/engnovate_scraper/2_upload.py
+python scripts/upload_tests.py
 ```
 
 **Jumpinto auth token** (expires 2027-07-28):
@@ -242,7 +242,7 @@ export JUMPINTO_TOKEN=...   # assessment_access_token cookie value; never commit
 python scripts/jumpinto_scraper/5_scrape_listening.py --book 21            # capture + build tests 1-4
 python scripts/jumpinto_scraper/5_scrape_listening.py --book 21 --offline  # rebuild from raw files only
 python scripts/jumpinto_scraper/6_fetch_audio.py                           # download audio (gitignored)
-python scripts/engnovate_scraper/2_upload.py --module listening            # upload (server must be running)
+python scripts/upload_tests.py --module listening            # upload (server must be running)
 ```
 
 - **Capture** saves raw API responses to `output/raw_api/book{B}_test{T}_listening_*.json`. It never submits answers. The answer key comes from `get-my-answer-result-by-test-id` on the test's score page.
@@ -398,7 +398,7 @@ EOF
 python app.py
 
 # Re-populate DB with all 7 reading tests
-python scripts/engnovate_scraper/2_upload.py
+python scripts/upload_tests.py
 
 # Promote yourself to superadmin (first register via /auth/register, then run this)
 python scripts/manage_roles.py

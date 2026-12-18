@@ -34,5 +34,5 @@ ajax.png
 
 # Listening audio (copyrighted; fetched per machine, never committed)
 static/audio/listening_uploads/
-# Writing bank chart images: uploaded per machine by 2_upload.py --module writing
+# Writing bank chart images: uploaded per machine by upload_tests.py --module writing
 static/images/writing/

@@ -14,7 +14,7 @@ class WritingTest(db.Model):
          "image_url": null, "essay_type": "opinion", "source_url": "..."}
     ]}
     Built by scripts/jumpinto_scraper/7_scrape_writing.py and uploaded with
-    scripts/engnovate_scraper/2_upload.py --module writing. Scores are saved as
+    scripts/upload_tests.py --module writing. Scores are saved as
     EvaluationResult rows, like the "your own question" Writing pages.
     """
     __tablename__ = 'writing_test'

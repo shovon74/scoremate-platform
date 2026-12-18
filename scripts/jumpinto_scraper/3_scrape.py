@@ -50,7 +50,7 @@ SCRAPED_DIR = Path(__file__).parent / "output" / "scraped"
 RAW_DIR     = Path(__file__).parent / "output" / "raw_api"
 SCRAPED_DIR.mkdir(parents=True, exist_ok=True)
 RAW_DIR.mkdir(parents=True, exist_ok=True)
-# Repo-relative so LOCAL: refs resolve when 2_upload.py runs from the repo root
+# Repo-relative so LOCAL: refs resolve when upload_tests.py runs from the repo root
 IMG_DIR_REL = Path("scripts/jumpinto_scraper/output/images")
 IMG_DIR     = Path(__file__).parent / "output" / "images"
 
@@ -1361,8 +1361,8 @@ def main():
     print(f"  ✓ {ok}  ✗ {fail}")
     print(f"  Output: {SCRAPED_DIR}")
     print("=" * 60)
-    print(f"\nNext step: run 2_upload.py (the existing engnovate uploader)")
-    print(f"  python scripts/engnovate_scraper/2_upload.py")
+    print(f"\nNext step: run upload_tests.py (the shared uploader)")
+    print(f"  python scripts/upload_tests.py")
     print(f"  (it reads from scripts/engnovate_scraper/output/scraped/ — copy files there)")
 
 

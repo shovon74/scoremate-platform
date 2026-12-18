@@ -139,7 +139,7 @@ def audit_writing(slug, d, P, where):
             if name != f"a{d.get('book')}t{d.get('test_number')}w1.jpg": P.append(f'Task 1: image named {name!r}')
             if img.startswith(('LOCAL:', '/static/')):
                 f = Path(img[6:]) if img.startswith('LOCAL:') else Path(img.lstrip('/'))
-                if not f.exists(): P.append(f'Task 1: image file missing {f} (run 7_scrape_writing.py, then 2_upload.py --module writing)')
+                if not f.exists(): P.append(f'Task 1: image file missing {f} (run 7_scrape_writing.py, then upload_tests.py --module writing)')
                 else:
                     try:
                         from PIL import Image

@@ -1,5 +1,5 @@
 """Admin API for the Writing test bank (/admin/writing/*), same shape as the
-Listening admin API so scripts/engnovate_scraper/2_upload.py --module writing
+Listening admin API so scripts/upload_tests.py --module writing
 can create, update and publish tests and upload their chart images."""
 import os
 from flask import Blueprint, request, jsonify, current_app
