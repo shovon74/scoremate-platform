@@ -1,3 +1,4 @@
+import os
 from flask import Flask, render_template, url_for
 from flask_login import LoginManager, login_required, current_user
 from config import Config
@@ -13,6 +14,17 @@ def create_app():
     app = Flask(__name__)
     app.config.from_object(Config)
     CORS(app)
+
+    # Cache busting: url_for('static', ...) adds ?v=<file's last change time>,
+    # so browsers fetch a CSS or JS file again whenever it changes.
+    @app.url_defaults
+    def static_version(endpoint, values):
+        if endpoint != 'static' or 'v' in values or not values.get('filename'):
+            return
+        try:
+            values['v'] = int(os.stat(os.path.join(app.static_folder, values['filename'])).st_mtime)
+        except OSError:
+            pass  # a missing file gets a plain URL
 
     # Initialize database
     db.init_app(app)
