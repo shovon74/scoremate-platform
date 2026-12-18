@@ -80,8 +80,9 @@ def create_app():
         from models.listening import ListeningTest, ListeningAttempt
         from models.writing import WritingTest
         db.create_all()
-        from utils.db_migrate import ensure_columns
+        from utils.db_migrate import ensure_columns, fix_listening_titles
         ensure_columns(db)
+        fix_listening_titles(db)
 
     # Register Blueprints
     app.register_blueprint(writing_task2_bp, url_prefix='/api/writing/task2')

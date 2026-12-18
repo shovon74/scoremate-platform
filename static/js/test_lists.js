@@ -4,7 +4,8 @@
    One renderer for all three lists:
    - Academic / General Training: from the page's data-track when the URL
      names the track (/reading, /reading/general), else the toggle shared
-     through window.smTrack (home.js).
+     through window.smTrack (home.js). Listening has no track: both
+     tracks take the same test, so it lists every test.
    - A list loads itself when its page opens (/reading, /listening, /writing).
    - Tests grouped by book, newest book first.
    - Each card shows the student's real state:
@@ -36,9 +37,10 @@
         listening: {
             section: 'listeningSection',
             api: '/api/listening/tests?per_page=100',
-            ids: { loading: 'lh-loading', empty: 'lh-empty', grid: 'lh-grid', tabs: 'lhFilterTabs',
+            ids: { loading: 'lh-loading', empty: 'lh-empty', grid: 'lh-grid', tabs: null,
                    book: 'lhBook', status: 'lhStatus', cont: 'lhContinue' },
             noun: 'listening',
+            allTracks: true, // one test for both tracks: no toggle, no filter
             minutes: 30,
             draftKey: slug => `sm-test:listening:${slug}`, // plus ":practice" / ":mock"
             draftModes: ['practice', 'mock'],
@@ -263,7 +265,7 @@
         }
 
         const tests = st.tests
-            .filter(t => (t.category || 'academic') === tr)
+            .filter(t => conf.allTracks || (t.category || 'academic') === tr)
             .map(t => decorate(conf, t));
 
         // Group by book: newest book first, tests in order inside each
@@ -297,7 +299,8 @@
         const trackName = tr === 'general' ? 'General Training' : 'Academic';
         if (!tests.length) {
             grid.style.display = 'none';
-            empty.textContent = `No ${trackName} ${conf.noun} tests yet.`;
+            empty.textContent = conf.allTracks ? `No ${conf.noun} tests yet.`
+                                               : `No ${trackName} ${conf.noun} tests yet.`;
             empty.style.display = 'block';
             return;
         }
@@ -379,7 +382,7 @@
             if (!page || !page.contains(e.target)) return;
 
             // A page whose URL names the track: its toggle is two links
-            const tr = !conf.track && !page.dataset.track && e.target.closest('[data-track]');
+            const tr = !conf.track && !conf.allTracks && !page.dataset.track && e.target.closest('[data-track]');
             if (tr) {
                 if (window.smTrack) window.smTrack.set(tr.dataset.track);
                 render(skill);

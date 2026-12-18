@@ -30,12 +30,15 @@ test_pages_bp = Blueprint('test_pages', __name__)
 def short_test_name(title, source_book, category):
     """"Cambridge 18 · Academic Test 2" from the stored title and book.
 
+    category None (Listening, one test for both tracks): "Cambridge 21 · Test 1".
     Falls back to the full title when the book or test number is missing.
     """
     book = re.search(r'(\d+)', source_book or '')
     number = re.search(r'test\s*(\d+)', title or '', re.I)
     if not (book and number):
         return title
+    if category is None:
+        return f'Cambridge {book.group(1)} · Test {number.group(1)}'
     track = 'General Training' if category == 'general' else 'Academic'
     return f'Cambridge {book.group(1)} · {track} Test {number.group(1)}'
 
@@ -101,7 +104,7 @@ def listening(slug):
         'tests/listening.html',
         skill='listening',
         skill_label='Listening',
-        test_name=short_test_name(test.title, test.source_book, test.category),
+        test_name=short_test_name(test.title, test.source_book, None),
         parts=_parts_outline(data, 'Part'),
         time_limit=(test.time_limit or 30) * 60,
         exit_url=url_for('site_pages.listening'),

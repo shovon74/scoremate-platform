@@ -35,3 +35,20 @@ def ensure_columns(db):
     if added:
         db.session.commit()
     return added
+
+
+def fix_listening_titles(db):
+    """Drop the track word from Listening titles.
+
+    Both tracks take the same Listening test, so "Cambridge IELTS 21 Academic
+    Listening Test 1" becomes "Cambridge IELTS 21 Listening Test 1". Slugs stay
+    as they are, so links and saved drafts keep working. Safe on every startup.
+    """
+    inspector = inspect(db.engine)
+    if 'listening_test' not in inspector.get_table_names():
+        return 0
+    result = db.session.execute(text(
+        "UPDATE listening_test SET title = REPLACE(title, ' Academic Listening ', ' Listening ') "
+        "WHERE title LIKE '% Academic Listening %'"))
+    db.session.commit()
+    return result.rowcount

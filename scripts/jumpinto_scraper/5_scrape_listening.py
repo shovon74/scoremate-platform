@@ -514,7 +514,7 @@ def build_test(book, test):
         raise SystemExit(f"{slug}: answer key missing for {missing}")
 
     test_data = {
-        "title":           f"Cambridge IELTS {book} Academic Listening Test {test}",
+        "title":           f"Cambridge IELTS {book} Listening Test {test}",
         "slug":            slug,
         "category":        "academic",
         "source_book":     f"Cambridge IELTS {book}",

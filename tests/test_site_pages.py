@@ -117,3 +117,28 @@ def test_home_page_links(app):  # noqa: F811
     assert 'href="/tools/writing-task-2-essay-generator"' in html
     # Old "/#..." links are sent to their pages by the script
     assert '"academic-hub": "/writing"' in html and '"calculators": "/tools/band-score-calculator"' in html
+
+
+def test_listening_page_has_no_track_toggle(app):
+    """Both tracks take the same Listening test: no Academic / General toggle."""
+    html = app.test_client().get('/listening').get_data(as_text=True)
+    assert 'lhFilterTabs' not in html
+    assert 'data-track=' not in html
+    assert 'aria-label="Test type"' not in html
+
+
+def test_listening_titles_lose_the_track_word(app):
+    from models import db
+    from models.listening import ListeningTest
+    from utils.db_migrate import fix_listening_titles
+    with app.app_context():
+        db.session.add_all([
+            ListeningTest(title='Cambridge IELTS 21 Academic Listening Test 1', slug='a',
+                          category='academic', test_json={}),
+            ListeningTest(title='My Academic words quiz', slug='b', category='academic', test_json={}),
+        ])
+        db.session.commit()
+        assert fix_listening_titles(db) == 1
+        assert fix_listening_titles(db) == 0  # safe to repeat
+        titles = {t.slug: t.title for t in ListeningTest.query.all()}
+    assert titles == {'a': 'Cambridge IELTS 21 Listening Test 1', 'b': 'My Academic words quiz'}

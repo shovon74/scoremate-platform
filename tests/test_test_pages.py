@@ -39,6 +39,8 @@ def test_short_test_name():
     assert short_test_name('Cambridge IELTS 20 General Training Reading Test 1', 'Cambridge IELTS 20', 'general') \
         == 'Cambridge 20 · General Training Test 1'
     assert short_test_name('My own test', None, 'academic') == 'My own test'
+    assert short_test_name('Cambridge IELTS 21 Listening Test 3', 'Cambridge IELTS 21', None) \
+        == 'Cambridge 21 · Test 3'
 
 
 def test_reading_page_needs_login(app, student):  # noqa: F811
@@ -128,7 +130,8 @@ def test_listening_page_renders_shell_without_answers(app, student):  # noqa: F8
     assert html.count('class="ts-tab"') == 2 and 'Part 2' in html
     assert 'id="tsTimer">30:00<' in html
     assert 'id="ltStart"' in html and 'listening_test.js' in html
-    assert 'Cambridge 21 · Academic Test 1' in html
+    assert 'Cambridge 21 · Test 1' in html  # Listening: one test for both tracks
+    assert 'Academic' not in re.search(r'<title>(.*?)</title>', html).group(1)
 
     data = json.loads(re.search(r'id="listeningTestData">(.*?)</script>', html, re.S).group(1))
     assert data['slug'] == 'c21-l1' and data['has_transcript'] is True
