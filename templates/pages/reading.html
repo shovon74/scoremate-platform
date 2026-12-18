@@ -2,6 +2,7 @@
     The track comes from the URL (data-track); the list: static/js/test_lists.js. -#}
 {% extends 'base.html' %}
 {% from 'partials/icons.html' import skill_icon, icon %}
+{% from 'partials/test_list.html' import book_options, list_body %}
 
 {% block styles %}
     <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
@@ -38,7 +39,7 @@
                 <div class="tl-filters">
                     <label class="tl-select">
                         <span class="sr-only">Book</span>
-                        <select id="rhBook"><option value="">All books</option></select>
+                        <select id="rhBook">{{ book_options(groups) }}</select>
                     </label>
                     <label class="tl-select">
                         <span class="sr-only">Status</span>
@@ -52,9 +53,8 @@
                 </div>
             </div>
 
-            <div id="rhLoading" class="tl-state">Loading tests…</div>
-            <div id="rhEmpty" class="tl-state sm-card sm-card--dashed" style="display:none">No reading tests are available yet.</div>
-            <div id="rhGrid" class="tl-books" style="display:none"></div>
+            {{ list_body({'loading': 'rhLoading', 'empty': 'rhEmpty', 'grid': 'rhGrid'}, groups,
+                         'No ' ~ ('General Training' if track == 'general' else 'Academic') ~ ' reading tests yet.') }}
         </section>
     </div>
 {% endblock %}

@@ -1,0 +1,36 @@
+{#- A practice test list, rendered on the server (utils/test_lists.py).
+    static/js/test_lists.js redraws the grid with the same markup once it
+    knows the student's status; keep the two in step. -#}
+
+{% macro book_options(groups) -%}
+    <option value="">All books</option>
+    {%- for g in groups %}<option value="{{ g.book }}">{{ g.book }}</option>{% endfor %}
+{%- endmacro %}
+
+{% macro list_body(ids, groups, empty_text) -%}
+    <div id="{{ ids.loading }}" class="tl-state" style="display:none">Loading tests…</div>
+    <div id="{{ ids.empty }}" class="tl-state sm-card sm-card--dashed"{% if groups %} style="display:none"{% endif %}>{{ empty_text }}</div>
+    <div id="{{ ids.grid }}" class="tl-books" style="display:{{ 'flex' if groups else 'none' }}">
+        {%- for g in groups %}
+        <section class="tl-book"{% if g.hidden %} hidden{% endif %}>
+            <div class="tl-book__head">
+                <h2 class="tl-book__title">{{ g.book }}</h2>
+                <span class="tl-book__count">0 of {{ g.tests | length }} completed</span>
+            </div>
+            <div class="tl-grid">
+                {%- for t in g.tests %}
+                <a class="tl-card is-todo" href="{{ t.href }}" data-slug="{{ t.slug }}" aria-label="{{ t.title }}: Start test">
+                    <span class="tl-card__head"><span class="tl-card__name">{{ t.name }}</span><span class="sm-badge sm-badge--idle">Not started</span></span>
+                    <span class="tl-card__meta">{{ t.meta }}</span>
+                    <span class="tl-card__cta">Start test →</span>
+                </a>
+                {%- endfor %}
+            </div>
+        </section>
+        {%- endfor %}
+        {%- set more = groups | selectattr('hidden') | list | length %}
+        {%- if more %}
+        <button type="button" class="sm-link tl-more" data-show-all>Show {{ more }} more {{ 'book' if more == 1 else 'books' }} →</button>
+        {%- endif %}
+    </div>
+{%- endmacro %}

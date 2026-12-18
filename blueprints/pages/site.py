@@ -19,6 +19,8 @@ Each page's <title> and meta description live in PAGES below.
 """
 from flask import Blueprint, abort, redirect, render_template, url_for
 
+from utils.test_lists import listening_list, reading_list, writing_list
+
 site_pages_bp = Blueprint('site_pages', __name__)
 
 TRACKS = ('academic', 'general')
@@ -98,12 +100,12 @@ def reading(track=None):
     if track and (resp := _track(track, 'site_pages.reading')):
         return resp
     track = track or 'academic'
-    return render_page('pages/reading.html', f'reading-{track}', track=track)
+    return render_page('pages/reading.html', f'reading-{track}', track=track, groups=reading_list(track))
 
 
 @site_pages_bp.route('/listening')
 def listening():
-    return render_page('pages/listening.html', 'listening')
+    return render_page('pages/listening.html', 'listening', groups=listening_list())
 
 
 @site_pages_bp.route('/writing')
@@ -112,7 +114,8 @@ def writing(track=None):
     if track and (resp := _track(track, 'site_pages.writing')):
         return resp
     track = track or 'academic'
-    return render_page('pages/writing.html', f'writing-{track}', track=track)
+    return render_page('pages/writing.html', f'writing-{track}', track=track,
+                       groups=writing_list() if track == 'academic' else [])
 
 
 @site_pages_bp.route('/speaking')

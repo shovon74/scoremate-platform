@@ -99,6 +99,7 @@
 }
 
 .tl-book { display: flex; flex-direction: column; gap: 16px; }
+.tl-book[hidden] { display: none; } /* behind "Show more books" (server-rendered list) */
 
 .tl-book__head {
     display: flex;
@@ -117,6 +118,7 @@
 
 .tl-card {
     appearance: none;
+    text-decoration: none;
     text-align: left;
     font: inherit;
     cursor: pointer;

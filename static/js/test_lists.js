@@ -6,7 +6,10 @@
      names the track (/reading, /reading/general), else the toggle shared
      through window.smTrack (home.js). Listening has no track: both
      tracks take the same test, so it lists every test.
-   - A list loads itself when its page opens (/reading, /listening, /writing).
+   - The server renders each list first (utils/test_lists.py,
+     templates/partials/test_list.html): every test as an <a href> card,
+     "Not started". This script then fetches /api/<skill>/tests and redraws
+     the cards, with the same markup, in the student's real state.
    - Tests grouped by book, newest book first.
    - Each card shows the student's real state:
        done        latest band and score from /api/<skill>/tests ("mine")
@@ -32,7 +35,7 @@
             noun: 'reading',
             minutes: 60,
             draftKey: slug => `sm-test:reading:${slug}`, // static/js/test_shell.js
-            start: slug => { window.location.href = `/test/reading/${encodeURIComponent(slug)}`; },
+            href: slug => `/test/reading/${encodeURIComponent(slug)}`,
         },
         listening: {
             section: 'listeningSection',
@@ -44,7 +47,7 @@
             minutes: 30,
             draftKey: slug => `sm-test:listening:${slug}`, // plus ":practice" / ":mock"
             draftModes: ['practice', 'mock'],
-            start: slug => { window.location.href = `/test/listening/${encodeURIComponent(slug)}`; },
+            href: slug => `/test/listening/${encodeURIComponent(slug)}`,
         },
         writing: {
             section: 'academicHubSection',
@@ -78,11 +81,11 @@
             },
             meta: t => [CHART_NAMES[t.task1 && t.task1.chart_type], ESSAY_NAMES[t.task2 && t.task2.essay_type]]
                 .filter(Boolean).join(' · ') || '2 tasks · 60 min',
-            start: (slug, draft, test) => {
+            href: (slug, draft, test) => {
                 const mine = (test && test.mine) || {};
                 // The task with a draft, else the task not scored yet, else Task 1
                 const task = (draft && draft.mode) || (mine.task1 && !mine.task2 ? 'task2' : 'task1');
-                window.location.href = `/test/writing/${encodeURIComponent(slug)}/${task}`;
+                return `/test/writing/${encodeURIComponent(slug)}/${task}`;
             },
         },
     };
@@ -215,13 +218,13 @@
             cta = 'Start test →';
         }
 
-        return `<button type="button" class="tl-card is-${t.status}" data-slug="${esc(t.slug)}"
+        return `<a class="tl-card is-${t.status}" href="${esc(conf.href(t.slug, t.draft, t))}" data-slug="${esc(t.slug)}"
                     aria-label="${esc(t.title)}: ${esc(cta.replace(' →', ''))}">
             <span class="tl-card__head"><span class="tl-card__name">${esc(name)}</span>${badge}</span>
             ${extra}
             <span class="tl-card__meta">${esc(meta)}</span>
             <span class="tl-card__cta">${esc(cta)}</span>
-        </button>`;
+        </a>`;
     }
 
     // Progress bar and text of an in-progress test
@@ -350,8 +353,9 @@
         if (!loading || !grid) return;
 
         st.showAll = false;
-        // Keep the old cards on screen while refreshing; show "Loading" only the first time
-        if (!st.tests) {
+        // Keep the cards on screen (the server's, or the last ones) while refreshing;
+        // show "Loading" only when there are none
+        if (!st.tests && !grid.children.length) {
             loading.textContent = 'Loading tests…';
             loading.style.display = 'block';
             empty.style.display = 'none';
@@ -367,7 +371,7 @@
             render(skill);
         } catch (err) {
             if (loadId !== st.loadId) return;
-            if (st.tests) return; // keep what is already shown
+            if (st.tests || grid.children.length) return; // keep what is already shown
             loading.style.display = 'none';
             grid.style.display = 'none';
             empty.textContent = 'Could not load tests. Please refresh the page.';
@@ -388,15 +392,22 @@
                 render(skill);
                 return;
             }
-            if (e.target.closest('[data-show-all]')) {
+            const more = e.target.closest('[data-show-all]');
+            if (more) {
                 state[skill].showAll = true;
-                render(skill);
+                if (state[skill].tests) {
+                    render(skill);
+                } else { // still the server's list: show its hidden books
+                    page.querySelectorAll('.tl-book[hidden]').forEach(b => { b.hidden = false; });
+                    more.remove();
+                }
                 return;
             }
-            const card = e.target.closest('[data-slug]');
-            if (!card) return;
-            const test = (state[skill].tests || []).find(t => t.slug === card.dataset.slug);
-            conf.start(card.dataset.slug, test ? draftFor(conf, test) : null, test);
+            // Cards are links; only the "Resume test" button needs a hand
+            const btn = e.target.closest('button[data-slug]');
+            if (!btn) return;
+            const test = (state[skill].tests || []).find(t => t.slug === btn.dataset.slug);
+            window.location.href = conf.href(btn.dataset.slug, test ? draftFor(conf, test) : null, test);
         });
     });
 

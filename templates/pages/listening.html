@@ -1,6 +1,7 @@
 {#- Listening practice tests, /listening. The list: static/js/test_lists.js. -#}
 {% extends 'base.html' %}
 {% from 'partials/icons.html' import skill_icon, icon %}
+{% from 'partials/test_list.html' import book_options, list_body %}
 
 {% block styles %}
     <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
@@ -33,7 +34,7 @@
                 <div class="tl-filters">
                     <label class="tl-select">
                         <span class="sr-only">Book</span>
-                        <select id="lhBook"><option value="">All books</option></select>
+                        <select id="lhBook">{{ book_options(groups) }}</select>
                     </label>
                     <label class="tl-select">
                         <span class="sr-only">Status</span>
@@ -47,9 +48,8 @@
                 </div>
             </div>
 
-            <div id="lh-loading" class="tl-state">Loading tests…</div>
-            <div id="lh-empty" class="tl-state sm-card sm-card--dashed" style="display:none">No listening tests are available yet.</div>
-            <div id="lh-grid" class="tl-books" style="display:none"></div>
+            {{ list_body({'loading': 'lh-loading', 'empty': 'lh-empty', 'grid': 'lh-grid'}, groups,
+                         'No listening tests yet.') }}
         </section>
     </div>
 {% endblock %}

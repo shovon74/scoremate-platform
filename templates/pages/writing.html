@@ -3,6 +3,7 @@
     (static/js/test_lists.js). Tile drafts: static/js/home.js. -#}
 {% extends 'base.html' %}
 {% from 'partials/icons.html' import skill_icon, icon %}
+{% from 'partials/test_list.html' import book_options, list_body %}
 
 {% block styles %}
     <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
@@ -95,7 +96,7 @@
                     <div class="tl-filters">
                         <label class="tl-select">
                             <span class="sr-only">Book</span>
-                            <select id="whBook"><option value="">All books</option></select>
+                            <select id="whBook">{{ book_options(groups) }}</select>
                         </label>
                         <label class="tl-select">
                             <span class="sr-only">Status</span>
@@ -110,9 +111,8 @@
                 </div>
                 <!-- Filled from this browser's saved drafts -->
                 <div class="tl-continue" id="whContinue" hidden></div>
-                <div id="whLoading" class="tl-state">Loading tests…</div>
-                <div id="whEmpty" class="tl-state sm-card sm-card--dashed" style="display:none">No writing tests are available yet.</div>
-                <div id="whGrid" class="tl-books" style="display:none"></div>
+                {{ list_body({'loading': 'whLoading', 'empty': 'whEmpty', 'grid': 'whGrid'}, groups,
+                             'No Academic writing tests yet.') }}
             </section>
         </section>
         {% endif %}

@@ -142,3 +142,67 @@ def test_listening_titles_lose_the_track_word(app):
         assert fix_listening_titles(db) == 0  # safe to repeat
         titles = {t.slug: t.title for t in ListeningTest.query.all()}
     assert titles == {'a': 'Cambridge IELTS 21 Listening Test 1', 'b': 'My Academic words quiz'}
+
+
+def _seed_lists(app):
+    from models import db
+    from models.listening import ListeningTest
+    from models.reading import ReadingTest
+    from models.writing import WritingTest
+    with app.app_context():
+        for book in (16, 17, 18, 19):
+            for n in (1, 2):
+                db.session.add(ListeningTest(
+                    title=f'Cambridge IELTS {book} Listening Test {n}', slug=f'l{book}-{n}',
+                    category='academic', source_book=f'Cambridge IELTS {book}', test_json={},
+                    is_published=True))
+        db.session.add_all([
+            ListeningTest(title='Draft test', slug='l-draft', category='academic', test_json={},
+                          is_published=False),
+            ReadingTest(title='Cambridge IELTS 20 Academic Reading Test 2', slug='r-a2', category='academic',
+                        source_book='Cambridge IELTS 20', test_json={}, is_published=True),
+            ReadingTest(title='Cambridge IELTS 20 Academic Reading Test 1', slug='r-a1', category='academic',
+                        source_book='Cambridge IELTS 20', test_json={}, is_published=True),
+            ReadingTest(title='Cambridge IELTS 20 General Training Reading Test 1', slug='r-g1',
+                        category='general', source_book='Cambridge IELTS 20', test_json={}, is_published=True),
+            WritingTest(title='Cambridge IELTS 21 Academic Writing Test 1', slug='w21-1', category='academic',
+                        source_book='Cambridge IELTS 21', book=21, test_number=1, is_published=True,
+                        test_json={'tasks': [{'task': 1, 'chart_type': 'line_graph'},
+                                             {'task': 2, 'essay_type': 'opinion'}]}),
+        ])
+        db.session.commit()
+
+
+def _cards(html):
+    return re.findall(r'<a class="tl-card is-todo" href="([^"]+)" data-slug="([^"]+)"', html)
+
+
+def test_lists_are_server_rendered_links(app):
+    """Every published test is an <a href> card in the page HTML, before any JavaScript."""
+    _seed_lists(app)
+    client = app.test_client()
+
+    html = client.get('/listening').get_data(as_text=True)
+    cards = _cards(html)
+    assert len(cards) == 8 and ('/test/listening/l19-1', 'l19-1') == cards[0]  # newest book first
+    assert 'l-draft' not in html  # unpublished tests stay out
+    assert html.count('<section class="tl-book" hidden>') == 1  # 4 books: 3 shown, 1 behind "Show more"
+    assert 'Show 1 more book →' in html
+    assert '<option value="Cambridge IELTS 16">' in html
+    assert 'id="lh-loading" class="tl-state" style="display:none"' in html
+
+    html = client.get('/reading').get_data(as_text=True)
+    assert [c[1] for c in _cards(html)] == ['r-a1', 'r-a2']  # test order inside a book
+    assert 'Test 1</span>' in html and '40 questions · 60 min' in html
+    assert [c[1] for c in _cards(client.get('/reading/general').get_data(as_text=True))] == ['r-g1']
+
+    html = client.get('/writing').get_data(as_text=True)
+    assert _cards(html) == [('/test/writing/w21-1/task1', 'w21-1')]
+    assert 'Line graph · Opinion essay' in html
+    assert _cards(client.get('/writing/general').get_data(as_text=True)) == []
+
+
+def test_empty_list_says_so(app):
+    html = app.test_client().get('/listening').get_data(as_text=True)
+    assert 'No listening tests yet.' in html
+    assert 'id="lh-grid" class="tl-books" style="display:none"' in html
