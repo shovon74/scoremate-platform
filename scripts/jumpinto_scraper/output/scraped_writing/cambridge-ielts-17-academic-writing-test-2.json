@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 17 Academic Writing Test 2",
+  "slug": "cambridge-ielts-17-academic-writing-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 17",
+  "track": "academic",
+  "book": 17,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Police Budget in One Area of Britain (2017 - 2018)",
+      "prompt": [
+        "The table and charts below give information on the police budget for 2017 and 2018 in one area of Britain. The table shows where the money came from and the charts show how it was distributed.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a17t2w1.jpg",
+      "chart_type": "mixed",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/2/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Children's Daily Smartphone Use: Reasons and Impact",
+      "prompt": [
+        "Some children spend hours every day on their smartphones.",
+        "Why is this the case? Do you think this is a positive or a negative development?"
+      ],
+      "image_url": null,
+      "essay_type": "positive_negative",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/2/writing/2"
+    }
+  ]
+}

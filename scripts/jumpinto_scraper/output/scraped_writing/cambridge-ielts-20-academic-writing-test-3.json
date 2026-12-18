@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 20 Academic Writing Test 3",
+  "slug": "cambridge-ielts-20-academic-writing-test-3",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 20",
+  "track": "academic",
+  "book": 20,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Little Chalfont Library: A Snapshot of Membership, Loans, and Trends",
+      "prompt": [
+        "The charts below give information about a public library in a town called Little Chalfont.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a20t3w1.jpg",
+      "chart_type": "mixed",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/3/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Environmental Benefits vs. Disadvantages of Reducing Flying",
+      "prompt": [
+        "Some people have decided to reduce the number of times they fly every year or to stop flying altogether.",
+        "Do you think the environmental benefits of this development outweigh the disadvantages for individuals and businesses?"
+      ],
+      "image_url": null,
+      "essay_type": "advantages_disadvantages",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/3/writing/2"
+    }
+  ]
+}

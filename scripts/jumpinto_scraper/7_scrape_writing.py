@@ -145,9 +145,27 @@ CHART_WORDS = [
 ]
 
 
+# Prompts that only say "chart(s)" name no kind: set from a look at the image.
+CHART_OVERRIDES = {
+    "a16t1w1.jpg": "line_graph",  # two line graphs
+    "a17t3w1.jpg": "bar_chart",
+    "a18t2w1.jpg": "bar_chart",
+    "a19t4w1.jpg": "mixed",       # pie chart + bar chart
+    "a20t3w1.jpg": "mixed",       # pie chart, table, bar chart
+}
+
+# Typos in Jumpinto's copy of the prompt, fixed to the book's wording: (book, test, task) → [(old, new)]
+TEXT_FIXES = {
+    (16, 4, 2): [("cars,buses", "cars, buses")],
+    (18, 2, 2): [("main subjects Others", "main subjects. Others")],
+}
+
+
 def chart_type(prompt):
     first = prompt[0].lower() if prompt else ""
     found = [name for name, pat in CHART_WORDS if re.search(pat, first)]
+    if "map" in found and "process" in found and not re.search(r"\bprocess\b|\bstages?\b", first):
+        found.remove("process")     # "The diagram below shows the floor plan …" is a plan
     if "bar_chart" in found and "line_graph" in found and not re.search(r"\bline graph", first):
         found.remove("line_graph")  # "bar graph" also matched the plain "graph" pattern
     if "chart" in found and ({"pie_chart", "bar_chart"} & set(found)):
@@ -182,6 +200,11 @@ def build_task(book, test, task):
         raise FileNotFoundError(f"{path.name} missing: run the capture first")
     text = json.loads(path.read_text(encoding="utf-8"))["data"]["test_text"]
     prompt = [_clean(line) for line in (text.get("requirement") or []) if _clean(line)]
+    for bad, good in TEXT_FIXES.get((int(book), test, task), []):
+        hit = [i for i, line in enumerate(prompt) if bad in line]
+        if not hit:
+            raise ValueError(f"book {book} test {test} task {task}: text fix no longer matches: {bad!r}")
+        prompt[hit[0]] = prompt[hit[0]].replace(bad, good)
     if not prompt:
         raise ValueError(f"book {book} test {test} task {task}: empty prompt")
     image = text.get("image")
@@ -199,7 +222,7 @@ def build_task(book, test, task):
         if not (ji.IMG_DIR / Path(image).name).exists():
             raise FileNotFoundError(f"{local} missing: run the capture first")
         out["image_url"] = f"LOCAL:{local.as_posix()}"
-        out["chart_type"] = chart_type(prompt)
+        out["chart_type"] = CHART_OVERRIDES.get(Path(image).name) or chart_type(prompt)
     else:
         out["essay_type"] = essay_type(prompt)
     out["source_url"] = f"{BASE_URL}/ielts/practice/academic/{book}/{test}/writing/{task}"

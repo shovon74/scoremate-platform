@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 19 Academic Writing Test 2",
+  "slug": "cambridge-ielts-19-academic-writing-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 19",
+  "track": "academic",
+  "book": 19,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Changes of Porth Harbour from 2000 to Present",
+      "prompt": [
+        "The plans below show a harbour in 2000 and how it looks today.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a19t2w1.jpg",
+      "chart_type": "map",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/2/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "The Case for a Shorter Working Week",
+      "prompt": [
+        "The working week should be shorter and workers should have a longer weekend.",
+        "Do you agree or disagree?"
+      ],
+      "image_url": null,
+      "essay_type": "opinion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/2/writing/2"
+    }
+  ]
+}

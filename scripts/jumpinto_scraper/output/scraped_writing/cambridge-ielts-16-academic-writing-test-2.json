@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 16 Academic Writing Test 2",
+  "slug": "cambridge-ielts-16-academic-writing-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 16",
+  "track": "academic",
+  "book": 16,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Sugar Manufacturing Process from Sugar Cane",
+      "prompt": [
+        "The diagram below shows the manufacturing process for making sugar from sugar cane.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a16t2w1.jpg",
+      "chart_type": "process",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/2/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Businesses' Emphasis on New Products: Reasons and Impact",
+      "prompt": [
+        "In their advertising, businesses nowadays usually emphasise that their products are new in some way.",
+        "Why is this? Do you think it is a positive or negative development?"
+      ],
+      "image_url": null,
+      "essay_type": "positive_negative",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/2/writing/2"
+    }
+  ]
+}

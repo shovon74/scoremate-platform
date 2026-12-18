@@ -1,0 +1,38 @@
+{
+  "title": "Cambridge IELTS 20 Academic Writing Test 2",
+  "slug": "cambridge-ielts-20-academic-writing-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 20",
+  "track": "academic",
+  "book": 20,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Changes at Beechwood Farm: 1950 vs. Today",
+      "prompt": [
+        "The plans below show the site of a farm in 1950 and the same site today.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a20t2w1.jpg",
+      "chart_type": "map",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/2/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "The Value of Long and Short School Holidays",
+      "prompt": [
+        "In many countries, primary and secondary schools close for two months or more in the summer holidays.",
+        "What is the value of long school holidays?",
+        "What are the arguments in favour of shorter school holidays?"
+      ],
+      "image_url": null,
+      "essay_type": "two_part",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/2/writing/2"
+    }
+  ]
+}

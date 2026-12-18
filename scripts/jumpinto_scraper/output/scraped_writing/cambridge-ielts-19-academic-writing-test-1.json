@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 19 Academic Writing Test 1",
+  "slug": "cambridge-ielts-19-academic-writing-test-1",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 19",
+  "track": "academic",
+  "book": 19,
+  "test_number": 1,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Activity Participation Trends at a Melbourne Social Centre (2000 - 2020)",
+      "prompt": [
+        "The graph below gives information on the numbers of participants for different activities at one social centre in Melbourne, Australia for the period 2000 to 2020.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a19t1w1.jpg",
+      "chart_type": "line_graph",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/1/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "The Balance Between Competition and Cooperation",
+      "prompt": [
+        "Some people think that competition at work, at school and in daily life is a good thing. Others believe that we should try to cooperate more, rather than competing against each other.",
+        "Discuss both these views and give your own opinion."
+      ],
+      "image_url": null,
+      "essay_type": "discussion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/1/writing/2"
+    }
+  ]
+}

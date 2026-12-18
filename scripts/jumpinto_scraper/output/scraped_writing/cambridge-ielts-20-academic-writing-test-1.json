@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 20 Academic Writing Test 1",
+  "slug": "cambridge-ielts-20-academic-writing-test-1",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 20",
+  "track": "academic",
+  "book": 20,
+  "test_number": 1,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Population Changes in New York City and Its Five Districts (1800 - 2000)",
+      "prompt": [
+        "The first table below shows changes in the total population of New York City from 1800 to 2000. The second and third tables show changes in the population of the five districts of the city (Manhattan, Brooklyn, Bronx, Queens, Staten Island) over the same period.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a20t1w1.jpg",
+      "chart_type": "table",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/1/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Should Clean Water Be Free for Every Home?",
+      "prompt": [
+        "Access to clean water is a basic human right. Therefore every home should have a water supply that is provided free of charge.",
+        "Do you agree or disagree?"
+      ],
+      "image_url": null,
+      "essay_type": "opinion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/1/writing/2"
+    }
+  ]
+}

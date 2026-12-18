@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 18 Academic Writing Test 4",
+  "slug": "cambridge-ielts-18-academic-writing-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 18",
+  "track": "academic",
+  "book": 18,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Average Monthly Price Changes of Three Metals in 2014",
+      "prompt": [
+        "The graph below shows the average monthly change in the prices of three metals during 2014.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a18t4w1.jpg",
+      "chart_type": "line_graph",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/4/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "The Impact of an Ageing Population: Balancing Benefits and Challenges",
+      "prompt": [
+        "In many countries, people are now living longer than ever before. Some people say an ageing population creates problems for governments. Other people think there are benefits if society has more elderly people.",
+        "To what extent do the advantages of having an ageing population outweigh the disadvantages?"
+      ],
+      "image_url": null,
+      "essay_type": "advantages_disadvantages",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/4/writing/2"
+    }
+  ]
+}

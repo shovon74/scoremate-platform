@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 18 Academic Writing Test 1",
+  "slug": "cambridge-ielts-18-academic-writing-test-1",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 18",
+  "track": "academic",
+  "book": 18,
+  "test_number": 1,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Urban Population Percentage Trends in Four Asian Countries (1970 - 2040)",
+      "prompt": [
+        "The graph below gives information about the percentage of the population in four Asian countries living in cities from 1970 to 2020, with predictions for 2030 and 2040.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a18t1w1.jpg",
+      "chart_type": "line_graph",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/1/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "The Role of Science in Improving People's Lives",
+      "prompt": [
+        "The most important aim of science should be to improve people's lives.",
+        "To what extent do you agree or disagree with this statement?"
+      ],
+      "image_url": null,
+      "essay_type": "opinion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/1/writing/2"
+    }
+  ]
+}

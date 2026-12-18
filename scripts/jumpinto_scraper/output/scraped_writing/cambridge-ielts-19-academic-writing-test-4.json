@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 19 Academic Writing Test 4",
+  "slug": "cambridge-ielts-19-academic-writing-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 19",
+  "track": "academic",
+  "book": 19,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Dance Classes in an Australian Town: Location and Age-related Preferences",
+      "prompt": [
+        "The charts below give information on the location and types of dance classes young people in a town in Australia are currently attending.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a19t4w1.jpg",
+      "chart_type": "mixed",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/4/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "The Positive Impact of Global Food Availability in Local Supermarkets",
+      "prompt": [
+        "In many countries nowadays, consumers can go to a supermarket and buy food produced all over the world.",
+        "Do you think this is a positive or negative development?"
+      ],
+      "image_url": null,
+      "essay_type": "positive_negative",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/4/writing/2"
+    }
+  ]
+}

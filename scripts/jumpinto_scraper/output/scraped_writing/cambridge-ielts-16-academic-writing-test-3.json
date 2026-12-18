@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 16 Academic Writing Test 3",
+  "slug": "cambridge-ielts-16-academic-writing-test-3",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 16",
+  "track": "academic",
+  "book": 16,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Southwest Airport: Current Layout and Redevelopment Plan",
+      "prompt": [
+        "The plans below show the site of an airport now and how it will look after redevelopment next year.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a16t3w1.jpg",
+      "chart_type": "map",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/3/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Should Sugary Products Be Made More Expensive to Reduce Sugar Consumption?",
+      "prompt": [
+        "Many manufactured food and drink products contain high levels of sugar, which causes many health problems. Sugary products should be made more expensive to encourage people to consume less sugar.",
+        "Do you agree or disagree?"
+      ],
+      "image_url": null,
+      "essay_type": "opinion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/3/writing/2"
+    }
+  ]
+}

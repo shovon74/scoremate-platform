@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 18 Academic Writing Test 2",
+  "slug": "cambridge-ielts-18-academic-writing-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 18",
+  "track": "academic",
+  "book": 18,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "U.S. Household Numbers by Income Brackets: 2007 - 2015 Trends",
+      "prompt": [
+        "The chart below shows the number of households in the US by their annual income in 2007, 2011 and 2015.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a18t2w1.jpg",
+      "chart_type": "bar_chart",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/2/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Balancing Specialization and Diversification in University Education",
+      "prompt": [
+        "Some university students want to learn about other subjects in addition to their main subjects. Others believe it is more important to give all their time and attention to studying for a qualification.",
+        "Discuss both these views and give your own opinion."
+      ],
+      "image_url": null,
+      "essay_type": "discussion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/2/writing/2"
+    }
+  ]
+}

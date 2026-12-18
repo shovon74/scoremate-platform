@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 16 Academic Writing Test 4",
+  "slug": "cambridge-ielts-16-academic-writing-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 16",
+  "track": "academic",
+  "book": 16,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "The Process of Recycling Plastic Bottles",
+      "prompt": [
+        "The diagram below shows the process for recycling plastic bottles.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a16t4w1.jpg",
+      "chart_type": "process",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/4/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Driverless Vehicles: Advantages vs Disadvantages",
+      "prompt": [
+        "In the future all cars, buses and trucks will be driverless. The only people traveling inside these vehicles will be passengers.",
+        "Do you think the advantages of driverless vehicles outweigh the disadvantages?"
+      ],
+      "image_url": null,
+      "essay_type": "advantages_disadvantages",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/4/writing/2"
+    }
+  ]
+}
