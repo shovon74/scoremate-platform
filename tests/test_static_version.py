@@ -13,5 +13,5 @@ def test_static_urls_carry_the_file_version(app):  # noqa: F811
         assert url_for('static', filename='no/such/file.js') == '/static/no/such/file.js'
 
     html = app.test_client().get('/').get_data(as_text=True)
-    assert re.search(r'/static/js/test_lists\.js\?v=\d+', html)
+    assert re.search(r'/static/js/home\.js\?v=\d+', html)
     assert app.test_client().get(f'/static/js/test_lists.js?v={mtime}').status_code == 200

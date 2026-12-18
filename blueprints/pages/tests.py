@@ -9,9 +9,9 @@
 Writing is open to guests, as before: the student pastes their own
 question, or takes a test from the bank (models/writing.py), and a band is
 saved to the dashboard only when signed in.
-Speaking moves here in a later phase. The old
-"#reading-test/<slug>" and "#listening-test/<slug>" links on the main page
-redirect to these URLs (static/js/main.js, handleHashRoute).
+Exit goes back to the page the test is listed on (blueprints/pages/site.py).
+The old "/#reading-test/<slug>" and "/#listening-test/<slug>" links are sent
+here by the home page (templates/pages/landing.html).
 """
 import re
 
@@ -76,7 +76,8 @@ def reading(slug):
         test_name=short_test_name(test.title, test.source_book, test.category),
         parts=_parts_outline(data, 'Passage'),
         time_limit=(test.time_limit or 60) * 60,
-        exit_url=url_for('index') + '#reading_hub',
+        exit_url=url_for('site_pages.reading', track='general') if test.category == 'general'
+        else url_for('site_pages.reading'),
         test={
             'title': test.title,
             'slug': test.slug,
@@ -103,7 +104,7 @@ def listening(slug):
         test_name=short_test_name(test.title, test.source_book, test.category),
         parts=_parts_outline(data, 'Part'),
         time_limit=(test.time_limit or 30) * 60,
-        exit_url=url_for('index') + '#listening',
+        exit_url=url_for('site_pages.listening'),
         test={
             'title': test.title,
             'slug': test.slug,
@@ -123,7 +124,7 @@ WRITING_TASKS = {
         'test_name': 'Academic practice', 'question_label': 'Question',
         'question_placeholder': 'Paste the Task 1 question here…',
         'answer_label': 'Your report', 'answer_placeholder': 'Write your report here…',
-        'noun': 'report', 'chart': True, 'model_hash': 'task1_academic_generator',
+        'noun': 'report', 'chart': True, 'model_endpoint': 'site_pages.report_generator',
         'checklist': ['An overview of the main trends', 'Key figures picked out and compared',
                       'No personal opinion'],
     },
@@ -132,7 +133,7 @@ WRITING_TASKS = {
         'test_name': 'General Training practice', 'question_label': 'Situation',
         'question_placeholder': 'Paste the Task 1 situation and bullet points here…',
         'answer_label': 'Your letter', 'answer_placeholder': 'Write your letter here…',
-        'noun': 'letter', 'chart': False, 'model_hash': 'task1_general_generator',
+        'noun': 'letter', 'chart': False, 'model_endpoint': 'site_pages.letter_generator',
         'checklist': ['Purpose clear in the first lines', 'Every bullet point covered',
                       'Tone fits the reader'],
     },
@@ -141,7 +142,7 @@ WRITING_TASKS = {
         'test_name': 'Practice', 'question_label': 'Question',
         'question_placeholder': 'Paste the Task 2 question here…',
         'answer_label': 'Your essay', 'answer_placeholder': 'Write your essay here…',
-        'noun': 'essay', 'chart': False, 'model_hash': 'task2_generator',
+        'noun': 'essay', 'chart': False, 'model_endpoint': 'site_pages.essay_generator',
         'checklist': ['Clear position in the introduction', 'One main idea per body paragraph',
                       'Conclusion restates your view'],
     },
@@ -158,7 +159,8 @@ def _writing_page(key, conf=None, bank=None):
         test_name=conf['test_name'],
         parts=[],
         time_limit=conf['minutes'] * 60,
-        exit_url=url_for('index') + ('#general-hub' if track == 'general' else '#academic-hub'),
+        exit_url=url_for('site_pages.writing', track='general') if track == 'general'
+        else url_for('site_pages.writing'),
         key=key,
         conf=conf,
         bank=bank,
@@ -225,7 +227,7 @@ def speaking_part(part):
         test_name='Practice',
         parts=[],
         time_limit=conf['limit'],
-        exit_url=url_for('index') + '#speaking-hub',
+        exit_url=url_for('site_pages.speaking'),
         part=part,
         conf=conf,
         all_parts=SPEAKING_PARTS,

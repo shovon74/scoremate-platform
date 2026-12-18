@@ -505,7 +505,7 @@ a.sm-card:hover,
 }
 
 /* ── Page layout: breadcrumb + page head ──────────────────── */
-/* showSection() sets display:block on sections, so spacing uses
+/* Sections are plain blocks, so spacing uses
    sibling margins, not flex gap. Side padding lines the page up with
    the header (.container has 20px, .sm-wrap has 32px). */
 .sm-page {

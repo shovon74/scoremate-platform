@@ -109,7 +109,8 @@ def create_app():
 
     @app.route('/')
     def index():
-        return render_template('index.html')
+        from blueprints.pages.site import render_page
+        return render_page('pages/landing.html', 'home')
 
     @app.errorhandler(403)
     def forbidden(e):

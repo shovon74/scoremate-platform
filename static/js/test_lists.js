@@ -5,8 +5,7 @@
    - Academic / General Training: from the page's data-track when the URL
      names the track (/reading, /reading/general), else the toggle shared
      through window.smTrack (home.js).
-   - A list loads itself when its page is shown (its own page, or the old
-     home page sections, which main.js shows and loads).
+   - A list loads itself when its page opens (/reading, /listening, /writing).
    - Tests grouped by book, newest book first.
    - Each card shows the student's real state:
        done        latest band and score from /api/<skill>/tests ("mine")
@@ -405,11 +404,10 @@
         });
     });
 
-    // On its own page (no inline display:none) a list loads at once
+    // A list loads as soon as its page opens
     document.addEventListener('DOMContentLoaded', () => {
         Object.keys(CONF).forEach(skill => {
-            const page = $(CONF[skill].section);
-            if (page && page.style.display !== 'none') load(skill);
+            if ($(CONF[skill].section)) load(skill);
         });
     });
 

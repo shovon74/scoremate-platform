@@ -79,3 +79,41 @@ def test_tools_pages_light_the_tools_link(app):  # noqa: F811
     html = client.get('/tools/writing-task-1-letter-generator').get_data(as_text=True)
     assert 'value="general"' in html and 'General Task 1 Generator' in html
     assert 'data-active-page="practice"' in client.get('/reading').get_data(as_text=True)
+
+
+OLD_HASHES = ('reading_hub', 'listening', 'academic-hub', 'general-hub', 'speaking-hub', 'calculators',
+              'task2_generator', 'task1_academic_generator', 'task1_general_generator', 'landing')
+
+
+def test_no_page_links_to_an_old_hash_address(app):  # noqa: F811
+    """Every link is a real path; old "/#..." addresses are only handled by the home page script."""
+    from models import db
+    from models.user import User
+    with app.app_context():
+        user = User(full_name='Link Check', email='links@example.test')
+        user.set_password('not-a-real-password')
+        db.session.add(user)
+        db.session.commit()
+        uid = user.id
+    client = app.test_client()
+    with client.session_transaction() as sess:
+        sess['_user_id'] = str(uid)
+    for path in ['/', *PAGES, '/dashboard', '/test/writing/task2', '/test/writing/task1/academic',
+                 '/test/speaking/part1']:
+        html = client.get(path).get_data(as_text=True)
+        for name in OLD_HASHES:
+            assert f'href="/#{name}"' not in html and f"'#{name}'" not in html, (path, name)
+
+
+def test_home_page_links(app):  # noqa: F811
+    html = app.test_client().get('/').get_data(as_text=True)
+    assert '<title>ScoreMate: Free IELTS Practice Tests and AI Band Scores</title>' in html
+    assert 'href="/writing" data-href-general="/writing/general" id="lpWritingCard"' in html
+    assert 'href="/reading" data-href-general="/reading/general"' in html
+    for path in ['/speaking', '/listening', '/tools/band-score-calculator', '/test/writing/task2']:
+        assert f'href="{path}"' in html
+    # Navbar
+    assert 'href="/tools" class="sm-nav__link" data-nav="tools"' in html
+    assert 'href="/tools/writing-task-2-essay-generator"' in html
+    # Old "/#..." links are sent to their pages by the script
+    assert '"academic-hub": "/writing"' in html and '"calculators": "/tools/band-score-calculator"' in html

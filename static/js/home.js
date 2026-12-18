@@ -1,11 +1,11 @@
 /* ═══════════════════════════════════════════════════════════
-   home.js — landing page and skill hub behaviour
+   home.js — home page and skill hub behaviour
 
    - Academic / General Training choice, kept in localStorage
-     "sm-track" so every skill page can start on the same one.
-     Read it elsewhere with window.smTrack.get().
-   - [data-scroll-to="<id>"] buttons scroll to a landing block,
-     returning to the landing first if another section is open.
+     "sm-track". Clicking any [data-track] saves it; links with
+     data-href-general then follow it (window.smApplyTrackLinks,
+     templates/navbar.html). Read it elsewhere with window.smTrack.get().
+   - [data-scroll-to="<id>"] buttons scroll to a block on the page.
    ═══════════════════════════════════════════════════════════ */
 (function () {
     // Remove keys left by the old pages: the old Listening player
@@ -47,9 +47,7 @@
             btn.setAttribute('aria-pressed', btn.dataset.track === track ? 'true' : 'false');
         });
 
-        const hubHash = track === 'general' ? '#general-hub' : '#academic-hub';
-        const writingCard = document.getElementById('lpWritingCard');
-        if (writingCard) writingCard.href = hubHash;
+        if (window.smApplyTrackLinks) window.smApplyTrackLinks();
 
         markDrafts();
     }
@@ -86,10 +84,6 @@
         if (scrollEl) {
             e.preventDefault();
             const target = document.getElementById(scrollEl.dataset.scrollTo);
-            const landing = document.getElementById('landingSection');
-            if (landing && landing.style.display === 'none' && window.showSection) {
-                window.showSection('landing');
-            }
             if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
     });

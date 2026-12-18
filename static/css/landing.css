@@ -7,13 +7,6 @@
     text-align: left;
 }
 
-/* While the landing is visible, .container (which follows it) is empty:
-   drop its navbar padding so no blank strip shows under the footer.
-   showSection() hides the landing with an inline display:none. */
-.sm-landing:not([style*="none"]) ~ .container {
-    padding: 0;
-}
-
 #lpSkills { scroll-margin-top: var(--sm-header-h); }
 
 /* ── Hero ── */

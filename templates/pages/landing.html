@@ -1,0 +1,157 @@
+{#- Home page, / (app.py, index). Skill cards link to the practice pages;
+    cards with an Academic and a General Training page carry data-href-general
+    and follow the saved track (templates/navbar.html, static/js/home.js).
+    Old "/#..." links from before the real paths are sent on by the script
+    below. -#}
+{% extends 'base.html' %}
+{% from 'partials/icons.html' import skill_icon, icon %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+{% endblock %}
+
+{% block scripts %}
+    <script>
+    /* Old links: the hubs used to be "/#..." sections of this page. Send them
+       to their own pages before anything is drawn. Other hashes (in-page
+       anchors) are left alone. */
+    (function () {
+        var hash = window.location.hash.slice(1);
+        if (!hash) return;
+        var pages = {{ {
+            'reading_hub': url_for('site_pages.reading'),
+            'listening': url_for('site_pages.listening'),
+            'academic-hub': url_for('site_pages.writing'),
+            'general-hub': url_for('site_pages.writing', track='general'),
+            'speaking-hub': url_for('site_pages.speaking'),
+            'calculators': url_for('site_pages.band_score_calculator'),
+            'task2_generator': url_for('site_pages.essay_generator'),
+            'task1_academic_generator': url_for('site_pages.report_generator'),
+            'task1_general_generator': url_for('site_pages.letter_generator'),
+            'task2': url_for('test_pages.writing_task2'),
+            'task1_academic': url_for('test_pages.writing_task1', track='academic'),
+            'task1_general': url_for('test_pages.writing_task1', track='general'),
+            'speaking_part1': url_for('test_pages.speaking_part', part=1),
+            'speaking_part2': url_for('test_pages.speaking_part', part=2),
+            'speaking_part3': url_for('test_pages.speaking_part', part=3),
+        } | tojson }};
+        var test = /^(reading|listening)-test\/([^\/]+)/.exec(hash); // "#reading-test/<slug>"
+        var target = pages[hash] || (test && '/test/' + test[1] + '/' + encodeURIComponent(test[2]));
+        if (target) window.location.replace(target);
+        else if (hash === 'landing') history.replaceState(null, '', window.location.pathname);
+    })();
+    </script>
+    <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
+{% endblock %}
+
+{% block content %}
+    <section id="landingSection" class="sm-landing">
+
+        <div class="sm-wrap lp-hero">
+            <div class="lp-hero__copy">
+                <span class="sm-badge sm-badge--brand">Academic &amp; General Training</span>
+                <h1 class="lp-hero__title">Know your IELTS band before exam day.</h1>
+                <p class="lp-hero__lead">Get examiner-style AI feedback on your writing and speaking, take full Cambridge reading and listening tests, and watch every score move toward your target band.</p>
+                <div class="lp-hero__ctas">
+                    <a href="{{ url_for('test_pages.writing_task2') }}" class="sm-btn sm-btn--primary sm-btn--lg">Check my essay free</a>
+                    <button type="button" class="sm-btn sm-btn--outline sm-btn--lg" data-scroll-to="lpSkills">Browse practice tests</button>
+                </div>
+                <div class="lp-hero__ticks">
+                    <span>{{ icon('check') }}Band scores for all 4 criteria</span>
+                    <span>{{ icon('check') }}Results saved to your dashboard</span>
+                </div>
+            </div>
+
+            <div class="lp-hero__visual">
+                <div class="sm-card sm-card--lg sm-card--float is-writing" aria-label="Example of Writing Task 2 feedback">
+                    <div class="lp-sample__top">
+                        <div class="lp-sample__title">
+                            <span class="sm-eyebrow sm-eyebrow--skill lp-sample__eyebrow">Writing Task 2 · Sample feedback</span>
+                            <span class="lp-sample__q">“Some people think cities should ban cars…”</span>
+                        </div>
+                        <div class="lp-ring"><span class="sm-num">6.5</span><small>overall</small></div>
+                    </div>
+                    <div class="lp-crits">
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Task Response</span><b>6.5</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 72%"></div></div></div>
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Coherence &amp; Cohesion</span><b>6.0</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 66%"></div></div></div>
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Lexical Resource</span><b>7.0</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 78%"></div></div></div>
+                        <div class="lp-crit"><div class="lp-crit__row"><span>Grammatical Range</span><b>6.5</b></div><div class="sm-progress"><div class="sm-progress__fill" style="width: 72%"></div></div></div>
+                    </div>
+                    <div class="lp-tip">
+                        {{ icon('bulb', 18) }}
+                        <span><b>Next step to 7.0:</b> your body paragraphs repeat “moreover”. Try varied linking such as “by contrast” or “as a result”.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lp-band" id="lpSkills">
+            <div class="sm-wrap lp-band__inner">
+                <div class="lp-band__head">
+                    <div class="lp-band__intro">
+                        <h2 class="sm-h2">Practise every module</h2>
+                        <p class="sm-lead">Pick a skill. Everything inside works for both Academic and General Training.</p>
+                    </div>
+                    <div class="sm-segmented" role="group" aria-label="Test type" id="lpTrack">
+                        <button type="button" class="sm-segmented__btn" data-track="academic" aria-pressed="true">Academic</button>
+                        <button type="button" class="sm-segmented__btn" data-track="general" aria-pressed="false">General Training</button>
+                    </div>
+                </div>
+
+                <div class="sm-tile-grid">
+                    <a href="{{ url_for('site_pages.writing') }}" data-href-general="{{ url_for('site_pages.writing', track='general') }}" id="lpWritingCard" class="sm-card sm-card--link sm-tile is-writing">
+                        <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Writing</span><span class="sm-tile__desc">Task 1 and Task 2 evaluation with band scores per criterion, plus a model-answer generator.</span></div>
+                        <span class="sm-link">Evaluate an essay →</span>
+                    </a>
+                    <a href="{{ url_for('site_pages.speaking') }}" class="sm-card sm-card--link sm-tile is-speaking">
+                        <span class="sm-icon-tile">{{ skill_icon('speaking') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Speaking</span><span class="sm-tile__desc">Record answers for Parts 1, 2 and 3 and get fluency, vocabulary, grammar and pronunciation scores.</span></div>
+                        <span class="sm-link">Start speaking →</span>
+                    </a>
+                    <a href="{{ url_for('site_pages.reading') }}" data-href-general="{{ url_for('site_pages.reading', track='general') }}" class="sm-card sm-card--link sm-tile is-reading">
+                        <span class="sm-icon-tile">{{ skill_icon('reading') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Reading</span><span class="sm-tile__desc">Full timed tests from the Cambridge IELTS books, marked instantly with answer review.</span></div>
+                        <span class="sm-link">Take a reading test →</span>
+                    </a>
+                    <a href="{{ url_for('site_pages.listening') }}" class="sm-card sm-card--link sm-tile is-listening">
+                        <span class="sm-icon-tile">{{ skill_icon('listening') }}</span>
+                        <div class="sm-tile__body"><span class="sm-tile__name">Listening</span><span class="sm-tile__desc">Full practice tests with audio, 40 questions each, scored to a band automatically.</span></div>
+                        <span class="sm-link">Take a listening test →</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="sm-wrap lp-steps-wrap">
+            <h2 class="sm-h2">How ScoreMate works</h2>
+            <div class="lp-steps">
+                <div class="lp-step"><span class="lp-step__num">01</span><span class="lp-step__title">Practise under real timing</span><span class="lp-step__desc">Every task runs with the exam’s own time limit, so practice feels like test day.</span></div>
+                <div class="lp-step"><span class="lp-step__num">02</span><span class="lp-step__title">Get a band and the reasons</span><span class="lp-step__desc">AI feedback scores each IELTS criterion and points to the exact sentences to fix.</span></div>
+                <div class="lp-step"><span class="lp-step__num">03</span><span class="lp-step__title">Close the gap to your target</span><span class="lp-step__desc">Your dashboard tracks every module against your target band and shows what to do next.</span></div>
+            </div>
+        </div>
+
+        <div class="sm-wrap lp-promo-wrap">
+            <div class="lp-promo">
+                <div class="lp-promo__text">
+                    <span class="lp-promo__eyebrow">Free tool</span>
+                    <h2>Band score calculator</h2>
+                    <p>Turn raw reading and listening scores into bands, or work out the overall band you need.</p>
+                </div>
+                <a href="{{ url_for('site_pages.band_score_calculator') }}" class="sm-btn sm-btn--white sm-btn--lg">Open calculator</a>
+            </div>
+        </div>
+
+        <footer class="lp-footer">
+            <div class="sm-wrap lp-footer__inner">
+                <span>© 2026 ScoreMate</span>
+                <div class="lp-footer__links">
+                    <a href="javascript:void(0)">Tips</a>
+                    <a href="javascript:void(0)">Privacy</a>
+                    <a href="javascript:void(0)">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </section>
+{% endblock %}

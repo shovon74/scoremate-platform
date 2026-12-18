@@ -148,7 +148,7 @@ def test_bank_task_pages(app, admin):  # noqa: F811
 
     html = guest.get(f'/test/writing/{slug}/task2').get_data(as_text=True)
     assert t2['prompt'][0] in html and 'wtBankChart' not in html
-    assert '#academic-hub' in html
+    assert 'data-exit-url="/writing"' in html
 
     assert guest.get(f'/test/writing/{slug}/task3').status_code == 404
     assert guest.get(f'/test/writing/{hidden["slug"]}/task1').status_code == 404  # unpublished

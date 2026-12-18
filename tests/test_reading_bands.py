@@ -6,7 +6,7 @@ import pytest
 
 from blueprints.reading.reading_api import raw_to_band
 
-MAIN_JS = Path(__file__).resolve().parent.parent / 'static' / 'js' / 'main.js'
+MAIN_JS = Path(__file__).resolve().parent.parent / 'static' / 'js' / 'calculators.js'
 
 
 @pytest.mark.parametrize('raw, band', [
@@ -43,7 +43,7 @@ def _js_table(js, branch):
 ])
 def test_calculator_agrees_with_test_scoring(category, branch):
     rows = _js_table(MAIN_JS.read_text(encoding='utf-8'), branch)
-    assert rows, 'calculator table not found in main.js'
+    assert rows, 'calculator table not found in calculators.js'
     for raw in range(0, 41):
         js_band = 0.0 if raw <= 0 else next((b for n, b in rows if raw >= n), 2.5)
         assert raw_to_band(raw, category) == js_band, raw

@@ -1,5 +1,6 @@
 """Public pages on real, search-friendly paths (templates/base.html).
 
+    /                              Home page (route in app.py: endpoint "index")
     /reading, /reading/general     Reading practice tests
     /listening                     Listening practice tests
     /writing, /writing/general     Writing hub: tasks, model answers, test bank
@@ -24,6 +25,10 @@ TRACKS = ('academic', 'general')
 
 # endpoint key -> (title, meta description)
 PAGES = {
+    'home': (
+        'ScoreMate: Free IELTS Practice Tests and AI Band Scores',
+        'Practise IELTS Reading, Listening, Writing and Speaking. Full Cambridge tests, '
+        'examiner-style AI feedback on your writing and speaking, and a dashboard that tracks your band.'),
     'reading-academic': (
         'Free IELTS Academic Reading Practice Tests · ScoreMate',
         'Full IELTS Academic Reading tests from the Cambridge IELTS books. Timed like the exam, '
@@ -71,7 +76,8 @@ PAGES = {
 }
 
 
-def _page(template, key, active_page='practice', **context):
+def render_page(template, key, active_page='practice', **context):
+    """A page on templates/base.html with its title and description from PAGES."""
     title, description = PAGES[key]
     return render_template(template, meta={'title': title, 'description': description},
                            active_page=active_page, **context)
@@ -92,12 +98,12 @@ def reading(track=None):
     if track and (resp := _track(track, 'site_pages.reading')):
         return resp
     track = track or 'academic'
-    return _page('pages/reading.html', f'reading-{track}', track=track)
+    return render_page('pages/reading.html', f'reading-{track}', track=track)
 
 
 @site_pages_bp.route('/listening')
 def listening():
-    return _page('pages/listening.html', 'listening')
+    return render_page('pages/listening.html', 'listening')
 
 
 @site_pages_bp.route('/writing')
@@ -106,34 +112,34 @@ def writing(track=None):
     if track and (resp := _track(track, 'site_pages.writing')):
         return resp
     track = track or 'academic'
-    return _page('pages/writing.html', f'writing-{track}', track=track)
+    return render_page('pages/writing.html', f'writing-{track}', track=track)
 
 
 @site_pages_bp.route('/speaking')
 def speaking():
-    return _page('pages/speaking.html', 'speaking')
+    return render_page('pages/speaking.html', 'speaking')
 
 
 @site_pages_bp.route('/tools')
 def tools():
-    return _page('pages/tools.html', 'tools', active_page='tools')
+    return render_page('pages/tools.html', 'tools', active_page='tools')
 
 
 @site_pages_bp.route('/tools/band-score-calculator')
 def band_score_calculator():
-    return _page('pages/band_calculator.html', 'band-score-calculator', active_page='tools')
+    return render_page('pages/band_calculator.html', 'band-score-calculator', active_page='tools')
 
 
 @site_pages_bp.route('/tools/writing-task-2-essay-generator')
 def essay_generator():
-    return _page('pages/essay_generator.html', 'essay-generator', active_page='tools')
+    return render_page('pages/essay_generator.html', 'essay-generator', active_page='tools')
 
 
 @site_pages_bp.route('/tools/writing-task-1-report-generator')
 def report_generator():
-    return _page('pages/task1_generator.html', 'report-generator', active_page='tools', kind='academic')
+    return render_page('pages/task1_generator.html', 'report-generator', active_page='tools', kind='academic')
 
 
 @site_pages_bp.route('/tools/writing-task-1-letter-generator')
 def letter_generator():
-    return _page('pages/task1_generator.html', 'letter-generator', active_page='tools', kind='general')
+    return render_page('pages/task1_generator.html', 'letter-generator', active_page='tools', kind='general')

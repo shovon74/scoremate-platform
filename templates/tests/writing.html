@@ -59,7 +59,7 @@
     <div class="wt-field" id="wtQuestionField">
         <div class="wt-field__head">
             <label for="wtQuestion" class="wt-label">{{ conf.question_label }}</label>
-            <a class="wt-link" id="wtModelLink" href="{{ url_for('index') }}#{{ conf.model_hash }}" target="_blank" rel="noopener">See a model answer</a>
+            <a class="wt-link" id="wtModelLink" href="{{ url_for(conf.model_endpoint) }}" target="_blank" rel="noopener">See a model answer</a>
         </div>
         <textarea id="wtQuestion" class="wt-question" rows="7" spellcheck="false"
                   placeholder="{{ conf.question_placeholder }}"></textarea>
@@ -125,10 +125,8 @@
     'min_words': conf.min_words, 'noun': conf.noun, 'chart': conf.chart,
     'task1_urls': {'academic': url_for('test_pages.writing_task1', track='academic'),
                    'general': url_for('test_pages.writing_task1', track='general')},
-    'model_urls': {'academic': url_for('index') + '#task1_academic_generator',
-                   'general': url_for('index') + '#task1_general_generator'},
-    'exit_urls': {'academic': url_for('index') + '#academic-hub',
-                  'general': url_for('index') + '#general-hub'},
+    'exit_urls': {'academic': url_for('site_pages.writing'),
+                  'general': url_for('site_pages.writing', track='general')},
 } | tojson }}</script>
 <script src="{{ url_for('static', filename='js/writing.js') }}"></script>
 <script src="{{ url_for('static', filename='js/writing_test.js') }}"></script>

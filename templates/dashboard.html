@@ -97,7 +97,7 @@
         const COUNTS = {{ counts | tojson }};
         const TARGET = {{ (current_user.target_band or 7.0) | tojson }};
         const INDEX = {{ url_for('index') | tojson }};
-        // "#listening" is a main-page section; "/test/..." is a page of its own
+        // Links are real paths ("/listening", "/test/..."); go() keeps the old "#..." form working
         const go = href => href.startsWith('/') ? href : INDEX + href;
 
         /* ── Skill definitions, in card order ── */
@@ -105,14 +105,14 @@
             {
                 key: 'listening', name: 'Listening', unit: ['test', 'tests'],
                 hint: 'One full test gives you a first band.',
-                link: { href: '#listening', label: 'Take a test →' },
-                next: { title: 'Take a full listening test', cta: 'Start test · 30 min', href: '#listening' },
+                link: { href: {{ url_for('site_pages.listening') | tojson }}, label: 'Take a test →' },
+                next: { title: 'Take a full listening test', cta: 'Start test · 30 min', href: {{ url_for('site_pages.listening') | tojson }} },
             },
             {
                 key: 'reading', name: 'Reading', unit: ['test', 'tests'],
                 hint: 'One full test gives you a first band.',
-                link: { href: '#reading_hub', label: 'Take a test →' },
-                next: { title: 'Take a full reading test', cta: 'Start test · 60 min', href: '#reading_hub' },
+                link: { href: {{ url_for('site_pages.reading') | tojson }}, label: 'Take a test →' },
+                next: { title: 'Take a full reading test', cta: 'Start test · 60 min', href: {{ url_for('site_pages.reading') | tojson }} },
             },
             {
                 key: 'writing', name: 'Writing', unit: ['task', 'tasks'],

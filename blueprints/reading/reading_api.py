@@ -9,7 +9,7 @@ reading_api_bp = Blueprint('reading_api', __name__)
 
 # Raw score out of 40 -> IELTS band: (lowest raw score, band), highest first.
 # Academic and General Training use different tables. These match the band
-# score calculator (static/js/main.js, mapRawToBand), so a test result and
+# score calculator (static/js/calculators.js, mapRawToBand), so a test result and
 # the calculator always agree. Any raw score from 1 up to the lowest row
 # is 2.5; a raw score of 0 is 0.
 BAND_TABLES = {

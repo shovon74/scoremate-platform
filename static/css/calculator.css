@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════════
    calculator.css — Band score calculator (Tools)
-   Markup in index.html (#calculatorsSection), logic in main.js.
+   Markup in templates/pages/band_calculator.html, logic in calculators.js.
    The Overall tab uses the brand blue; the Reading and Listening
    tabs use their skill colour.
    ═══════════════════════════════════════════════════════════ */
@@ -20,7 +20,7 @@
 
 .cx-tile svg { stroke: currentColor; }
 
-/* Legacy style.css styles .calc-tab and .calc-tabs; main.js needs the class names */
+/* Legacy style.css styles .calc-tab and .calc-tabs; calculators.js needs the class names */
 .cx-page .calc-tabs {
     display: inline-flex;
     gap: 0;

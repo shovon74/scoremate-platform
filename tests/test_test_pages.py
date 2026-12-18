@@ -172,7 +172,7 @@ def test_writing_task1_pages_render_for_guests(app):  # noqa: F811
     html = client.get('/test/writing/task1/general').get_data(as_text=True)
     assert 'id="wtDrop"' not in html and 'Your letter' in html and 'Situation' in html
     assert _writing_config(html)['track'] == 'general'
-    assert '#general-hub' in html
+    assert 'data-exit-url="/writing/general"' in html
 
     assert client.get('/test/writing/task1/other').status_code == 404
     resp = client.get('/test/writing/task1')
@@ -204,7 +204,7 @@ def test_speaking_part_pages_render_for_guests(app):  # noqa: F811
         assert 'id="spMic"' in html and 'id="spAudio"' in html and f'>{label}</label>' in html
         conf = _speaking_config(html)
         assert conf['part'] == part and conf['parts'] == [1, 2, 3]
-        assert '#speaking-hub' in html
+        assert 'data-exit-url="/speaking"' in html
     assert client.get('/test/speaking/part4').status_code == 404
 
 
