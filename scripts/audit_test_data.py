@@ -137,9 +137,9 @@ def audit_writing(slug, d, P, where):
             if not img: P.append('Task 1: no image'); continue
             name = img.split('/')[-1]
             if name != f"a{d.get('book')}t{d.get('test_number')}w1.jpg": P.append(f'Task 1: image named {name!r}')
-            if img.startswith('LOCAL:'):
-                f = Path(img[6:])
-                if not f.exists(): P.append(f'Task 1: image file missing {f} (run 7_scrape_writing.py)')
+            if img.startswith(('LOCAL:', '/static/')):
+                f = Path(img[6:]) if img.startswith('LOCAL:') else Path(img.lstrip('/'))
+                if not f.exists(): P.append(f'Task 1: image file missing {f} (run 7_scrape_writing.py, then 2_upload.py --module writing)')
                 else:
                     try:
                         from PIL import Image
@@ -163,8 +163,10 @@ for where in w_seen.values():
     if len(where) > 1:
         for w in where: problems[('writing', w.split(' Task')[0])].append(f'prompt also used by {[x for x in where if x != w]}')
 if db.execute("select 1 from sqlite_master where type='table' and name='writing_test'").fetchone():
-    for slug, tj in db.execute("select slug, test_json from writing_test order by slug"):
-        audit_writing(slug, json.loads(tj), problems[('writing-db', slug)], 'the DB slug')
+    for slug, tj, cat, book, tno in db.execute(
+            "select slug, test_json, category, book, test_number from writing_test order by slug"):
+        row = {**json.loads(tj), 'slug': slug, 'track': cat, 'book': book, 'test_number': tno}
+        audit_writing(slug, row, problems[('writing-db', slug)], 'the DB slug')
 
 bad = {k: v for k, v in problems.items() if v}
 for skill in ('reading', 'listening', 'writing', 'writing-db'):

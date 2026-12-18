@@ -20,6 +20,10 @@ Usage:
 
     # Listening tests (from scripts/jumpinto_scraper/output/scraped_listening/):
     python scripts/engnovate_scraper/2_upload.py --module listening
+
+    # Writing tests (from scripts/jumpinto_scraper/output/scraped_writing/; chart
+    # images from output/images/, fetched by 7_scrape_writing.py):
+    python scripts/engnovate_scraper/2_upload.py --module writing
 """
 import argparse
 import json
@@ -34,12 +38,14 @@ warnings.filterwarnings("ignore")   # suppress LibreSSL urllib3 warning
 BASE_DIR    = Path(__file__).parent
 SCRAPED_DIR = BASE_DIR / "output" / "scraped"
 LOG_FILE    = BASE_DIR / "output" / "upload_log.json"
-MODULE      = "reading"   # "reading" | "listening"; set by --module
+MODULE      = "reading"   # "reading" | "listening" | "writing"; set by --module
 
 MODULE_PATHS = {
     "reading":   (BASE_DIR / "output" / "scraped", BASE_DIR / "output" / "upload_log.json"),
     "listening": (BASE_DIR.parent / "jumpinto_scraper" / "output" / "scraped_listening",
                   BASE_DIR / "output" / "upload_log_listening.json"),
+    "writing":   (BASE_DIR.parent / "jumpinto_scraper" / "output" / "scraped_writing",
+                  BASE_DIR / "output" / "upload_log_writing.json"),
 }
 
 SCOREMATE_URL  = "http://127.0.0.1:5000"
@@ -240,19 +246,35 @@ def upload_test(client: ScoreMateClient, json_path: Path) -> dict:
     log = {"slug": slug, "title": title, "status": "error", "action": None}
 
     # Reshape for the backend API
-    payload = {
-        "title": title,
-        "slug": slug,
-        "category": test_data.get("category", "academic"),
-        "source_book": test_data.get("source_book", ""),
-        "total_questions": test_data.get("total_questions", 40),
-        "time_limit": test_data.get("time_limit", 30 if MODULE == "listening" else 60),
-        "has_transcript": bool(test_data.get("has_transcript", False)),
-        "test_json": {
-            "parts": test_data.get("parts", [])
-        },
-        "is_published": True,
-    }
+    if MODULE == "writing":
+        if any(t.get("task") == 1 and not t.get("image_url") for t in test_data.get("tasks", [])):
+            print("    ❌  Task 1 chart image missing: run 7_scrape_writing.py on this machine first")
+            log["error"] = "Task 1 image missing"
+            return log
+        payload = {
+            "title": title,
+            "slug": slug,
+            "category": test_data.get("track", "academic"),
+            "source_book": test_data.get("series", ""),
+            "book": test_data.get("book"),
+            "test_number": test_data.get("test_number"),
+            "test_json": {"tasks": test_data.get("tasks", [])},
+            "is_published": True,
+        }
+    else:
+        payload = {
+            "title": title,
+            "slug": slug,
+            "category": test_data.get("category", "academic"),
+            "source_book": test_data.get("source_book", ""),
+            "total_questions": test_data.get("total_questions", 40),
+            "time_limit": test_data.get("time_limit", 30 if MODULE == "listening" else 60),
+            "has_transcript": bool(test_data.get("has_transcript", False)),
+            "test_json": {
+                "parts": test_data.get("parts", [])
+            },
+            "is_published": True,
+        }
 
     try:
         existing = client.find_test(slug)

@@ -34,6 +34,7 @@ def create_app():
         from models.user import User, EvaluationResult  # ensure models are registered
         from models.reading import ReadingTest, ReadingAttempt
         from models.listening import ListeningTest, ListeningAttempt
+        from models.writing import WritingTest
         db.create_all()
         from utils.db_migrate import ensure_columns
         ensure_columns(db)
@@ -53,6 +54,10 @@ def create_app():
     app.register_blueprint(reading_admin_bp, url_prefix='/admin/reading')
     app.register_blueprint(listening_api_bp, url_prefix='/api/listening')
     app.register_blueprint(listening_admin_bp, url_prefix='/admin/listening')
+    from blueprints.writing.writing_api import writing_api_bp
+    from blueprints.writing.writing_admin import writing_admin_bp
+    app.register_blueprint(writing_api_bp, url_prefix='/api/writing')
+    app.register_blueprint(writing_admin_bp, url_prefix='/admin/writing')
     from blueprints.pages.tests import test_pages_bp
     app.register_blueprint(test_pages_bp)
 
