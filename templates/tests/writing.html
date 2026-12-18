@@ -120,7 +120,7 @@
 {% block scripts %}
 <script type="application/json" id="writingTask">{{ {
     'key': key, 'task': conf.task,
-    'bank': {'prompt': bank.prompt, 'image_url': bank.image_url} if bank else None,
+    'bank': {'slug': bank.slug, 'prompt': bank.prompt, 'image_url': bank.image_url} if bank else None,
     'track': conf.track, 'minutes': conf.minutes,
     'min_words': conf.min_words, 'noun': conf.noun, 'chart': conf.chart,
     'task1_urls': {'academic': url_for('test_pages.writing_task1', track='academic'),

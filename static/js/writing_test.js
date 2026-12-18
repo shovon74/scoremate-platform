@@ -18,7 +18,8 @@
  *     and grammar issues marked; right = band, criteria and tips
  *     (window.smWritingFeedbackHtml, static/js/writing.js) and the issue list.
  * Scoring uses the existing APIs: /api/writing/task1/check (FormData, with the
- * image) and /api/writing/task2/check (JSON).
+ * image) and /api/writing/task2/check (JSON). A bank test also sends its
+ * test_slug, so the saved band names the test.
  */
 (function () {
   'use strict';
@@ -34,7 +35,7 @@
     timeUp: false,
     scoring: false,
     image: null,    // File for Academic Task 1
-    bank: null,     // { prompt: [lines], image_url } for a test from the bank
+    bank: null,     // { slug, prompt: [lines], image_url } for a test from the bank
   };
 
   // The task question: fixed for a bank test, else what the student pasted
@@ -272,12 +273,13 @@
         form.append('task_type', WT.track);
         const chart = WT.bank ? await bankChart() : WT.image;
         if (chart) form.append('chart_image', chart);
+        if (WT.bank) form.append('test_slug', WT.bank.slug); // the dashboard names the test
         res = await fetch('/api/writing/task1/check', { method: 'POST', body: form });
       } else {
         res = await fetch('/api/writing/task2/check', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ question, answer }),
+          body: JSON.stringify(WT.bank ? { question, answer, test_slug: WT.bank.slug } : { question, answer }),
         });
       }
       const data = await res.json();

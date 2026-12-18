@@ -156,3 +156,55 @@ def test_bank_task_pages(app, admin):  # noqa: F811
     # The paste-your-own pages still work
     assert guest.get('/test/writing/task1/academic').status_code == 200
     assert 'id="wtQuestion"' in guest.get('/test/writing/task2').get_data(as_text=True)
+
+
+def test_bank_results_name_the_test(app, admin, student, monkeypatch):  # noqa: F811
+    """A scored bank task saves its test slug; the list and the dashboard show it."""
+    from models import db
+    from models.user import EvaluationResult
+    from services.gemini_service import gemini_service
+    monkeypatch.setattr(gemini_service, 'check_ielts_writing_task1', lambda q, a, t, img: '**Overall Band Score: 6.5**')
+    monkeypatch.setattr(gemini_service, 'check_ielts_writing_task2', lambda q, a: '**Overall Band Score: 7**')
+    monkeypatch.setattr(gemini_service, 'check_spelling_grammar', lambda a: [])
+
+    client = app.test_client()
+    _login(client, admin)
+    pub, hidden = _payload(21, 1), _payload(21, 2, published=False)
+    for p in (pub, hidden):
+        assert client.post('/admin/writing/save', json=p).status_code == 201
+    slug = pub['slug']
+
+    _login(client, student)
+    essay = 'word ' * 120
+    r = client.post('/api/writing/task1/check', data={'question': 'q', 'answer': essay, 'task_type': 'academic',
+                                                      'test_slug': slug})
+    assert r.get_json()['success']
+    # Before Task 2: one task scored
+    mine = next(t for t in client.get('/api/writing/tests').get_json()['tests'] if t['slug'] == slug)['mine']
+    assert mine['task1']['band_score'] == 6.5 and 'task2' not in mine
+
+    client.post('/api/writing/task2/check', json={'question': 'q', 'answer': essay, 'test_slug': slug})
+    client.post('/api/writing/task2/check', json={'question': 'q', 'answer': essay})  # your own question
+    client.post('/api/writing/task2/check', json={'question': 'q', 'answer': essay, 'test_slug': hidden['slug']})
+    client.post('/api/writing/task2/check', json={'question': 'q', 'answer': essay, 'test_slug': 'made-up'})
+    with app.app_context():
+        rows = [(r.module, r.band_score, r.test_slug) for r in EvaluationResult.query.order_by(EvaluationResult.id)]
+    assert rows == [('task1_academic', 6.5, slug), ('task2', 7.0, slug),
+                    ('task2', 7.0, None), ('task2', 7.0, None), ('task2', 7.0, None)]
+
+    tests = client.get('/api/writing/tests').get_json()['tests']
+    mine = next(t for t in tests if t['slug'] == slug)['mine']
+    assert mine['task1']['band_score'] == 6.5 and mine['task2']['band_score'] == 7.0
+    assert all(t['mine'] is None for t in tests if t['slug'] != slug)
+    assert all(t['mine'] is None for t in app.test_client().get('/api/writing/tests').get_json()['tests'])  # guest
+
+    html = client.get('/dashboard').get_data(as_text=True)
+    assert 'Cambridge 21 \\u00b7 Academic Test 1 \\u00b7 Task 1' in html  # STATS, written by tojson
+    assert f'/test/writing/{slug}/task2' in html
+
+    # The old column is added to an existing table on startup
+    with app.app_context():
+        from utils.db_migrate import ensure_columns
+        db.session.execute(db.text('ALTER TABLE evaluation_results DROP COLUMN test_slug'))
+        db.session.commit()
+        assert ensure_columns(db) == ['evaluation_results.test_slug']

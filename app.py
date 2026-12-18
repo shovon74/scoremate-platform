@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, url_for
 from flask_login import LoginManager, login_required, current_user
 from config import Config
 from models import db
@@ -106,6 +106,27 @@ def create_app():
             ('speaking_part2', 'Speaking Part 2'),
             ('speaking_part3', 'Speaking Part 3'),
         ]
+        from models.writing import WritingTest
+        from blueprints.pages.tests import short_test_name
+        bank = {}  # Writing bank tests named in the results below, by slug
+
+        def _bank_test(slug):
+            if slug and slug not in bank:
+                bank[slug] = WritingTest.query.filter_by(slug=slug).first()
+            return bank.get(slug)
+
+        def _writing_entry(r):
+            # A task from the Writing bank names its test and links back to it
+            test = _bank_test(r.test_slug)
+            if not test:
+                return {}
+            task = 2 if r.module == 'task2' else 1
+            name = short_test_name(test.title, test.source_book, test.category)
+            return {
+                'test_title': f'{name} · Task {task}',
+                'test_url': url_for('test_pages.writing_bank', slug=test.slug, task=task) if test.is_published else None,
+            }
+
         stats = []
         for module_id, module_name in modules:
             query = EvaluationResult.query.filter_by(
@@ -122,6 +143,7 @@ def create_app():
                     'band_score':    r.band_score,
                     'completed_at':  _date(r.created_at),
                     'completed_iso': _iso(r.created_at),
+                    **_writing_entry(r),
                 } for r in results],
             })
 

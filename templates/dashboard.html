@@ -163,6 +163,7 @@
                     s.history.map(h => ({
                         band: h.band_score, iso: h.completed_iso, date: h.completed_at,
                         skill: skill.key, module: s.id,
+                        title: h.test_title, url: h.test_url, // a Writing bank test
                     })));
             }
             return rows
@@ -391,7 +392,11 @@
             const body = rows.map(r => {
                 const skill = SKILLS.find(s => s.key === r.skill);
                 let test, score = band1(r.band), action = '';
-                if (r.module) {
+                if (r.module && r.title) {
+                    // A task from the Writing bank: its test, and a link back to it
+                    test = esc(r.title);
+                    if (r.url) action = `<a href="${esc(r.url)}">Retake</a>`;
+                } else if (r.module) {
                     const m = MODULE_LABELS[r.module];
                     test = m.test;
                     action = `<a href="${go(m.href)}">${m.action}</a>`;

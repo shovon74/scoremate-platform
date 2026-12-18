@@ -42,3 +42,5 @@ class EvaluationResult(db.Model):
     module = db.Column(db.String(50), nullable=False)   # e.g. 'task1_academic', 'speaking_part1'
     band_score = db.Column(db.Float, nullable=False)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    # Writing bank: the WritingTest slug the task came from (None for "your own question")
+    test_slug = db.Column(db.String(200), nullable=True)

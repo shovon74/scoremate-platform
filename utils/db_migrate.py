@@ -14,6 +14,9 @@ REQUIRED_COLUMNS = {
         ('restart_count', 'INTEGER DEFAULT 0'),
         ('results_json',  'JSON'),
     ],
+    'evaluation_results': [
+        ('test_slug',     'VARCHAR(200)'),
+    ],
 }
 
 

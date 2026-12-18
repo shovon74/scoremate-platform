@@ -1,6 +1,6 @@
 from flask import Blueprint, request, jsonify
 from services.gemini_service import gemini_service
-from utils.results import parse_overall_band, record_result
+from utils.results import parse_overall_band, record_result, writing_test_slug
 
 writing_task1_bp = Blueprint('writing_task1', __name__)
 
@@ -14,12 +14,14 @@ def check_writing(task_type='academic'):
             question = data.get('question', '').strip()
             answer = data.get('answer', '').strip()
             task_type = data.get('task_type', task_type)
+            test_slug = data.get('test_slug')
             image_file = None
         else:
             # FormData
             question = request.form.get('question', '').strip()
             answer = request.form.get('answer', '').strip()
             task_type = request.form.get('task_type', task_type)
+            test_slug = request.form.get('test_slug')
             image_file = request.files.get('chart_image')
 
         if not question or not answer:
@@ -43,7 +45,8 @@ def check_writing(task_type='academic'):
         spelling_errors = gemini_service.check_spelling_grammar(answer)
 
         module = 'task1_general' if task_type == 'general' else 'task1_academic'
-        record_result(module, parse_overall_band(feedback))
+        # test_slug: a test from the Writing bank (/test/writing/<slug>/task1)
+        record_result(module, parse_overall_band(feedback), writing_test_slug(test_slug))
         
         return jsonify({
             'success': True,

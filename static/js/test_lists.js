@@ -13,8 +13,9 @@
        not started neither of the above
    - Book and status filters, and a "Continue where you left off" banner
      for the newest draft.
-   - Writing (the bank on the Academic Writing hub) has no saved results
-     yet, so its tests are only "not started" or "in progress".
+   - Writing (the bank on the Academic Writing hub) is scored per task:
+     "mine" holds the latest band of Task 1 and Task 2. Both scored is
+     done; one scored is in progress, and the card opens the other task.
    ═══════════════════════════════════════════════════════════ */
 (function () {
     const SHOWN_BOOKS = 3; // books shown before "Show more books"
@@ -48,7 +49,6 @@
                    book: 'whBook', status: 'whStatus', cont: 'whContinue' },
             noun: 'writing',
             track: 'academic', // the list lives on the Academic hub: no track toggle
-            noResults: true,   // no "Completed" state yet
             draftKey: slug => `sm-test:writing:${slug}`, // plus ":task1" / ":task2"
             draftModes: ['task1', 'task2'],
             hasWork: d => words(d.answer) > 0, // opening a task alone is not progress
@@ -57,10 +57,27 @@
                 const n = words(d.answer), min = d.mode === 'task2' ? 250 : 150;
                 return { pct: Math.min(100, Math.round(100 * n / min)), text: `${n} of ${min} words` };
             },
+            // One task scored and no draft: still in progress
+            status: t => (t.draft ? 'progress' : !t.mine ? 'todo'
+                : (t.mine.task1 && t.mine.task2) ? 'done' : 'progress'),
+            card: t => {
+                if (!t.mine || t.draft) return null; // the usual card
+                const band = k => (t.mine[k] ? Number(t.mine[k].band_score).toFixed(1) : null);
+                const parts = [1, 2].map(n => `Task ${n} ${band(`task${n}`) ? 'band ' + band(`task${n}`) : 'not scored'}`);
+                const both = t.mine.task1 && t.mine.task2;
+                return {
+                    badge: both ? '<span class="sm-badge sm-badge--band">Completed</span>'
+                                : '<span class="sm-badge sm-badge--skill">1 of 2 tasks</span>',
+                    meta: parts.join(' · '),
+                    cta: both ? 'Retake →' : 'Continue →',
+                };
+            },
             meta: t => [CHART_NAMES[t.task1 && t.task1.chart_type], ESSAY_NAMES[t.task2 && t.task2.essay_type]]
                 .filter(Boolean).join(' · ') || '2 tasks · 60 min',
-            start: (slug, draft) => {
-                const task = (draft && draft.mode) || 'task1';
+            start: (slug, draft, test) => {
+                const mine = (test && test.mine) || {};
+                // The task with a draft, else the task not scored yet, else Task 1
+                const task = (draft && draft.mode) || (mine.task1 && !mine.task2 ? 'task2' : 'task1');
                 window.location.href = `/test/writing/${encodeURIComponent(slug)}/${task}`;
             },
         },
@@ -144,7 +161,7 @@
     function decorate(conf, t) {
         const draft = draftFor(conf, t);
         const total = t.total_questions || 40;
-        return {
+        const d = {
             ...t,
             book: t.source_book || 'Other tests',
             bookNo: num(t.source_book, /(\d+)/),
@@ -153,6 +170,8 @@
             draft,
             status: draft ? 'progress' : (t.mine ? 'done' : 'todo'),
         };
+        if (conf.status) d.status = conf.status(d);
+        return d;
     }
 
     // Listening drafts have a mode; Reading drafts do not. Writing: the task.
@@ -165,8 +184,11 @@
     function cardHtml(conf, t) {
         const name = t.testNo != null ? `Test ${t.testNo}` : t.title;
         let badge, meta, cta, extra = '';
+        const custom = conf.card && conf.card(t);
 
-        if (t.status === 'progress') {
+        if (custom) {
+            ({ badge, meta, cta } = custom);
+        } else if (t.status === 'progress') {
             const p = progressOf(conf, t);
             const mode = _modeLabel(conf, t.draft);
             badge = '<span class="sm-badge sm-badge--skill">In progress</span>';
@@ -293,7 +315,7 @@
         const limit = (st.showAll || wantBook || wantStatus) ? shown.length : SHOWN_BOOKS;
         const html = shown.slice(0, limit).map(g => {
             const done = g.all.filter(t => t.status === 'done').length;
-            const count = conf.noResults ? `${g.all.length} tests` : `${done} of ${g.all.length} completed`;
+            const count = `${done} of ${g.all.length} completed`;
             return `<section class="tl-book">
                 <div class="tl-book__head">
                     <h2 class="tl-book__title">${esc(g.book)}</h2>
@@ -367,7 +389,7 @@
             const card = e.target.closest('[data-slug]');
             if (!card) return;
             const test = (state[skill].tests || []).find(t => t.slug === card.dataset.slug);
-            conf.start(card.dataset.slug, test ? draftFor(conf, test) : null);
+            conf.start(card.dataset.slug, test ? draftFor(conf, test) : null, test);
         });
     });
 
