@@ -3,6 +3,11 @@
 > **Last updated: 2026-12-17**
 > This file is the authoritative high-level summary for any LLM/agent working on this project.
 > For full architectural details, schemas, and gotchas → read `GEMINI.md`.
+>
+> **SEO and production:** the public pages are built for search engines (real
+> paths, one address per page, a title, description and canonical URL on every
+> page). Keep it that way, and before any production deployment go through the
+> "Production deployment checklist (SEO)" below and remind the user of it.
 
 ---
 
@@ -366,6 +371,24 @@ Part-level fields:
 
 `ListeningAttempt` v2 columns: `mode` (`practice` or `mock`), `restart_count` (Mock section restarts caused by a page refresh), and `results_json` (per-question results).
 Columns missing from an existing SQLite DB are added at startup by `utils/db_migrate.py`.
+
+---
+
+## Production deployment checklist (SEO)
+
+Any agent helping with a production deployment must remind the user of these items.
+
+1. **Set `SITE_URL` in the production `.env`** to the public address, with no
+   trailing slash, e.g. `SITE_URL=https://yourdomain`. Canonical links and
+   Open Graph URLs (`templates/base.html`) use it. Without it they use the
+   address of each request, which can be an internal host or `http://` behind
+   a proxy, and search engines may index the wrong address.
+2. Keep one address per page: the public pages live on real paths
+   (`blueprints/pages/site.py`); `/reading/academic`, `/writing/academic` and
+   trailing slashes redirect (301) to the canonical URL (`app.py`).
+3. New public pages extend `templates/base.html` and get their own title and
+   meta description in `PAGES` (`blueprints/pages/site.py`). Titles are unique
+   (tested in `tests/test_site_pages.py`).
 
 ---
 
