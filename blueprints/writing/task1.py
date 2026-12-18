@@ -1,5 +1,6 @@
 from flask import Blueprint, request, jsonify
 from services.gemini_service import gemini_service
+from utils.api_errors import bad_request, server_error
 from utils.results import parse_overall_band, record_result, writing_test_slug
 
 writing_task1_bp = Blueprint('writing_task1', __name__)
@@ -25,10 +26,7 @@ def check_writing(task_type='academic'):
             image_file = request.files.get('chart_image')
 
         if not question or not answer:
-            return jsonify({
-                'success': False,
-                'error': 'Both question and answer are required'
-            })
+            return bad_request('Both question and answer are required')
         
         # Check minimum word count
         word_count = len(answer.split())
@@ -56,13 +54,8 @@ def check_writing(task_type='academic'):
             'task_type': task_type
         })
         
-    except Exception as e:
-        import traceback
-        print(traceback.format_exc())
-        return jsonify({
-            'success': False,
-            'error': str(e)
-        })
+    except Exception as e:  # logged with a reference; the student sees a plain message
+        return server_error('score', e)
 
 
 
@@ -74,11 +67,8 @@ def generate_report():
         image_file = request.files.get('chart_image')
         
         if not topic:
-            return jsonify({
-                'success': False,
-                'error': 'Topic is required'
-            })
-            
+            return bad_request('Topic is required')
+
         report = gemini_service.generate_ielts_writing_task1_academic(topic, image_file)
         
         return jsonify({
@@ -86,10 +76,7 @@ def generate_report():
             'report': report
         })
     except Exception as e:
-        return jsonify({
-            'success': False,
-            'error': str(e)
-        })
+        return server_error('generate', e)
 
 @writing_task1_bp.route('/generate/general', methods=['POST'])
 def generate_letter():
@@ -99,11 +86,8 @@ def generate_letter():
         topic = data.get('topic', '').strip()
         
         if not topic:
-            return jsonify({
-                'success': False,
-                'error': 'Topic is required'
-            })
-            
+            return bad_request('Topic is required')
+
         letter = gemini_service.generate_ielts_writing_task1_general(topic)
         
         return jsonify({
@@ -111,7 +95,4 @@ def generate_letter():
             'letter': letter
         })
     except Exception as e:
-        return jsonify({
-            'success': False,
-            'error': str(e)
-        })
+        return server_error('generate', e)

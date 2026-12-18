@@ -368,23 +368,23 @@
 
     try {
       const part = SP.conf.part;
-      let res;
+      let request;
       if (SP.audio) {
         const form = new FormData();
         form.append('part', part);
         form.append('topic', topic);
         form.append('transcript', transcript);
         form.append('audio_file', SP.audio);
-        res = await fetch('/api/speaking/evaluate', { method: 'POST', body: form });
+        request = fetch('/api/speaking/evaluate', { method: 'POST', body: form });
       } else {
-        res = await fetch('/api/speaking/evaluate', {
+        request = fetch('/api/speaking/evaluate', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ part, topic, transcript }),
         });
       }
-      const data = await res.json();
-      if (!data.success || !data.evaluation) throw new Error(data.error || 'Something went wrong');
+      const data = await window.TestShell.callApi(request); // throws a message safe to show
+      if (!data.evaluation) throw new Error('Something went wrong on our side. Please try again.');
       SP.scoring = false;
       shell.closeDialog();
       const used = shell.elapsed();
@@ -395,7 +395,7 @@
       if (primary) { primary.disabled = false; primary.textContent = 'Get my band score'; }
       const again = await shell.dialog({
         title: 'Your answer was not scored',
-        body: `<p>${esc(err.message || 'Network error')}. Your question and transcript are still saved on this device.</p>`,
+        body: window.TestShell.errorHtml(err, 'Your question and transcript are still saved on this device.'),
         actions: [
           { label: 'Close', value: '', kind: 'outline' },
           { label: 'Try again', value: 'retry', kind: 'primary' },

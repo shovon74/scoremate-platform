@@ -1,5 +1,6 @@
 from flask import Blueprint, request, jsonify
 from services.gemini_service import gemini_service
+from utils.api_errors import bad_request, server_error
 from utils.results import parse_overall_band, record_result, writing_test_slug
 
 writing_task2_bp = Blueprint('writing_task2', __name__)
@@ -7,23 +8,17 @@ writing_task2_bp = Blueprint('writing_task2', __name__)
 @writing_task2_bp.route('/check', methods=['POST'])
 def check_writing():
     try:
-        data = request.get_json()
+        data = request.get_json(silent=True) or {}
         question = data.get('question', '').strip()
         answer = data.get('answer', '').strip()
-        
+
         if not question or not answer:
-            return jsonify({
-                'success': False,
-                'error': 'Both question and answer are required'
-            })
+            return bad_request('Both question and answer are required')
         
         # Check minimum word count (IELTS Task 2 requires minimum 250 words)
         word_count = len(answer.split())
         if word_count < 100:
-            return jsonify({
-                'success': False,
-                'error': f'Answer too short. Current: {word_count} words. Minimum recommended: 250 words.'
-            })
+            return bad_request(f'Answer too short. Current: {word_count} words. Minimum recommended: 250 words.')
         
         # Get feedback from Gemini
         feedback = gemini_service.check_ielts_writing_task2(question, answer)
@@ -40,12 +35,9 @@ def check_writing():
             'word_count': word_count,
             'spelling_errors': spelling_errors
         })
-        
-    except Exception as e:
-        return jsonify({
-            'success': False,
-            'error': str(e)
-        })
+
+    except Exception as e:  # logged with a reference; the student sees a plain message
+        return server_error('score', e)
 
 @writing_task2_bp.route('/generate', methods=['POST'])
 def generate_essay():
@@ -56,11 +48,8 @@ def generate_essay():
         num_paragraphs = int(data.get('num_paragraphs', 3))
         
         if not topic:
-            return jsonify({
-                'success': False,
-                'error': 'Topic is required'
-            })
-            
+            return bad_request('Topic is required')
+
         essay = gemini_service.generate_ielts_writing_task2_essay(topic, ideas, num_paragraphs)
         
         return jsonify({
@@ -68,7 +57,4 @@ def generate_essay():
             'essay': essay
         })
     except Exception as e:
-        return jsonify({
-            'success': False,
-            'error': str(e)
-        })
+        return server_error('generate', e)

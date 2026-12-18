@@ -337,6 +337,7 @@ a.ts-tab { display: inline-flex; align-items: center; text-decoration: none; }
 .ts-dialog__body { font-size: 15px; line-height: 1.6; color: var(--ts-text); }
 .ts-dialog__body p { margin: 0 0 8px; }
 .ts-dialog__body p:last-child { margin-bottom: 0; }
+.ts-dialog__body .ts-dialog__ref { font-size: 13px; color: var(--ts-muted); }
 .ts-dialog__actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
 
 .ts-btn {

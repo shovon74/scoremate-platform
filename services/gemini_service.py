@@ -1,12 +1,59 @@
+"""Calls to Gemini for scoring and model answers.
+
+Every call goes through _generate. A failure (invalid API key, quota, timeout,
+an empty or unusable reply) raises AIServiceError; nothing returns an error
+as text, so a failure can never be shown as feedback. The endpoints turn
+AIServiceError into a plain message for the student (utils/api_errors.py).
+"""
+import json
+import logging
+import re
+
 from google import genai
 from google.genai import types
-import json
-import re
+
 from config import Config
+from utils.api_errors import AIServiceError
+
+log = logging.getLogger(__name__)
+
+MODEL = "gemini-2.5-flash"
+
+
+def _is_busy(exc):
+    """Rate limit or quota (HTTP 429, RESOURCE_EXHAUSTED)."""
+    return getattr(exc, 'code', None) == 429 or 'RESOURCE_EXHAUSTED' in str(exc)
+
+
+def _strip_fences(text):
+    """Remove a ```json ... ``` wrapper around a JSON reply."""
+    text = re.sub(r'^```(?:json)?\s*', '', text.strip())
+    return re.sub(r'\s*```$', '', text).strip()
+
 
 class GeminiService:
     def __init__(self):
         self.client = genai.Client(api_key=Config.GEMINI_API_KEY)
+
+    def _generate(self, contents):
+        """The reply text of one Gemini call. Raises AIServiceError on any failure."""
+        try:
+            response = self.client.models.generate_content(model=MODEL, contents=contents)
+            text = (response.text or '').strip()
+        except Exception as e:
+            raise AIServiceError(f'{type(e).__name__}: {e}', busy=_is_busy(e)) from e
+        if not text:
+            raise AIServiceError('Empty reply from Gemini')
+        return text
+
+    @staticmethod
+    def _with_image(prompt, file):
+        """A prompt plus an uploaded image (the Task 1 chart), as one multimodal message."""
+        parts = [types.Part.from_text(text=prompt)]
+        if file:
+            file.seek(0)
+            parts.append(types.Part.from_bytes(data=file.read(), mime_type=file.content_type))
+        return types.Content(role="user", parts=parts)
 
     def check_ielts_writing_task2(self, question, answer):
 
@@ -42,15 +89,7 @@ class GeminiService:
         Use simple words and short sentences. Each section can be up to 90 words but use simple English only.
         """
         
-        try:
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt
-            )
-            return response.text
-
-        except Exception as e:
-            return f"Error: {str(e)}"
+        return self._generate(prompt)
 
     def generate_ielts_writing_task2_essay(self, topic, ideas="", num_paragraphs=3):
         """
@@ -77,14 +116,7 @@ class GeminiService:
         Format the output clearly with paragraph breaks. Do not include any meta-text or explanations, just the essay.
         """
         
-        try:
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt
-            )
-            return response.text.strip()
-        except Exception as e:
-            return f"Error generating essay: {str(e)}"
+        return self._generate(prompt)
 
     def check_ielts_writing_task1(self, question, answer, task_type='academic', image_file=None):
         """
@@ -132,30 +164,8 @@ class GeminiService:
         **Main Tips:** [Actionable improvements in simple English]
         """
         
-        try:
-            parts = [types.Part.from_text(text=prompt)]
-            
-            # Add image to multimodal prompt if provided
-            if image_file:
-                # Reset pointer just in case
-                image_file.seek(0)
-                image_data = image_file.read()
-                parts.append(types.Part.from_bytes(
-                    data=image_data,
-                    mime_type=image_file.content_type
-                ))
-
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=types.Content(role="user", parts=parts)
-            )
-
-            return response.text
-
-        except Exception as e:
-            import traceback
-            print(traceback.format_exc())
-            return f"Error: {str(e)}"
+        # The chart, when there is one, so the report's data can be checked
+        return self._generate(self._with_image(prompt, image_file))
 
 
 
@@ -185,25 +195,7 @@ class GeminiService:
         Return ONLY the report text.
         """
         
-        try:
-            parts = [types.Part.from_text(text=prompt)]
-            
-            if image_file:
-                image_file.seek(0)
-                image_data = image_file.read()
-                parts.append(types.Part.from_bytes(
-                    data=image_data,
-                    mime_type=image_file.content_type
-                ))
-            
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=types.Content(role="user", parts=parts)
-            )
-            return response.text.strip()
-            
-        except Exception as e:
-            return f"Error generating report: {str(e)}"
+        return self._generate(self._with_image(prompt, image_file))
 
     def generate_ielts_writing_task1_general(self, topic):
         """
@@ -231,14 +223,7 @@ class GeminiService:
         Return ONLY the letter text.
         """
         
-        try:
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt
-            )
-            return response.text.strip()
-        except Exception as e:
-            return f"Error generating letter: {str(e)}"
+        return self._generate(prompt)
 
     def check_ielts_writing_task1_general(self, question, answer):
         """
@@ -283,14 +268,7 @@ class GeminiService:
         **Main Tips:** [Actionable improvements for this letter]
         """
         
-        try:
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt
-            )
-            return response.text
-        except Exception as e:
-            return f"Error: {str(e)}"
+        return self._generate(prompt)
 
 
     def check_spelling_grammar(self, answer):
@@ -320,26 +298,12 @@ class GeminiService:
         IMPORTANT: Return ONLY valid JSON, no explanations or markdown.
         """
         
+        # Optional extra: if it fails, the band score is still shown, with no issue list
         try:
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt
-            )
-            
-            text = response.text.strip()
-            
-            # Remove markdown code blocks if present
-            text = re.sub(r'^```json\s*', '', text)
-            text = re.sub(r'^```\s*', '', text)
-            text = re.sub(r'\s*```$', '', text)
-            text = text.strip()
-            
-            # Parse JSON
-            errors = json.loads(text)
+            errors = json.loads(_strip_fences(self._generate(prompt)))
             return errors if isinstance(errors, list) else []
-            
-        except Exception as e:
-            print(f"Error in spelling/grammar check: {str(e)}")
+        except (AIServiceError, ValueError) as e:
+            log.warning('Spelling and grammar check failed: %s', e)
             return []
 
     def generate_ielts_speaking_sample(self, part, topic, ideas=""):
@@ -363,14 +327,7 @@ class GeminiService:
         Return ONLY the sample answer text.
         """
         
-        try:
-            response = self.client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt
-            )
-            return response.text.strip()
-        except Exception as e:
-            return f"Error generating sample: {str(e)}"
+        return self._generate(prompt)
 
     def evaluate_ielts_speaking(self, part, topic, transcript, audio_file=None):
         """
@@ -409,34 +366,20 @@ class GeminiService:
         """
         
         parts = [types.Part.from_text(text=prompt)]
-        
         if audio_file:
             audio_file.seek(0)
-            audio_data = audio_file.read()
             # Ensure we have a valid mime type, default to audio/webm if missing
-            mime_type = audio_file.content_type or 'audio/webm'
-            parts.append(types.Part.from_bytes(
-                data=audio_data,
-                mime_type=mime_type
-            ))
+            parts.append(types.Part.from_bytes(data=audio_file.read(),
+                                               mime_type=audio_file.content_type or 'audio/webm'))
 
-        response = self.client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=types.Content(role="user", parts=parts)
-        )
-        
-        # Robust JSON parsing
-        res_text = response.text.strip()
-        print(f"DEBUG: AI Speaking raw response: {res_text}")
-        
-        # Strip markdown if present
-        if "```" in res_text:
-            import re
-            res_text = re.sub(r'^```(?:json)?\s*', '', res_text)
-            res_text = re.sub(r'\s*```$', '', res_text)
-            res_text = res_text.strip()
-            
-        return json.loads(res_text)
+        text = self._generate(types.Content(role="user", parts=parts))
+        try:
+            evaluation = json.loads(_strip_fences(text))
+        except ValueError as e:
+            raise AIServiceError(f'Speaking reply is not JSON: {e}') from e
+        if not isinstance(evaluation, dict):
+            raise AIServiceError('Speaking reply is not a JSON object')
+        return evaluation
 
 
 

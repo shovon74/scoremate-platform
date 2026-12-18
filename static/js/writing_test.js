@@ -265,7 +265,7 @@
     });
 
     try {
-      let res;
+      let request;
       if (WT.conf.task === 1) {
         const form = new FormData();
         form.append('question', question);
@@ -274,16 +274,15 @@
         const chart = WT.bank ? await bankChart() : WT.image;
         if (chart) form.append('chart_image', chart);
         if (WT.bank) form.append('test_slug', WT.bank.slug); // the dashboard names the test
-        res = await fetch('/api/writing/task1/check', { method: 'POST', body: form });
+        request = fetch('/api/writing/task1/check', { method: 'POST', body: form });
       } else {
-        res = await fetch('/api/writing/task2/check', {
+        request = fetch('/api/writing/task2/check', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(WT.bank ? { question, answer, test_slug: WT.bank.slug } : { question, answer }),
         });
       }
-      const data = await res.json();
-      if (!data.success) throw new Error(data.error || 'Something went wrong');
+      const data = await window.TestShell.callApi(request); // throws a message safe to show
       WT.scoring = false;
       shell.closeDialog();
       shell.finish(); // the draft is no longer needed
@@ -294,7 +293,7 @@
       if (wasRunning && !WT.timeUp) shell.startTimer(timerConfig(), shell.elapsed());
       const again = await shell.dialog({
         title: 'Your answer was not scored',
-        body: `<p>${esc(err.message || 'Network error')}. Your answer is still saved on this device.</p>`,
+        body: window.TestShell.errorHtml(err, 'Your answer is still saved on this device.'),
         actions: [
           { label: 'Close', value: '', kind: 'outline' },
           { label: 'Try again', value: 'retry', kind: 'primary' },
@@ -308,7 +307,7 @@
   async function bankChart() {
     if (!WT.bank.image_url) return null;
     const res = await fetch(WT.bank.image_url, { credentials: 'same-origin' });
-    if (!res.ok) throw new Error('The chart for this task could not be loaded');
+    if (!res.ok) throw new Error('The chart for this task could not be loaded. Please try again.');
     const blob = await res.blob();
     const name = WT.bank.image_url.split('/').pop() || 'chart.jpg';
     return new File([blob], name, { type: blob.type || 'image/jpeg' });

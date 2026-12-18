@@ -1,5 +1,6 @@
 from flask import Blueprint, request, jsonify
 from services.gemini_service import gemini_service
+from utils.api_errors import bad_request, server_error
 from utils.results import record_result
 
 speaking_bp = Blueprint('speaking', __name__)
@@ -13,8 +14,8 @@ def generate_sample():
         ideas = data.get('ideas', '').strip()
         
         if not topic:
-            return jsonify({'success': False, 'error': 'Topic is required'})
-            
+            return bad_request('Topic is required')
+
         sample = gemini_service.generate_ielts_speaking_sample(part, topic, ideas)
         
         return jsonify({
@@ -22,7 +23,7 @@ def generate_sample():
             'sample': sample
         })
     except Exception as e:
-        return jsonify({'success': False, 'error': str(e)})
+        return server_error('generate', e)
 
 @speaking_bp.route('/evaluate', methods=['POST'])
 def evaluate_speaking():
@@ -42,10 +43,10 @@ def evaluate_speaking():
             audio_file = request.files.get('audio_file')
         
         if not topic:
-            return jsonify({'success': False, 'error': 'Topic is required'})
-            
+            return bad_request('Topic is required')
+
         if not transcript and not audio_file:
-            return jsonify({'success': False, 'error': 'Either a transcript or an audio file is required'})
+            return bad_request('Either a transcript or an audio file is required')
             
         evaluation = gemini_service.evaluate_ielts_speaking(part, topic, transcript, audio_file)
 
@@ -57,10 +58,8 @@ def evaluate_speaking():
             'evaluation': evaluation
         })
             
-    except Exception as e:
-        import traceback
-        print(traceback.format_exc())
-        return jsonify({'success': False, 'error': f"Evaluation Error: {str(e)}"})
+    except Exception as e:  # logged with a reference; the student sees a plain message
+        return server_error('score', e)
 
 
 

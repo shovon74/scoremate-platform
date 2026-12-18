@@ -653,11 +653,45 @@
         return out;
     }
 
+    /* ── API calls ─────────────────────────────────────────────
+       callApi(fetch(...)) gives the JSON of a successful reply. Anything
+       else throws an Error whose message is safe to show the student:
+       the server's plain "error" text (utils/api_errors.py), with
+       err.ref set to its reference, or a fixed message when the network
+       or the reply fails. Raw errors are never shown. */
+    const NETWORK_ERROR = 'We could not reach ScoreMate. Check your internet connection and try again.';
+    const SERVER_ERROR = 'Something went wrong on our side. Please try again.';
+
+    async function callApi(request) {
+        let res;
+        try {
+            res = await request;
+        } catch (e) {
+            throw new Error(NETWORK_ERROR);
+        }
+        let data = null;
+        try {
+            data = await res.json();
+        } catch (e) { /* not JSON, e.g. a proxy error page */ }
+        if (data && data.success) return data;
+        const err = new Error((data && data.error) || SERVER_ERROR);
+        err.ref = (data && data.ref) || '';
+        throw err;
+    }
+
+    // The error dialog's text: the message, what is kept, and the reference
+    function errorHtml(err, kept) {
+        return `<p>${esc(err.message || SERVER_ERROR)}</p><p>${esc(kept)}</p>`
+            + (err.ref ? `<p class="ts-dialog__ref">Reference: ${esc(err.ref)}</p>` : '');
+    }
+
     window.TestShell = {
         create: opts => new Shell(opts),
         Drafts,
         Highlighter,
         formatClock,
         esc,
+        callApi,
+        errorHtml,
     };
 })();
