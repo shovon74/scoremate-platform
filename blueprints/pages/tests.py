@@ -4,9 +4,11 @@
     /test/listening/<slug>   Listening test, Practice or Mock (login required)
     /test/writing/task1/<track>  Writing Task 1, academic report or general letter
     /test/writing/task2          Writing Task 2 essay (both tracks)
+    /test/writing/<slug>/task<n> Writing test from the bank, Task 1 or Task 2
 
 Writing is open to guests, as before: the student pastes their own
-question, and a band is saved to the dashboard only when signed in.
+question, or takes a test from the bank (models/writing.py), and a band is
+saved to the dashboard only when signed in.
 Speaking moves here in a later phase. The old
 "#reading-test/<slug>" and "#listening-test/<slug>" links on the main page
 redirect to these URLs (static/js/main.js, handleHashRoute).
@@ -20,6 +22,7 @@ from blueprints.listening.listening_api import strip_answers as strip_listening_
 from blueprints.reading.reading_api import strip_answers
 from models.listening import ListeningTest
 from models.reading import ReadingTest
+from models.writing import WritingTest
 
 test_pages_bp = Blueprint('test_pages', __name__)
 
@@ -145,8 +148,8 @@ WRITING_TASKS = {
 }
 
 
-def _writing_page(key):
-    conf = WRITING_TASKS[key]
+def _writing_page(key, conf=None, bank=None):
+    conf = conf or WRITING_TASKS[key]
     track = conf['track'] or 'academic'  # Task 2: the page script follows the saved track
     return render_template(
         'tests/writing.html',
@@ -158,6 +161,7 @@ def _writing_page(key):
         exit_url=url_for('index') + ('#general-hub' if track == 'general' else '#academic-hub'),
         key=key,
         conf=conf,
+        bank=bank,
     )
 
 
@@ -226,3 +230,33 @@ def speaking_part(part):
         conf=conf,
         all_parts=SPEAKING_PARTS,
     )
+
+
+@test_pages_bp.route('/test/writing/<slug>/task<int:task>')
+def writing_bank(slug, task):
+    """A Writing test from the bank: the question and the Task 1 chart are fixed."""
+    test = WritingTest.query.filter_by(slug=slug, is_published=True).first()
+    if not test or task not in (1, 2):
+        abort(404)
+    item = test.task(task)
+    if not item or not item.get('prompt'):
+        abort(404)
+
+    track = test.category if test.category in ('academic', 'general') else 'academic'
+    base = WRITING_TASKS[f'task1-{track}' if task == 1 else 'task2']
+    conf = {
+        **base,
+        'track': track,  # Task 2 of a bank test keeps the test's track
+        'minutes': item.get('minutes') or base['minutes'],
+        'min_words': item.get('min_words') or base['min_words'],
+        'test_name': short_test_name(test.title, test.source_book, test.category),
+        'chart': False,  # the chart comes with the test: nothing to upload
+    }
+    bank = {
+        'slug': test.slug,
+        'prompt': [line for line in item['prompt'] if str(line).strip()],
+        'image_url': item.get('image_url') if task == 1 else None,
+        'task1_url': url_for('test_pages.writing_bank', slug=test.slug, task=1),
+        'task2_url': url_for('test_pages.writing_bank', slug=test.slug, task=2),
+    }
+    return _writing_page(f'{test.slug}:task{task}', conf=conf, bank=bank)

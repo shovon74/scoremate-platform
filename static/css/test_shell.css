@@ -905,7 +905,7 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
 
 /* ── Writing ────────────────────────────────────────────────
    Left: the prompt the student pastes (plus the chart for Academic
-   Task 1). Right: the answer. Result: band and criteria on the right,
+   Task 1), or the fixed prompt and chart of a bank test. Right: the answer. Result: band and criteria on the right,
    the scored answer with issues marked on the left. */
 .wt-prompt { max-width: 680px; display: flex; flex-direction: column; gap: 22px; }
 .wt-field { display: flex; flex-direction: column; gap: 8px; }
@@ -932,6 +932,13 @@ mark.rs-loc-highlight.wrong .rs-loc-badge { background: #C2410C; }
 .wt-question:focus, .wt-answer:focus { outline: none; border-color: var(--ts-primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
 .wt-question::placeholder, .wt-answer::placeholder { color: #94A3B8; }
 .wt-question-text { font-size: 16px; line-height: 1.65; white-space: pre-wrap; color: var(--ts-ink); }
+
+/* A test from the bank: the fixed question in a box, then the chart */
+.wt-task-box { border: 1px solid var(--ts-border-strong); border-radius: 6px; padding: 14px 18px; background: #FFFFFF; }
+.wt-task-box p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--ts-ink); }
+.wt-task-box p + p { margin-top: 10px; }
+.wt-figure { margin: 0; }
+.wt-figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--ts-border); border-radius: 6px; }
 
 .wt-upload {
     border: 1.5px dashed var(--ts-border-input);

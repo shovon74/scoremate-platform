@@ -60,6 +60,8 @@ window.showSection = function (sectionId, updateState = true) {
         if (academicHubSection) {
             academicHubSection.style.display = 'block';
             window.scrollTo({ top: 0, behavior: 'smooth' });
+            // Writing bank list (static/js/test_lists.js)
+            if (window.smTestLists) window.smTestLists.load('writing');
         }
         if (updateState) {
             try {

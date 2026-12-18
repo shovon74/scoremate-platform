@@ -121,3 +121,38 @@ def test_upload_image(app, admin, tmp_path, monkeypatch):  # noqa: F811
     resp = client.post('/admin/writing/upload-image', data={'image': (io.BytesIO(b'x'), 'notes.txt')},
                        content_type='multipart/form-data')
     assert resp.status_code == 400
+
+
+def test_bank_task_pages(app, admin):  # noqa: F811
+    """/test/writing/<slug>/task<n>: the fixed question and chart, open to guests."""
+    client = app.test_client()
+    _login(client, admin)
+    pub = _payload(21, 1)
+    hidden = _payload(21, 2, published=False)
+    for p in (pub, hidden):
+        assert client.post('/admin/writing/save', json=p).status_code == 201
+
+    guest = app.test_client()
+    slug = pub['slug']
+    t1, t2 = pub['test_json']['tasks']
+
+    page = guest.get(f'/test/writing/{slug}/task1')
+    assert page.status_code == 200
+    html = page.get_data(as_text=True)
+    assert 'Cambridge 21 · Academic Test 1' in html
+    assert t1['prompt'][0] in html
+    assert f'src="{t1["image_url"]}"' in html
+    assert 'id="wtQuestion"' not in html and 'id="wtDrop"' not in html  # nothing to paste or upload
+    assert f'href="/test/writing/{slug}/task2"' in html
+    assert f'"key": "{slug}:task1"' in html  # its own draft key
+
+    html = guest.get(f'/test/writing/{slug}/task2').get_data(as_text=True)
+    assert t2['prompt'][0] in html and 'wtBankChart' not in html
+    assert '#academic-hub' in html
+
+    assert guest.get(f'/test/writing/{slug}/task3').status_code == 404
+    assert guest.get(f'/test/writing/{hidden["slug"]}/task1').status_code == 404  # unpublished
+    assert guest.get('/test/writing/no-such-test/task1').status_code == 404
+    # The paste-your-own pages still work
+    assert guest.get('/test/writing/task1/academic').status_code == 200
+    assert 'id="wtQuestion"' in guest.get('/test/writing/task2').get_data(as_text=True)

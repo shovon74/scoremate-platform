@@ -142,7 +142,7 @@
         <!-- ══════════════════════════════════════════
              Writing hub: Academic. Toggle switches to #general-hub.
         ══════════════════════════════════════════ -->
-        <section id="academicHubSection" class="sm-page is-writing" style="display: none;">
+        <section id="academicHubSection" class="sm-page tl-page is-writing" style="display: none;">
             <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="#landing">Practice</a><span>/</span><span>Writing</span><span>/</span><span aria-current="page">Academic</span></nav>
             <div class="sm-pagehead">
                 <div class="sm-pagehead__title">
@@ -175,6 +175,35 @@
                     <span class="sm-link">Generate an essay →</span>
                 </a>
             </div>
+
+            <!-- Practice tests from the Writing bank (static/js/test_lists.js) -->
+            <section class="tl-bank" aria-labelledby="whTitle">
+                <div class="tl-toolbar">
+                    <div class="sm-pagehead__text">
+                        <h2 class="tl-bank__title" id="whTitle">Practice tests</h2>
+                        <span class="tl-sub">Cambridge questions · Task 1 and Task 2 · 60 minutes</span>
+                    </div>
+                    <div class="tl-filters">
+                        <label class="tl-select">
+                            <span class="sr-only">Book</span>
+                            <select id="whBook"><option value="">All books</option></select>
+                        </label>
+                        <label class="tl-select">
+                            <span class="sr-only">Status</span>
+                            <select id="whStatus">
+                                <option value="">All tests</option>
+                                <option value="todo">Not started</option>
+                                <option value="progress">In progress</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+                <!-- Filled from this browser's saved drafts -->
+                <div class="tl-continue" id="whContinue" hidden></div>
+                <div id="whLoading" class="tl-state">Loading tests…</div>
+                <div id="whEmpty" class="tl-state sm-card sm-card--dashed" style="display:none">No writing tests are available yet.</div>
+                <div id="whGrid" class="tl-books" style="display:none"></div>
+            </section>
         </section>
 
         <!-- ══════════════════════════════════════════

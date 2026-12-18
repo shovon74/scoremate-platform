@@ -1,15 +1,18 @@
 /**
  * ScoreMate Writing test — writing_test.js
- * Pages: /test/writing/task1/<track> and /test/writing/task2
- * (templates/tests/writing.html on test_shell.html).
+ * Pages: /test/writing/task1/<track>, /test/writing/task2 and
+ * /test/writing/<slug>/task<n> (templates/tests/writing.html on test_shell.html).
  *
  * One task per page. The student pastes their own question (Academic
  * Task 1 can add the chart), writes the answer and asks for a band score.
+ * A test from the bank ("bank" in #writingTask) has a fixed question and,
+ * for Task 1, a fixed chart: the chart is sent with the answer for scoring.
  *   - Timer: 20 or 40 minutes. It starts with the first word of the answer.
  *     At 0:00 the answer locks and "Time's up" offers the band score; nothing
  *     is scored automatically.
  *   - Draft: question, answer and time used are saved in this browser
- *     ("sm-test:writing:<task>"), so Exit or a reload can carry on. The chart
+ *     ("sm-test:writing:<task>", or "sm-test:writing:<slug>:task<n>" for a
+ *     bank test), so Exit or a reload can carry on. The chart
  *     image is not saved (too large for localStorage).
  *   - Result, in the same frame: left = prompt and the answer with spelling
  *     and grammar issues marked; right = band, criteria and tips
@@ -31,7 +34,11 @@
     timeUp: false,
     scoring: false,
     image: null,    // File for Academic Task 1
+    bank: null,     // { prompt: [lines], image_url } for a test from the bank
   };
+
+  // The task question: fixed for a bank test, else what the student pasted
+  const questionText = () => (WT.bank ? WT.bank.prompt.join('\n\n') : $('wtQuestion').value);
 
   const words = text => {
     const t = String(text || '').trim();
@@ -43,6 +50,7 @@
     const el = $('writingTask');
     if (!el || !window.TestShell) return;
     WT.conf = JSON.parse(el.textContent);
+    WT.bank = WT.conf.bank || null;
     applyTrack();
 
     const shell = window.TestShell.create({
@@ -51,7 +59,7 @@
       parts: [],
       timer: null, // started by the first word of the answer
       collect: () => ({
-        question: $('wtQuestion').value,
+        question: WT.bank ? '' : $('wtQuestion').value,
         answer: $('wtAnswer').value,
         started: WT.started,
         timeUp: WT.timeUp,
@@ -67,7 +75,7 @@
 
     const d = shell.draft;
     if (d) {
-      $('wtQuestion').value = d.question || '';
+      if (!WT.bank) $('wtQuestion').value = d.question || '';
       $('wtAnswer').value = d.answer || '';
       WT.timeUp = !!d.timeUp;
       WT.started = !!d.started;
@@ -88,7 +96,7 @@
       updateWords();
       shell.saveSoon();
     });
-    $('wtQuestion').addEventListener('input', () => shell.saveSoon());
+    if (!WT.bank) $('wtQuestion').addEventListener('input', () => shell.saveSoon());
     wireUpload();
     window.addEventListener('beforeunload', e => {
       if (WT.scoring) { e.preventDefault(); e.returnValue = ''; return ''; }
@@ -127,7 +135,7 @@
   async function lockForTimeUp(announce) {
     WT.timeUp = true;
     $('wtAnswer').readOnly = true;
-    $('wtQuestion').readOnly = true;
+    if (!WT.bank) $('wtQuestion').readOnly = true;
     $('testShell').classList.add('is-timeup');
     $('tsTimer').textContent = '00:00';
     const label = $('wtTimerLabel');
@@ -209,7 +217,7 @@
   async function askScore() {
     if (WT.scoring || WT.result) return;
     const shell = WT.shell;
-    const question = $('wtQuestion').value.trim();
+    const question = questionText().trim();
     const answer = $('wtAnswer').value.trim();
     const n = words(answer);
     const min = WT.conf.min_words;
@@ -262,7 +270,8 @@
         form.append('question', question);
         form.append('answer', answer);
         form.append('task_type', WT.track);
-        if (WT.image) form.append('chart_image', WT.image);
+        const chart = WT.bank ? await bankChart() : WT.image;
+        if (chart) form.append('chart_image', chart);
         res = await fetch('/api/writing/task1/check', { method: 'POST', body: form });
       } else {
         res = await fetch('/api/writing/task2/check', {
@@ -291,6 +300,16 @@
       });
       if (again === 'retry') score(question, answer);
     }
+  }
+
+  // A bank test's chart, as a file for /api/writing/task1/check
+  async function bankChart() {
+    if (!WT.bank.image_url) return null;
+    const res = await fetch(WT.bank.image_url, { credentials: 'same-origin' });
+    if (!res.ok) throw new Error('The chart for this task could not be loaded');
+    const blob = await res.blob();
+    const name = WT.bank.image_url.split('/').pop() || 'chart.jpg';
+    return new File([blob], name, { type: blob.type || 'image/jpeg' });
   }
 
   /* ── Result ───────────────────────────────────────────── */
@@ -374,7 +393,8 @@
     }
 
     // Left: the prompt and the answer as it was scored
-    const img = WT.image ? `<img class="wt-result__chart" src="${$('wtPreview').querySelector('img').src}" alt="The chart for this task">` : '';
+    const chartSrc = WT.bank ? WT.bank.image_url : (WT.image ? $('wtPreview').querySelector('img').src : '');
+    const img = chartSrc ? `<img class="wt-result__chart" src="${esc(chartSrc)}" alt="The chart for this task">` : '';
     $('wtPrompt').innerHTML = `
       <header class="passage-head">
         <h2 class="passage-label">Writing Task ${WT.conf.task}</h2>

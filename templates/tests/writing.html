@@ -1,17 +1,24 @@
 {#- Writing test page (T-Writing.dc.html), one task per page.
-    Routes: /test/writing/task1/<track>, /test/writing/task2.
+    Routes: /test/writing/task1/<track>, /test/writing/task2, and a test from
+    the bank at /test/writing/<slug>/task<n> (`bank` is set).
     Left: the task prompt (the student pastes their own question; Academic
-    Task 1 adds the chart). Right: the answer. Bottom: word count and
+    Task 1 adds the chart; a bank test shows its fixed question and chart).
+    Right: the answer. Bottom: word count and
     "Draft saved". The result (band, criteria, spelling and grammar) is
     shown in the same frame. Behaviour: static/js/writing_test.js. -#}
 {% extends 'test_shell.html' %}
 
 {% block tabs %}
 <nav class="ts-tabs" aria-label="Tasks">
+    {% if bank %}
+    <a class="ts-tab" href="{{ bank.task1_url }}" {% if conf.task == 1 %}aria-current="page"{% endif %}>Task 1</a>
+    <a class="ts-tab" href="{{ bank.task2_url }}" {% if conf.task == 2 %}aria-current="page"{% endif %}>Task 2</a>
+    {% else %}
     <a class="ts-tab" id="wtTab1" href="{{ url_for('test_pages.writing_task1', track=conf.track or 'academic') }}"
        {% if conf.task == 1 %}aria-current="page"{% endif %}>Task 1</a>
     <a class="ts-tab" href="{{ url_for('test_pages.writing_task2') }}"
        {% if conf.task == 2 %}aria-current="page"{% endif %}>Task 2</a>
+    {% endif %}
 </nav>
 {% endblock %}
 
@@ -36,6 +43,19 @@
         <p class="passage-meta">You should spend about {{ conf.minutes }} minutes on this task. Write at least {{ conf.min_words }} words.</p>
     </header>
 
+    {% if bank %}
+    <div class="wt-field" id="wtQuestionField">
+        <span class="wt-label">{{ conf.question_label }}</span>
+        <div class="wt-task-box" id="wtTaskText">
+            {% for line in bank.prompt %}<p>{{ line }}</p>{% endfor %}
+        </div>
+    </div>
+    {% if bank.image_url %}
+    <figure class="wt-figure">
+        <img id="wtBankChart" src="{{ bank.image_url }}" alt="The chart for this task">
+    </figure>
+    {% endif %}
+    {% else %}
     <div class="wt-field" id="wtQuestionField">
         <div class="wt-field__head">
             <label for="wtQuestion" class="wt-label">{{ conf.question_label }}</label>
@@ -44,6 +64,7 @@
         <textarea id="wtQuestion" class="wt-question" rows="7" spellcheck="false"
                   placeholder="{{ conf.question_placeholder }}"></textarea>
     </div>
+    {% endif %}
 
     {% if conf.chart %}
     <div class="wt-field" id="wtChartField">
@@ -98,7 +119,9 @@
 
 {% block scripts %}
 <script type="application/json" id="writingTask">{{ {
-    'key': key, 'task': conf.task, 'track': conf.track, 'minutes': conf.minutes,
+    'key': key, 'task': conf.task,
+    'bank': {'prompt': bank.prompt, 'image_url': bank.image_url} if bank else None,
+    'track': conf.track, 'minutes': conf.minutes,
     'min_words': conf.min_words, 'noun': conf.noun, 'chart': conf.chart,
     'task1_urls': {'academic': url_for('test_pages.writing_task1', track='academic'),
                    'general': url_for('test_pages.writing_task1', track='general')},

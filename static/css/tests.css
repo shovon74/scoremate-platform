@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   tests.css — Reading and Listening practice test lists
+   tests.css — Reading, Listening and Writing practice test lists
    (Reading.dc.html). Markup in index.html, cards drawn by
    static/js/test_lists.js. Skill colour comes from .is-reading /
    .is-listening on the section.
@@ -29,6 +29,10 @@
 }
 
 .tl-sub { font-size: 15px; color: var(--sm-text); }
+
+/* Writing bank list on the Academic Writing hub, under the tool tiles */
+.tl-bank { display: flex; flex-direction: column; gap: 24px; margin-top: 16px; }
+.tl-bank__title { margin: 0; font-size: 24px; font-weight: 700; }
 
 /* ── Continue where you left off ─────────────────────────── */
 .tl-continue {

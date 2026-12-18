@@ -1,17 +1,20 @@
 /* ═══════════════════════════════════════════════════════════
-   test_lists.js — Reading and Listening practice test lists
+   test_lists.js — Reading, Listening and Writing practice test lists
 
-   One renderer for both lists:
+   One renderer for all three lists:
    - Academic / General Training toggle, shared with every page
      through window.smTrack (home.js).
    - Tests grouped by book, newest book first.
    - Each card shows the student's real state:
        done        latest band and score from /api/<skill>/tests ("mine")
        in progress drafts saved in this browser by the test shell:
-                   "sm-test:reading:<slug>", "sm-test:listening:<slug>:<mode>"
+                   "sm-test:reading:<slug>", "sm-test:listening:<slug>:<mode>",
+                   "sm-test:writing:<slug>:task<n>"
        not started neither of the above
    - Book and status filters, and a "Continue where you left off" banner
      for the newest draft.
+   - Writing (the bank on the Academic Writing hub) has no saved results
+     yet, so its tests are only "not started" or "in progress".
    ═══════════════════════════════════════════════════════════ */
 (function () {
     const SHOWN_BOOKS = 3; // books shown before "Show more books"
@@ -38,11 +41,51 @@
             draftModes: ['practice', 'mock'],
             start: slug => { window.location.href = `/test/listening/${encodeURIComponent(slug)}`; },
         },
+        writing: {
+            section: 'academicHubSection',
+            api: '/api/writing/tests?category=academic',
+            ids: { loading: 'whLoading', empty: 'whEmpty', grid: 'whGrid', tabs: null,
+                   book: 'whBook', status: 'whStatus', cont: 'whContinue' },
+            noun: 'writing',
+            track: 'academic', // the list lives on the Academic hub: no track toggle
+            noResults: true,   // no "Completed" state yet
+            draftKey: slug => `sm-test:writing:${slug}`, // plus ":task1" / ":task2"
+            draftModes: ['task1', 'task2'],
+            hasWork: d => words(d.answer) > 0, // opening a task alone is not progress
+            modeLabel: d => (d.mode === 'task2' ? 'Task 2' : 'Task 1'),
+            progress: d => {
+                const n = words(d.answer), min = d.mode === 'task2' ? 250 : 150;
+                return { pct: Math.min(100, Math.round(100 * n / min)), text: `${n} of ${min} words` };
+            },
+            meta: t => [CHART_NAMES[t.task1 && t.task1.chart_type], ESSAY_NAMES[t.task2 && t.task2.essay_type]]
+                .filter(Boolean).join(' · ') || '2 tasks · 60 min',
+            start: (slug, draft) => {
+                const task = (draft && draft.mode) || 'task1';
+                window.location.href = `/test/writing/${encodeURIComponent(slug)}/${task}`;
+            },
+        },
     };
+
+    // Writing tags (scripts/jumpinto_scraper/7_scrape_writing.py) as card text
+    const CHART_NAMES = {
+        line_graph: 'Line graph', bar_chart: 'Bar chart', pie_chart: 'Pie chart', table: 'Table',
+        map: 'Map', process: 'Process', mixed: 'Mixed charts', other: 'Chart',
+    };
+    const ESSAY_NAMES = {
+        opinion: 'Opinion essay', discussion: 'Discussion essay',
+        advantages_disadvantages: 'Advantages and disadvantages', positive_negative: 'Positive or negative',
+        problem_solution: 'Problem and solution', two_part: 'Two-part question', other: 'Essay',
+    };
+
+    function words(text) {
+        const t = String(text || '').trim();
+        return t ? t.split(/\s+/).length : 0;
+    }
 
     const state = {
         reading:   { tests: null, loadId: 0, showAll: false },
         listening: { tests: null, loadId: 0, showAll: false },
+        writing:   { tests: null, loadId: 0, showAll: false },
     };
 
     const $ = id => document.getElementById(id);
@@ -88,6 +131,7 @@
         let best = null;
         (conf.draftModes || [null]).forEach(mode => {
             const d = shellDraft(mode ? `${base}:${mode}` : base);
+            if (d && conf.hasWork && !conf.hasWork(d)) return;
             if (d && (!best || (d.savedAt || 0) > (best.savedAt || 0))) best = { ...d, mode };
         });
         if (!best) return null;
@@ -111,8 +155,9 @@
         };
     }
 
-    // Listening drafts have a mode; Reading drafts do not
-    function _modeLabel(draft) {
+    // Listening drafts have a mode; Reading drafts do not. Writing: the task.
+    function _modeLabel(conf, draft) {
+        if (conf.modeLabel) return conf.modeLabel(draft);
         if (!draft.mode) return '';
         return draft.mode === 'mock' ? 'Mock test' : 'Practice';
     }
@@ -122,11 +167,11 @@
         let badge, meta, cta, extra = '';
 
         if (t.status === 'progress') {
-            const pct = Math.min(100, Math.round(100 * t.draft.answered / t.total));
-            const mode = _modeLabel(t.draft);
+            const p = progressOf(conf, t);
+            const mode = _modeLabel(conf, t.draft);
             badge = '<span class="sm-badge sm-badge--skill">In progress</span>';
-            extra = `<span class="sm-progress sm-progress--thin" aria-hidden="true"><span class="sm-progress__fill" style="width:${pct}%"></span></span>`;
-            meta = `${mode ? mode + ' · ' : ''}${t.draft.answered} of ${t.total} answered`;
+            extra = `<span class="sm-progress sm-progress--thin" aria-hidden="true"><span class="sm-progress__fill" style="width:${p.pct}%"></span></span>`;
+            meta = `${mode ? mode + ' · ' : ''}${p.text}`;
             cta = 'Resume →';
         } else if (t.status === 'done') {
             const m = t.mine;
@@ -140,7 +185,7 @@
             cta = 'Retake →';
         } else {
             badge = '<span class="sm-badge sm-badge--idle">Not started</span>';
-            meta = `${t.total} questions · ${t.time_limit || conf.minutes} min`;
+            meta = conf.meta ? conf.meta(t) : `${t.total} questions · ${t.time_limit || conf.minutes} min`;
             cta = 'Start test →';
         }
 
@@ -153,13 +198,20 @@
         </button>`;
     }
 
-    function continueHtml(t) {
+    // Progress bar and text of an in-progress test
+    function progressOf(conf, t) {
+        if (conf.progress) return conf.progress(t.draft);
+        return { pct: Math.min(100, Math.round(100 * t.draft.answered / t.total)),
+                 text: `${t.draft.answered} of ${t.total} answered` };
+    }
+
+    function continueHtml(conf, t) {
         const name = t.testNo != null ? `${t.book} · Test ${t.testNo}` : t.title;
-        const mode = _modeLabel(t.draft);
+        const mode = _modeLabel(conf, t.draft);
         return `<div class="tl-continue__text">
                 <span class="tl-continue__label">Continue where you left off</span>
                 <span class="tl-continue__title">${esc(name)}</span>
-                <span class="tl-continue__meta">${mode ? esc(mode) + ' · ' : ''}${t.draft.answered} of ${t.total} answered</span>
+                <span class="tl-continue__meta">${mode ? esc(mode) + ' · ' : ''}${esc(progressOf(conf, t).text)}</span>
             </div>
             <button type="button" class="sm-btn sm-btn--white" data-slug="${esc(t.slug)}">Resume test</button>`;
     }
@@ -178,10 +230,12 @@
         const grid = $(ids.grid), empty = $(ids.empty), cont = $(ids.cont);
         if (!grid || !st.tests) return;
 
-        const tr = track();
-        document.querySelectorAll(`#${ids.tabs} [data-track]`).forEach(btn => {
-            btn.setAttribute('aria-pressed', btn.dataset.track === tr ? 'true' : 'false');
-        });
+        const tr = conf.track || track();
+        if (ids.tabs) {
+            document.querySelectorAll(`#${ids.tabs} [data-track]`).forEach(btn => {
+                btn.setAttribute('aria-pressed', btn.dataset.track === tr ? 'true' : 'false');
+            });
+        }
 
         const tests = st.tests
             .filter(t => (t.category || 'academic') === tr)
@@ -212,7 +266,7 @@
             const drafts = tests.filter(t => t.draft)
                 .sort((a, b) => (b.draft.savedAt || 0) - (a.draft.savedAt || 0));
             cont.hidden = !drafts.length;
-            cont.innerHTML = drafts.length ? continueHtml(drafts[0]) : '';
+            cont.innerHTML = drafts.length ? continueHtml(conf, drafts[0]) : '';
         }
 
         const trackName = tr === 'general' ? 'General Training' : 'Academic';
@@ -239,10 +293,11 @@
         const limit = (st.showAll || wantBook || wantStatus) ? shown.length : SHOWN_BOOKS;
         const html = shown.slice(0, limit).map(g => {
             const done = g.all.filter(t => t.status === 'done').length;
+            const count = conf.noResults ? `${g.all.length} tests` : `${done} of ${g.all.length} completed`;
             return `<section class="tl-book">
                 <div class="tl-book__head">
                     <h2 class="tl-book__title">${esc(g.book)}</h2>
-                    <span class="tl-book__count">${done} of ${g.all.length} completed</span>
+                    <span class="tl-book__count">${count}</span>
                 </div>
                 <div class="tl-grid">${g.list.map(t => cardHtml(conf, t)).join('')}</div>
             </section>`;
@@ -298,7 +353,7 @@
             const page = $(conf.section);
             if (!page || !page.contains(e.target)) return;
 
-            const tr = e.target.closest('[data-track]');
+            const tr = !conf.track && e.target.closest('[data-track]');
             if (tr) {
                 if (window.smTrack) window.smTrack.set(tr.dataset.track);
                 render(skill);
@@ -310,7 +365,9 @@
                 return;
             }
             const card = e.target.closest('[data-slug]');
-            if (card) conf.start(card.dataset.slug);
+            if (!card) return;
+            const test = (state[skill].tests || []).find(t => t.slug === card.dataset.slug);
+            conf.start(card.dataset.slug, test ? draftFor(conf, test) : null);
         });
     });
 
