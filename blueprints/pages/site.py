@@ -17,7 +17,7 @@ _drop_trailing_slash). /reading and /writing always show Academic; the home
 page and navbar links follow the student's saved choice (static/js/home.js).
 Each page's <title> and meta description live in PAGES below.
 """
-from flask import Blueprint, abort, redirect, render_template, url_for
+from flask import Blueprint, Response, abort, current_app, redirect, render_template, request, url_for
 
 from utils.test_lists import listening_list, reading_list, writing_list
 
@@ -146,3 +146,48 @@ def report_generator():
 @site_pages_bp.route('/tools/writing-task-1-letter-generator')
 def letter_generator():
     return render_page('pages/task1_generator.html', 'letter-generator', active_page='tools', kind='general')
+
+
+# ── Search engines ────────────────────────────────────────────────────────────
+# The public pages, for /sitemap.xml. Test pages (/test/*) stay out: they show
+# Cambridge test content and carry noindex (app.py, _noindex).
+SITEMAP_ENDPOINTS = [
+    ('index', {}),
+    ('site_pages.reading', {}), ('site_pages.reading', {'track': 'general'}),
+    ('site_pages.listening', {}),
+    ('site_pages.writing', {}), ('site_pages.writing', {'track': 'general'}),
+    ('site_pages.speaking', {}),
+    ('site_pages.tools', {}),
+    ('site_pages.band_score_calculator', {}),
+    ('site_pages.essay_generator', {}),
+    ('site_pages.report_generator', {}),
+    ('site_pages.letter_generator', {}),
+]
+
+
+def _site_root():
+    """The public address (SITE_URL in .env), else the address this request came to."""
+    return current_app.config.get('SITE_URL') or request.url_root.rstrip('/')
+
+
+@site_pages_bp.route('/sitemap.xml')
+def sitemap():
+    root = _site_root()
+    urls = [root + url_for(endpoint, **args) for endpoint, args in SITEMAP_ENDPOINTS]
+    body = render_template('sitemap.xml', urls=urls)
+    return Response(body, mimetype='application/xml')
+
+
+@site_pages_bp.route('/robots.txt')
+def robots():
+    # /dashboard, /auth and /test/* are not blocked here: they send noindex instead,
+    # which search engines can only see on a page they are allowed to fetch.
+    lines = [
+        'User-agent: *',
+        'Disallow: /admin',
+        'Disallow: /api/',
+        '',
+        f'Sitemap: {_site_root()}{url_for("site_pages.sitemap")}',
+        '',
+    ]
+    return Response('\n'.join(lines), mimetype='text/plain')

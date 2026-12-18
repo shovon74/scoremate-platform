@@ -58,6 +58,17 @@ def create_app():
         root = app.config.get('SITE_URL') or request.url_root.rstrip('/')
         return {'canonical_url': root + request.path}
 
+    # Pages search engines must not list: test pages (Cambridge test content),
+    # the student's own pages, sign-in, admin and the API. A header, so it
+    # covers every response, JSON and redirects included. See /robots.txt.
+    NOINDEX_PREFIXES = ('/test/', '/dashboard', '/auth/', '/admin', '/api/')
+
+    @app.after_request
+    def _noindex(response):
+        if has_request_context() and request.path.startswith(NOINDEX_PREFIXES):
+            response.headers['X-Robots-Tag'] = 'noindex'
+        return response
+
     # Initialize database
     db.init_app(app)
 

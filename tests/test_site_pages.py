@@ -206,3 +206,33 @@ def test_empty_list_says_so(app):
     html = app.test_client().get('/listening').get_data(as_text=True)
     assert 'No listening tests yet.' in html
     assert 'id="lh-grid" class="tl-books" style="display:none"' in html
+
+
+def test_sitemap_lists_public_pages(app):
+    app.config['SITE_URL'] = 'https://scoremate.example'
+    resp = app.test_client().get('/sitemap.xml')
+    assert resp.status_code == 200 and resp.mimetype == 'application/xml'
+    locs = re.findall(r'<loc>(.*?)</loc>', resp.get_data(as_text=True))
+    assert len(locs) == len(set(locs)) == 12
+    assert locs[0] == 'https://scoremate.example/'
+    for path in PAGES:  # every public page with its own title
+        assert 'https://scoremate.example' + path in locs
+    assert not [u for u in locs if '/test/' in u or '/dashboard' in u or '/auth' in u]
+
+
+def test_robots_txt(app):
+    resp = app.test_client().get('/robots.txt')
+    assert resp.status_code == 200 and resp.mimetype == 'text/plain'
+    body = resp.get_data(as_text=True)
+    assert 'Disallow: /admin\n' in body and 'Disallow: /api/\n' in body
+    assert 'Disallow: /test' not in body and 'Disallow: /dashboard' not in body
+    assert 'Sitemap: http://localhost/sitemap.xml' in body
+
+
+def test_noindex_on_private_and_test_pages(app):
+    client = app.test_client()
+    for path in ['/test/writing/task2', '/test/speaking/part1', '/test/reading/x', '/dashboard',
+                 '/auth/login', '/admin/listening/', '/api/listening/tests']:
+        assert client.get(path).headers.get('X-Robots-Tag') == 'noindex', path
+    for path in ['/', '/reading', '/listening', '/tools', '/sitemap.xml', '/robots.txt']:
+        assert 'X-Robots-Tag' not in client.get(path).headers, path
