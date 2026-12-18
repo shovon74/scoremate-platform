@@ -1,0 +1,85 @@
+{#- Writing Task 2 model essay generator, /tools/writing-task-2-essay-generator.
+    Logic: static/js/generators.js. -#}
+{% extends 'base.html' %}
+{% from 'partials/icons.html' import skill_icon, icon %}
+
+{% block styles %}
+{% endblock %}
+
+{% block scripts %}
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="{{ url_for('static', filename='js/generators.js') }}" defer></script>
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+        <section id="task2GeneratorSection" class="app-section">
+            <header>
+                <h1>Task 2 Essay Generator</h1>
+                <p>Generate high-scoring Band 9 essays instantly</p>
+                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 10px;">
+                    <i data-lucide="arrow-left"></i> Back
+                </button>
+            </header>
+
+            <main>
+                <form id="generatorForm" class="glass-panel">
+                    <div class="grid-inputs">
+                        <div class="input-wrap">
+                            <label for="gen-topic">Topic *</label>
+                            <textarea id="gen-topic" name="topic" rows="3"
+                                placeholder="Enter the IELTS Writing Task 2 topic here..."></textarea>
+                        </div>
+                        <div class="input-wrap">
+                            <label for="gen-ideas">Ideas (Optional)</label>
+                            <textarea id="gen-ideas" name="ideas" rows="3"
+                                placeholder="Any specific ideas you want to include?"></textarea>
+                        </div>
+                        <div class="input-wrap">
+                            <label for="gen-paragraphs">Number of Body Paragraphs</label>
+                            <div class="toggle-bar">
+                                <input type="radio" id="p2" name="num_paragraphs" value="2">
+                                <label for="p2">2</label>
+
+                                <input type="radio" id="p3" name="num_paragraphs" value="3" checked>
+                                <label for="p3">3</label>
+
+                                <input type="radio" id="p4" name="num_paragraphs" value="4">
+                                <label for="p4">4</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="submit-box">
+                        <button type="submit" id="genSubmitBtn" class="btn btn-primary btn-large">
+                            <i data-lucide="wand-2"></i> Generate Essay
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Loading State -->
+                <div id="gen-loading" class="loading" style="display: none;">
+                    <div class="shimmer"></div>
+                    <p>Crafting your essay...</p>
+                </div>
+
+                <!-- Result Area -->
+                <div id="gen-resultArea" class="result-area">
+                    <div class="glass-panel">
+                        <h2
+                            style="margin-bottom: 24px; font-size: 1.8rem; display: flex; align-items: center; gap: 12px;">
+                            <i data-lucide="file-text" style="color: var(--accent);"></i> Generated Essay
+                        </h2>
+                        <div class="feedback-card">
+                            <div id="generatedEssayContent" class="feedback-content" style="white-space: pre-wrap;">
+                            </div>
+                            <button id="copyEssayBtn" class="btn btn-secondary btn-sm" style="margin-top: 20px;">
+                                <i data-lucide="copy"></i> Copy to Clipboard
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </section>
+    </div>
+{% endblock %}

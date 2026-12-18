@@ -1,0 +1,78 @@
+{#- Tools hub, /tools (blueprints/pages/site.py). Grouped cards, one per tool;
+    a new tool adds a /tools/<name> page and a card here. The checkers link to
+    the existing Writing and Speaking pages. -#}
+{% extends 'base.html' %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tools.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+        <section id="toolsSection" class="sm-page">
+            <div class="sm-pagehead__title">
+                <span class="sm-icon-tile" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <div class="sm-pagehead__text">
+                    <h1 class="sm-h1">IELTS tools</h1>
+                    <span class="sm-sub">Free tools to work out your band, study band 9 model answers and check your own work</span>
+                </div>
+            </div>
+
+            <div class="tools-group">
+                <h2 class="tools-group__title">Band score calculators</h2>
+                <div class="sm-tile-grid">
+                    <a href="{{ url_for('site_pages.band_score_calculator') }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">Band score calculator</span><span class="sm-tile__desc">Work out your overall band, or turn correct Reading and Listening answers into a band.</span></div>
+                        <span class="sm-link">Open calculator →</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="tools-group is-writing">
+                <h2 class="tools-group__title">Writing</h2>
+                <div class="sm-tile-grid">
+                    <a href="{{ url_for('site_pages.essay_generator') }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">Task 2 essay generator</span><span class="sm-tile__desc">A band 9 model essay for any Task 2 question.</span></div>
+                        <span class="sm-link">Generate an essay →</span>
+                    </a>
+                    <a href="{{ url_for('site_pages.report_generator') }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">Task 1 report generator</span><span class="sm-tile__desc">A band 9 model report for any Academic chart, graph, table, map or process.</span></div>
+                        <span class="sm-link">Generate a report →</span>
+                    </a>
+                    <a href="{{ url_for('site_pages.letter_generator') }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">Task 1 letter generator</span><span class="sm-tile__desc">A band 9 model letter for any General Training situation.</span></div>
+                        <span class="sm-link">Generate a letter →</span>
+                    </a>
+                    <a href="{{ url_for('test_pages.writing_task2') }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">Task 2 essay checker</span><span class="sm-tile__desc">Paste a question, write your essay and get a band on all four criteria.</span></div>
+                        <span class="sm-link">Check an essay →</span>
+                    </a>
+                    <a href="{{ url_for('test_pages.writing_task1', track='academic') }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">Task 1 report checker</span><span class="sm-tile__desc">Add the chart and your report, and get an Academic Task 1 band.</span></div>
+                        <span class="sm-link">Check a report →</span>
+                    </a>
+                    <a href="{{ url_for('test_pages.writing_task1', track='general') }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">Task 1 letter checker</span><span class="sm-tile__desc">Paste the situation and your letter, and get a General Training Task 1 band.</span></div>
+                        <span class="sm-link">Check a letter →</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="tools-group is-speaking">
+                <h2 class="tools-group__title">Speaking</h2>
+                <div class="sm-tile-grid">
+                    {% for n, name, desc in [(1, 'Part 1 answer checker', 'Answer questions on familiar topics and get a band.'),
+                                             (2, 'Part 2 answer checker', 'Speak on a cue card topic and get a band.'),
+                                             (3, 'Part 3 answer checker', 'Discuss broader questions and get a band.')] %}
+                    <a href="{{ url_for('test_pages.speaking_part', part=n) }}" class="sm-card sm-card--link sm-tile">
+                        <div class="sm-tile__body"><span class="sm-tile__name">{{ name }}</span><span class="sm-tile__desc">{{ desc }}</span></div>
+                        <span class="sm-link">Start Part {{ n }} →</span>
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+    </div>
+{% endblock %}

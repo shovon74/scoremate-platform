@@ -2,8 +2,11 @@
    test_lists.js — Reading, Listening and Writing practice test lists
 
    One renderer for all three lists:
-   - Academic / General Training toggle, shared with every page
+   - Academic / General Training: from the page's data-track when the URL
+     names the track (/reading, /reading/general), else the toggle shared
      through window.smTrack (home.js).
+   - A list loads itself when its page is shown (its own page, or the old
+     home page sections, which main.js shows and loads).
    - Tests grouped by book, newest book first.
    - Each card shows the student's real state:
        done        latest band and score from /api/<skill>/tests ("mine")
@@ -252,7 +255,8 @@
         const grid = $(ids.grid), empty = $(ids.empty), cont = $(ids.cont);
         if (!grid || !st.tests) return;
 
-        const tr = conf.track || track();
+        const page = $(conf.section);
+        const tr = conf.track || (page && page.dataset.track) || track();
         if (ids.tabs) {
             document.querySelectorAll(`#${ids.tabs} [data-track]`).forEach(btn => {
                 btn.setAttribute('aria-pressed', btn.dataset.track === tr ? 'true' : 'false');
@@ -375,7 +379,8 @@
             const page = $(conf.section);
             if (!page || !page.contains(e.target)) return;
 
-            const tr = !conf.track && e.target.closest('[data-track]');
+            // A page whose URL names the track: its toggle is two links
+            const tr = !conf.track && !page.dataset.track && e.target.closest('[data-track]');
             if (tr) {
                 if (window.smTrack) window.smTrack.set(tr.dataset.track);
                 render(skill);
@@ -397,6 +402,14 @@
         Object.keys(CONF).forEach(skill => {
             const ids = CONF[skill].ids;
             if (e.target.id === ids.book || e.target.id === ids.status) render(skill);
+        });
+    });
+
+    // On its own page (no inline display:none) a list loads at once
+    document.addEventListener('DOMContentLoaded', () => {
+        Object.keys(CONF).forEach(skill => {
+            const page = $(CONF[skill].section);
+            if (page && page.style.display !== 'none') load(skill);
         });
     });
 

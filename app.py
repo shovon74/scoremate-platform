@@ -1,5 +1,6 @@
 import os
-from flask import Flask, render_template, url_for
+from flask import Flask, has_request_context, redirect, render_template, request, url_for
+from werkzeug.exceptions import MethodNotAllowed, NotFound
 from flask_login import LoginManager, login_required, current_user
 from config import Config
 from models import db
@@ -25,6 +26,37 @@ def create_app():
             values['v'] = int(os.stat(os.path.join(app.static_folder, values['filename'])).st_mtime)
         except OSError:
             pass  # a missing file gets a plain URL
+
+    # SEO: one address per page. "/reading/" redirects (301) to "/reading"
+    # when only the address without the slash exists.
+    @app.before_request
+    def _drop_trailing_slash():
+        path = request.path
+        if request.method != 'GET' or path == '/' or not path.endswith('/'):
+            return None
+        adapter = app.url_map.bind('')
+        try:
+            adapter.match(path)
+            return None  # a route with the slash exists (e.g. /admin/listening/)
+        except (NotFound, MethodNotAllowed):
+            pass
+        except Exception:
+            return None  # e.g. Flask's own redirect to add a slash
+        target = path.rstrip('/')
+        try:
+            adapter.match(target)
+        except Exception:
+            return None
+        query = request.query_string.decode()
+        return redirect(target + ('?' + query if query else ''), code=301)
+
+    # The page's own address, for <link rel="canonical"> and Open Graph (templates/base.html)
+    @app.context_processor
+    def _canonical_url():
+        if not has_request_context():
+            return {}
+        root = app.config.get('SITE_URL') or request.url_root.rstrip('/')
+        return {'canonical_url': root + request.path}
 
     # Initialize database
     db.init_app(app)
@@ -72,6 +104,8 @@ def create_app():
     app.register_blueprint(writing_admin_bp, url_prefix='/admin/writing')
     from blueprints.pages.tests import test_pages_bp
     app.register_blueprint(test_pages_bp)
+    from blueprints.pages.site import site_pages_bp
+    app.register_blueprint(site_pages_bp)
 
     @app.route('/')
     def index():

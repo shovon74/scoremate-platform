@@ -1,0 +1,120 @@
+{#- Writing hub, /writing (Academic) and /writing/general (blueprints/pages/site.py).
+    Task tiles and model-answer tools; Academic also lists the Writing bank
+    (static/js/test_lists.js). Tile drafts: static/js/home.js. -#}
+{% extends 'base.html' %}
+{% from 'partials/icons.html' import skill_icon, icon %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/test_lists.js') }}" defer></script>
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+{% if track == 'general' %}
+        <section id="generalHubSection" class="sm-page is-writing">
+            <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="{{ url_for('index') }}">Practice</a><span>/</span><span>Writing</span><span>/</span><span aria-current="page">General Training</span></nav>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1">Writing</h1>
+                        <span class="sm-sub">General Training · Task 1 letter and Task 2 essay · scored on 4 criteria</span>
+                    </div>
+                </div>
+                <div class="sm-segmented" role="group" aria-label="Test type">
+                    <a href="{{ url_for('site_pages.writing') }}" class="sm-segmented__btn" data-track="academic">Academic</a>
+                    <a href="{{ url_for('site_pages.writing', track='general') }}" class="sm-segmented__btn is-active" aria-current="page" data-track="general">General Training</a>
+                </div>
+            </div>
+            <div class="sm-tile-grid">
+                <a href="/test/writing/task1/general" class="sm-card sm-card--link sm-tile" data-writing-draft="task1-general">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 · Letter</span><span class="sm-tile__desc">Write a letter for a given situation in at least 150 words. 20 minutes.</span></div>
+                    <span class="sm-link">Evaluate a letter →</span>
+                </a>
+                <a href="/test/writing/task2" class="sm-card sm-card--link sm-tile" data-writing-draft="task2">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 · Essay</span><span class="sm-tile__desc">Answer an essay question in at least 250 words. 40 minutes.</span></div>
+                    <span class="sm-link">Evaluate an essay →</span>
+                </a>
+                <a href="{{ url_for('site_pages.letter_generator') }}" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 generator</span><span class="sm-tile__desc">Get a band 9 model letter for any Task 1 question to study from.</span></div>
+                    <span class="sm-link">Generate a letter →</span>
+                </a>
+                <a href="{{ url_for('site_pages.essay_generator') }}" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 generator</span><span class="sm-tile__desc">Get a band 9 model essay for any Task 2 question to study from.</span></div>
+                    <span class="sm-link">Generate an essay →</span>
+                </a>
+            </div>
+        </section>
+        {% else %}
+        <section id="academicHubSection" class="sm-page tl-page is-writing">
+            <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="{{ url_for('index') }}">Practice</a><span>/</span><span>Writing</span><span>/</span><span aria-current="page">Academic</span></nav>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('writing') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1">Writing</h1>
+                        <span class="sm-sub">Academic · Task 1 report and Task 2 essay · scored on 4 criteria</span>
+                    </div>
+                </div>
+                <div class="sm-segmented" role="group" aria-label="Test type">
+                    <a href="{{ url_for('site_pages.writing') }}" class="sm-segmented__btn is-active" aria-current="page" data-track="academic">Academic</a>
+                    <a href="{{ url_for('site_pages.writing', track='general') }}" class="sm-segmented__btn" data-track="general">General Training</a>
+                </div>
+            </div>
+            <div class="sm-tile-grid">
+                <a href="/test/writing/task1/academic" class="sm-card sm-card--link sm-tile" data-writing-draft="task1-academic">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 · Report</span><span class="sm-tile__desc">Describe a chart, graph, table, map or process in at least 150 words. 20 minutes.</span></div>
+                    <span class="sm-link">Evaluate a report →</span>
+                </a>
+                <a href="/test/writing/task2" class="sm-card sm-card--link sm-tile" data-writing-draft="task2">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 · Essay</span><span class="sm-tile__desc">Answer an essay question in at least 250 words. 40 minutes.</span></div>
+                    <span class="sm-link">Evaluate an essay →</span>
+                </a>
+                <a href="{{ url_for('site_pages.report_generator') }}" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 1 generator</span><span class="sm-tile__desc">Get a band 9 model report for any Task 1 question to study from.</span></div>
+                    <span class="sm-link">Generate a report →</span>
+                </a>
+                <a href="{{ url_for('site_pages.essay_generator') }}" class="sm-card sm-card--link sm-tile">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Task 2 generator</span><span class="sm-tile__desc">Get a band 9 model essay for any Task 2 question to study from.</span></div>
+                    <span class="sm-link">Generate an essay →</span>
+                </a>
+            </div>
+
+            <!-- Practice tests from the Writing bank (static/js/test_lists.js) -->
+            <section class="tl-bank" aria-labelledby="whTitle">
+                <div class="tl-toolbar">
+                    <div class="sm-pagehead__text">
+                        <h2 class="tl-bank__title" id="whTitle">Practice tests</h2>
+                        <span class="tl-sub">Cambridge questions · Task 1 and Task 2 · 60 minutes</span>
+                    </div>
+                    <div class="tl-filters">
+                        <label class="tl-select">
+                            <span class="sr-only">Book</span>
+                            <select id="whBook"><option value="">All books</option></select>
+                        </label>
+                        <label class="tl-select">
+                            <span class="sr-only">Status</span>
+                            <select id="whStatus">
+                                <option value="">All tests</option>
+                                <option value="todo">Not started</option>
+                                <option value="progress">In progress</option>
+                                <option value="done">Completed</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+                <!-- Filled from this browser's saved drafts -->
+                <div class="tl-continue" id="whContinue" hidden></div>
+                <div id="whLoading" class="tl-state">Loading tests…</div>
+                <div id="whEmpty" class="tl-state sm-card sm-card--dashed" style="display:none">No writing tests are available yet.</div>
+                <div id="whGrid" class="tl-books" style="display:none"></div>
+            </section>
+        </section>
+        {% endif %}
+    </div>
+{% endblock %}

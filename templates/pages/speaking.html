@@ -1,0 +1,41 @@
+{#- Speaking hub, /speaking. Tile drafts: static/js/home.js. -#}
+{% extends 'base.html' %}
+{% from 'partials/icons.html' import skill_icon, icon %}
+
+{% block styles %}
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+        <section id="speakingHubSection" class="sm-page is-speaking">
+            <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="{{ url_for('index') }}">Practice</a><span>/</span><span aria-current="page">Speaking</span></nav>
+            <div class="sm-pagehead">
+                <div class="sm-pagehead__title">
+                    <span class="sm-icon-tile">{{ skill_icon('speaking') }}</span>
+                    <div class="sm-pagehead__text">
+                        <h1 class="sm-h1">Speaking</h1>
+                        <span class="sm-sub">The same three parts for Academic and General Training · scored on 4 criteria</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sm-tile-grid">
+                <a href="/test/speaking/part1" class="sm-card sm-card--link sm-tile" data-speaking-draft="part1" id="speaking-card-part1">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Part 1 · Interview</span><span class="sm-tile__desc">Short answers to questions about familiar topics such as home, work and hobbies.</span></div>
+                    <span class="sm-link">Start Part 1 →</span>
+                </a>
+                <a href="/test/speaking/part2" class="sm-card sm-card--link sm-tile" data-speaking-draft="part2">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Part 2 · Long turn</span><span class="sm-tile__desc">Speak for one to two minutes on a cue card topic after one minute to prepare.</span></div>
+                    <span class="sm-link">Start Part 2 →</span>
+                </a>
+                <a href="/test/speaking/part3" class="sm-card sm-card--link sm-tile" data-speaking-draft="part3" id="speaking-card-part3">
+                    <div class="sm-tile__body"><span class="sm-tile__name">Part 3 · Discussion</span><span class="sm-tile__desc">Discuss broader, more abstract questions linked to the Part 2 topic.</span></div>
+                    <span class="sm-link">Start Part 3 →</span>
+                </a>
+            </div>
+        </section>
+    </div>
+{% endblock %}

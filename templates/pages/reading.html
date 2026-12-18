@@ -1,0 +1,60 @@
+{#- Reading practice tests, /reading (Academic) and /reading/general.
+    The track comes from the URL (data-track); the list: static/js/test_lists.js. -#}
+{% extends 'base.html' %}
+{% from 'partials/icons.html' import skill_icon, icon %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/test_lists.js') }}" defer></script>
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+        <section id="readingHubSection" class="app-section sm-page tl-page is-reading" data-skill="reading" data-track="{{ track }}">
+            <nav class="sm-crumbs" aria-label="Breadcrumb">
+                <a href="{{ url_for('index') }}">Practice</a><span aria-hidden="true">/</span><span aria-current="page">Reading practice tests</span>
+            </nav>
+
+            <div class="sm-pagehead__title">
+                <span class="sm-icon-tile">{{ skill_icon('reading') }}</span>
+                <div class="sm-pagehead__text">
+                    <h1 class="tl-title">Reading practice tests</h1>
+                    <span class="tl-sub">Full timed tests · 40 questions · 60 minutes · results saved to your dashboard</span>
+                </div>
+            </div>
+
+            <!-- Filled from this browser's saved drafts (test_lists.js) -->
+            <div class="tl-continue" id="rhContinue" hidden></div>
+
+            <div class="tl-toolbar">
+                <div class="sm-segmented" aria-label="Test type" id="rhFilterTabs">
+                    <a href="{{ url_for('site_pages.reading') }}" class="sm-segmented__btn{{ ' is-active' if track == 'academic' }}" data-track="academic"{{ ' aria-current="page"' | safe if track == 'academic' }}>Academic</a>
+                    <a href="{{ url_for('site_pages.reading', track='general') }}" class="sm-segmented__btn{{ ' is-active' if track == 'general' }}" data-track="general"{{ ' aria-current="page"' | safe if track == 'general' }}>General Training</a>
+                </div>
+                <div class="tl-filters">
+                    <label class="tl-select">
+                        <span class="sr-only">Book</span>
+                        <select id="rhBook"><option value="">All books</option></select>
+                    </label>
+                    <label class="tl-select">
+                        <span class="sr-only">Status</span>
+                        <select id="rhStatus">
+                            <option value="">All tests</option>
+                            <option value="todo">Not started</option>
+                            <option value="progress">In progress</option>
+                            <option value="done">Completed</option>
+                        </select>
+                    </label>
+                </div>
+            </div>
+
+            <div id="rhLoading" class="tl-state">Loading tests…</div>
+            <div id="rhEmpty" class="tl-state sm-card sm-card--dashed" style="display:none">No reading tests are available yet.</div>
+            <div id="rhGrid" class="tl-books" style="display:none"></div>
+        </section>
+    </div>
+{% endblock %}

@@ -1,0 +1,5 @@
+/* Tools hub (/tools, templates/pages/tools.html): groups of tool cards */
+.tools-group > * + * { margin-top: 16px; }
+.tools-group__title { margin: 0; font-size: 20px; font-weight: 600; color: var(--sm-ink); }
+/* Same card width in every group, however many cards it has */
+.tools-group .sm-tile-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }

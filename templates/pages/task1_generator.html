@@ -1,0 +1,93 @@
+{#- Writing Task 1 model answer generator: Academic report
+    (/tools/writing-task-1-report-generator) or General Training letter
+    (/tools/writing-task-1-letter-generator), set by `kind`. Logic: static/js/generators.js. -#}
+{% extends 'base.html' %}
+{% from 'partials/icons.html' import skill_icon, icon %}
+
+{% block styles %}
+{% endblock %}
+
+{% block scripts %}
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="{{ url_for('static', filename='js/generators.js') }}" defer></script>
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+        <section id="task1GeneratorSection" class="app-section">
+            <header>
+                <h1 id="task1GenHeader">{{ 'Academic Task 1 Generator' if kind == 'academic' else 'General Task 1 Generator' }}</h1>
+                <p id="task1GenSubheader">{{ 'Generate high-scoring Band 9 Reports instantly' if kind == 'academic' else 'Generate high-scoring Band 9 Letters instantly' }}</p>
+                <button onclick="history.back()" class="btn btn-secondary btn-sm" style="margin-top: 10px;">
+                    <i data-lucide="arrow-left"></i> Back
+                </button>
+            </header>
+
+            <main>
+                <form id="task1GenForm" class="glass-panel" enctype="multipart/form-data">
+                    <input type="hidden" id="task1GenType" name="type" value="{{ kind }}">
+                    <div class="grid-inputs" style="grid-template-columns: 1fr;"> <!-- Single column layout -->
+                        <div class="input-wrap">
+                            <label for="gen1-topic">Topic *</label>
+                            <textarea id="gen1-topic" name="topic" rows="3" style="min-height: 100px;"
+                                placeholder="{{ 'Enter the IELTS Academic Writing Task 1 topic here...' if kind == 'academic' else 'Enter the IELTS General Writing Task 1 situation/topic here...' }}"></textarea>
+                        </div>
+
+                        <!-- Image Upload for Academic -->
+                        <div class="input-wrap" id="gen1-upload-wrapper" style="display: {{ 'flex' if kind == 'academic' else 'none' }};">
+                            <label>Upload Image (Optional)</label>
+                            <div class="upload-box" id="gen1-dropZone" style="height: 150px;">
+                                <input type="file" id="gen1-image" name="chart_image" accept="image/*" hidden>
+                                <div class="upload-placeholder" id="gen1-uploadPlaceholder">
+                                    <button type="button" class="btn btn-primary"
+                                        onclick="document.getElementById('gen1-image').click()">
+                                        Choose File
+                                    </button>
+                                    <span id="gen1-fileName" style="margin-top:10px;">No file chosen</span>
+                                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 5px;">
+                                        Upload a clear image of graphs/charts/tables/maps.
+                                    </p>
+                                </div>
+                                <div id="gen1-imagePreview" class="image-preview" style="display: none;">
+                                    <img src="" alt="Chart Preview" style="height: 100%; object-fit: contain;">
+                                    <button type="button" class="remove-img" id="gen1-removeImg">
+                                        <i data-lucide="x"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="submit-box">
+                        <button type="submit" id="gen1SubmitBtn" class="btn btn-primary btn-large">
+                            <i data-lucide="wand-2"></i> Generate Sample
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Loading State -->
+                <div id="gen1-loading" class="loading" style="display: none;">
+                    <div class="shimmer"></div>
+                    <p>Generating sample response...</p>
+                </div>
+
+                <!-- Result Area -->
+                <div id="gen1-resultArea" class="result-area">
+                    <div class="glass-panel">
+                        <h2
+                            style="margin-bottom: 24px; font-size: 1.8rem; display: flex; align-items: center; gap: 12px;">
+                            <i data-lucide="file-text" style="color: var(--accent);"></i> Generated Response
+                        </h2>
+                        <div class="feedback-card">
+                            <div id="generatedTask1Content" class="feedback-content" style="white-space: pre-wrap;">
+                            </div>
+                            <button id="copyTask1Btn" class="btn btn-secondary btn-sm" style="margin-top: 20px;">
+                                <i data-lucide="copy"></i> Copy to Clipboard
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </section>
+    </div>
+{% endblock %}

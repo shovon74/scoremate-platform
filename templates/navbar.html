@@ -1,5 +1,6 @@
 {# Shared site header ("Clean Blue"). Styles live in static/css/theme.css.
-   Pages that include it may set `active_page` ('dashboard'); on the index
+   Pages that include it may set `active_page` ('dashboard', 'tools' or
+   'practice'); on the index
    page the active link follows the URL hash (see the script below). #}
 {% set index_url = url_for('index') %}
 <header class="sm-header" id="smHeader" data-active-page="{{ active_page | default('') }}">
@@ -94,7 +95,7 @@
         var page = header.getAttribute('data-active-page');
         var hash = window.location.hash.replace('#', '');
         var active;
-        if (page === 'dashboard') active = 'dashboard';
+        if (page === 'dashboard' || page === 'tools') active = page;
         else if (hash === 'calculators') active = 'tools';
         else active = 'practice';
 

@@ -1,0 +1,81 @@
+"""Public pages on real paths (blueprints/pages/site.py): routes, one address per page, SEO head."""
+import re
+
+import pytest
+
+from tests.test_results import app  # noqa: F401  (shared fixture)
+
+PAGES = {
+    '/reading': 'IELTS Academic Reading',
+    '/reading/general': 'IELTS General Training Reading',
+    '/listening': 'IELTS Listening',
+    '/writing': 'IELTS Academic Writing',
+    '/writing/general': 'IELTS General Training Writing',
+    '/speaking': 'IELTS Speaking',
+    '/tools': 'IELTS Tools',
+    '/tools/band-score-calculator': 'Band Score Calculator',
+    '/tools/writing-task-2-essay-generator': 'Task 2 Essay Generator',
+    '/tools/writing-task-1-report-generator': 'Task 1 Report Generator',
+    '/tools/writing-task-1-letter-generator': 'Task 1 Letter Generator',
+}
+
+
+@pytest.mark.parametrize('path, words', PAGES.items())
+def test_page_has_its_own_seo_head(app, path, words):  # noqa: F811
+    r = app.test_client().get(path)
+    assert r.status_code == 200
+    html = r.get_data(as_text=True)
+    title = re.search(r'<title>(.*?)</title>', html).group(1)
+    assert words in title and title.endswith('· ScoreMate')
+    assert re.search(r'<meta name="description" content="[^"]{60,}">', html)
+    assert f'<link rel="canonical" href="http://localhost{path}">' in html
+    assert f'<meta property="og:url" content="http://localhost{path}">' in html
+    assert len(re.findall(r'<h1\b', html)) == 1
+
+
+def test_titles_are_unique(app):  # noqa: F811
+    client = app.test_client()
+    titles = [re.search(r'<title>(.*?)</title>', client.get(p).get_data(as_text=True)).group(1) for p in PAGES]
+    assert len(set(titles)) == len(titles)
+
+
+@pytest.mark.parametrize('path, target', [
+    ('/reading/academic', '/reading'), ('/writing/academic', '/writing'),
+    ('/reading/', '/reading'), ('/tools/', '/tools'), ('/writing/general/', '/writing/general'),
+    ('/tools/band-score-calculator/?x=1', '/tools/band-score-calculator?x=1'),
+])
+def test_one_address_per_page(app, path, target):  # noqa: F811
+    r = app.test_client().get(path)
+    assert r.status_code == 301 and r.headers['Location'] == target
+
+
+def test_unknown_track_and_slash_routes(app):  # noqa: F811
+    client = app.test_client()
+    assert client.get('/reading/foo').status_code == 404
+    assert client.get('/writing/foo').status_code == 404
+    # Routes that end in a slash are left alone (no redirect loop)
+    assert client.get('/admin/listening/').status_code in (302, 401)
+    assert client.get('/admin/listening').status_code == 308
+
+
+def test_site_url_sets_canonical(app):  # noqa: F811
+    app.config['SITE_URL'] = 'https://scoremate.example'
+    html = app.test_client().get('/listening').get_data(as_text=True)
+    assert '<link rel="canonical" href="https://scoremate.example/listening">' in html
+
+
+def test_reading_page_names_its_track(app):  # noqa: F811
+    client = app.test_client()
+    html = client.get('/reading/general').get_data(as_text=True)
+    assert 'data-track="general">' in html
+    assert re.search(r'href="/reading/general" class="sm-segmented__btn is-active" data-track="general" aria-current="page"', html)
+    assert 'id="generalHubSection"' not in client.get('/writing').get_data(as_text=True)
+    assert 'id="generalHubSection"' in client.get('/writing/general').get_data(as_text=True)
+
+
+def test_tools_pages_light_the_tools_link(app):  # noqa: F811
+    client = app.test_client()
+    assert 'data-active-page="tools"' in client.get('/tools/writing-task-1-letter-generator').get_data(as_text=True)
+    html = client.get('/tools/writing-task-1-letter-generator').get_data(as_text=True)
+    assert 'value="general"' in html and 'General Task 1 Generator' in html
+    assert 'data-active-page="practice"' in client.get('/reading').get_data(as_text=True)

@@ -7,6 +7,9 @@ class Config:
     GEMINI_API_KEY = os.getenv('GEMINI_API_KEY')
     DEBUG = os.getenv('FLASK_DEBUG', 'True').lower() in ('1', 'true', 'yes')
     SECRET_KEY = os.getenv('SECRET_KEY', 'dev-secret-key-change-in-production')
+    # Public address for canonical and Open Graph URLs, e.g. https://scoremate.example
+    # (no trailing slash). Empty: use the address of the request.
+    SITE_URL = os.getenv('SITE_URL', '').rstrip('/')
     
     # Database
     BASEDIR = os.path.abspath(os.path.dirname(__file__))
