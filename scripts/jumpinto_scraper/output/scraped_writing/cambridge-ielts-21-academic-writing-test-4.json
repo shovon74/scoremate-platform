@@ -1,0 +1,38 @@
+{
+  "title": "Cambridge IELTS 21 Academic Writing Test 4",
+  "slug": "cambridge-ielts-21-academic-writing-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 21",
+  "track": "academic",
+  "book": 21,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "University Library User Survey Results: Chart and Table Summary",
+      "prompt": [
+        "The chart and table below show the results of a survey of library users at a university.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a21t4w1.jpg",
+      "chart_type": "mixed",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/4/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Formal Learning and Play in Primary Education",
+      "prompt": [
+        "Some people argue that primary schools focus too much on formal learning.",
+        "To what extent do you agree with this opinion?",
+        "How important do you think it is for children to play as well as learn in the primary school classroom?"
+      ],
+      "image_url": null,
+      "essay_type": "opinion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/4/writing/2"
+    }
+  ]
+}

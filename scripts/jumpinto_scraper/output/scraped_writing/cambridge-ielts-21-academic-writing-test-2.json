@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 21 Academic Writing Test 2",
+  "slug": "cambridge-ielts-21-academic-writing-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 21",
+  "track": "academic",
+  "book": 21,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Redesign of a College Café Layout",
+      "prompt": [
+        "The plans below show a college café before it was redesigned and how it looks now.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a21t2w1.jpg",
+      "chart_type": "map",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/2/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "The Importance of Theatres and Cinemas in the Digital Age",
+      "prompt": [
+        "Some people say that in the digital age, theatres and cinemas are no longer important as people can watch all the entertainment they want online. Others argue that theatres and cinemas are still important both economically and culturally.",
+        "Discuss both these views and give your own opinion."
+      ],
+      "image_url": null,
+      "essay_type": "discussion",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/2/writing/2"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Cambridge IELTS 21 Academic Writing Test 3",
+  "slug": "cambridge-ielts-21-academic-writing-test-3",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 21",
+  "track": "academic",
+  "book": 21,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Formation of a Rain-Shadow Desert",
+      "prompt": [
+        "The diagram below shows how one type of desert, known as a rain-shadow desert, is formed.",
+        "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+      ],
+      "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/a21t3w1.jpg",
+      "chart_type": "process",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/3/writing/1"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Advantages and Disadvantages of Requiring Study or Work Placement Abroad for All Undergraduate Courses",
+      "prompt": [
+        "All university undergraduate courses should include a period of time spent studying abroad or doing a work placement.",
+        "Do you think the advantages of this would outweigh the disadvantages?"
+      ],
+      "image_url": null,
+      "essay_type": "advantages_disadvantages",
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/3/writing/2"
+    }
+  ]
+}
