@@ -62,8 +62,8 @@ ScoreMate/
 ├── static/
 │   ├── css/
 │   │   ├── theme.css               # Brand tokens and shared components (sm-*), .is-<skill> colours
-│   │   ├── style.css               # Older global styles still used by the index page
-│   │   ├── landing.css, tests.css, calculator.css  # Landing, test lists, band calculator
+│   │   ├── style.css               # Older global styles still used by the public pages
+│   │   ├── landing.css, tests.css, calculator.css, tools.css  # Home page, test lists, band calculator, tools hub
 │   │   ├── test_shell.css          # Full-screen test pages (all four skills)
 │   │   ├── auth.css                # Login / register pages
 │   │   ├── dashboard.css           # Student dashboard
@@ -73,9 +73,10 @@ ScoreMate/
 │   │   ├── reading_builder.css     # Admin reading quiz builder UI
 │   │   └── listening_builder.css   # Admin listening quiz builder UI
 │   ├── js/
-│   │   ├── main.js                 # Index page: section toggle, hash routes, calculator, generators
-│   │   ├── home.js                 # Landing and hubs: Academic/General choice, draft markers
-│   │   ├── test_lists.js           # Reading and Listening test lists on the index page
+│   │   ├── home.js                 # Home page and navbar: saved Academic/General track (window.smTrack)
+│   │   ├── test_lists.js           # Reading, Listening and Writing test lists: status, drafts, Resume
+│   │   ├── calculators.js          # Band score calculator page
+│   │   ├── generators.js           # Essay, report and letter generator pages
 │   │   ├── test_shell.js           # window.TestShell: frame, timer, drafts, dialogs
 │   │   ├── reading_renderer.js     # Reading test page
 │   │   ├── listening_audio.js, listening_test.js  # Listening test page (Practice and Mock)
@@ -90,10 +91,13 @@ ScoreMate/
 │       └── listening/              # Diagram images for map_labelling questions
 │
 ├── templates/
-│   ├── index.html                  # Landing, skill hubs, test lists, calculator, generators
+│   ├── base.html                   # Public page frame: SEO head (title, description, canonical, Open Graph), navbar
+│   ├── pages/                      # landing, reading, listening, writing, speaking, tools, band_calculator, essay_generator, task1_generator
+│   ├── sitemap.xml                 # Template of /sitemap.xml
 │   ├── test_shell.html             # Base template for every full-screen test page
 │   ├── tests/                      # reading.html, listening.html, writing.html, speaking.html
 │   ├── partials/icons.html         # skill_icon() inline SVG icons
+│   ├── partials/test_list.html     # Server-rendered test list (book groups, <a> cards)
 │   ├── dashboard.html              # Student dashboard (writing/reading/listening history)
 │   ├── navbar.html                 # Top navigation bar (shared partial)
 │   ├── sidebar.html                # Unified sidebar nav (admin + student, shared partial)
@@ -170,7 +174,14 @@ python scripts/manage_roles.py
 ### Student Pages
 | Method | Route | Description |
 |--------|-------|-------------|
-| GET | `/` | Index page (landing, hubs, test lists, tools) |
+| GET | `/` | Home page |
+| GET | `/reading`, `/reading/general` | Reading test list, Academic (default) and General Training |
+| GET | `/listening` | Listening test list (one list for both tracks) |
+| GET | `/writing`, `/writing/general` | Writing hub: Academic (test bank + checkers) and General Training |
+| GET | `/speaking` | Speaking hub |
+| GET | `/tools` | Tools hub |
+| GET | `/tools/band-score-calculator`, `/tools/writing-task-2-essay-generator`, `/tools/writing-task-1-report-generator`, `/tools/writing-task-1-letter-generator` | Tools |
+| GET | `/sitemap.xml`, `/robots.txt` | For search engines |
 | GET | `/dashboard` | Student dashboard (login required) |
 | GET | `/test/reading/<slug>` | Reading test page (login required) |
 | GET | `/test/listening/<slug>` | Listening test page (login required) |
@@ -250,7 +261,22 @@ python scripts/manage_roles.py
 
 ### Student pages: the index page and the test pages
 
-**`index.html` + `main.js`** hold the landing page, the skill hubs (Academic and General Training writing, Speaking, the Reading and Listening test lists), the band score calculator and the essay/report generators. `showSection(id)` shows one `.app-section` at a time and hash routes select it (`#reading_hub`, `#listening`, `#speaking-hub`, `#academic-hub`, `#calculators`, …). Old test links (`#reading-test/<slug>`, `#listening-test/<slug>`, `#task2`, `#task1_academic`, `#task1_general`, `#speaking_part1`–`3`) redirect to the test pages. The Reading and Listening lists are drawn by `test_lists.js` (`smTestLists.load('reading' | 'listening')`), which also shows "Resume" for saved drafts.
+**Public pages have real paths** (`blueprints/pages/site.py`, blueprint `site_pages`), each a template in `templates/pages/` that extends `templates/base.html`. `base.html` writes the SEO head from `meta` (title and description come from the `PAGES` dict in `site.py`) plus the canonical URL and Open Graph tags. There is no single-page app and no hash routing. The home page `/` is `pages/landing.html`.
+
+- **Track:** `/reading` and `/writing` always open Academic; `/reading/general` and `/writing/general` open General Training. `/reading/academic` and `/writing/academic` redirect (301) to the bare path; any other track is 404. Listening has no track: both tracks take the same test.
+- **Saved track:** `sm-track` in localStorage (`window.smTrack`, `home.js`). Only the home page and the navbar links that carry `data-href-general` follow it (`window.smApplyTrackLinks`, navbar script).
+- **Old links:** `/#reading_hub`, `/#academic-hub`, `/#reading-test/<slug>` and the other old hash links are redirected to the new paths by an inline script in `pages/landing.html`.
+- **Trailing slashes:** `/reading/` redirects (301) to `/reading` (`_drop_trailing_slash` in `app.py`).
+- **Test lists** (`/reading`, `/listening`, `/writing`): the server renders every published test as an `<a href>` card grouped by book (`utils/test_lists.py`, `templates/partials/test_list.html`), so search engines and no-JavaScript browsers see them. `test_lists.js` then fetches `/api/<skill>/tests` and redraws the same markup with the student's status (Completed, In progress, Resume). Keep the two renderers in step.
+- **Static files** get `?v=<file mtime>` from a `url_defaults` hook in `app.py`, so a changed file is never served stale.
+
+### Search engines
+
+- `/sitemap.xml` lists the public pages (`SITEMAP_ENDPOINTS` in `site.py`); `/robots.txt` blocks `/admin` and `/api/`.
+- `X-Robots-Tag: noindex` is sent for `/test/*`, `/dashboard`, `/auth/`, `/admin` and `/api/` (`_noindex` in `app.py`). `/dashboard` and `/auth` are not blocked in robots.txt: a search engine only sees noindex on a page it may fetch.
+- **Adding a public page** (a blog, say): extend `base.html`, add its title and description to `PAGES`, and add it to `SITEMAP_ENDPOINTS` (a page with many URLs, like blog posts, gets a function that builds its URLs from the database, published items only). A page that holds private, per-user or paid content does NOT go in the sitemap and gets noindex (add its prefix to `NOINDEX_PREFIXES` in `app.py`); a private area is also blocked in `robots.txt`, but robots.txt is public, so it lists no secret path and is never the only protection: private pages need login. Test it in `tests/test_site_pages.py`.
+- `SITE_URL` in `.env` sets the public address used by canonical links, the sitemap and robots.txt.
+- The Tools hub (`/tools`) is a page of grouped cards: a new tool is a new `/tools/<name>` page plus a card.
 
 **Every test runs on its own full-screen page** built on `templates/test_shell.html` (no site navbar):
 

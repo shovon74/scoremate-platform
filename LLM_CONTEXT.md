@@ -1,6 +1,6 @@
 # ScoreMate — LLM Context File
 
-> **Last updated: 2026-12-17**
+> **Last updated: 2026-12-19**
 > This file is the authoritative high-level summary for any LLM/agent working on this project.
 > For full architectural details, schemas, and gotchas → read `GEMINI.md`.
 >
@@ -110,8 +110,8 @@ ScoreMate/
 │   └── decorators.py               # @role_required decorator
 │
 ├── static/css/                     # One CSS file per feature area
-├── static/js/                      # main.js + home.js + test_lists.js (index), test_shell.js + per-skill test scripts, builders
-├── templates/                      # index.html, test_shell.html, tests/<skill>.html, admin/, auth/
+├── static/js/                      # home.js, test_lists.js, calculators.js, generators.js (public pages), test_shell.js + per-skill test scripts, builders
+├── templates/                      # base.html + pages/ (public pages), test_shell.html, tests/<skill>.html, admin/, auth/
 │
 ├── scripts/
 │   ├── manage_roles.py             # CLI role promotion
@@ -262,7 +262,7 @@ python scripts/upload_tests.py --module listening            # upload (server mu
 
 1. **No JS framework** — raw ES6+ only. Never add React, Vue, jQuery, Alpine.js, etc.
 2. **Icons: Tabler Icons only** — `<i class="ti ti-name">`. NOT Lucide, NOT Font Awesome
-3. **Index page + test pages** — `index.html` shows one `.app-section` at a time via `showSection()` in `main.js` (landing, hubs, test lists, tools). Every test runs on its own full-screen page on `templates/test_shell.html` (`/test/reading/<slug>`, `/test/listening/<slug>`, `/test/writing/...`, `/test/speaking/part<n>`); see `GEMINI.md`, "Student pages"
+3. **Public pages + test pages** — every public page has a real path (`/`, `/reading`, `/reading/general`, `/listening`, `/writing`, `/writing/general`, `/speaking`, `/tools`, `/tools/...`) and extends `templates/base.html` (routes in `blueprints/pages/site.py`). No hash routing, no single-page app. Every test runs on its own full-screen page on `templates/test_shell.html` (`/test/reading/<slug>`, `/test/listening/<slug>`, `/test/writing/...`, `/test/speaking/part<n>`); see `GEMINI.md`, "Student pages"
 4. **Answers always stripped** — both reading and listening APIs deep-copy + strip `answer`, `acceptable_answers`, `explanation`, `answer_location` before sending to students
 5. **Band score** — both reading and listening use the same IELTS raw→band table (0–40 → 0–9). See `reading_api.py` and `listening_api.py`
    - Listening answer checking lives in `blueprints/listening/scoring.py` (pure functions; tests in `tests/test_listening_scoring.py`, run `python -m pytest tests` after `pip install -r requirements-dev.txt`). Rules: answers are normalised for case, accents, spacing and edge punctuation; `|` separates variants; `(words)` are optional; `mcq_multiple` with `numbers` gives one mark per correct letter, and only the first `len(numbers)` letters count.
@@ -389,6 +389,18 @@ Any agent helping with a production deployment must remind the user of these ite
 3. New public pages extend `templates/base.html` and get their own title and
    meta description in `PAGES` (`blueprints/pages/site.py`). Titles are unique
    (tested in `tests/test_site_pages.py`).
+4. **Every new public page goes in `/sitemap.xml`** (`SITEMAP_ENDPOINTS` in
+   `site.py`), e.g. a blog: its index page, plus its published posts built from
+   the database. Never list drafts, `/test/*`, `/dashboard`, `/auth`, `/admin`
+   or `/api`.
+5. **Security with `robots.txt` and the sitemap:** `robots.txt` is public, so it
+   must not name secret paths, and it protects nothing: private pages need login
+   and, if search engines should not list them, `noindex` (`NOINDEX_PREFIXES` in
+   `app.py`). Do not block a page in `robots.txt` if it relies on `noindex`: the
+   engine must be able to fetch it to see the header. Blog or user-submitted
+   content must be escaped, with no raw HTML from users.
+6. Check after deploying: `/sitemap.xml` and `/robots.txt` show the public
+   address (not localhost), and every sitemap URL answers 200.
 
 ---
 
