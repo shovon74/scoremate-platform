@@ -19,7 +19,7 @@ Each page's <title> and meta description live in PAGES below.
 """
 from flask import Blueprint, Response, abort, current_app, redirect, render_template, request, url_for
 
-from utils.test_lists import listening_list, reading_list, writing_list
+from utils.test_lists import listening_list, reading_list, speaking_list, writing_list
 
 site_pages_bp = Blueprint('site_pages', __name__)
 
@@ -120,7 +120,7 @@ def writing(track=None):
 
 @site_pages_bp.route('/speaking')
 def speaking():
-    return render_page('pages/speaking.html', 'speaking')
+    return render_page('pages/speaking.html', 'speaking', groups=speaking_list())
 
 
 @site_pages_bp.route('/tools')

@@ -1155,6 +1155,30 @@ mark.wt-issue.is-focus { background: #FED7AA; }
 .sp-parts__item.is-draft .sp-parts__dot { border-color: var(--skill, var(--ts-primary)); }
 .sp-parts__item.is-done .sp-parts__dot { border-color: #16A34A; background: #16A34A; }
 .sp-next { display: inline-flex; align-items: center; text-decoration: none; color: var(--ts-ink); }
+
+/* Bank tests: the questions, the cue card, the preparation countdown */
+.sp-qs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.sp-qs__topic { margin-top: 10px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ts-muted); }
+.sp-qs__topic:first-child { margin-top: 0; }
+.sp-qs__item { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--ts-border); border-radius: 12px; font-size: 16px; line-height: 1.55; color: var(--ts-text); }
+.sp-qs__n { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--ts-track); color: var(--ts-muted); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; }
+.sp-qs__item.is-current { border-color: var(--skill, var(--ts-primary)); background: var(--skill-tint, #DBEAFE); color: var(--ts-ink); }
+.sp-qs__item.is-current .sp-qs__n { background: var(--skill, var(--ts-primary)); color: #FFFFFF; }
+.sp-qs__item.is-done .sp-qs__n { background: #16A34A; color: #FFFFFF; }
+.sp-cue { padding: 18px 20px; border: 1px solid var(--ts-border); border-radius: 12px; display: flex; flex-direction: column; gap: 10px; }
+.sp-cue p, .sp-cue ul { margin: 0; }
+.sp-cue__intro { font-size: 17px; font-weight: 600; line-height: 1.55; color: var(--ts-ink); }
+.sp-cue__say { font-size: 15px; color: var(--ts-muted); }
+.sp-cue__points { padding-left: 22px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.55; color: var(--ts-text); }
+.sp-cue__closing { font-size: 16px; line-height: 1.55; color: var(--ts-text); }
+.sp-qbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.sp-qbar__label { font-size: 15px; font-weight: 600; color: var(--ts-ink); }
+.sp-qbar .ts-btn { height: 40px; font-size: 14px; }
+.sp-prep { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px 18px; border-radius: 12px; background: var(--ts-answered-fill); color: var(--ts-ink); font-size: 15px; }
+.sp-prep[hidden] { display: none; }
+.sp-prep__clock { font-family: var(--ts-num); font-size: 24px; font-variant-numeric: tabular-nums; }
+.sp-prep .ts-btn { margin-left: auto; height: 40px; font-size: 14px; }
+.sp-rec__side[hidden] { display: none; }
 .ts-bottom__end:has(.sp-next) { gap: 16px; }
 
 mark.sp-rep { background: #EDE9FE; color: inherit; border-bottom: 2px solid #8B5CF6; padding: 0 1px; border-radius: 2px; }

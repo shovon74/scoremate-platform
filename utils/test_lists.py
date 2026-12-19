@@ -1,6 +1,6 @@
-"""The Reading, Listening and Writing practice test lists, built on the server.
+"""The Reading, Listening, Writing and Speaking practice test lists, built on the server.
 
-The list pages (/reading, /listening, /writing) render every published test
+The list pages (/reading, /listening, /writing, /speaking) render every published test
 as an <a href> card, grouped by book, so search engines and readers without
 JavaScript see every test. static/js/test_lists.js then fetches the same
 tests from the API and redraws the cards with the student's own status
@@ -16,6 +16,7 @@ from flask import url_for
 
 from models.listening import ListeningTest
 from models.reading import ReadingTest
+from models.speaking import SpeakingTest
 from models.writing import WritingTest
 
 SHOWN_BOOKS = 3  # same as SHOWN_BOOKS in static/js/test_lists.js
@@ -98,3 +99,14 @@ def writing_list():
         cards.append(_card(t.slug, t.title, t.source_book,
                            url_for('test_pages.writing_bank', slug=t.slug, task=1), meta))
     return _group(cards)
+
+
+def speaking_list():
+    """Every test: Speaking is the same for both tracks. A card opens Part 1."""
+    tests = SpeakingTest.query.filter_by(is_published=True).all()
+    return _group([
+        _card(t.slug, t.title, t.source_book,
+              url_for('test_pages.speaking_bank', slug=t.slug, part=1),
+              f"3 parts · {(t.part(1) or {}).get('title') or 'Speaking'}")
+        for t in tests
+    ])

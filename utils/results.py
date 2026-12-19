@@ -5,8 +5,9 @@ The evaluate endpoints work for guests too, so a result is saved only for a
 signed-in user. A failed save is logged and rolled back; it never changes
 the API response the student sees.
 
-A Writing task from the bank also saves the test's slug (writing_test_slug),
-so the dashboard and the test list can show which test it was.
+A Writing task or a Speaking part from the bank also saves the test's slug
+(writing_test_slug, speaking_test_slug), so the dashboard and the test list can
+show which test it was.
 """
 import logging
 import math
@@ -62,6 +63,15 @@ def writing_test_slug(value):
     return test.slug if test else None
 
 
+def speaking_test_slug(value):
+    """The slug of a published Speaking bank test, or None for anything else."""
+    from models.speaking import SpeakingTest
+    if not isinstance(value, str) or not value.strip():
+        return None
+    test = SpeakingTest.query.filter_by(slug=value.strip(), is_published=True).first()
+    return test.slug if test else None
+
+
 def record_result(module, band, test_slug=None):
     """Save one band for the signed-in user. Returns True when saved."""
     if module not in WRITING_MODULES | SPEAKING_MODULES:
@@ -72,7 +82,7 @@ def record_result(module, band, test_slug=None):
     try:
         db.session.add(EvaluationResult(
             user_id=current_user.id, module=module, band_score=band,
-            test_slug=test_slug if module in WRITING_MODULES else None,
+            test_slug=test_slug,
         ))
         db.session.commit()
         return True

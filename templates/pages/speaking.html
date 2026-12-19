@@ -1,17 +1,20 @@
 {#- Speaking hub, /speaking. Tile drafts: static/js/home.js. -#}
 {% extends 'base.html' %}
 {% from 'partials/icons.html' import skill_icon, icon %}
+{% from 'partials/test_list.html' import book_options, list_body %}
 
 {% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tests.css') }}">
 {% endblock %}
 
 {% block scripts %}
     <script src="{{ url_for('static', filename='js/home.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/test_lists.js') }}" defer></script>
 {% endblock %}
 
 {% block content %}
     <div class="container">
-        <section id="speakingHubSection" class="sm-page is-speaking">
+        <section id="speakingHubSection" class="sm-page tl-page is-speaking">
             <nav class="sm-crumbs" aria-label="Breadcrumb"><a href="{{ url_for('index') }}">Practice</a><span>/</span><span aria-current="page">Speaking</span></nav>
             <div class="sm-pagehead">
                 <div class="sm-pagehead__title">
@@ -36,6 +39,35 @@
                     <span class="sm-link">Start Part 3 →</span>
                 </a>
             </div>
+
+            <!-- Practice tests from the Speaking bank (static/js/test_lists.js) -->
+            <section class="tl-bank" aria-labelledby="shTitle">
+                <div class="tl-toolbar">
+                    <div class="sm-pagehead__text">
+                        <h2 class="tl-bank__title" id="shTitle">Practice tests</h2>
+                        <span class="tl-sub">Cambridge questions · Parts 1, 2 and 3 · answer out loud, one question at a time</span>
+                    </div>
+                    <div class="tl-filters">
+                        <label class="tl-select">
+                            <span class="sr-only">Book</span>
+                            <select id="shBook">{{ book_options(groups) }}</select>
+                        </label>
+                        <label class="tl-select">
+                            <span class="sr-only">Status</span>
+                            <select id="shStatus">
+                                <option value="">All tests</option>
+                                <option value="todo">Not started</option>
+                                <option value="progress">In progress</option>
+                                <option value="done">Completed</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+                <!-- Filled from this browser's saved drafts -->
+                <div class="tl-continue" id="shContinue" hidden></div>
+                {{ list_body({'loading': 'shLoading', 'empty': 'shEmpty', 'grid': 'shGrid'}, groups,
+                             'No speaking tests yet.') }}
+            </section>
         </section>
     </div>
 {% endblock %}

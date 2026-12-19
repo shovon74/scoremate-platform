@@ -5,13 +5,16 @@
     recognition, or an uploaded audio file). Top bar: recording time left
     and "Get my band score". Bottom: the status of each part and "Draft
     saved". The result is shown in the same frame.
+    Bank tests (/test/speaking/<slug>/part<n>, "bank" is set): the questions
+    are fixed. Left: the questions (or the Part 2 cue card); right: one answer
+    per question, "Next question", and for Part 2 a preparation countdown.
     Behaviour: static/js/speaking_test.js. -#}
 {% extends 'test_shell.html' %}
 
 {% block tabs %}
 <nav class="ts-tabs" aria-label="Parts">
     {% for n in all_parts %}
-    <a class="ts-tab" href="{{ url_for('test_pages.speaking_part', part=n) }}"
+    <a class="ts-tab" href="{{ bank.part_urls[n] if bank else url_for('test_pages.speaking_part', part=n) }}"
        {% if n == part %}aria-current="page"{% endif %}>Part {{ n }}</a>
     {% endfor %}
 </nav>
@@ -38,11 +41,37 @@
         <p class="passage-meta">{{ conf.meta }}</p>
     </header>
 
+    {% if bank and bank.cue_card %}
+    <div class="wt-field sp-cue" id="spCue">
+        <span class="wt-label">Cue card</span>
+        <p class="sp-cue__intro">{{ bank.cue_card.intro }}</p>
+        <p class="sp-cue__say">You should say:</p>
+        <ul class="sp-cue__points">
+            {% for point in bank.cue_card.points %}<li>{{ point }}</li>{% endfor %}
+        </ul>
+        {% if bank.cue_card.closing %}<p class="sp-cue__closing">{{ bank.cue_card.closing }}</p>{% endif %}
+    </div>
+    {% elif bank %}
+    <div class="wt-field" id="spQuestionList">
+        <span class="wt-label">Questions</span>
+        <ol class="sp-qs">
+            {% for q in bank.questions %}
+            {% if loop.first or q.topic != bank.questions[loop.index0 - 1].topic %}
+            <li class="sp-qs__topic" aria-hidden="true">{{ q.topic }}</li>
+            {% endif %}
+            <li class="sp-qs__item{{ ' is-current' if loop.first }}" data-q="{{ loop.index0 }}">
+                <span class="sp-qs__n">{{ loop.index }}</span><span>{{ q.text }}</span>
+            </li>
+            {% endfor %}
+        </ol>
+    </div>
+    {% else %}
     <div class="wt-field" id="spTopicField">
         <label for="spTopic" class="wt-label">{{ conf.topic_label }}</label>
         <textarea id="spTopic" class="wt-question" rows="{{ 8 if part == 2 else 4 }}" spellcheck="false"
                   placeholder="{{ conf.topic_placeholder }}"></textarea>
     </div>
+    {% endif %}
 
     <div class="wt-checklist">
         <span class="wt-label">While you answer</span>
@@ -57,6 +86,19 @@
 
 {% block right %}
 <div class="sp-rec" id="spRecorder">
+    {% if bank %}
+    <div class="sp-qbar">
+        <span class="sp-qbar__label" id="spQLabel">{{ 'Your answer' if bank.cue_card else 'Question 1 of ' ~ bank.questions | length }}</span>
+        <button type="button" class="ts-btn" id="spListen">Listen to the {{ 'cue card' if bank.cue_card else 'question' }}</button>
+    </div>
+    {% if bank.prep %}
+    <div class="sp-prep" id="spPrep">
+        <span>Preparation time</span>
+        <b class="sp-prep__clock" id="spPrepClock">{{ '%d:%02d' % (bank.prep // 60, bank.prep % 60) }}</b>
+        <button type="button" class="ts-btn" id="spPrepSkip">Start now</button>
+    </div>
+    {% endif %}
+    {% endif %}
     <div class="sp-rec__card">
         <span class="sp-rec__status" id="spStatus" role="status">Ready to record</span>
         <div class="sp-rec__bars" aria-hidden="true">
@@ -72,16 +114,23 @@
                 <svg class="sp-mic__icon" aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
                 <span class="sp-mic__stop" aria-hidden="true"></span>
             </button>
+            {% if bank %}
+            <button type="button" class="ts-btn sp-rec__side" id="spNextQ" disabled
+                    {% if bank.questions | length < 2 %}hidden{% endif %}>Next question</button>
+            {% else %}
             <label class="sp-rec__side sp-upload" for="spAudio">
                 Upload audio instead
                 <input type="file" id="spAudio" accept="audio/*" hidden>
             </label>
+            {% endif %}
         </div>
+        {% if not bank %}
         <p class="sp-rec__file" id="spFile" hidden>
             <span id="spFileName"></span>
             <button type="button" class="sp-rec__remove" id="spRemoveFile">Remove</button>
         </p>
-        <p class="wt-note" id="spNoSupport" hidden>Live transcription does not work in this browser. Use Chrome or Edge, or upload an audio file.</p>
+        {% endif %}
+        <p class="wt-note" id="spNoSupport" hidden>Live transcription does not work in this browser. Use Chrome or Edge{% if not bank %}, or upload an audio file{% endif %}.</p>
     </div>
 
     <div class="sp-transcript">
@@ -108,7 +157,7 @@
 {% block bottom_right %}
 <span class="wt-saved" id="spSaved" role="status"></span>
 {% if part < 3 %}
-<a class="ts-btn sp-next" id="spNext" href="{{ url_for('test_pages.speaking_part', part=part + 1) }}">Part {{ part + 1 }} next</a>
+<a class="ts-btn sp-next" id="spNext" href="{{ bank.part_urls[part + 1] if bank else url_for('test_pages.speaking_part', part=part + 1) }}">Part {{ part + 1 }} next</a>
 {% endif %}
 {% endblock %}
 
@@ -117,6 +166,7 @@
     'part': part, 'name': conf.name, 'limit': conf.limit, 'warn': conf.warn,
     'aim_min': conf.aim_min, 'topic_label': conf.topic_label,
     'parts': all_parts | list,
+    'bank': bank,
 } | tojson }}</script>
 <script src="{{ url_for('static', filename='js/speaking_test.js') }}"></script>
 {% endblock %}

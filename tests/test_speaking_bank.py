@@ -105,3 +105,112 @@ def test_model_part_and_summary(app, admin):  # noqa: F811
         s = t.summary()
         assert (s['book'], s['test_number'], s['part1']) == (21, 1, 'Hairstyles')
         assert s['part2'] == 'A time when you used information for tourists'
+
+
+# ── Student side: list, test page, scoring ────────────────────────────────
+
+def _seed(app, published=True, tests=(1,)):
+    from models import db
+    from models.speaking import SpeakingTest
+    with app.app_context():
+        for t in tests:
+            db.session.add(SpeakingTest(**_payload(test=t, published=published)))
+        db.session.commit()
+
+
+def test_student_api_lists_published_tests_for_guests(app):  # noqa: F811
+    _seed(app, published=False)
+    assert app.test_client().get('/api/speaking/tests').get_json()['tests'] == []
+    _seed(app, tests=(2, 3))  # test 1 is saved but unpublished
+    tests = app.test_client().get('/api/speaking/tests').get_json()['tests']
+    assert [(t['test_number'], t['mine'], t['part1']) for t in tests] == [(2, None, 'Cities'), (3, None, 'Spending and saving money')]
+    assert 'test_json' not in tests[0]  # a list holds no questions
+
+
+def test_speaking_page_lists_tests_as_links(app):  # noqa: F811
+    _seed(app, tests=(1, 2))
+    html = app.test_client().get('/speaking').get_data(as_text=True)
+    assert re.findall(r'<a class="tl-card is-todo" href="([^"]+)"', html) == [
+        '/test/speaking/cambridge-ielts-21-speaking-test-1/part1',
+        '/test/speaking/cambridge-ielts-21-speaking-test-2/part1']
+    assert '3 parts · Hairstyles' in html and 'Cambridge IELTS 21' in html
+    assert 'js/test_lists.js' in html and 'No speaking tests yet.' in html  # the empty message is there, hidden
+    assert 'id="shEmpty" class="tl-state sm-card sm-card--dashed" style="display:none"' in html
+
+
+def _bank_config(html):
+    m = re.search(r'<script type="application/json" id="speakingPart">(.*?)</script>', html, re.S)
+    return json.loads(m.group(1))
+
+
+def test_bank_part_pages(app):  # noqa: F811
+    _seed(app)
+    client = app.test_client()  # guests may practise, like the other Speaking pages
+    base = '/test/speaking/cambridge-ielts-21-speaking-test-1'
+
+    html = client.get(f'{base}/part1').get_data(as_text=True)
+    cfg = _bank_config(html)
+    assert (cfg['part'], cfg['limit'], cfg['aim_min']) == (1, 45, 15)
+    assert [q['text'] for q in cfg['bank']['questions']][0] == 'Where do you go to get a haircut?'
+    assert len(cfg['bank']['questions']) == 4 and cfg['bank']['prep'] == 0 and cfg['bank']['cue_card'] is None
+    assert 'Cambridge 21 · Test 1' in html and 'id="spNextQ"' in html
+    assert 'id="spTopic"' not in html and 'id="spAudio"' not in html  # fixed questions, no upload
+    assert 'data-exit-url="/speaking"' in html
+    assert f'href="{base}/part2"' in html  # the part tabs stay inside this test
+
+    html = client.get(f'{base}/part2').get_data(as_text=True)
+    cfg = _bank_config(html)
+    assert (cfg['limit'], cfg['bank']['prep']) == (135, 60)
+    assert cfg['bank']['cue_card']['intro'].startswith('Describe a time') and len(cfg['bank']['questions']) == 1
+    assert 'id="spPrep"' in html and 'You should say:' in html
+    assert re.search(r'id="spNextQ" disabled\s+hidden>', html)  # one answer: no "Next question"
+
+    cfg = _bank_config(client.get(f'{base}/part3').get_data(as_text=True))
+    assert (cfg['limit'], len(cfg['bank']['questions'])) == (90, 6)
+    assert [q['topic'] for q in cfg['bank']['questions']][::3] == ['Different types of holidays', 'Tourist attractions']
+
+    assert client.get(f'{base}/part4').status_code == 404
+    assert client.get('/test/speaking/cambridge-ielts-21-speaking-test-9/part1').status_code == 404
+
+
+def test_unpublished_bank_test_is_not_served(app):  # noqa: F811
+    _seed(app, published=False)
+    assert app.test_client().get('/test/speaking/cambridge-ielts-21-speaking-test-1/part1').status_code == 404
+
+
+def test_own_question_page_is_unchanged(app):  # noqa: F811
+    html = app.test_client().get('/test/speaking/part1').get_data(as_text=True)
+    assert _bank_config(html)['bank'] is None
+    assert 'id="spTopic"' in html and 'id="spAudio"' in html and 'id="spNextQ"' not in html
+
+
+def test_scores_are_saved_against_their_bank_test(app, student, monkeypatch):  # noqa: F811
+    from models.user import EvaluationResult
+    from services.gemini_service import gemini_service
+    monkeypatch.setattr(gemini_service, 'evaluate_ielts_speaking',
+                        lambda part, topic, transcript, audio=None: {'overall_band': 6.5 if part == 1 else 7.0})
+    _seed(app)
+    client = app.test_client()
+    _login(client, student)
+    slug = 'cambridge-ielts-21-speaking-test-1'
+    post = lambda part, **extra: client.post('/api/speaking/evaluate', json={'part': part, 'topic': 'T', 'transcript': 'hello', **extra})
+    assert post(1, test_slug=slug).get_json()['success']
+    assert post(2, test_slug=slug).get_json()['success']
+    assert post(2, test_slug='no-such-test').get_json()['success']   # unknown slug: saved, but not against a test
+    assert post(3).get_json()['success']                             # your own question: no test
+    with app.app_context():
+        rows = [(r.module, r.band_score, r.test_slug) for r in EvaluationResult.query.order_by(EvaluationResult.id)]
+    assert rows == [('speaking_part1', 6.5, slug), ('speaking_part2', 7.0, slug),
+                    ('speaking_part2', 7.0, None), ('speaking_part3', 7.0, None)]
+
+    # "mine" on the list: the latest band of each part scored for this test
+    mine = client.get('/api/speaking/tests').get_json()['tests'][0]['mine']
+    assert (mine['part1']['band_score'], mine['part2']['band_score'], 'part3' in mine) == (6.5, 7.0, False)
+    assert app.test_client().get('/api/speaking/tests').get_json()['tests'][0]['mine'] is None  # guests: none
+
+
+def test_speaking_page_without_tests_shows_the_empty_message(app):  # noqa: F811
+    html = app.test_client().get('/speaking').get_data(as_text=True)
+    assert 'No speaking tests yet.' in html
+    assert 'id="shEmpty" class="tl-state sm-card sm-card--dashed">' in html  # visible, no cards
+    assert 'tl-card' not in html.split('id="shGrid"')[1].split('</section>')[0]

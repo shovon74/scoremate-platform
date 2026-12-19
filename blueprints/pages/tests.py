@@ -22,6 +22,7 @@ from blueprints.listening.listening_api import strip_answers as strip_listening_
 from blueprints.reading.reading_api import strip_answers
 from models.listening import ListeningTest
 from models.reading import ReadingTest
+from models.speaking import SpeakingTest
 from models.writing import WritingTest
 
 test_pages_bp = Blueprint('test_pages', __name__)
@@ -234,6 +235,68 @@ def speaking_part(part):
         part=part,
         conf=conf,
         all_parts=SPEAKING_PARTS,
+        bank=None,  # your own question: no fixed questions
+    )
+
+
+def _seconds_text(seconds):
+    """90 -> "1½ minutes", 120 -> "2 minutes", 30 -> "30 seconds"."""
+    if seconds % 60 == 0:
+        return f'{seconds // 60} minute' + ('s' if seconds > 60 else '')
+    if seconds > 60 and seconds % 30 == 0:
+        return f'{seconds // 60}½ minutes'
+    return f'{seconds} seconds'
+
+
+@test_pages_bp.route('/test/speaking/<slug>/part<int:part>')
+def speaking_bank(slug, part):
+    """A Speaking test from the bank: the questions are fixed, one answer per question."""
+    test = SpeakingTest.query.filter_by(slug=slug, is_published=True).first()
+    base = SPEAKING_PARTS.get(part)
+    item = test.part(part) if test else None
+    if not (test and base and item):
+        abort(404)
+
+    if part == 2:
+        card = item.get('cue_card') or {}
+        questions = [{'text': card.get('intro', ''), 'topic': None}]
+    else:
+        card = None
+        questions = [{'text': q, 'topic': t.get('title')}
+                     for t in item.get('topics') or [] for q in t.get('questions') or []]
+    stop = int(item.get('stop') or base['limit'])
+    conf = {
+        **base,
+        'limit': stop,
+        'warn': 15,
+        'aim_min': int(item.get('encourage') or base['aim_min']),
+        'aim': f"Aim for about {_seconds_text(int(item.get('aim') or stop))}",
+        'meta': (f"{len(questions)} {'question' if len(questions) == 1 else 'questions'}, one answer each. "
+                 f"Recording stops at {_seconds_text(stop)}."
+                 if part != 2 else
+                 f"Talk about the cue card. You have {_seconds_text(int(item.get('prep') or 0))} to prepare, "
+                 f"and recording stops at {_seconds_text(stop)}."),
+    }
+    bank = {
+        'slug': test.slug,
+        'title': item.get('title') or '',
+        'questions': questions,
+        'cue_card': card,
+        'prep': int(item.get('prep') or 0),
+        'part_urls': {n: url_for('test_pages.speaking_bank', slug=test.slug, part=n) for n in SPEAKING_PARTS},
+    }
+    return render_template(
+        'tests/speaking.html',
+        skill='speaking',
+        skill_label='Speaking',
+        test_name=short_test_name(test.title, test.source_book, None),
+        parts=[],
+        time_limit=stop,
+        exit_url=url_for('site_pages.speaking'),
+        part=part,
+        conf=conf,
+        all_parts=SPEAKING_PARTS,
+        bank=bank,
     )
 
 

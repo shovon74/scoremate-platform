@@ -1,11 +1,11 @@
 /* ═══════════════════════════════════════════════════════════
-   test_lists.js — Reading, Listening and Writing practice test lists
+   test_lists.js — Reading, Listening, Writing and Speaking practice test lists
 
-   One renderer for all three lists:
+   One renderer for all four lists:
    - Academic / General Training: from the page's data-track when the URL
      names the track (/reading, /reading/general), else the toggle shared
      through window.smTrack (home.js). Listening has no track: both
-     tracks take the same test, so it lists every test.
+     tracks take the same test, so it lists every test. Speaking is the same.
    - The server renders each list first (utils/test_lists.py,
      templates/partials/test_list.html): every test as an <a href> card,
      "Not started". This script then fetches /api/<skill>/tests and redraws
@@ -15,13 +15,15 @@
        done        latest band and score from /api/<skill>/tests ("mine")
        in progress drafts saved in this browser by the test shell:
                    "sm-test:reading:<slug>", "sm-test:listening:<slug>:<mode>",
-                   "sm-test:writing:<slug>:task<n>"
+                   "sm-test:writing:<slug>:task<n>", "sm-test:speaking:<slug>:part<n>"
        not started neither of the above
    - Book and status filters, and a "Continue where you left off" banner
      for the newest draft.
    - Writing (the bank on the Academic Writing hub) is scored per task:
      "mine" holds the latest band of Task 1 and Task 2. Both scored is
      done; one scored is in progress, and the card opens the other task.
+   - Speaking is scored per part: "mine" holds the latest band of Parts 1, 2
+     and 3. All three scored is done; the card opens the next part.
    ═══════════════════════════════════════════════════════════ */
 (function () {
     const SHOWN_BOOKS = 3; // books shown before "Show more books"
@@ -90,6 +92,48 @@
         },
     };
 
+    CONF.speaking = {
+        section: 'speakingHubSection',
+        api: '/api/speaking/tests',
+        ids: { loading: 'shLoading', empty: 'shEmpty', grid: 'shGrid', tabs: null,
+               book: 'shBook', status: 'shStatus', cont: 'shContinue' },
+        noun: 'speaking',
+        allTracks: true, // the same test for both tracks
+        draftKey: slug => `sm-test:speaking:${slug}`, // plus ":part1" / ":part2" / ":part3"
+        draftModes: ['part1', 'part2', 'part3'],
+        hasWork: d => (d.answers || []).some(a => words(a && a.text) > 0), // opening a part alone is not progress
+        modeLabel: d => `Part ${String(d.mode).slice(4)}`,
+        progress: d => {
+            const done = (d.answers || []).filter(a => words(a && a.text) > 0).length;
+            const total = d.total || (d.answers || []).length || 1;
+            return { pct: Math.min(100, Math.round(100 * done / total)), text: `${done} of ${total} answered` };
+        },
+        // One part scored and no draft: still in progress
+        status: t => (t.draft ? 'progress' : !t.mine ? 'todo'
+            : (t.mine.part1 && t.mine.part2 && t.mine.part3) ? 'done' : 'progress'),
+        card: t => {
+            if (!t.mine || t.draft) return null; // the usual card
+            const n = [1, 2, 3].filter(i => t.mine[`part${i}`]).length;
+            const parts = [1, 2, 3].map(i => {
+                const p = t.mine[`part${i}`];
+                return `Part ${i} ${p ? 'band ' + Number(p.band_score).toFixed(1) : 'not scored'}`;
+            });
+            return {
+                badge: n === 3 ? '<span class="sm-badge sm-badge--band">Completed</span>'
+                               : `<span class="sm-badge sm-badge--skill">${n} of 3 parts</span>`,
+                meta: parts.join(' · '),
+                cta: n === 3 ? 'Retake →' : 'Continue →',
+            };
+        },
+        meta: t => `3 parts · ${t.part1 || 'Speaking'}`,
+        href: (slug, draft, test) => {
+            const mine = (test && test.mine) || {};
+            // The part with a draft, else the first part not scored yet, else Part 1
+            const part = (draft && draft.mode) || [1, 2, 3].map(i => `part${i}`).find(k => !mine[k]) || 'part1';
+            return `/test/speaking/${encodeURIComponent(slug)}/${part}`;
+        },
+    };
+
     // Writing tags (scripts/jumpinto_scraper/7_scrape_writing.py) as card text
     const CHART_NAMES = {
         line_graph: 'Line graph', bar_chart: 'Bar chart', pie_chart: 'Pie chart', table: 'Table',
@@ -110,6 +154,7 @@
         reading:   { tests: null, loadId: 0, showAll: false },
         listening: { tests: null, loadId: 0, showAll: false },
         writing:   { tests: null, loadId: 0, showAll: false },
+        speaking:  { tests: null, loadId: 0, showAll: false },
     };
 
     const $ = id => document.getElementById(id);

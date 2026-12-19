@@ -19,6 +19,18 @@
  *     words and a polished answer to listen to.
  * Scoring uses the existing API: /api/speaking/evaluate (JSON, or FormData
  * with the audio file).
+ *
+ * Bank tests (/test/speaking/<slug>/part<n>, conf.bank is set): the questions
+ * are fixed and come with the page.
+ *   - One answer per question: record, then "Next question". The timer is the
+ *     part's stop time per answer (45 s, 2 min 15 s, 1 min 30 s).
+ *   - "Listen to the question" reads it aloud with the browser's voice; it also
+ *     reads each next question.
+ *   - Part 2 starts with a preparation countdown (skippable).
+ *   - The part is scored once, from all its answers: the topic is the
+ *     questions, the transcript is each answer under its question.
+ *   - Draft: answers, which question the student is on and the time used on
+ *     each ("sm-test:speaking:<slug>:part<n>").
  */
 (function () {
   'use strict';
@@ -41,46 +53,196 @@
     scoring: false,
     result: null,
     audio: null,        // uploaded File
+    bank: null,         // bank test: {slug, questions, cue_card, prep, part_urls}
+    answers: [],        // bank test: [{text, elapsed, timeUp}] per question
+    index: 0,           // bank test: the question being answered
+    prepping: false,    // Part 2 preparation countdown running
+    prepId: 0,
     recognition: null,
     clockId: 0,
   };
+
+  /* ── Bank tests ───────────────────────────────────────── */
+  // What the examiner says for question i (Part 2: the whole cue card)
+  function questionText(i) {
+    const card = SP.bank.cue_card;
+    if (!card) return SP.bank.questions[i].text;
+    return [card.intro, 'You should say:', ...card.points, card.closing].filter(Boolean).join('. ');
+  }
+
+  // The questions as the "topic" the part is scored against
+  function topicText() {
+    const card = SP.bank.cue_card;
+    if (card) return [card.intro, 'You should say:', ...card.points.map(p => `- ${p}`), card.closing].filter(Boolean).join('\n');
+    const lines = [];
+    let topic = null;
+    SP.bank.questions.forEach((q, i) => {
+      if (q.topic !== topic) { topic = q.topic; if (topic) lines.push(`Topic: ${topic}`); }
+      lines.push(`${i + 1}. ${q.text}`);
+    });
+    return lines.join('\n');
+  }
+
+  // Each answer under its question; a missing answer says so
+  function transcriptText() {
+    if (SP.bank.cue_card) return SP.answers[0].text.trim();
+    return SP.bank.questions.map((q, i) =>
+      `Question ${i + 1}: ${q.text}\nAnswer: ${SP.answers[i].text.trim() || '(no answer)'}`).join('\n\n');
+  }
+
+  function commitCurrent() {
+    if (!SP.bank) return;
+    SP.answers[SP.index] = { text: SP.text, elapsed: Math.min(SP.shell.elapsed(), SP.conf.limit), timeUp: SP.timeUp };
+  }
+
+  function snapshotAnswers() {
+    commitCurrent();
+    return SP.answers.map(a => ({ ...a }));
+  }
+
+  function showQuestion() {
+    const n = SP.bank.questions.length;
+    if (n > 1 && $('spQLabel')) $('spQLabel').textContent = `Question ${SP.index + 1} of ${n}`;
+    document.querySelectorAll('.sp-qs__item').forEach(li => {
+      const i = Number(li.dataset.q);
+      li.classList.toggle('is-current', i === SP.index);
+      li.classList.toggle('is-done', i !== SP.index && words(SP.answers[i] && SP.answers[i].text) > 0);
+      if (i === SP.index && li.scrollIntoView) li.scrollIntoView({ block: 'nearest' });
+    });
+    $('spNextQ').hidden = n < 2 || SP.index >= n - 1;
+  }
+
+  function speakQuestion() {
+    if (window.speechSynthesis && SP.bank) speak('male', questionText(SP.index));
+  }
+
+  async function nextQuestion() {
+    if (!SP.bank || SP.result || SP.index >= SP.bank.questions.length - 1) return;
+    stopRecording();
+    commitCurrent();
+    const i = SP.index + 1;
+    const a = SP.answers[i];
+    SP.index = i;
+    SP.text = a.text;
+    SP.interim = '';
+    SP.timeUp = a.timeUp;
+    const shell = SP.shell;
+    shell.timer.elapsedBefore = a.elapsed;
+    shell.timer.zeroFired = false;
+    $('testShell').classList.toggle('is-timeup', SP.timeUp);
+    $('tsTimerBox').classList.remove('is-low', 'is-over');
+    $('tsTimer').textContent = window.TestShell.formatClock(SP.timeUp ? 0 : SP.conf.limit - a.elapsed);
+    $('spTimerLabel').textContent = SP.timeUp ? 'time’s up' : (a.elapsed ? '' : 'starts when you record');
+    renderTranscript();
+    updateClock();
+    updateControls();
+    showQuestion();
+    shell.save();
+    speakQuestion(); // the click is the gesture the browser needs to play it
+  }
+
+  // Part 2: one minute to prepare before the answer
+  function startPrep() {
+    let left = SP.bank.prep;
+    SP.prepping = true;
+    const paint = () => { $('spPrepClock').textContent = window.TestShell.formatClock(left); };
+    paint();
+    $('spPrep').hidden = false;
+    SP.prepId = setInterval(() => { left -= 1; paint(); if (left <= 0) endPrep(); }, 1000);
+    updateControls();
+  }
+
+  function endPrep() {
+    clearInterval(SP.prepId);
+    SP.prepping = false;
+    if ($('spPrep')) $('spPrep').hidden = true;
+    updateControls();
+  }
+
+  // The result page: every question with its answer, repeated words marked
+  function showBankAnswers(rep, used) {
+    const total = SP.answers.reduce((n, a) => n + words(a.text), 0);
+    const answered = SP.answers.filter(a => words(a.text)).length;
+    const meta = [`${answered} of ${SP.answers.length} answered`, total ? `${total} words` : '',
+      used ? `${clock(Math.min(used, SP.conf.limit))} on the last answer` : ''].filter(Boolean).join(' · ');
+    const card = SP.bank.cue_card;
+    const items = SP.bank.questions.map((q, i) => {
+      const text = SP.answers[i].text.trim();
+      const question = card
+        ? `<b>${esc(card.intro)}</b><br>You should say:<br>${card.points.map(p => `• ${esc(p)}`).join('<br>')}${card.closing ? `<br>${esc(card.closing)}` : ''}`
+        : esc(q.text);
+      return `<div class="wt-field">
+          <span class="wt-label">${card ? 'Cue card' : `Question ${i + 1}`}</span>
+          <div class="wt-question-text">${question}</div>
+          ${text ? `<div class="wt-answer-text sp-answer-text">${markedTranscript(text, rep)}</div>`
+                 : '<p class="wt-issues__none">No answer.</p>'}
+        </div>`;
+    }).join('');
+    $('spPrompt').innerHTML = `
+      <header class="passage-head">
+        <h2 class="passage-label">Speaking Part ${SP.conf.part} · ${esc(SP.conf.name)}</h2>
+        <p class="passage-meta">${esc(meta)}${rep.length ? ' · repeated words marked' : ''}</p>
+      </header>
+      ${items}`;
+  }
 
   /* ── Boot ─────────────────────────────────────────────── */
   function boot() {
     const el = $('speakingPart');
     if (!el || !window.TestShell) return;
     SP.conf = JSON.parse(el.textContent);
+    SP.bank = SP.conf.bank || null;
+    if (SP.bank) SP.answers = SP.bank.questions.map(() => ({ text: '', elapsed: 0, timeUp: false }));
 
     const shell = window.TestShell.create({
       skill: 'speaking',
-      id: `part${SP.conf.part}`,
+      id: SP.bank ? `${SP.bank.slug}:part${SP.conf.part}` : `part${SP.conf.part}`,
       parts: [],
       timer: null, // runs only while recording
-      collect: () => ({ topic: $('spTopic').value, transcript: SP.text, timeUp: SP.timeUp }),
+      collect: () => (SP.bank
+        ? { answers: snapshotAnswers(), index: SP.index, total: SP.bank.questions.length }
+        : { topic: $('spTopic').value, transcript: SP.text, timeUp: SP.timeUp }),
       onSubmit: () => askScore(),
       onSaved: () => { $('spSaved').textContent = 'Draft saved'; },
       exit: {
         title: 'Leave this part?',
-        body: '<p>Your question and transcript are saved on this device. The recording itself is not kept.</p>',
+        body: SP.bank
+          ? '<p>Your answers are saved on this device. The recording itself is not kept.</p>'
+          : '<p>Your question and transcript are saved on this device. The recording itself is not kept.</p>',
         onLeave: () => { stopRecording(); SP.shell.save(); },
       },
     });
     SP.shell = shell;
 
     const d = shell.draft;
-    if (d) {
+    if (d && SP.bank) {
+      (d.answers || []).slice(0, SP.answers.length).forEach((a, i) => {
+        SP.answers[i] = { text: String((a && a.text) || ''), elapsed: Number(a && a.elapsed) || 0, timeUp: !!(a && a.timeUp) };
+      });
+      SP.index = Math.max(0, Math.min(Number(d.index) || 0, SP.answers.length - 1));
+      const a = SP.answers[SP.index];
+      SP.text = a.text;
+      SP.timeUp = a.timeUp;
+    } else if (d) {
       $('spTopic').value = d.topic || '';
       SP.text = d.transcript || '';
       SP.timeUp = !!d.timeUp;
     }
     shell.start();
     shell.timer.limit = SP.conf.limit;
-    shell.timer.elapsedBefore = (d && d._shell && d._shell.elapsed) || 0;
+    shell.timer.elapsedBefore = SP.bank ? SP.answers[SP.index].elapsed
+      : (d && d._shell && d._shell.elapsed) || 0;
     if (d) $('spSaved').textContent = 'Draft restored';
 
     setupRecognition();
     renderTranscript();
     updateClock();
+    if (SP.bank) {
+      showQuestion();
+      // Part 2: preparation time, unless the student has already started to answer
+      if (SP.bank.prep && !SP.text && !SP.timeUp && !shell.timer.elapsedBefore) startPrep();
+      else if ($('spPrep')) $('spPrep').hidden = true;
+    }
     if (SP.timeUp) lockForTimeUp(false);
     else if (shell.timer.elapsedBefore) {
       $('spTimerLabel').textContent = '';
@@ -91,11 +253,18 @@
     updateControls();
     partStatus();
 
-    $('spTopic').addEventListener('input', () => shell.saveSoon());
     $('spMic').addEventListener('click', () => (SP.recording ? stopRecording() : startRecording()));
     $('spRestart').addEventListener('click', startAgain);
-    $('spAudio').addEventListener('change', () => { if ($('spAudio').files[0]) setAudio($('spAudio').files[0]); });
-    $('spRemoveFile').addEventListener('click', () => setAudio(null));
+    if (SP.bank) {
+      $('spNextQ').addEventListener('click', nextQuestion);
+      $('spListen').addEventListener('click', () => speakQuestion());
+      if (!window.speechSynthesis) $('spListen').hidden = true;
+      if ($('spPrepSkip')) $('spPrepSkip').addEventListener('click', endPrep);
+    } else {
+      $('spTopic').addEventListener('input', () => shell.saveSoon());
+      $('spAudio').addEventListener('change', () => { if ($('spAudio').files[0]) setAudio($('spAudio').files[0]); });
+      $('spRemoveFile').addEventListener('click', () => setAudio(null));
+    }
     window.addEventListener('beforeunload', e => {
       if (SP.scoring) { e.preventDefault(); e.returnValue = ''; return ''; }
     });
@@ -131,7 +300,7 @@
         title: blocked ? 'Allow the microphone' : 'Recording stopped',
         body: blocked
           ? '<p>Your browser blocked the microphone. Allow it for this site (the icon next to the address bar), then press the microphone again.</p>'
-          : `<p>Speech recognition stopped (${esc(event.error)}). Press the microphone to carry on, or upload an audio file.</p>`,
+          : `<p>Speech recognition stopped (${esc(event.error)}). Press the microphone to carry on${SP.bank ? '' : ', or upload an audio file'}.</p>`,
       });
     };
     // Chrome ends a session after a pause; carry on while the student is recording
@@ -152,7 +321,7 @@
 
   /* ── Recording ────────────────────────────────────────── */
   function startRecording() {
-    if (SP.recording || SP.timeUp || SP.result || !SP.recognition) return;
+    if (SP.recording || SP.timeUp || SP.result || !SP.recognition || SP.prepping) return;
     if (SP.audio) setAudio(null);
     SP.recording = true;
     try { SP.recognition.start(); } catch (e) { /* already started */ }
@@ -185,7 +354,9 @@
     if (SP.text || SP.timeUp) {
       const v = await SP.shell.dialog({
         title: 'Start again?',
-        body: '<p>Your transcript is cleared and the recording time starts again. Your question stays.</p>',
+        body: SP.bank
+          ? '<p>Your transcript for this question is cleared and the recording time starts again.</p>'
+          : '<p>Your transcript is cleared and the recording time starts again. Your question stays.</p>',
         actions: [
           { label: 'Keep it', value: '', kind: 'outline' },
           { label: 'Start again', value: 'yes', kind: 'primary' },
@@ -222,17 +393,21 @@
     SP.shell.save();
     if (!announce) return;
     const n = words(SP.text);
+    const more = SP.bank && SP.index < SP.bank.questions.length - 1; // another question follows
     const v = await SP.shell.dialog({
       title: 'Time’s up',
-      body: `<p>You have used the ${clock(SP.conf.limit)} for this part. Recording has stopped`
+      body: `<p>You have used the ${clock(SP.conf.limit)} for this ${SP.bank ? 'answer' : 'part'}. Recording has stopped`
         + (n ? ` with <b>${n}</b> ${n === 1 ? 'word' : 'words'} in your transcript` : '') + '.</p>'
-        + '<p>Get your band score now, or press “Start again” to record a new answer.</p>',
+        + (more ? '<p>Go to the next question, or press “Start again” to record this answer again.</p>'
+          : '<p>Get your band score now, or press “Start again” to record a new answer.</p>'),
       actions: [
         { label: 'Not now', value: '', kind: 'outline' },
-        { label: 'Get my band score', value: 'score', kind: 'primary' },
+        more ? { label: 'Next question', value: 'next', kind: 'primary' }
+          : { label: 'Get my band score', value: 'score', kind: 'primary' },
       ],
     });
     if (v === 'score') askScore();
+    if (v === 'next') nextQuestion();
   }
 
   /* ── Audio upload ─────────────────────────────────────── */
@@ -273,11 +448,14 @@
     const root = $('testShell');
     root.classList.toggle('is-recording', SP.recording);
     const mic = $('spMic');
-    mic.disabled = SP.timeUp || !SP.recognition || !!SP.result;
+    mic.disabled = SP.timeUp || !SP.recognition || !!SP.result || SP.prepping;
     mic.setAttribute('aria-label', SP.recording ? 'Stop recording' : 'Start recording');
     $('spRestart').disabled = SP.recording || !!SP.result || !(SP.text || SP.timeUp || SP.shell.elapsed());
+    const next = $('spNextQ');
+    if (next) next.disabled = SP.recording || !!SP.result || !(SP.text || SP.timeUp || SP.shell.elapsed());
     let status = 'Ready to record';
-    if (SP.recording) status = 'Recording';
+    if (SP.prepping) status = 'Preparing · plan what you will say';
+    else if (SP.recording) status = 'Recording';
     else if (SP.timeUp) status = 'Time’s up · answer locked';
     else if (SP.audio) status = 'Audio file ready';
     else if (SP.text || SP.shell.elapsed()) status = 'Paused · press the microphone to carry on';
@@ -285,7 +463,7 @@
   }
 
   // A scored part is remembered on this device for the bottom bar
-  const DONE_KEY = n => `sm-test-done:speaking:part${n}`;
+  const DONE_KEY = n => `sm-test-done:speaking:${SP.bank ? SP.bank.slug + ':' : ''}part${n}`;
   const WEEK = 7 * 24 * 60 * 60 * 1000;
   function loadDone(n) {
     try {
@@ -310,8 +488,8 @@
         if (scored) li.classList.add('is-done');
         return;
       }
-      const d = window.TestShell.Drafts.load(window.TestShell.Drafts.key('speaking', `part${n}`));
-      const has = d && String(d.transcript || '').trim();
+      const d = window.TestShell.Drafts.load(window.TestShell.Drafts.key('speaking', SP.bank ? `${SP.bank.slug}:part${n}` : `part${n}`));
+      const has = d && (SP.bank ? (d.answers || []).some(a => words(a && a.text)) : String(d.transcript || '').trim());
       const done = loadDone(n);
       if (has && !(done && done.at > d.savedAt)) {
         state.textContent = 'draft saved';
@@ -328,6 +506,10 @@
     if (SP.scoring || SP.result) return;
     stopRecording();
     const shell = SP.shell;
+    if (SP.bank) {
+      commitCurrent();
+      return askScoreBank();
+    }
     const topic = $('spTopic').value.trim();
     const transcript = SP.text.trim();
 
@@ -353,6 +535,27 @@
     if (v === 'score') score(topic, transcript);
   }
 
+  // Bank test: all answers of the part are scored together
+  async function askScoreBank() {
+    const shell = SP.shell;
+    const empty = SP.answers.map((a, i) => (words(a.text) ? 0 : i + 1)).filter(Boolean);
+    if (empty.length === SP.answers.length) {
+      await shell.dialog({ title: 'Record your answer first', body: '<p>Press the microphone and answer out loud.</p>' });
+      return;
+    }
+    const missing = empty.length
+      ? `<p>You have not answered ${empty.length === 1 ? 'question' : 'questions'} <b>${empty.join(', ')}</b>. ${empty.length === 1 ? 'It is' : 'They are'} scored as no answer.</p>` : '';
+    const v = await shell.dialog({
+      title: 'Get your band score?',
+      body: missing + '<p>Your answers are scored together on the four IELTS criteria. You can’t add to them after this.</p>',
+      actions: [
+        { label: 'Keep going', value: '', kind: 'outline' },
+        { label: 'Get my band score', value: 'score', kind: 'primary' },
+      ],
+    });
+    if (v === 'score') score(topicText(), transcriptText());
+  }
+
   async function score(topic, transcript) {
     const shell = SP.shell;
     SP.scoring = true;
@@ -368,6 +571,7 @@
 
     try {
       const part = SP.conf.part;
+      const test_slug = SP.bank ? SP.bank.slug : undefined; // a bank part is saved against its test
       let request;
       if (SP.audio) {
         const form = new FormData();
@@ -375,12 +579,13 @@
         form.append('topic', topic);
         form.append('transcript', transcript);
         form.append('audio_file', SP.audio);
+        if (test_slug) form.append('test_slug', test_slug);
         request = fetch('/api/speaking/evaluate', { method: 'POST', body: form });
       } else {
         request = fetch('/api/speaking/evaluate', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ part, topic, transcript }),
+          body: JSON.stringify({ part, topic, transcript, test_slug }),
         });
       }
       const data = await window.TestShell.callApi(request); // throws a message safe to show
@@ -395,7 +600,8 @@
       if (primary) { primary.disabled = false; primary.textContent = 'Get my band score'; }
       const again = await shell.dialog({
         title: 'Your answer was not scored',
-        body: window.TestShell.errorHtml(err, 'Your question and transcript are still saved on this device.'),
+        body: window.TestShell.errorHtml(err, SP.bank ? 'Your answers are still saved on this device.'
+          : 'Your question and transcript are still saved on this device.'),
         actions: [
           { label: 'Close', value: '', kind: 'outline' },
           { label: 'Try again', value: 'retry', kind: 'primary' },
@@ -476,8 +682,8 @@
       </section>` : ''}`;
   }
 
-  function speak(gender) {
-    const text = $('spPolished') ? $('spPolished').textContent : '';
+  function speak(gender, text) {
+    text = text || ($('spPolished') ? $('spPolished').textContent : '');
     if (!text || !window.speechSynthesis) return;
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
@@ -514,6 +720,9 @@
 
     // Left: the question and the answer as it was scored
     const rep = Array.isArray(e.repetitive_words) ? e.repetitive_words : [];
+    if (SP.bank) {
+      showBankAnswers(rep, used);
+    } else {
     const meta = [transcript ? `${words(transcript)} words` : '', used ? `${clock(Math.min(used, SP.conf.limit))} recorded` : '',
       SP.audio ? `audio file: ${SP.audio.name}` : ''].filter(Boolean).join(' · ');
     const answer = transcript
@@ -532,6 +741,7 @@
         <span class="wt-label">Your answer${transcript && rep.length ? ' · repeated words marked' : ''}</span>
         ${answer}
       </div>`;
+    }
 
     // Right: band, criteria and tips, then repeated words and the polished answer
     $('spRecorder').innerHTML = `<div class="wt-feedback">${feedbackHtml(e)}</div>${extrasHtml(e)}`;
@@ -553,7 +763,8 @@
       </span>`;
     $('spBack').addEventListener('click', () => shell.leave());
     $('spTryAgain').addEventListener('click', () => {
-      window.TestShell.Drafts.save(shell.draftKey, { topic, transcript: '', timeUp: false, _shell: { elapsed: 0 } });
+      // A bank part starts fresh; your own question stays
+      if (!SP.bank) window.TestShell.Drafts.save(shell.draftKey, { topic, transcript: '', timeUp: false, _shell: { elapsed: 0 } });
       window.location.reload();
     });
   }
