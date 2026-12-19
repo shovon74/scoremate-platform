@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 21 Speaking Test 4",
+  "slug": "cambridge-ielts-21-speaking-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 21",
+  "book": 21,
+  "test_number": 4,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Bread",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Bread",
+          "questions": [
+            "When do you usually eat bread?",
+            "How important is bread in your culture?",
+            "Have you tried any kinds of bread from other countries?",
+            "Would you be interested in learning how to make bread?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/4/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A person you know who is very competitive",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a person you know who is very competitive.",
+        "points": [
+          "who this person is",
+          "what this person is competitive about",
+          "how successful this person is"
+        ],
+        "closing": "and explain why you think this person is so competitive."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/4/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Competitions & Being competitive in sports",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Competitions",
+          "questions": [
+            "What kinds of competitions do people like to enter in your country?",
+            "What do you think is the best kind of prize to win in a competition?",
+            "Why do people like watching quiz shows and other competitions on TV?"
+          ]
+        },
+        {
+          "title": "Being competitive in sports",
+          "questions": [
+            "How important is it to be very competitive at sport?",
+            "Do you think sportspeople perform better when they play against competitors who are stronger than they are?",
+            "Why do some people think that taking part in sport is more important than winning?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/4/speaking/3"
+    }
+  ]
+}

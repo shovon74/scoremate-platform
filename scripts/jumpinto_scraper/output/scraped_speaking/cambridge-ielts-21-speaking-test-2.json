@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 21 Speaking Test 2",
+  "slug": "cambridge-ielts-21-speaking-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 21",
+  "book": 21,
+  "test_number": 2,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Cities",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Cities",
+          "questions": [
+            "How well do you know the capital city of your country?",
+            "Do you think cities are exciting places to live?",
+            "Why do some people dislike living in a city?",
+            "If you could visit any city in the world, where would you go?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/2/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A time when you read or heard something that you thought was not true",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a time when you read or heard something that you thought was not true.",
+        "points": [
+          "where you read/heard this",
+          "what you read/heard",
+          "why you thought it was not true"
+        ],
+        "closing": "and explain how you felt about reading/hearing this thing that you thought was not true."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/2/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Honesty and children & Honesty and advertising",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Honesty and children",
+          "questions": [
+            "Do you think children are more honest than adults?",
+            "Why do adults tell children it's important to be honest?",
+            "Do you think there are sometimes good reasons for adults not to tell children the truth?"
+          ]
+        },
+        {
+          "title": "Honesty and advertising",
+          "questions": [
+            "Are there any claims in advertisements that are sometimes not true?",
+            "Why do people still buy things even when they know advertisements aren't completely accurate?",
+            "Do you think advertisements that are dishonest should be banned?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/21/2/speaking/3"
+    }
+  ]
+}
