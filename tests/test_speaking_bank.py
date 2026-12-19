@@ -214,3 +214,85 @@ def test_speaking_page_without_tests_shows_the_empty_message(app):  # noqa: F811
     assert 'No speaking tests yet.' in html
     assert 'id="shEmpty" class="tl-state sm-card sm-card--dashed">' in html  # visible, no cards
     assert 'tl-card' not in html.split('id="shGrid"')[1].split('</section>')[0]
+
+
+# ── Recorded answers: audio sent with the transcript ──────────────────────
+
+def _clip(name='answer-1.webm', kind='audio/webm', size=64):
+    import io
+    return (io.BytesIO(b'x' * size), name, kind)
+
+
+@pytest.fixture
+def captured(monkeypatch):
+    """Replaces the AI call and records the audio it was given."""
+    from services.gemini_service import gemini_service
+    seen = {}
+
+    def fake(part, topic, transcript, audio=None):
+        seen['audio'] = audio
+        return {'overall_band': 6.5}
+    monkeypatch.setattr(gemini_service, 'evaluate_ielts_speaking', fake)
+    return seen
+
+
+def test_one_recording_is_passed_on_as_a_file(app, captured):  # noqa: F811
+    r = app.test_client().post('/api/speaking/evaluate', data={
+        'part': '1', 'topic': 'T', 'transcript': 'hello', 'audio_file': _clip()},
+        content_type='multipart/form-data')
+    assert r.get_json()['success'] is True
+    assert captured['audio'].filename == 'answer-1.webm' and captured['audio'].content_type == 'audio/webm'
+
+
+def test_several_recordings_are_passed_on_with_their_questions(app, captured):  # noqa: F811
+    labels = ['Question 1: Where do you live?', 'Question 2: Do you like it?']
+    r = app.test_client().post('/api/speaking/evaluate', data={
+        'part': '1', 'topic': 'T', 'transcript': 'hello', 'audio_labels': json.dumps(labels),
+        'audio_file': [_clip('answer-1.webm'), _clip('answer-2.webm')]},
+        content_type='multipart/form-data')
+    assert r.get_json()['success'] is True
+    assert [(label, f.filename) for label, f in captured['audio']] == [
+        (labels[0], 'answer-1.webm'), (labels[1], 'answer-2.webm')]
+
+
+def test_audio_alone_is_enough(app, captured):  # noqa: F811
+    r = app.test_client().post('/api/speaking/evaluate', data={
+        'part': '2', 'topic': 'T', 'transcript': '', 'audio_file': _clip()}, content_type='multipart/form-data')
+    assert r.get_json()['success'] is True
+    assert app.test_client().post('/api/speaking/evaluate', json={'part': 2, 'topic': 'T'}).status_code == 400
+
+
+def test_bad_recordings_are_refused_in_plain_words(app, captured):  # noqa: F811
+    client = app.test_client()
+    post = lambda files: client.post('/api/speaking/evaluate', data={
+        'part': '1', 'topic': 'T', 'transcript': 'hello', 'audio_file': files}, content_type='multipart/form-data')
+    r = post([_clip('notes.pdf', 'application/pdf')])
+    assert r.status_code == 400 and 'not audio' in r.get_json()['error']
+    r = post([_clip(f'a{i}.webm') for i in range(9)])
+    assert r.status_code == 400 and 'Too many' in r.get_json()['error']
+    r = post([_clip(size=21 * 1024 * 1024)])
+    assert r.status_code == 400 and 'too large' in r.get_json()['error']
+    assert 'audio' not in captured  # the AI was never called
+
+
+def test_service_labels_each_clip_and_cleans_the_mime_type(monkeypatch):
+    import io
+    from werkzeug.datastructures import FileStorage
+    from services.gemini_service import gemini_service
+    sent = {}
+    monkeypatch.setattr(gemini_service, '_generate',
+                        lambda content: sent.setdefault('parts', content.parts) and '{"overall_band": 6.5}')
+    clips = [('Question 1: Q1', FileStorage(io.BytesIO(b'aaa'), 'a.webm', content_type='audio/webm;codecs=opus')),
+             ('Question 2: Q2', FileStorage(io.BytesIO(b'bbb'), 'b.webm', content_type='audio/webm;codecs=opus'))]
+    gemini_service.evaluate_ielts_speaking(1, 'T', 'transcript', clips)
+    parts = sent['parts']
+    assert [p.text for p in parts if p.text][1:] == ['Audio clip, Question 1: Q1', 'Audio clip, Question 2: Q2']
+    assert [p.inline_data.mime_type for p in parts if p.inline_data] == ['audio/webm', 'audio/webm']
+    assert [p.inline_data.data for p in parts if p.inline_data] == [b'aaa', b'bbb']
+
+
+def test_bank_page_says_where_the_recording_goes(app):  # noqa: F811
+    _seed(app)
+    for url in ('/test/speaking/cambridge-ielts-21-speaking-test-1/part1', '/test/speaking/part1'):
+        html = app.test_client().get(url).get_data(as_text=True)
+        assert 'Your recording is sent to AI to score your pronunciation. ScoreMate doesn’t keep it.' in html

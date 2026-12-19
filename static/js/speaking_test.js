@@ -5,9 +5,15 @@
  *
  * One part per page. The student types the question or cue card, records
  * the answer and asks for a band score.
- *   - Recording: the browser's speech recognition writes a live transcript.
- *     Stop and record again to add to it; "Start again" clears it. An audio
- *     file can be uploaded instead (it is sent with the transcript, if any).
+ *   - Recording: the browser's speech recognition writes a live transcript
+ *     and, on the same microphone, MediaRecorder records the audio. Stop and
+ *     record again to add to both (one recorder, paused and resumed);
+ *     "Start again" clears them. An audio file can be uploaded instead (own
+ *     question mode). Both the audio and the transcript are sent to the AI,
+ *     which scores pronunciation from the audio. The audio is kept in memory
+ *     only: never saved on this device and never stored by ScoreMate. With no
+ *     audio recording the answer is scored from the transcript; with no live
+ *     transcript, from the audio.
  *   - Timer: the top-bar clock counts down the recording time for the part
  *     (1:00, 2:00 or 1:30) and runs only while recording. At 0:00 recording
  *     stops, the answer locks and "Time's up" offers the band score; nothing
@@ -58,6 +64,11 @@
     index: 0,           // bank test: the question being answered
     prepping: false,    // Part 2 preparation countdown running
     prepId: 0,
+    stream: null,       // the microphone, while an answer is being recorded
+    rec: null,          // MediaRecorder of the current answer (paused between recordings)
+    chunks: [],         // its audio so far
+    clips: [],          // finished recordings, one Blob per question (own question: [0])
+    audioFailed: false, // the browser refused or cannot record audio: score from the transcript
     recognition: null,
     clockId: 0,
   };
@@ -85,9 +96,12 @@
 
   // Each answer under its question; a missing answer says so
   function transcriptText() {
-    if (SP.bank.cue_card) return SP.answers[0].text.trim();
+    // Spoken but not transcribed (a browser with no live transcription): the audio is the answer
+    const spoken = i => SP.clips[i] || (i === SP.index && SP.rec);
+    if (SP.bank.cue_card) return SP.answers[0].text.trim() || (spoken(0) ? '(no transcript: the answer is in the recording)' : '');
     return SP.bank.questions.map((q, i) =>
-      `Question ${i + 1}: ${q.text}\nAnswer: ${SP.answers[i].text.trim() || '(no answer)'}`).join('\n\n');
+      `Question ${i + 1}: ${q.text}\nAnswer: ${SP.answers[i].text.trim()
+        || (spoken(i) ? '(no transcript: the answer is in the recording)' : '(no answer)')}`).join('\n\n');
   }
 
   function commitCurrent() {
@@ -119,6 +133,8 @@
   async function nextQuestion() {
     if (!SP.bank || SP.result || SP.index >= SP.bank.questions.length - 1) return;
     stopRecording();
+    const clip = await finishAudio(); // this answer's audio is complete
+    if (clip) SP.clips[SP.index] = clip;
     commitCurrent();
     const i = SP.index + 1;
     const a = SP.answers[i];
@@ -164,7 +180,8 @@
     const total = SP.answers.reduce((n, a) => n + words(a.text), 0);
     const answered = SP.answers.filter(a => words(a.text)).length;
     const meta = [`${answered} of ${SP.answers.length} answered`, total ? `${total} words` : '',
-      used ? `${clock(Math.min(used, SP.conf.limit))} on the last answer` : ''].filter(Boolean).join(' · ');
+      used ? `${clock(Math.min(used, SP.conf.limit))} on the last answer` : '',
+      SP.clips.some(Boolean) ? 'recordings scored' : ''].filter(Boolean).join(' · ');
     const card = SP.bank.cue_card;
     const items = SP.bank.questions.map((q, i) => {
       const text = SP.answers[i].text.trim();
@@ -265,15 +282,93 @@
       $('spAudio').addEventListener('change', () => { if ($('spAudio').files[0]) setAudio($('spAudio').files[0]); });
       $('spRemoveFile').addEventListener('click', () => setAudio(null));
     }
+    if (audioSupported()) $('spPrivacy').hidden = false;
+    window.addEventListener('pagehide', discardAudio);
     window.addEventListener('beforeunload', e => {
       if (SP.scoring) { e.preventDefault(); e.returnValue = ''; return ''; }
     });
+  }
+
+  /* ── Audio recording ──────────────────────────────────── */
+  // The same microphone as the live transcript. One MediaRecorder per answer,
+  // paused when the student stops and resumed when they carry on, so the
+  // answer is one valid file. It stays in memory: it is never saved on this
+  // device and never stored by ScoreMate, only sent when the answer is scored.
+  const audioSupported = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+  const canRecord = () => !!SP.recognition || (audioSupported() && !SP.audioFailed);
+  const extOf = blob => (/ogg/.test(blob.type) ? 'ogg' : /mp4/.test(blob.type) ? 'm4a' : 'webm');
+
+  async function startAudio() {
+    if (!audioSupported() || SP.audioFailed) return;
+    try {
+      if (SP.rec && SP.rec.state === 'paused') { SP.rec.resume(); return; }
+      if (SP.rec) return;
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (!SP.recording || SP.rec) { stream.getTracks().forEach(t => t.stop()); return; } // stopped while the browser asked
+      SP.stream = stream;
+      SP.chunks = [];
+      const rec = new MediaRecorder(stream);
+      rec.ondataavailable = e => { if (e.data && e.data.size) SP.chunks.push(e.data); };
+      rec.start(1000);
+      SP.rec = rec;
+    } catch (e) {
+      // Refused or no microphone: carry on with the transcript alone
+      SP.audioFailed = true;
+      releaseAudio();
+      if (!SP.recognition) {
+        stopRecording();
+        SP.shell.dialog({
+          title: 'Allow the microphone',
+          body: '<p>Your browser blocked the microphone. Allow it for this site (the icon next to the address bar), then press the microphone again.</p>',
+        });
+        SP.audioFailed = false;
+      }
+    }
+  }
+
+  function pauseAudio() {
+    if (SP.rec && SP.rec.state === 'recording') { try { SP.rec.pause(); } catch (e) { /* already stopped */ } }
+  }
+
+  function releaseAudio() {
+    if (SP.stream) SP.stream.getTracks().forEach(t => t.stop());
+    SP.stream = null;
+  }
+
+  // Ends this answer's recording and gives the Blob (null if nothing was recorded)
+  function finishAudio() {
+    const rec = SP.rec;
+    if (!rec) { releaseAudio(); return Promise.resolve(null); }
+    SP.rec = null;
+    return new Promise(resolve => {
+      const done = () => {
+        const blob = SP.chunks.length ? new Blob(SP.chunks, { type: rec.mimeType || 'audio/webm' }) : null;
+        SP.chunks = [];
+        releaseAudio();
+        resolve(blob);
+      };
+      if (rec.state === 'inactive') { done(); return; }
+      rec.onstop = done;
+      try { rec.stop(); } catch (e) { done(); }
+    });
+  }
+
+  function discardAudio() {
+    const rec = SP.rec;
+    SP.rec = null;
+    SP.chunks = [];
+    if (rec && rec.state !== 'inactive') { rec.ondataavailable = null; rec.onstop = null; try { rec.stop(); } catch (e) { /* done */ } }
+    releaseAudio();
   }
 
   /* ── Speech recognition ───────────────────────────────── */
   function setupRecognition() {
     const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!Rec) {
+      // No live transcript: the recording alone is scored, if the browser can record
+      $('spNoSupport').textContent = audioSupported()
+        ? 'Live transcription does not work in this browser, so you will not see your words here. Your voice is still recorded and scored. For a transcript, use Chrome or Edge.'
+        : $('spNoSupport').textContent;
       $('spNoSupport').hidden = false;
       return;
     }
@@ -321,10 +416,11 @@
 
   /* ── Recording ────────────────────────────────────────── */
   function startRecording() {
-    if (SP.recording || SP.timeUp || SP.result || !SP.recognition || SP.prepping) return;
+    if (SP.recording || SP.timeUp || SP.result || !canRecord() || SP.prepping) return;
     if (SP.audio) setAudio(null);
     SP.recording = true;
-    try { SP.recognition.start(); } catch (e) { /* already started */ }
+    if (SP.recognition) { try { SP.recognition.start(); } catch (e) { /* already started */ } }
+    startAudio();
     $('spTimerLabel').textContent = '';
     const shell = SP.shell;
     shell.timer.zeroFired = false;
@@ -337,7 +433,8 @@
   function stopRecording() {
     if (!SP.recording) return;
     SP.recording = false;
-    try { SP.recognition.stop(); } catch (e) { /* not started */ }
+    if (SP.recognition) { try { SP.recognition.stop(); } catch (e) { /* not started */ } }
+    pauseAudio();
     SP.shell.stopTimer();
     clearInterval(SP.clockId);
     updateClock();
@@ -365,6 +462,8 @@
       if (v !== 'yes') return;
     }
     stopRecording();
+    discardAudio();
+    SP.clips[SP.index] = null;
     SP.text = '';
     SP.interim = '';
     SP.timeUp = false;
@@ -421,7 +520,7 @@
       SP.shell.dialog({ title: 'That file is too large', body: '<p>Upload a recording of 20 MB or less.</p>' });
       return;
     }
-    if (file) stopRecording();
+    if (file) { stopRecording(); discardAudio(); SP.clips[0] = null; }
     SP.audio = file;
     $('spFile').hidden = !file;
     $('spFileName').textContent = file ? file.name : '';
@@ -448,7 +547,7 @@
     const root = $('testShell');
     root.classList.toggle('is-recording', SP.recording);
     const mic = $('spMic');
-    mic.disabled = SP.timeUp || !SP.recognition || !!SP.result || SP.prepping;
+    mic.disabled = SP.timeUp || !canRecord() || !!SP.result || SP.prepping;
     mic.setAttribute('aria-label', SP.recording ? 'Stop recording' : 'Start recording');
     $('spRestart').disabled = SP.recording || !!SP.result || !(SP.text || SP.timeUp || SP.shell.elapsed());
     const next = $('spNextQ');
@@ -518,7 +617,7 @@
       $('spTopic').focus();
       return;
     }
-    if (!transcript && !SP.audio) {
+    if (!transcript && !SP.audio && !SP.rec && !SP.clips[0]) {
       await shell.dialog({ title: 'Record your answer first', body: '<p>Press the microphone and answer out loud, or upload an audio file.</p>' });
       return;
     }
@@ -538,7 +637,8 @@
   // Bank test: all answers of the part are scored together
   async function askScoreBank() {
     const shell = SP.shell;
-    const empty = SP.answers.map((a, i) => (words(a.text) ? 0 : i + 1)).filter(Boolean);
+    // An answer is anything said: words in the transcript, or a recording
+    const empty = SP.answers.map((a, i) => (words(a.text) || SP.clips[i] || (i === SP.index && SP.rec) ? 0 : i + 1)).filter(Boolean);
     if (empty.length === SP.answers.length) {
       await shell.dialog({ title: 'Record your answer first', body: '<p>Press the microphone and answer out loud.</p>' });
       return;
@@ -554,6 +654,18 @@
       ],
     });
     if (v === 'score') score(topicText(), transcriptText());
+  }
+
+  // What the AI gets for a bank part: [{label, blob}] when every answered question has a recording
+  function bankClips() {
+    const clips = [];
+    for (let i = 0; i < SP.answers.length; i++) {
+      const spoke = words(SP.answers[i].text) || SP.clips[i];
+      if (!spoke) continue;
+      if (!SP.clips[i]) return []; // one answer has no audio (page reloaded, recorder refused): transcript only
+      clips.push({ label: SP.bank.cue_card ? 'the Part 2 cue card answer' : `Question ${i + 1}: ${SP.bank.questions[i].text}`, blob: SP.clips[i] });
+    }
+    return clips;
   }
 
   async function score(topic, transcript) {
@@ -572,14 +684,22 @@
     try {
       const part = SP.conf.part;
       const test_slug = SP.bank ? SP.bank.slug : undefined; // a bank part is saved against its test
+      const last = await finishAudio(); // the answer being given when "Get my band score" was pressed
+      if (last) SP.clips[SP.index] = last;
+      // The audio to send: an uploaded file, else the recordings (all of them, or none)
+      const clips = SP.audio ? [{ label: '', blob: SP.audio }]
+        : SP.bank ? bankClips()
+        : (SP.clips[0] ? [{ label: '', blob: SP.clips[0] }] : []);
+      const bytes = clips.reduce((n, c) => n + c.blob.size, 0);
       let request;
-      if (SP.audio) {
+      if (clips.length && bytes <= 25 * 1024 * 1024) {
         const form = new FormData();
         form.append('part', part);
         form.append('topic', topic);
         form.append('transcript', transcript);
-        form.append('audio_file', SP.audio);
         if (test_slug) form.append('test_slug', test_slug);
+        if (SP.bank) form.append('audio_labels', JSON.stringify(clips.map(c => c.label)));
+        clips.forEach((c, i) => form.append('audio_file', c.blob, SP.audio ? SP.audio.name : `answer-${i + 1}.${extOf(c.blob)}`));
         request = fetch('/api/speaking/evaluate', { method: 'POST', body: form });
       } else {
         request = fetch('/api/speaking/evaluate', {
@@ -724,7 +844,7 @@
       showBankAnswers(rep, used);
     } else {
     const meta = [transcript ? `${words(transcript)} words` : '', used ? `${clock(Math.min(used, SP.conf.limit))} recorded` : '',
-      SP.audio ? `audio file: ${SP.audio.name}` : ''].filter(Boolean).join(' · ');
+      SP.audio ? `audio file: ${SP.audio.name}` : (SP.clips[0] ? 'recording scored' : '')].filter(Boolean).join(' · ');
     const answer = transcript
       ? `<div class="wt-answer-text sp-answer-text">${markedTranscript(transcript, rep)}</div>`
       : '<p class="wt-issues__none">Your audio file was scored. No live transcript was made in the browser.</p>';

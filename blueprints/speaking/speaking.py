@@ -1,3 +1,5 @@
+import json
+
 from flask import Blueprint, request, jsonify
 from flask_login import current_user
 from services.gemini_service import gemini_service
@@ -7,6 +9,40 @@ from models.user import EvaluationResult
 from utils.results import record_result, speaking_test_slug
 
 speaking_bp = Blueprint('speaking', __name__)
+
+# Recorded answers: one clip per question, a few seconds to two minutes each.
+MAX_CLIPS = 8                       # the longest bank part has 6 questions
+MAX_CLIP_BYTES = 20 * 1024 * 1024
+MAX_REQUEST_BYTES = 30 * 1024 * 1024
+
+
+def _read_clips():
+    """The audio sent with an answer: None, one file, or [(label, file)] for several.
+
+    Returns (clips, error): error is a plain message for the student, or None."""
+    files = request.files.getlist('audio_file')
+    if not files:
+        return None, None
+    if len(files) > MAX_CLIPS:
+        return None, 'Too many recordings were sent. Please try again.'
+    for f in files:
+        kind = (f.content_type or '').split(';')[0].strip().lower()
+        if kind and not (kind.startswith('audio/') or kind == 'video/webm'):
+            return None, 'That file is not audio. Upload an MP3, M4A, WAV, OGG or WebM recording.'
+        f.seek(0, 2)
+        size = f.tell()
+        f.seek(0)
+        if size > MAX_CLIP_BYTES:
+            return None, 'A recording is too large. Keep each answer under 20 MB.'
+    labels = []
+    try:
+        labels = json.loads(request.form.get('audio_labels') or '[]')
+    except ValueError:
+        pass
+    if len(files) == 1 and not labels:
+        return files[0], None
+    labels = [str(x)[:300] for x in labels] if isinstance(labels, list) else []
+    return [(labels[i] if i < len(labels) else f'answer {i + 1}', f) for i, f in enumerate(files)], None
 
 @speaking_bp.route('/generate', methods=['POST'])
 def generate_sample():
@@ -45,7 +81,11 @@ def evaluate_speaking():
             topic = request.form.get('topic', '').strip()
             transcript = request.form.get('transcript', '').strip()
             test_slug = request.form.get('test_slug')
-            audio_file = request.files.get('audio_file')
+            if request.content_length and request.content_length > MAX_REQUEST_BYTES:
+                return bad_request('The recordings are too large to send. Try a shorter answer.')
+            audio_file, problem = _read_clips()
+            if problem:
+                return bad_request(problem)
         
         if not topic:
             return bad_request('Topic is required')

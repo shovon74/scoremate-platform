@@ -332,6 +332,9 @@ class GeminiService:
     def evaluate_ielts_speaking(self, part, topic, transcript, audio_file=None):
         """
         Evaluate an IELTS Speaking answer based on a transcript and optional audio.
+
+        audio_file is one uploaded file, or a list of (label, file) for several
+        recorded answers, each labelled with its question.
         """
         prompt = f"""
         Act as an IELTS Speaking Examiner. Evaluate this IELTS Speaking Part {part} response.
@@ -339,7 +342,10 @@ class GeminiService:
         Topic: {topic}
         Transcript (for reference): {transcript}
         
-        If audio is provided, listen carefully to assess pronunciation, intonation, and fluency.
+        If audio is provided, listen carefully to assess pronunciation, intonation, and fluency
+        (pace, pauses and hesitation). The audio is the answer itself: if it and the transcript
+        differ, trust the audio. Several audio clips each follow a line naming their question.
+        If there is no transcript, work from the audio alone.
         
         Provide scores (0-9) and detailed feedback for IELTS criteria.
         
@@ -366,11 +372,15 @@ class GeminiService:
         """
         
         parts = [types.Part.from_text(text=prompt)]
-        if audio_file:
-            audio_file.seek(0)
-            # Ensure we have a valid mime type, default to audio/webm if missing
-            parts.append(types.Part.from_bytes(data=audio_file.read(),
-                                               mime_type=audio_file.content_type or 'audio/webm'))
+        clips = audio_file if isinstance(audio_file, list) else ([(None, audio_file)] if audio_file else [])
+        for label, clip in clips:
+            clip.seek(0)
+            if label:
+                parts.append(types.Part.from_text(text=f'Audio clip, {label}'))
+            # A recording's type can carry parameters ("audio/webm;codecs=opus"); the API wants the bare type.
+            # Default to audio/webm if the type is missing.
+            mime = (clip.content_type or 'audio/webm').split(';')[0].strip()
+            parts.append(types.Part.from_bytes(data=clip.read(), mime_type=mime))
 
         text = self._generate(types.Content(role="user", parts=parts))
         try:

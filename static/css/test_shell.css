@@ -1179,6 +1179,8 @@ mark.wt-issue.is-focus { background: #FED7AA; }
 .sp-prep__clock { font-family: var(--ts-num); font-size: 24px; font-variant-numeric: tabular-nums; }
 .sp-prep .ts-btn { margin-left: auto; height: 40px; font-size: 14px; }
 .sp-rec__side[hidden] { display: none; }
+.sp-rec__privacy { margin: 0; font-size: 13px; color: var(--ts-muted); }
+.sp-rec__privacy[hidden] { display: none; }
 .ts-bottom__end:has(.sp-next) { gap: 16px; }
 
 mark.sp-rep { background: #EDE9FE; color: inherit; border-bottom: 2px solid #8B5CF6; padding: 0 1px; border-radius: 2px; }
