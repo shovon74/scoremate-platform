@@ -90,6 +90,7 @@ def create_app():
         from models.reading import ReadingTest, ReadingAttempt
         from models.listening import ListeningTest, ListeningAttempt
         from models.writing import WritingTest
+        from models.speaking import SpeakingTest
         db.create_all()
         from utils.db_migrate import ensure_columns, fix_listening_titles
         ensure_columns(db)
@@ -114,6 +115,8 @@ def create_app():
     from blueprints.writing.writing_admin import writing_admin_bp
     app.register_blueprint(writing_api_bp, url_prefix='/api/writing')
     app.register_blueprint(writing_admin_bp, url_prefix='/admin/writing')
+    from blueprints.speaking.speaking_admin import speaking_admin_bp
+    app.register_blueprint(speaking_admin_bp, url_prefix='/admin/speaking')
     from blueprints.pages.tests import test_pages_bp
     app.register_blueprint(test_pages_bp)
     from blueprints.pages.site import site_pages_bp

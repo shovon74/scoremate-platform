@@ -7,6 +7,7 @@ where a test came from. Formerly scripts/engnovate_scraper/2_upload.py.
   --module reading    scripts/engnovate_scraper/output/scraped/      (Engnovate + Jumpinto reading)
   --module listening  scripts/jumpinto_scraper/output/scraped_listening/
   --module writing    scripts/jumpinto_scraper/output/scraped_writing/
+  --module speaking   scripts/jumpinto_scraper/output/scraped_speaking/
 
 For each JSON file:
   1. Login to ScoreMate
@@ -30,6 +31,10 @@ Usage:
     # Writing tests (from scripts/jumpinto_scraper/output/scraped_writing/; chart
     # images from output/images/, fetched by 7_scrape_writing.py):
     python scripts/upload_tests.py --module writing
+
+    # Speaking tests (from scripts/jumpinto_scraper/output/scraped_speaking/; text only,
+    # no images):
+    python scripts/upload_tests.py --module speaking
 """
 import argparse
 import json
@@ -46,13 +51,14 @@ ENGNOVATE   = SCRIPTS_DIR / "engnovate_scraper" / "output"
 JUMPINTO    = SCRIPTS_DIR / "jumpinto_scraper" / "output"
 SCRAPED_DIR = ENGNOVATE / "scraped"
 LOG_FILE    = ENGNOVATE / "upload_log.json"
-MODULE      = "reading"   # "reading" | "listening" | "writing"; set by --module
+MODULE      = "reading"   # "reading" | "listening" | "writing" | "speaking"; set by --module
 
 MODULE_PATHS = {
     # (built tests, upload log). The logs stay where they were before the move.
     "reading":   (ENGNOVATE / "scraped", ENGNOVATE / "upload_log.json"),
     "listening": (JUMPINTO / "scraped_listening", ENGNOVATE / "upload_log_listening.json"),
     "writing":   (JUMPINTO / "scraped_writing", ENGNOVATE / "upload_log_writing.json"),
+    "speaking":  (JUMPINTO / "scraped_speaking", ENGNOVATE / "upload_log_speaking.json"),
 }
 
 SCOREMATE_URL  = "http://127.0.0.1:5000"
@@ -268,6 +274,16 @@ def upload_test(client: ScoreMateClient, json_path: Path) -> dict:
             "test_json": {"tasks": test_data.get("tasks", [])},
             "is_published": True,
         }
+    elif MODULE == "speaking":
+        payload = {
+            "title": title,
+            "slug": slug,
+            "source_book": test_data.get("series", ""),
+            "book": test_data.get("book"),
+            "test_number": test_data.get("test_number"),
+            "test_json": {"parts": test_data.get("parts", [])},
+            "is_published": True,
+        }
     else:
         payload = {
             "title": title,
@@ -348,7 +364,7 @@ def main():
         sys.exit(1)
 
     def sort_key(p: Path):
-        m = re.search(r'cambridge-ielts-(\d+)-academic-\w+-test-(\d+)', p.stem)
+        m = re.search(r'cambridge-ielts-(\d+)-(?:academic-)?\w+-test-(\d+)', p.stem)
         return (-int(m.group(1)), int(m.group(2))) if m else (0, 0)
 
     files = sorted(files, key=sort_key)

@@ -21,6 +21,13 @@ missing full stop: "check" lines, which can be fine for names); Task 1 has the s
 "Summarise ..." line and a chart image that exists, opens and is named a<book>t<test>w1;
 known chart and essay types; Task 2 asks something; no prompt used by two tests.
 
+Speaking checks (the built files in scripts/jumpinto_scraper/output/scraped_speaking/, plus
+the speaking_test table once it exists): slug, book and test number agree; exactly Part 1, 2
+and 3 with the expected answer times (stop 45 / 135 / 90 s, 1 minute to prepare Part 2); Part 1
+and Part 3 topics hold questions that end with "?"; Part 2 has a "Describe ..." intro, points
+and an "and explain ..." closing; no HTML, spacing typos or audio links; known fields only
+(no model answer); no cue card or topic used by two tests.
+
 Usage (repo root):  python scripts/audit_test_data.py [path/to/scoremate.db]
 """
 import sqlite3, json, re, sys, collections
@@ -168,10 +175,77 @@ if db.execute("select 1 from sqlite_master where type='table' and name='writing_
         row = {**json.loads(tj), 'slug': slug, 'track': cat, 'book': book, 'test_number': tno}
         audit_writing(slug, row, problems[('writing-db', slug)], 'the DB slug')
 
+
+# ── Speaking ─────────────────────────────────────────────────────────────
+S_RULES = {1: (45, 0), 2: (135, 60), 3: (90, 0)}   # part -> (stop, prep) seconds
+S_KEYS = {'part', 'title', 'encourage', 'aim', 'stop', 'prep', 'topics', 'cue_card', 'source_url'}
+
+
+def _text_problems(text, where, P):
+    if not text or not str(text).strip(): P.append(f'{where}: empty text'); return
+    if re.search(r'<[a-z/][^>]*>|&[a-z]+;|&#\d+;', text): P.append(f'{where}: HTML in text')
+    if re.search(r'[,;:](?=[A-Za-z])|\.(?=[A-Z][a-z])|  |\s[,.;:?]|^\s|\s$', text): P.append(f'{where}: spacing typo in {text!r}')
+    if re.search(r'mp3|https?://', text): P.append(f'{where}: link in text')
+
+
+def audit_speaking(slug, d, P, where):
+    m = re.fullmatch(r'cambridge-ielts-(\d+)-speaking-test-(\d)', slug)
+    if not m: P.append(f'slug {slug!r} not in the expected form')
+    elif (int(m.group(1)), int(m.group(2))) != (d.get('book'), d.get('test_number')):
+        P.append(f"book/test {d.get('book')}/{d.get('test_number')} do not match the slug")
+    if d.get('slug', slug) != slug: P.append(f"slug field {d.get('slug')!r} differs from {where}")
+    parts = d.get('parts') or []
+    if [x.get('part') for x in parts] != [1, 2, 3]: P.append(f"parts {[x.get('part') for x in parts]}, expected [1, 2, 3]"); return
+    for x in parts:
+        n = x['part']; T = f'Part {n}'
+        extra = set(x) - S_KEYS
+        if extra: P.append(f'{T}: unexpected fields {sorted(extra)} (model answer or audio?)')
+        if (x.get('stop'), x.get('prep')) != S_RULES[n]: P.append(f"{T}: stop/prep {x.get('stop')}/{x.get('prep')}, expected {S_RULES[n]}")
+        if not (isinstance(x.get('encourage'), int) and isinstance(x.get('aim'), int) and x['encourage'] < x['aim'] < (x.get('stop') or 0)):
+            P.append(f"{T}: times encourage/aim/stop {x.get('encourage')}/{x.get('aim')}/{x.get('stop')} not in order")
+        if not x.get('title'): P.append(f'{T}: no title')
+        if not re.fullmatch(rf"https://www\.jumpinto\.com/ielts/practice/academic/{d.get('book')}/{d.get('test_number')}/speaking/{n}", x.get('source_url') or ''):
+            P.append(f"{T}: source_url {x.get('source_url')!r}")
+        if n == 2:
+            c = x.get('cue_card') or {}
+            if x.get('topics'): P.append('Part 2: has topics, expected a cue card')
+            _text_problems(c.get('intro'), 'Part 2 intro', P)
+            if not str(c.get('intro') or '').startswith('Describe'): P.append(f"Part 2: intro {c.get('intro')!r} does not start with Describe")
+            if not 3 <= len(c.get('points') or []) <= 5: P.append(f"Part 2: {len(c.get('points') or [])} points, expected 3-5")
+            for i, pt in enumerate(c.get('points') or []): _text_problems(pt, f'Part 2 point {i + 1}', P)
+            _text_problems(c.get('closing'), 'Part 2 closing', P)
+            if not str(c.get('closing') or '').startswith('and explain'): P.append(f"Part 2: closing {c.get('closing')!r} does not start with 'and explain'")
+        else:
+            if x.get('cue_card'): P.append(f'{T}: has a cue card')
+            topics = x.get('topics') or []
+            if not topics: P.append(f'{T}: no topics'); continue
+            for t in topics:
+                _text_problems(t.get('title'), f'{T} topic title', P)
+                if not t.get('questions'): P.append(f"{T}: topic {t.get('title')!r} has no questions")
+                for q in t.get('questions') or []:
+                    _text_problems(q, f'{T} question', P)
+                    if not str(q).endswith('?'): P.append(f'{T}: question without ?: {q!r}')
+
+
+s_seen = collections.defaultdict(list)
+for f in sorted(Path('scripts/jumpinto_scraper/output/scraped_speaking').glob('*.json')):
+    d = json.loads(f.read_text(encoding='utf-8'))
+    audit_speaking(f.stem, d, problems[('speaking', f.stem)], 'the file name')
+    for x in d.get('parts') or []:
+        if x.get('part') == 2: s_seen[normalize((x.get('cue_card') or {}).get('intro') or '')].append(f'{f.stem} Part 2')
+        else:
+            for t in x.get('topics') or []: s_seen[normalize(t.get('title') or '')].append(f'{f.stem} Part {x.get("part")}')
+for where in s_seen.values():
+    if len(where) > 1:
+        for w in where: problems[('speaking', w.split(' Part')[0])].append(f'topic also used by {[x for x in where if x != w]}')
+if db.execute("select 1 from sqlite_master where type='table' and name='speaking_test'").fetchone():
+    for slug, tj, book, tno in db.execute("select slug, test_json, book, test_number from speaking_test order by slug"):
+        audit_speaking(slug, {**json.loads(tj), 'slug': slug, 'book': book, 'test_number': tno}, problems[('speaking-db', slug)], 'the DB slug')
+
 bad = {k: v for k, v in problems.items() if v}
-for skill in ('reading', 'listening', 'writing', 'writing-db'):
+for skill in ('reading', 'listening', 'writing', 'writing-db', 'speaking', 'speaking-db'):
     ks = [k for k in problems if k[0] == skill]
-    if skill == 'writing-db' and not ks: continue
+    if skill in ('writing-db', 'speaking-db') and not ks: continue
     print(f'\n===== {skill.upper()}: {len(ks)} tests, {sum(1 for k in ks if problems[k])} with problems')
     for k in ks:
         for line in problems[k]: print(f'  {k[1].replace("cambridge-ielts-","c")}: {line}')
