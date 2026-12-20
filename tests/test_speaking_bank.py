@@ -296,6 +296,7 @@ def test_bank_page_says_where_the_recording_goes(app):  # noqa: F811
     for url in ('/test/speaking/cambridge-ielts-21-speaking-test-1/part1', '/test/speaking/part1'):
         html = app.test_client().get(url).get_data(as_text=True)
         assert 'Your recording is sent to AI to score your pronunciation. ScoreMate doesn’t keep it.' in html
+        assert 'id="spPlayback"' in html  # the student can play their own answer back, here on this device
 
 
 def test_dashboard_names_bank_parts_and_links_back(app, student):  # noqa: F811

@@ -1187,6 +1187,11 @@ mark.wt-issue.is-focus { background: #FED7AA; }
 .sp-rec__side[hidden] { display: none; }
 .sp-rec__privacy { margin: 0; font-size: 13px; color: var(--ts-muted); }
 .sp-rec__privacy[hidden] { display: none; }
+.sp-playback { display: flex; flex-direction: column; gap: 6px; }
+.sp-playback[hidden] { display: none; }
+.sp-playback__label { font-size: 14px; font-weight: 600; color: var(--ts-ink); }
+.sp-playback audio, .sp-answer-audio { width: 100%; height: 40px; }
+.sp-answer-audio { margin-top: 8px; }
 .ts-bottom__end:has(.sp-next) { gap: 16px; }
 
 mark.sp-rep { background: #EDE9FE; color: inherit; border-bottom: 2px solid #8B5CF6; padding: 0 1px; border-radius: 2px; }

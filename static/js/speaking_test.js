@@ -135,6 +135,7 @@
     stopRecording();
     const clip = await finishAudio(); // this answer's audio is complete
     if (clip) SP.clips[SP.index] = clip;
+    hidePlayback();
     commitCurrent();
     const i = SP.index + 1;
     const a = SP.answers[i];
@@ -193,6 +194,7 @@
           <div class="wt-question-text">${question}</div>
           ${text ? `<div class="wt-answer-text sp-answer-text">${markedTranscript(text, rep)}</div>`
                  : '<p class="wt-issues__none">No answer.</p>'}
+          ${SP.clips[i] ? `<audio class="sp-answer-audio" controls preload="metadata" src="${blobUrl(SP.clips[i])}" aria-label="Your recording"></audio>` : ''}
         </div>`;
     }).join('');
     $('spPrompt').innerHTML = `
@@ -310,7 +312,10 @@
       SP.stream = stream;
       SP.chunks = [];
       const rec = new MediaRecorder(stream);
-      rec.ondataavailable = e => { if (e.data && e.data.size) SP.chunks.push(e.data); };
+      rec.ondataavailable = e => {
+        if (e.data && e.data.size) SP.chunks.push(e.data);
+        if (SP.flush) { const f = SP.flush; SP.flush = null; f(); }
+      };
       rec.start(1000);
       SP.rec = rec;
     } catch (e) {
@@ -353,6 +358,39 @@
       rec.onstop = done;
       try { rec.stop(); } catch (e) { done(); }
     });
+  }
+
+  // The student's own recording, played on this device only (a local blob URL)
+  const blobUrl = blob => URL.createObjectURL(blob);
+
+  function hidePlayback() {
+    const a = $('spPlayback');
+    if (!a) return;
+    a.pause();
+    if (a.src) URL.revokeObjectURL(a.src);
+    a.removeAttribute('src');
+    a.load();
+    $('spPlaybackBox').hidden = true;
+  }
+
+  // After the student stops: what has been recorded for this answer so far
+  async function showPlayback() {
+    if (!$('spPlayback') || SP.result) return;
+    let blob = SP.clips[SP.index] || null;
+    const rec = SP.rec;
+    if (rec && rec.state !== 'inactive') {
+      await new Promise(resolve => {
+        SP.flush = resolve;
+        try { rec.requestData(); } catch (e) { resolve(); }
+        setTimeout(resolve, 600);
+      });
+      SP.flush = null;
+      if (SP.chunks.length) blob = new Blob(SP.chunks, { type: rec.mimeType || 'audio/webm' });
+    }
+    if (SP.recording || SP.result || !blob) return; // started again meanwhile
+    hidePlayback();
+    $('spPlayback').src = blobUrl(blob);
+    $('spPlaybackBox').hidden = false;
   }
 
   function discardAudio() {
@@ -420,6 +458,7 @@
   function startRecording() {
     if (SP.recording || SP.timeUp || SP.result || !canRecord() || SP.prepping) return;
     if (SP.audio) setAudio(null);
+    hidePlayback();
     SP.recording = true;
     if (SP.recognition) { try { SP.recognition.start(); } catch (e) { /* already started */ } }
     startAudio();
@@ -442,6 +481,7 @@
     updateClock();
     updateControls();
     SP.shell.save();
+    showPlayback();
   }
 
   function timerConfig() {
@@ -465,6 +505,8 @@
     }
     stopRecording();
     discardAudio();
+    SP.flush = null;
+    hidePlayback();
     SP.clips[SP.index] = null;
     SP.text = '';
     SP.interim = '';
@@ -862,6 +904,7 @@
       <div class="wt-field">
         <span class="wt-label">Your answer${transcript && rep.length ? ' · repeated words marked' : ''}</span>
         ${answer}
+        ${(SP.audio || SP.clips[0]) ? `<audio class="sp-answer-audio" controls preload="metadata" src="${blobUrl(SP.audio || SP.clips[0])}" aria-label="Your recording"></audio>` : ''}
       </div>`;
     }
 
