@@ -126,8 +126,8 @@
     $('spNextQ').hidden = n < 2 || SP.index >= n - 1;
   }
 
-  function speakQuestion() {
-    if (window.speechSynthesis && SP.bank) speak('male', questionText(SP.index));
+  function speakQuestion(i) {
+    if (window.speechSynthesis && SP.bank) speak('male', questionText(i === undefined ? SP.index : i));
   }
 
   async function nextQuestion() {
@@ -274,8 +274,10 @@
     $('spRestart').addEventListener('click', startAgain);
     if (SP.bank) {
       $('spNextQ').addEventListener('click', nextQuestion);
-      $('spListen').addEventListener('click', () => speakQuestion());
-      if (!window.speechSynthesis) $('spListen').hidden = true;
+      document.querySelectorAll('.sp-listen').forEach(b => {
+        if (!window.speechSynthesis) b.hidden = true;
+        else b.addEventListener('click', () => speakQuestion(b.dataset.listen === undefined ? undefined : Number(b.dataset.listen)));
+      });
       if ($('spPrepSkip')) $('spPrepSkip').addEventListener('click', endPrep);
     } else {
       $('spTopic').addEventListener('input', () => shell.saveSoon());

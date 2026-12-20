@@ -1174,6 +1174,11 @@ mark.wt-issue.is-focus { background: #FED7AA; }
 .sp-qbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .sp-qbar__label { font-size: 15px; font-weight: 600; color: var(--ts-ink); }
 .sp-qbar .ts-btn { height: 40px; font-size: 14px; }
+.sp-qs__text { flex: 1; min-width: 0; }
+.sp-listen { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--ts-border); background: #FFFFFF; color: var(--ts-muted); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.sp-listen:hover { color: var(--skill, var(--ts-primary)); border-color: var(--skill, var(--ts-primary)); }
+.sp-listen[hidden] { display: none; }
+.sp-qs__item .sp-listen { margin: -4px -4px -4px 0; }
 .sp-prep { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px 18px; border-radius: 12px; background: var(--ts-answered-fill); color: var(--ts-ink); font-size: 15px; }
 .sp-prep[hidden] { display: none; }
 .sp-prep__clock { font-family: var(--ts-num); font-size: 24px; font-variant-numeric: tabular-nums; }
