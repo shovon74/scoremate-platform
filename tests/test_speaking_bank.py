@@ -296,3 +296,31 @@ def test_bank_page_says_where_the_recording_goes(app):  # noqa: F811
     for url in ('/test/speaking/cambridge-ielts-21-speaking-test-1/part1', '/test/speaking/part1'):
         html = app.test_client().get(url).get_data(as_text=True)
         assert 'Your recording is sent to AI to score your pronunciation. ScoreMate doesn’t keep it.' in html
+
+
+def test_dashboard_names_bank_parts_and_links_back(app, student):  # noqa: F811
+    from models import db
+    from models.speaking import SpeakingTest
+    from models.user import EvaluationResult
+    _seed(app, tests=(1,))
+    hidden = _payload(test=2, published=False)
+    with app.app_context():
+        db.session.add(SpeakingTest(**hidden))
+        db.session.add_all([
+            EvaluationResult(user_id=student, module='speaking_part2', band_score=7.0, test_slug='cambridge-ielts-21-speaking-test-1'),
+            EvaluationResult(user_id=student, module='speaking_part3', band_score=6.0, test_slug=hidden['slug']),
+            EvaluationResult(user_id=student, module='speaking_part1', band_score=6.5, test_slug=None),  # your own question
+            EvaluationResult(user_id=student, module='speaking_part1', band_score=5.5, test_slug='deleted-test'),
+        ])
+        db.session.commit()
+    client = app.test_client()
+    _login(client, student)
+    html = client.get('/dashboard').get_data(as_text=True)
+    stats = json.loads(re.search(r'const STATS = (\[.*?\]);\s*\n', html, re.S).group(1))
+    history = {s['id']: s['history'] for s in stats}
+    part2, part3 = history['speaking_part2'][0], history['speaking_part3'][0]
+    assert part2['test_title'] == 'Cambridge 21 · Test 1 · Part 2'
+    assert part2['test_url'] == '/test/speaking/cambridge-ielts-21-speaking-test-1/part2'
+    assert part3['test_title'] == 'Cambridge 21 · Test 2 · Part 3' and part3['test_url'] is None  # no longer published
+    own, gone = sorted(history['speaking_part1'], key=lambda h: h['band_score'])[::-1]
+    assert 'test_title' not in own and 'test_title' not in gone  # no name, no link

@@ -169,17 +169,27 @@ def create_app():
             ('speaking_part3', 'Speaking Part 3'),
         ]
         from models.writing import WritingTest
+        from models.speaking import SpeakingTest
         from blueprints.pages.tests import short_test_name
-        bank = {}  # Writing bank tests named in the results below, by slug
+        bank = {}  # Writing and Speaking bank tests named in the results below, by (module type, slug)
 
-        def _bank_test(slug):
-            if slug and slug not in bank:
-                bank[slug] = WritingTest.query.filter_by(slug=slug).first()
-            return bank.get(slug)
+        def _bank_test(model, slug):
+            if slug and (model, slug) not in bank:
+                bank[(model, slug)] = model.query.filter_by(slug=slug).first()
+            return bank.get((model, slug))
 
-        def _writing_entry(r):
-            # A task from the Writing bank names its test and links back to it
-            test = _bank_test(r.test_slug)
+        def _bank_entry(r):
+            # A task or part from a test bank names its test and links back to it
+            if r.module.startswith('speaking_part'):
+                test = _bank_test(SpeakingTest, r.test_slug)
+                if not test:
+                    return {}
+                part = int(r.module[-1])
+                return {
+                    'test_title': f"{short_test_name(test.title, test.source_book, None)} · Part {part}",
+                    'test_url': url_for('test_pages.speaking_bank', slug=test.slug, part=part) if test.is_published else None,
+                }
+            test = _bank_test(WritingTest, r.test_slug)
             if not test:
                 return {}
             task = 2 if r.module == 'task2' else 1
@@ -205,7 +215,7 @@ def create_app():
                     'band_score':    r.band_score,
                     'completed_at':  _date(r.created_at),
                     'completed_iso': _iso(r.created_at),
-                    **_writing_entry(r),
+                    **_bank_entry(r),
                 } for r in results],
             })
 
