@@ -156,7 +156,7 @@ ScoreMate/
 | Writing Task 1 + Task 2 (Gemini eval) | ✅ Complete | |
 | Speaking eval + sample generation | ✅ Complete | Scores from the transcript and the recorded audio |
 | Writing test bank (Jumpinto, Cambridge 16–21 Academic) | ✅ Complete | 24 tests; Task 1 and 2 on separate pages; results saved per test |
-| Speaking test bank (Jumpinto) | 🔶 Cambridge 21 only | 4 tests captured; books 16–20 still to capture (`8_scrape_speaking.py --book N`) |
+| Speaking test bank (Jumpinto) | ✅ Complete | Cambridge 16–21 captured (24 tests); upload with `upload_tests.py --module speaking` |
 | Auth (login/register/roles) | ✅ Complete | |
 | Unified sidebar + navbar | ✅ Complete | Shared partial; `active_page` var controls highlight |
 | Student + Admin dashboards | ✅ Complete | Last 10 reading + listening attempts shown |
@@ -292,7 +292,7 @@ python scripts/audit_test_data.py                  # check the built files and t
 - Capture opens a **visible** browser (Cloudflare blocks headless) and saves `get-test-text` for Part 1, 2 and 3 of each test. It never records or submits anything.
 - Only question text is kept: Part 1 and 3 topics with questions, the Part 2 cue card, and Jumpinto's time advice (stop 45 / 135 / 90 s, 1 minute to prepare Part 2). The examiner audio links (Jumpinto's computer-generated voice) are dropped; there are no model answers in the response.
 - Output: `output/scraped_speaking/<slug>.json` (tracked, slug `cambridge-ielts-<book>-speaking-test-<n>`, no "academic": both tracks take the same test); raw responses in `output/raw_api/` (untracked).
-- Captured so far: Cambridge 21, tests 1–4. Books 16–20 are not captured yet.
+- Captured: Cambridge 16–21, tests 1–4 (24 tests). The builder drops Jumpinto's bracketed coaching hints ("[Why?]") from questions.
 
 ---
 
