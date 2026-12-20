@@ -1165,6 +1165,8 @@ mark.wt-issue.is-focus { background: #FED7AA; }
 .sp-qs__item.is-current { border-color: var(--skill, var(--ts-primary)); background: var(--skill-tint, #DBEAFE); color: var(--ts-ink); }
 .sp-qs__item.is-current .sp-qs__n { background: var(--skill, var(--ts-primary)); color: #FFFFFF; }
 .sp-qs__item.is-done .sp-qs__n { background: #16A34A; color: #FFFFFF; }
+.sp-cue-row { display: flex; align-items: flex-start; gap: 10px; }
+.sp-cue-row .sp-cue { flex: 1; min-width: 0; }
 .sp-cue { padding: 18px 20px; border: 1px solid var(--ts-border); border-radius: 12px; display: flex; flex-direction: column; gap: 10px; }
 .sp-cue p, .sp-cue ul { margin: 0; }
 .sp-cue__intro { font-size: 17px; font-weight: 600; line-height: 1.55; color: var(--ts-ink); }
