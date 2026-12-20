@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 20 Speaking Test 4",
+  "slug": "cambridge-ielts-20-speaking-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 20",
+  "book": 20,
+  "test_number": 4,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Personal qualities",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Personal qualities",
+          "questions": [
+            "What do you think your best personal qualities are?",
+            "Do you have the same personal qualities as your parents?",
+            "What personal qualities are important to you in a friend?",
+            "Do you think you have the personal qualities to be a good/successful leader?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/4/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A time when you had a long discussion about a news story",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a time when you had a long discussion about a news story.",
+        "points": [
+          "what the news story was about",
+          "who you discussed this news story with",
+          "what people's opinions were"
+        ],
+        "closing": "and explain why you had such a long discussion about this news story."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/4/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "The news & Discussion programmes on TV and radio",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "The news",
+          "questions": [
+            "How do most people find out about the news in your country?",
+            "Are people more interested in local news than national news?",
+            "How important is it to know about international news?"
+          ]
+        },
+        {
+          "title": "Discussion programmes on TV and radio",
+          "questions": [
+            "Why are discussion programmes involving members of the public popular on TV and radio?",
+            "What kinds of people want to take part in discussion programmes?",
+            "Do discussion programmes influence people in a good or bad way?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/4/speaking/3"
+    }
+  ]
+}

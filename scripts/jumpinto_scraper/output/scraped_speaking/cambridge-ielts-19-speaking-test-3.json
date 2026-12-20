@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 19 Speaking Test 3",
+  "slug": "cambridge-ielts-19-speaking-test-3",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 19",
+  "book": 19,
+  "test_number": 3,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Holidays",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Holidays",
+          "questions": [
+            "Do you prefer spending holidays with friends or with family?",
+            "What kind of holiday accommodation do you like to stay in?",
+            "What plans do you have for your next holiday?",
+            "Is your city or region a good place for other people to visit on holiday?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/3/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A car journey you made that took longer than expected",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a car journey you made that took longer than expected.",
+        "points": [
+          "where you were going",
+          "who you were with",
+          "how you felt during the journey"
+        ],
+        "closing": "and explain why this car journey took longer than expected."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/3/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Driving a car & Electric cars",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Driving a car",
+          "questions": [
+            "How interested are young people in your country in learning to drive?",
+            "What are the differences between driving in the countryside and driving in the city?",
+            "Do you consider most drivers where you live to be good drivers?"
+          ]
+        },
+        {
+          "title": "Electric cars",
+          "questions": [
+            "How popular are electric cars in your country?",
+            "In what ways could more people be persuaded to buy electric cars?",
+            "Do you think all cars will be electric one day?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/3/speaking/3"
+    }
+  ]
+}

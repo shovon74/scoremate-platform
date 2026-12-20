@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 17 Speaking Test 1",
+  "slug": "cambridge-ielts-17-speaking-test-1",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 17",
+  "book": 17,
+  "test_number": 1,
+  "parts": [
+    {
+      "part": 1,
+      "title": "History",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "History",
+          "questions": [
+            "What did you study in history lessons when you were at school?",
+            "Did you enjoy studying history at school?",
+            "How often do you watch TV programmes about history now?",
+            "What period in history would you like to learn more about?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/1/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "The neighbourhood you lived in when you were a child",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe the neighbourhood you lived in when you were a child.",
+        "points": [
+          "where in your town/city the neighbourhood was",
+          "what kind of people lived there",
+          "what it was like to live in this neighbourhood"
+        ],
+        "closing": "and explain whether you would like to live in this neighbourhood in the future."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/1/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Neighbours & Facilities in cities",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Neighbours",
+          "questions": [
+            "What sort of things can neighbours do to help each other?",
+            "How well do people generally know their neighbours in your country?",
+            "How important do you think it is to have good neighbours?"
+          ]
+        },
+        {
+          "title": "Facilities in cities",
+          "questions": [
+            "Which facilities are most important to people living in cities?",
+            "How does shopping in small local shops differ from shopping in large city centre shops?",
+            "Do you think that children should always go to the school nearest to where they live?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/1/speaking/3"
+    }
+  ]
+}

@@ -144,7 +144,9 @@ def _topics(text, book, test, part):
     """[{"title": "Hairstyles", "questions": [...]}] for Part 1 and Part 3."""
     out = []
     for t in text.get("topics") or []:
-        questions = [_clean(q) for q in (t.get("items") or []) if _clean(q)]
+        # Jumpinto adds a coaching hint in brackets ("[Why?]", "[Why/Why not?]"); it is not part of the question
+        questions = [_clean(re.sub(r"\s*\[[^\]]*\]\s*$", "", q or "")) for q in (t.get("items") or [])]
+        questions = [q for q in questions if q]
         if questions:
             out.append({"title": _clean(t.get("title")), "questions": questions})
     if not out:

@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 20 Speaking Test 1",
+  "slug": "cambridge-ielts-20-speaking-test-1",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 20",
+  "book": 20,
+  "test_number": 1,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Walking",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Walking",
+          "questions": [
+            "How much walking do you do in your daily life?",
+            "Did you walk more when you were at school than now?",
+            "What places are there to go for a walk near where you live?",
+            "Would you ever like to go on a walking holiday?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/1/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A play or a film you have seen that you would like to see again with friends",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a play or a film you have seen that you would like to see again with friends.",
+        "points": [
+          "what play or film you'd like to go to see again",
+          "who you would go with",
+          "what other people have said about this play or film"
+        ],
+        "closing": "and explain why you would like to see this play or film again with friends."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/1/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Theatres today & Actors",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Theatres today",
+          "questions": [
+            "What are the most popular kinds of plays or shows at theatres in your country?",
+            "How easy is it to get tickets to the theatre?",
+            "Do you think theatres need to do more to attract younger audiences?"
+          ]
+        },
+        {
+          "title": "Actors",
+          "questions": [
+            "What do you think attracts people to working as an actor?",
+            "What are some of the qualities that a person needs to have if they want to become an actor?",
+            "Can you think of any disadvantages of working as an actor?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/1/speaking/3"
+    }
+  ]
+}

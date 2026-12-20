@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 18 Speaking Test 4",
+  "slug": "cambridge-ielts-18-speaking-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 18",
+  "book": 18,
+  "test_number": 4,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Sleep",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Sleep",
+          "questions": [
+            "How many hours do you usually sleep at night?",
+            "Do you sometimes sleep during the day?",
+            "What do you do if you can't get to sleep at night?",
+            "Do you ever remember the dreams you've had while you were asleep?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/4/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A time when you met someone who you became good friends with",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a time when you met someone who you became good friends with.",
+        "points": [
+          "who you met",
+          "when and where you met this person",
+          "what you thought about this person when you first met"
+        ],
+        "closing": "and explain why you think you became good friends with this person."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/4/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Friends at school & Making new friends",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Friends at school",
+          "questions": [
+            "How important is it for children to have lots of friends at school?",
+            "Do you think it is wrong for parents to influence which friends their children have?",
+            "Why do you think children often choose different friends as they get older?"
+          ]
+        },
+        {
+          "title": "Making new friends",
+          "questions": [
+            "If a person is moving to a new town, what is a good way for them to make friends?",
+            "Can you think of any disadvantages of making new friends online?",
+            "Would you say it is harder for people to make new friends as they get older?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/4/speaking/3"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 17 Speaking Test 4",
+  "slug": "cambridge-ielts-17-speaking-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 17",
+  "book": 17,
+  "test_number": 4,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Maps",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Maps",
+          "questions": [
+            "Do you think it's better to use a paper map or a map on your phone?",
+            "When was the last time you needed to use a map?",
+            "If you visit a new city, do you always use a map to find your way around?",
+            "In general, do you find it easy to read maps?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/4/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "An occasion when you had to do something in a hurry",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe an occasion when you had to do something in a hurry.",
+        "points": [
+          "what you had to do",
+          "why you had to do this in a hurry",
+          "how well you did this"
+        ],
+        "closing": "and explain how you felt about having to do this in a hurry."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/4/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Arriving late & Managing study time",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Arriving late",
+          "questions": [
+            "Do you think it's OK to arrive late when meeting a friend?",
+            "What should happen to people who arrive late for work?",
+            "Can you suggest how people can make sure they don't arrive late?"
+          ]
+        },
+        {
+          "title": "Managing study time",
+          "questions": [
+            "Is it better to study for long periods or in shorter blocks of time?",
+            "What are the likely effects of students not managing their study time well?",
+            "How important is it for students to have enough leisure time?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/4/speaking/3"
+    }
+  ]
+}

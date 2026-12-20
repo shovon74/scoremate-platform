@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 18 Speaking Test 3",
+  "slug": "cambridge-ielts-18-speaking-test-3",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 18",
+  "book": 18,
+  "test_number": 3,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Online shopping",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Online shopping",
+          "questions": [
+            "How often do you buy things online?",
+            "What was the last thing you bought online?",
+            "Do you ever see things in shops and then buy them online?",
+            "Do you think the popularity of online shopping is changing your town or city centre?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/3/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A time when you enjoyed visiting a member of your family in their home",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a time when you enjoyed visiting a member of your family in their home.",
+        "points": [
+          "who you visited and where they lived",
+          "why you made this visit",
+          "what happened during this visit"
+        ],
+        "closing": "and explain what you enjoyed about this visit."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/3/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Family occasions & Everyday life in families",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Family occasions",
+          "questions": [
+            "When do families celebrate together in your country?",
+            "How often do all the generations in a family come together in your country?",
+            "Why is it that some people might not enjoy attending family occasions?"
+          ]
+        },
+        {
+          "title": "Everyday life in families",
+          "questions": [
+            "Do you think it is a good thing for parents to help their children with schoolwork?",
+            "How important do you think it is for families to eat together at least once a day?",
+            "Do you believe that everyone in a family should share household tasks?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/3/speaking/3"
+    }
+  ]
+}

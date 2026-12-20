@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 19 Speaking Test 2",
+  "slug": "cambridge-ielts-19-speaking-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 19",
+  "book": 19,
+  "test_number": 2,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Travelling by plane",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Travelling by plane",
+          "questions": [
+            "Have you travelled a lot by plane?",
+            "Why do you think some people enjoy travelling by plane?",
+            "Would you like to live near an airport?",
+            "In the future, do you think that you will travel by plane more often?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/2/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A person from your country who has won a prize, award or medal",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a person from your country who has won a prize, award or medal.",
+        "points": [
+          "who this person is",
+          "which prize, award or medal they received",
+          "what they did to win this"
+        ],
+        "closing": "and explain whether you think it was right that this person received this prize, award or medal."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/2/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Rewards for children at school & Rewards for sportspeople",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Rewards for children at school",
+          "questions": [
+            "What types of school prizes do children in your country receive?",
+            "What do you think are the advantages of rewarding schoolchildren for good work?",
+            "Do you agree that it's more important for children to receive rewards from their parents than from teachers?"
+          ]
+        },
+        {
+          "title": "Rewards for sportspeople",
+          "questions": [
+            "Do you think that some sportspeople, like top footballers, are paid too much money?",
+            "Should everyone on a team get the same prize money when they win?",
+            "Do you agree with the view that, in sport, taking part is more important than winning?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/2/speaking/3"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 16 Speaking Test 2",
+  "slug": "cambridge-ielts-16-speaking-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 16",
+  "book": 16,
+  "test_number": 2,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Flowers and plants",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Flowers and plants",
+          "questions": [
+            "Do you have a favourite flower or plant?",
+            "What kinds of flowers and plants grow near where you live?",
+            "Is it important to you to have flowers and plants in your home?",
+            "Have you ever bought flowers for someone else?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/2/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A review you read about a product or service",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a review you read about a product or service.",
+        "points": [
+          "where you read the review",
+          "what the product or service was",
+          "what information the review gave about the product or service"
+        ],
+        "closing": "and explain what you did as a result of reading this review."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/2/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Online reviews & Customer service",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Online reviews",
+          "questions": [
+            "What kinds of things do people write online reviews about in your country?",
+            "Why do some people write online reviews?",
+            "Do you think that online reviews are good for both shoppers and companies?"
+          ]
+        },
+        {
+          "title": "Customer service",
+          "questions": [
+            "What do you think it might be like to work in a customer service job?",
+            "Do you agree that customers are more likely to complain nowadays?",
+            "How important is it for companies to take all customer complaints seriously?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/2/speaking/3"
+    }
+  ]
+}

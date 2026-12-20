@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 16 Speaking Test 1",
+  "slug": "cambridge-ielts-16-speaking-test-1",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 16",
+  "book": 16,
+  "test_number": 1,
+  "parts": [
+    {
+      "part": 1,
+      "title": "People you study/work with",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "People you study/work with",
+          "questions": [
+            "Who do you spend most time studying/working with?",
+            "What kinds of things do you study/work on with other people?",
+            "Are there times when you study/work better by yourself?",
+            "Is it important to like the people you study/work with?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/1/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A tourist attraction you enjoyed visiting",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a tourist attraction you enjoyed visiting.",
+        "points": [
+          "what this tourist attraction is",
+          "when and why you visited it",
+          "what you did there"
+        ],
+        "closing": "and explain why you enjoyed visiting this tourist attraction."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/1/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Different kinds of tourist attractions & The importance of international tourism",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Different kinds of tourist attractions",
+          "questions": [
+            "What are the most popular tourist attractions in your country?",
+            "How do the types of tourist attractions that younger people like to visit compare with those that older people like to visit?",
+            "Do you agree that some tourist attractions, like national museums or galleries, should be free to visit?"
+          ]
+        },
+        {
+          "title": "The importance of international tourism",
+          "questions": [
+            "Why is tourism important to a country?",
+            "What are the benefits to individuals of visiting another country as tourists?",
+            "How necessary is it for tourists to learn the language of the country they're visiting?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/1/speaking/3"
+    }
+  ]
+}

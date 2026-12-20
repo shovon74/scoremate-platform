@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 20 Speaking Test 3",
+  "slug": "cambridge-ielts-20-speaking-test-3",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 20",
+  "book": 20,
+  "test_number": 3,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Museums",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Museums",
+          "questions": [
+            "Did you enjoy going to museums when you were a child?",
+            "Are there any interesting museums near where you live now?",
+            "Do you think it is best to go to museums by yourself or with friends?",
+            "When you visit another city or country, do you think it's important to go to a museum there?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/3/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A piece of work you did for your job or your studies that you felt very satisfied with",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a piece of work you did for your job or your studies that you felt very satisfied with.",
+        "points": [
+          "what this piece of work was",
+          "why you did this piece of work",
+          "who or what helped you to do this work"
+        ],
+        "closing": "and explain why you felt so satisfied with this piece of work."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/3/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Being satisfied in life & Job satisfaction",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Being satisfied in life",
+          "questions": [
+            "What are some aspects of people's lives that they can often be dissatisfied with?",
+            "Would you say that having ambitions in life is always a positive thing?",
+            "What do you believe the most important components are of a satisfying life?"
+          ]
+        },
+        {
+          "title": "Job satisfaction",
+          "questions": [
+            "What makes a job more satisfying: a high salary or having good colleagues?",
+            "Do you think people need to change jobs regularly if they want to stay satisfied at work?",
+            "Is it possible to find job satisfaction in all types of work?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/20/3/speaking/3"
+    }
+  ]
+}

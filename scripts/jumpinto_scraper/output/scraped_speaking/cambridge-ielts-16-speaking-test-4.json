@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 16 Speaking Test 4",
+  "slug": "cambridge-ielts-16-speaking-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 16",
+  "book": 16,
+  "test_number": 4,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Fast food",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Fast food",
+          "questions": [
+            "What kinds of fast food have you tried?",
+            "Do you ever use a microwave to cook food quickly?",
+            "How popular are fast food restaurants where you live?",
+            "When would you go to a fast-food restaurant?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/4/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "Some technology that you decided to stop using",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe some technology (e.g. an app, phone, software program) that you decided to stop using.",
+        "points": [
+          "when and where you got this technology",
+          "why you started using this technology",
+          "why you decided to stop using it"
+        ],
+        "closing": "and explain how you feel about the decision you made."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/4/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Computer games & Technology in the classroom",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Computer games",
+          "questions": [
+            "What kinds of computer games do people play in your country?",
+            "Why do people enjoy playing computer games?",
+            "Do you think that all computer games should have a minimum age for players?"
+          ]
+        },
+        {
+          "title": "Technology in the classroom",
+          "questions": [
+            "In what ways can technology in the classroom be helpful?",
+            "Do you agree that students are often better at using technology than their teachers?",
+            "Do you believe that computers will ever replace human teachers?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/4/speaking/3"
+    }
+  ]
+}

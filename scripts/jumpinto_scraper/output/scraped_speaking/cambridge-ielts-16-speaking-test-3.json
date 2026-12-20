@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 16 Speaking Test 3",
+  "slug": "cambridge-ielts-16-speaking-test-3",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 16",
+  "book": 16,
+  "test_number": 3,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Summer",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Summer",
+          "questions": [
+            "Is summer your favourite time of year?",
+            "What do you do in summer when the weather's very hot?",
+            "Do you go on holiday every summer?",
+            "Did you enjoy the summer holidays when you were at school?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/3/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A luxury item you would like to own in the future",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a luxury item you would like to own in the future.",
+        "points": [
+          "what item you would like to own",
+          "what this item looks like",
+          "why you would like to own this item"
+        ],
+        "closing": "and explain whether you think you will ever own this item."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/3/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Expensive items & Rich people",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Expensive items",
+          "questions": [
+            "Which expensive items would many young people in your country like to buy?",
+            "How do the expensive items that younger people want to buy differ from those that older people want to buy?",
+            "Do you think that people are more likely to buy expensive items for their friends or for themselves?"
+          ]
+        },
+        {
+          "title": "Rich people",
+          "questions": [
+            "How difficult is it to become very rich in today's world?",
+            "Do you agree that money does not necessarily bring happiness?",
+            "In what ways might rich people use their money to help society?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/3/speaking/3"
+    }
+  ]
+}

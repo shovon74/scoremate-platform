@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 18 Speaking Test 2",
+  "slug": "cambridge-ielts-18-speaking-test-2",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 18",
+  "book": 18,
+  "test_number": 2,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Science",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Science",
+          "questions": [
+            "Did you like studying science when you were at school?",
+            "What do you remember about your science teachers at school?",
+            "How interested are you in science now?",
+            "What do you think has been an important recent scientific development?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/2/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A tourist attraction in your country that you would recommend",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a tourist attraction in your country that you would recommend.",
+        "points": [
+          "what the tourist attraction is",
+          "where in your country this tourist attraction is",
+          "what visitors can see and do at this tourist attraction"
+        ],
+        "closing": "and explain why you would recommend this tourist attraction."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/2/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "Museums and art galleries & The holiday industry",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Museums and art galleries",
+          "questions": [
+            "What are the most popular museums and art galleries in the place where you live?",
+            "Do you believe that all museums and art galleries should be free?",
+            "What kinds of things make a museum or art gallery an interesting place to visit?"
+          ]
+        },
+        {
+          "title": "The holiday industry",
+          "questions": [
+            "Why, do you think, do some people book package holidays rather than travelling independently?",
+            "Would you say that large numbers of tourists cause problems for local people?",
+            "What sort of impact can large holiday resorts have on the environment?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/2/speaking/3"
+    }
+  ]
+}

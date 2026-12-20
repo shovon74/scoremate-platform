@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 19 Speaking Test 1",
+  "slug": "cambridge-ielts-19-speaking-test-1",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 19",
+  "book": 19,
+  "test_number": 1,
+  "parts": [
+    {
+      "part": 1,
+      "title": "International food",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "International food",
+          "questions": [
+            "Can you find food from many different countries where you live?",
+            "How often do you eat typical food from other countries?",
+            "Have you ever tried making food from another country?",
+            "What food from your country would you recommend to people from other countries?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/1/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A law that was introduced in your country and that you thought was a very good idea",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a law that was introduced in your country and that you thought was a very good idea.",
+        "points": [
+          "what the law was",
+          "who introduced it",
+          "when and why it was introduced"
+        ],
+        "closing": "and explain why you thought this law was such a good idea."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/1/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "School rules & Working in the legal profession",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "School rules",
+          "questions": [
+            "What kinds of rules are common in a school?",
+            "How important is it to have rules in a school?",
+            "What do you recommend should happen if children break school rules?"
+          ]
+        },
+        {
+          "title": "Working in the legal profession",
+          "questions": [
+            "Can you suggest why many students decide to study law at university?",
+            "What are the key personal qualities needed to be a successful lawyer?",
+            "Do you agree that working in the legal profession is very stressful?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/1/speaking/3"
+    }
+  ]
+}

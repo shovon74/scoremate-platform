@@ -1,0 +1,75 @@
+{
+  "title": "Cambridge IELTS 19 Speaking Test 4",
+  "slug": "cambridge-ielts-19-speaking-test-4",
+  "source": "jumpinto",
+  "series": "Cambridge IELTS 19",
+  "book": 19,
+  "test_number": 4,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Cafés",
+      "encourage": 15,
+      "aim": 30,
+      "stop": 45,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "Cafés",
+          "questions": [
+            "Do you have a favourite café?",
+            "Do you often go to cafés by yourself?",
+            "What do you think helps to make a café very popular?",
+            "Why do some people prefer cafes that are part of large chains, rather than small, local cafés?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/4/speaking/1"
+    },
+    {
+      "part": 2,
+      "title": "A place you visited that has beautiful views",
+      "encourage": 60,
+      "aim": 120,
+      "stop": 135,
+      "prep": 60,
+      "cue_card": {
+        "intro": "Describe a place you visited that has beautiful views.",
+        "points": [
+          "where this place is",
+          "when and why you visited it",
+          "what views you can see from this place"
+        ],
+        "closing": "and explain why you think these views are so beautiful."
+      },
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/4/speaking/2"
+    },
+    {
+      "part": 3,
+      "title": "The beauty industry & Beauty and culture",
+      "encourage": 30,
+      "aim": 60,
+      "stop": 90,
+      "prep": 0,
+      "topics": [
+        {
+          "title": "The beauty industry",
+          "questions": [
+            "Do you agree that most beauty products are a waste of money?",
+            "How does the beauty industry advertise its products so successfully?",
+            "What do you think of the view that beauty products should not be advertised to children?"
+          ]
+        },
+        {
+          "title": "Beauty and culture",
+          "questions": [
+            "Why do many people equate youth with beauty?",
+            "Do you think that being beautiful could affect a person's success in life?",
+            "Why might society's ideas about beauty change over time?"
+          ]
+        }
+      ],
+      "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/4/speaking/3"
+    }
+  ]
+}
