@@ -89,7 +89,10 @@ ScoreMate/
 │   ├── auth/auth.py                # /auth/login, /auth/register
 │   ├── writing/task1.py            # /api/writing/task1/check
 │   ├── writing/task2.py            # /api/writing/task2/check
-│   ├── speaking/speaking.py        # /api/speaking/evaluate|generate
+│   ├── writing/writing_api.py      # /api/writing/tests (bank list)
+│   ├── writing/writing_admin.py    # /admin/writing/* — CRUD + chart image upload
+│   ├── speaking/speaking.py        # /api/speaking/evaluate|generate|tests
+│   ├── speaking/speaking_admin.py  # /admin/speaking/* — CRUD
 │   ├── reading/
 │   │   ├── reading_admin.py        # /admin/reading/* — CRUD + image upload
 │   │   └── reading_api.py          # /api/reading/* — student-facing endpoints
@@ -101,7 +104,9 @@ ScoreMate/
 │   ├── __init__.py                 # db = SQLAlchemy()
 │   ├── user.py                     # User, EvaluationResult models
 │   ├── reading.py                  # ReadingTest, ReadingAttempt models
-│   └── listening.py                # ListeningTest, ListeningAttempt models
+│   ├── listening.py                # ListeningTest, ListeningAttempt models
+│   ├── writing.py                  # WritingTest
+│   └── speaking.py                 # SpeakingTest
 │
 ├── services/
 │   └── gemini_service.py           # Singleton GeminiService
@@ -115,7 +120,8 @@ ScoreMate/
 │
 ├── scripts/
 │   ├── manage_roles.py             # CLI role promotion
-│   ├── upload_tests.py             # Uploads built tests (reading, listening, writing) → local ScoreMate admin API
+│   ├── upload_tests.py             # Uploads built tests (reading, listening, writing, speaking) → local ScoreMate admin API
+│   ├── audit_test_data.py          # Checks built tests and the DB for import errors
 │   ├── engnovate_scraper/          # Cambridge IELTS scraper (from engnovate.com)
 │   │   ├── 0_list_tests.py
 │   │   ├── 1_scrape.py             # Playwright-based (headless=False, Cloudflare bypass)
@@ -129,6 +135,9 @@ ScoreMate/
 │       ├── 2_capture_answers.py
 │       ├── 3_scrape.py
 │       ├── 4_build_tests.py        # Main offline assembler (official answer keys embedded)
+│       ├── 5_scrape_listening.py, 6_fetch_audio.py   # Listening tests and audio
+│       ├── 7_scrape_writing.py     # Writing bank (Task 1 + Task 2, chart images)
+│       ├── 8_scrape_speaking.py    # Speaking bank (Parts 1-3, text only)
 │       ├── probe_submit.py
 │       └── output/
 │           ├── api_responses/      # Captured API JSON + screenshots per part (committed)
@@ -145,7 +154,9 @@ ScoreMate/
 | Feature | Status | Notes |
 |---------|--------|-------|
 | Writing Task 1 + Task 2 (Gemini eval) | ✅ Complete | |
-| Speaking eval + sample generation | ✅ Complete | |
+| Speaking eval + sample generation | ✅ Complete | Scores from the transcript and the recorded audio |
+| Writing test bank (Jumpinto, Cambridge 16–21 Academic) | ✅ Complete | 24 tests; Task 1 and 2 on separate pages; results saved per test |
+| Speaking test bank (Jumpinto) | 🔶 Cambridge 21 only | 4 tests captured; books 16–20 still to capture (`8_scrape_speaking.py --book N`) |
 | Auth (login/register/roles) | ✅ Complete | |
 | Unified sidebar + navbar | ✅ Complete | Shared partial; `active_page` var controls highlight |
 | Student + Admin dashboards | ✅ Complete | Last 10 reading + listening attempts shown |
@@ -255,6 +266,33 @@ python scripts/upload_tests.py --module listening            # upload (server mu
 - **Answer locations** come from Jumpinto's own audioscript tags (`question_ids` on the answer sentence) and become `{{span}}[[N]]` transcript markup. Jumpinto's `explain` text is Jumpinto's own content and is not copied.
 - **Content built so far:** Cambridge 16–21 Academic, tests 1–4, 24 tests in total. Every answer key scores 40/40, and every transcript marks all 40 answer locations. Map images are saved to `output/images/`, which is untracked, like the reading images.
 - **Audio** comes from `oss.jumpinto.com`, which needs no login. It is never committed. Every machine that serves listening tests runs `6_fetch_audio.py` once.
+
+### Pipeline D — Jumpinto writing (`scripts/jumpinto_scraper/7_scrape_writing.py`)
+
+```bash
+export JUMPINTO_TOKEN=...   # never commit it
+python scripts/jumpinto_scraper/7_scrape_writing.py --book 21            # capture + build tests 1-4
+python scripts/jumpinto_scraper/7_scrape_writing.py --book 21 --offline  # rebuild from raw files only
+python scripts/upload_tests.py --module writing   # upload (server must be running); chart images are fetched per machine
+```
+
+- Academic only, Cambridge 16–21 (24 tests). Task 1 and Task 2 per test, each with `prompt` lines; Task 1 also a chart image (`output/images/`, untracked). Jumpinto's model answer (`sample`) is dropped before saving.
+- Output: `output/scraped_writing/<slug>.json` (tracked); raw responses in `output/raw_api/` (untracked).
+
+### Pipeline E — Jumpinto speaking (`scripts/jumpinto_scraper/8_scrape_speaking.py`)
+
+```bash
+export JUMPINTO_TOKEN=...   # never commit it
+python scripts/jumpinto_scraper/8_scrape_speaking.py --book 21            # capture + build tests 1-4
+python scripts/jumpinto_scraper/8_scrape_speaking.py --book 21 --offline  # rebuild from raw files only
+python scripts/upload_tests.py --module speaking   # upload (server must be running)
+python scripts/audit_test_data.py                  # check the built files and the DB
+```
+
+- Capture opens a **visible** browser (Cloudflare blocks headless) and saves `get-test-text` for Part 1, 2 and 3 of each test. It never records or submits anything.
+- Only question text is kept: Part 1 and 3 topics with questions, the Part 2 cue card, and Jumpinto's time advice (stop 45 / 135 / 90 s, 1 minute to prepare Part 2). The examiner audio links (Jumpinto's computer-generated voice) are dropped; there are no model answers in the response.
+- Output: `output/scraped_speaking/<slug>.json` (tracked, slug `cambridge-ielts-<book>-speaking-test-<n>`, no "academic": both tracks take the same test); raw responses in `output/raw_api/` (untracked).
+- Captured so far: Cambridge 21, tests 1–4. Books 16–20 are not captured yet.
 
 ---
 

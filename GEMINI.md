@@ -39,7 +39,10 @@ ScoreMate/
 │   ├── auth/auth.py                # /auth/login, /auth/register
 │   ├── writing/task1.py            # /api/writing/task1/check
 │   ├── writing/task2.py            # /api/writing/task2/check
-│   ├── speaking/speaking.py        # /api/speaking/evaluate|generate
+│   ├── writing/writing_api.py      # /api/writing/tests — Writing bank list for students (with their latest bands)
+│   ├── writing/writing_admin.py    # /admin/writing/* — CRUD + chart image upload
+│   ├── speaking/speaking.py        # /api/speaking/evaluate|generate|tests
+│   ├── speaking/speaking_admin.py  # /admin/speaking/* — CRUD for the Speaking bank
 │   ├── reading/
 │   │   ├── reading_admin.py        # /admin/reading/* — CRUD + image upload
 │   │   └── reading_api.py          # /api/reading/* — student-facing endpoints
@@ -51,7 +54,9 @@ ScoreMate/
 │   ├── __init__.py                 # db = SQLAlchemy()
 │   ├── user.py                     # User, EvaluationResult models
 │   ├── reading.py                  # ReadingTest, ReadingAttempt models
-│   └── listening.py                # ListeningTest, ListeningAttempt models
+│   ├── listening.py                # ListeningTest, ListeningAttempt models
+│   ├── writing.py                  # WritingTest (Task 1 + Task 2 of one Cambridge test)
+│   └── speaking.py                 # SpeakingTest (Parts 1, 2 and 3 of one Cambridge test)
 │
 ├── services/
 │   └── gemini_service.py           # Singleton GeminiService — all Gemini API calls
@@ -113,7 +118,8 @@ ScoreMate/
 │
 ├── scripts/
 │   ├── manage_roles.py             # CLI: promote users to admin/superadmin
-│   ├── upload_tests.py             # Uploads built tests (reading, listening, writing) to the admin API
+│   ├── upload_tests.py             # Uploads built tests (reading, listening, writing, speaking) to the admin API
+│   ├── audit_test_data.py          # Checks built tests and the DB for import errors (all four banks)
 │   └── engnovate_scraper/          # Automated Reading test ingestion pipeline
 │       ├── 0_list_tests.py         # Discovers test URLs → output/test_list.json
 │       ├── 1_scrape.py             # Playwright scraper → output/scraped/<slug>.json
@@ -185,16 +191,22 @@ python scripts/manage_roles.py
 | GET | `/dashboard` | Student dashboard (login required) |
 | GET | `/test/reading/<slug>` | Reading test page (login required) |
 | GET | `/test/listening/<slug>` | Listening test page (login required) |
-| GET | `/test/writing/task1/<academic\|general>`, `/test/writing/task2` | Writing test pages |
-| GET | `/test/speaking/part<1\|2\|3>` | Speaking test pages |
+| GET | `/test/writing/task1/<academic\|general>`, `/test/writing/task2` | Writing test pages (your own question) |
+| GET | `/test/writing/<slug>/task<1\|2>` | A Writing bank test: fixed question, Task 1 chart included |
+| GET | `/test/speaking/part<1\|2\|3>` | Speaking test pages (your own question) |
+| GET | `/test/speaking/<slug>/part<1\|2\|3>` | A Speaking bank test: fixed questions, one answer each |
 
 ### Writing + Speaking APIs
 | Method | Route | Description |
 |--------|-------|-------------|
 | POST | `/api/writing/task1/check` | Evaluate Writing Task 1 |
 | POST | `/api/writing/task2/check` | Evaluate Writing Task 2 |
-| POST | `/api/speaking/evaluate` | Evaluate speaking |
+| POST | `/api/speaking/evaluate` | Evaluate speaking. JSON, or multipart with the recorded `audio_file`(s), `audio_labels` (JSON list, one label per clip) and `test_slug` (a bank test). Audio only, max 8 clips, 20 MB each, 30 MB a request |
 | POST | `/api/speaking/generate` | Generate sample answer |
+| GET | `/api/writing/tests` | Published Writing bank tests (`?category=academic`), with the student's latest band per task (`mine`) |
+| GET | `/api/speaking/tests` | Published Speaking bank tests, with the student's latest band per part (`mine`) |
+
+Admin (super admin): `/admin/writing/*` and `/admin/speaking/*` — list, `save`, `PUT /<id>`, `/<id>/publish`, `DELETE /<id>`; Writing also `upload-image`. Used by `scripts/upload_tests.py`.
 
 ### Reading APIs (`/api/reading/`)
 | Method | Route | Description |
@@ -245,7 +257,13 @@ python scripts/manage_roles.py
 
 ### `models/user.py`
 - **`User`**: `id`, `email`, `username`, `password_hash`, `role` (student/admin/superadmin), `created_at`
-- **`EvaluationResult`**: stores writing/speaking eval results per user
+- **`EvaluationResult`**: stores writing/speaking eval results per user: `module` (`task1_academic`, `task1_general`, `task2`, `speaking_part1`–`3`), `band_score`, and `test_slug` (set when the result is a task or part of a bank test, else null). Written by `utils/results.py` (`record_result`); only a published bank test's slug is kept
+
+### `models/writing.py`
+- **`WritingTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `book`, `test_number`, `test_json` (`{"tasks": [Task 1, Task 2]}`: `prompt` lines, `minutes`, `min_words`, `image_url` for Task 1, `chart_type` / `essay_type`), `is_published`
+
+### `models/speaking.py`
+- **`SpeakingTest`**: `id` (UUID), `title`, `slug` (unique), `source_book`, `book`, `test_number`, `test_json` (`{"parts": [...]}`: Part 1 and 3 hold `topics` with `questions`, Part 2 holds a `cue_card` with `intro`, `points`, `closing`; each part has `stop` (recording limit, seconds), `prep`, `encourage`, `aim`), `is_published`. No category: the same test serves Academic and General Training
 
 ### `models/reading.py`
 - **`ReadingTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `total_questions` (default 40), `time_limit` (minutes, default 60), `test_json` (JSON), `is_published` (bool)
@@ -278,14 +296,23 @@ python scripts/manage_roles.py
 - `SITE_URL` in `.env` sets the public address used by canonical links, the sitemap and robots.txt.
 - The Tools hub (`/tools`) is a page of grouped cards: a new tool is a new `/tools/<name>` page plus a card.
 
+### Writing and Speaking test banks
+
+Both banks are scraped from Jumpinto (text only), uploaded with `scripts/upload_tests.py --module writing|speaking`, and listed on `/writing` (Academic) and `/speaking` with the same server-rendered, `<a>`-card lists as Reading and Listening (`utils/test_lists.py`, `test_lists.js`). The "your own question" pages stay alongside them. Jumpinto's own model answers, examiner comments and examiner audio are never copied. A scored task or part is saved with the test's slug, so the list shows status per test and the dashboard links back (`app.py`, `_bank_entry`).
+
+- **Writing bank** (`WritingTest`): Cambridge 16–21 Academic, tests 1–4. Task 1 and Task 2 are separate pages (`/test/writing/<slug>/task<n>`); the Task 1 chart image is fetched by each machine (untracked). A test is done when both tasks are scored.
+- **Speaking bank** (`SpeakingTest`): one page per part (`/test/speaking/<slug>/part<n>`), one answer per question with "Next question". The recording limit is the part's own stop time (45 s, 2 min 15 s, 1 min 30 s). Part 2 shows the cue card and a skippable 1-minute preparation countdown. Each question is read aloud with the browser's voice (no Jumpinto audio). A part is scored once from all its answers (topic = the questions, transcript = each answer under its question). A test is done when all three parts are scored. Captured so far: Cambridge 21 (4 tests); run `8_scrape_speaking.py --book N` for the rest.
+- **Audio** (bank and your own question): the mic button records audio (`MediaRecorder`, one recorder per answer, paused and resumed) on the same microphone as the live transcript. Both go to the AI, which judges pronunciation and fluency from the voice. Audio is kept in browser memory only (never in the draft, never stored by ScoreMate); the page says so. No audio recording: scored from the transcript. No live transcription (Firefox, Safari): scored from the audio. Server limits and labelling: `blueprints/speaking/speaking.py` (`_read_clips`) and `GeminiService.evaluate_ielts_speaking`.
+- **Tests:** `tests/test_writing_bank.py`, `tests/test_speaking_bank.py`, `tests/test_site_pages.py` (lists as links). `scripts/audit_test_data.py` checks the built files and the DB for all banks.
+
 **Every test runs on its own full-screen page** built on `templates/test_shell.html` (no site navbar):
 
 | Route | Template | Script | Login |
 |-------|----------|--------|-------|
 | `/test/reading/<slug>` | `tests/reading.html` | `reading_renderer.js` | required |
 | `/test/listening/<slug>` | `tests/listening.html` | `listening_audio.js`, `listening_test.js` | required |
-| `/test/writing/task1/<academic\|general>`, `/test/writing/task2` | `tests/writing.html` | `writing.js`, `writing_test.js` | guests allowed |
-| `/test/speaking/part<1\|2\|3>` | `tests/speaking.html` | `speaking_test.js` | guests allowed |
+| `/test/writing/task1/<academic\|general>`, `/test/writing/task2`, `/test/writing/<slug>/task<1\|2>` | `tests/writing.html` | `writing.js`, `writing_test.js` | guests allowed |
+| `/test/speaking/part<1\|2\|3>`, `/test/speaking/<slug>/part<1\|2\|3>` | `tests/speaking.html` | `speaking_test.js` | guests allowed |
 
 Routes live in `blueprints/pages/tests.py` (`WRITING_TASKS`, `SPEAKING_PARTS` hold the per-task settings).
 
