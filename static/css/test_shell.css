@@ -1178,7 +1178,8 @@ mark.wt-issue.is-focus { background: #FED7AA; }
 .sp-listen { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--ts-border); background: #FFFFFF; color: var(--ts-muted); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
 .sp-listen:hover { color: var(--skill, var(--ts-primary)); border-color: var(--skill, var(--ts-primary)); }
 .sp-listen[hidden] { display: none; }
-.sp-qs__item .sp-listen { margin: -4px -4px -4px 0; }
+.sp-qs__row { display: flex; align-items: center; gap: 10px; }
+.sp-qs__row .sp-qs__item { flex: 1; min-width: 0; }
 .sp-prep { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px 18px; border-radius: 12px; background: var(--ts-answered-fill); color: var(--ts-ink); font-size: 15px; }
 .sp-prep[hidden] { display: none; }
 .sp-prep__clock { font-family: var(--ts-num); font-size: 24px; font-variant-numeric: tabular-nums; }

@@ -59,8 +59,10 @@
             {% if loop.first or q.topic != bank.questions[loop.index0 - 1].topic %}
             <li class="sp-qs__topic" aria-hidden="true">{{ q.topic }}</li>
             {% endif %}
-            <li class="sp-qs__item{{ ' is-current' if loop.first }}" data-q="{{ loop.index0 }}">
-                <span class="sp-qs__n">{{ loop.index }}</span><span class="sp-qs__text">{{ q.text }}</span>
+            <li class="sp-qs__row">
+                <div class="sp-qs__item{{ ' is-current' if loop.first }}" data-q="{{ loop.index0 }}">
+                    <span class="sp-qs__n">{{ loop.index }}</span><span class="sp-qs__text">{{ q.text }}</span>
+                </div>
                 <button type="button" class="sp-listen" data-listen="{{ loop.index0 }}" aria-label="Listen to question {{ loop.index }}" title="Listen to the question"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
             </li>
             {% endfor %}
