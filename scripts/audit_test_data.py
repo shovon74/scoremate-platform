@@ -28,12 +28,16 @@ and Part 3 topics hold questions that end with "?"; Part 2 has a "Describe ..." 
 and an "and explain ..." closing; no HTML, spacing typos or audio links; known fields only
 (no model answer); no cue card or topic used by two tests.
 
+Metadata checks (META, the built files of all four modules and the DB tables): every stored
+question type is in utils/question_types.py.
+
 Usage (repo root):  python scripts/audit_test_data.py [path/to/scoremate.db]
 """
 import sqlite3, json, re, sys, collections
 from pathlib import Path
 sys.path.insert(0, '.')
 from blueprints.listening.scoring import normalize, answer_variants
+from utils.question_types import STORED, unknown_types
 db = sqlite3.connect(sys.argv[1] if len(sys.argv) > 1 else 'scoremate.db')
 FILL = {'note_completion','summary_completion','sentence_completion','table_completion','flow_chart_completion',
         'short_answer','diagram_labeling','form_completion'}
@@ -107,8 +111,8 @@ for table in ('reading_test', 'listening_test'):
 # ── Writing ──────────────────────────────────────────────────────────────
 W_RULES = {1: (20, 150), 2: (40, 250)}
 W_KEYS = {'task', 'minutes', 'min_words', 'title', 'prompt', 'image_url', 'source_url', 'chart_type', 'essay_type'}
-CHART_TYPES = {'line_graph', 'bar_chart', 'pie_chart', 'table', 'map', 'process', 'chart', 'mixed'}
-ESSAY_TYPES = {'opinion', 'discussion', 'advantages_disadvantages', 'positive_negative', 'problem_solution', 'two_part'}
+CHART_TYPES = set(STORED['writing_task1'])   # the one list: utils/question_types.py
+ESSAY_TYPES = set(STORED['writing_task2'])
 SENTENCE_STARTS = r'Others|Some|Many|However|In|It|This|These|They|Therefore|Nowadays|Do|Discuss|What|Why|How|To'
 
 
@@ -242,8 +246,31 @@ if db.execute("select 1 from sqlite_master where type='table' and name='speaking
     for slug, tj, book, tno in db.execute("select slug, test_json, book, test_number from speaking_test order by slug"):
         audit_speaking(slug, {**json.loads(tj), 'slug': slug, 'book': book, 'test_number': tno}, problems[('speaking-db', slug)], 'the DB slug')
 
+# ── Metadata: question types known to utils/question_types.py ─────────────
+META_FILES = {
+    'reading': 'scripts/engnovate_scraper/output/scraped',
+    'listening': 'scripts/jumpinto_scraper/output/scraped_listening',
+    'writing': 'scripts/jumpinto_scraper/output/scraped_writing',
+    'speaking': 'scripts/jumpinto_scraper/output/scraped_speaking',
+}
+
+
+def audit_meta(module, slug, d, P):
+    # Writing files keep tasks at the top level, like the DB's test_json
+    unknown = unknown_types(module, d)
+    if unknown: P.append(f'{module}: question types not in utils/question_types.py: {unknown}')
+
+
+for module, folder in META_FILES.items():
+    for f in sorted(Path(folder).glob('*.json')):
+        audit_meta(module, f.stem, json.loads(f.read_text(encoding='utf-8')), problems[('meta', f'{module} file {f.stem}')])
+for module in META_FILES:
+    if db.execute(f"select 1 from sqlite_master where type='table' and name='{module}_test'").fetchone():
+        for slug, tj in db.execute(f"select slug, test_json from {module}_test order by slug"):
+            audit_meta(module, slug, json.loads(tj), problems[('meta', f'{module} db {slug}')])
+
 bad = {k: v for k, v in problems.items() if v}
-for skill in ('reading', 'listening', 'writing', 'writing-db', 'speaking', 'speaking-db'):
+for skill in ('reading', 'listening', 'writing', 'writing-db', 'speaking', 'speaking-db', 'meta'):
     ks = [k for k in problems if k[0] == skill]
     if skill in ('writing-db', 'speaking-db') and not ks: continue
     print(f'\n===== {skill.upper()}: {len(ks)} tests, {sum(1 for k in ks if problems[k])} with problems')

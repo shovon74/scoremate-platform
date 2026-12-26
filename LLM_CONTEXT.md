@@ -488,6 +488,17 @@ request conflicts with one, point out the conflict first.
   mic, and have it say "AI", not a provider name.
 - Keep the "your own question" mode, including its upload button.
 
+### Filters by provider and question type (prepared, no filter UI yet)
+- One list of question types: `utils/question_types.py`. Stored type keys are
+  never renamed; `STORED` maps each module's key to one filter key (Reading
+  `mcq_choose_2` and Listening `mcq_multiple` are both `mcq_multiple`). Writing
+  uses its chart and essay types; Speaking has none.
+- One list of providers: `utils/providers.py`, a list in code (no other
+  providers are planned soon). A provider is the book series (Cambridge IELTS),
+  not the site a test was scraped from (Jumpinto, Engnovate).
+- Add a new type or provider to these lists before importing a test that uses
+  it; `scripts/audit_test_data.py` (META) reports anything unknown.
+
 ### Dashboard
 - Task 1, Task 2 and Speaking evaluations are saved as `EvaluationResult` rows,
   so the dashboard shows real data.
