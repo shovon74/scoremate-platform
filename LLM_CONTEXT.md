@@ -1,6 +1,6 @@
 # ScoreMate — LLM Context File
 
-> **Last updated: 2026-12-19**
+> **Last updated: 2026-12-26**
 > This file is the authoritative high-level summary for any LLM/agent working on this project.
 > For full architectural details, schemas, and gotchas → read `GEMINI.md`.
 >
@@ -409,6 +409,89 @@ Part-level fields:
 
 `ListeningAttempt` v2 columns: `mode` (`practice` or `mock`), `restart_count` (Mock section restarts caused by a page refresh), and `results_json` (per-question results).
 Columns missing from an existing SQLite DB are added at startup by `utils/db_migrate.py`.
+
+---
+
+## Product Decisions (agreed with the project owner)
+
+These are settled. Build within them and do not ask about them again. If a new
+request conflicts with one, point out the conflict first.
+
+### Working style
+- Work in small steps, one commit per step. Check each step in the browser and
+  show the owner before moving on. Ask before each push.
+- When deployment, hosting or a domain comes up, remind the owner, unprompted,
+  to set `SITE_URL` and go through the "Production deployment checklist (SEO)".
+
+### Design ("Clean Blue")
+- Mockups: `scoremate-design/`. The test shell spec is
+  `scoremate-design/scoremate-clean-blue/scoremate-design/TEST_SHELL.md`.
+- New CSS classes use the `sm-` prefix, to avoid clashing with older `.card` and
+  `.btn` rules. Keep element IDs that scripts use.
+- Test panes are flat and simple: no cards, no grey right pane, and Inter
+  (sans-serif) for passages. This overrides the pills and cards in `TEST_SHELL.md`.
+- T/F/NG and Y/N/NG are a vertical list of small radio circles with UPPERCASE
+  labels. Other radio questions use the same plain list ("A. text").
+- Use ScoreMate brand colours everywhere. Jumpinto is a reference for the layout
+  only; do not copy its note mode or guided mode.
+
+### Public pages
+- `/reading` and `/writing` always open Academic. Only the home page and navbar
+  links follow the saved track (localStorage `sm-track`).
+- Listening and Speaking have no Academic/General split: both tracks take the
+  same tests.
+- `/tools` is a hub of grouped cards, with room for more tools.
+- Test lists are rendered on the server with `<a>` cards; JS only adds status.
+- Every new public page (a blog is planned) follows the SEO checklist below.
+
+### Test shell
+- When the timer reaches zero: Reading and Listening Mock submit automatically.
+  Listening Practice runs into overtime. Writing and Speaking lock the input and
+  show "Time's up" with a "Get my band score" button; AI scoring never starts on
+  its own.
+- Exit keeps the draft and the test list shows "Resume". Listening Mock is the
+  exception: it discards the draft after a clear confirmation.
+- Writing and Speaking results stay inside the shell: prompt and answer on the
+  left, band and feedback on the right, "Try again" and "Back to tests" below.
+- Reading keeps a small "Skim mode" toggle in the bottom bar.
+
+### Listening
+- Two modes, Practice and Mock. Mock follows computer-delivered IELTS: audio
+  plays once, no pause or seek, and a 2-minute review at the end.
+- A refresh in Mock restarts the current part, keeps the answers and is counted
+  in `restart_count`. Students may go back and change answers, but audio is
+  never replayed.
+- "Choose TWO" is worth 2 marks, scored per letter.
+- Drafts are kept in localStorage only, with no server-side drafts.
+- Left out of this version: note mode, highlights, vocabulary starring, guided
+  mode, and opening a past attempt's review from the dashboard.
+- Audio files are never committed.
+
+### Writing
+- One task per page: Task 1 is 20 minutes, Task 2 is 40 minutes. A combined
+  60-minute test is a later idea (`TODO.md`).
+- Bank: Jumpinto only, Cambridge 16–21, Academic only for now. Chart images stay
+  untracked.
+- Never copy Jumpinto's model answers, examiner comments or `explain` text.
+- Keep the "your own question" mode alongside the bank.
+
+### Speaking
+- Bank: Jumpinto question text only, Cambridge 16–21. No Jumpinto examiner audio;
+  the browser reads questions aloud (`speechSynthesis`).
+- One question at a time, one recording per question. Stop times per bank answer:
+  Part 1 45 s, Part 2 135 s, Part 3 90 s. Part 2 has a skippable 1-minute
+  preparation countdown.
+- One band per part, scored from all its answers together. A test is done when
+  all three parts are scored.
+- The recording and the live transcript both go to the AI. If one is missing,
+  score from the other.
+- Recordings stay in memory and are never stored. Keep the privacy line near the
+  mic, and have it say "AI", not a provider name.
+- Keep the "your own question" mode, including its upload button.
+
+### Dashboard
+- Task 1, Task 2 and Speaking evaluations are saved as `EvaluationResult` rows,
+  so the dashboard shows real data.
 
 ---
 
