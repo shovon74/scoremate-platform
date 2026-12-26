@@ -1,4 +1,5 @@
 from models import db
+from utils import test_meta
 from uuid import uuid4
 from datetime import datetime
 
@@ -31,6 +32,10 @@ class WritingTest(db.Model):
     is_published = db.Column(db.Boolean, default=False)
     created_at   = db.Column(db.DateTime, default=datetime.utcnow)
 
+    # Filter metadata, filled in on every save (utils/test_meta.py)
+    provider       = db.Column(db.String(40))   # "cambridge" (utils/providers.py)
+    question_types = db.Column(db.JSON)         # filter keys, utils/question_types.py
+
     def task(self, number):
         """The task dict for Task 1 or Task 2, or None."""
         for t in (self.test_json or {}).get('tasks', []):
@@ -51,6 +56,8 @@ class WritingTest(db.Model):
             'source_book':  self.source_book,
             'book':         self.book,
             'test_number':  self.test_number,
+            'provider':     self.provider,
+            'question_types': self.question_types or [],
             'is_published': self.is_published,
             'task1':        brief(1),
             'task2':        brief(2),
@@ -58,3 +65,6 @@ class WritingTest(db.Model):
 
     def __repr__(self):
         return f'<WritingTest {self.slug}>'
+
+
+test_meta.attach(WritingTest, 'writing')

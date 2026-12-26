@@ -17,6 +17,27 @@ REQUIRED_COLUMNS = {
     'evaluation_results': [
         ('test_slug',     'VARCHAR(200)'),
     ],
+    # Filter metadata (utils/test_meta.py), filled in by refresh_all() at startup
+    'reading_test': [
+        ('provider',       'VARCHAR(40)'),
+        ('book',           'INTEGER'),
+        ('test_number',    'INTEGER'),
+        ('question_types', 'JSON'),
+    ],
+    'listening_test': [
+        ('provider',       'VARCHAR(40)'),
+        ('book',           'INTEGER'),
+        ('test_number',    'INTEGER'),
+        ('question_types', 'JSON'),
+    ],
+    'writing_test': [
+        ('provider',       'VARCHAR(40)'),
+        ('question_types', 'JSON'),
+    ],
+    'speaking_test': [
+        ('provider',       'VARCHAR(40)'),
+        ('question_types', 'JSON'),
+    ],
 }
 
 

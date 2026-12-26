@@ -1,4 +1,5 @@
 from models import db
+from utils import test_meta
 from uuid import uuid4
 from datetime import datetime
 
@@ -16,6 +17,12 @@ class ReadingTest(db.Model):
     test_json = db.Column(db.JSON, nullable=False)  # Full JSON blob
     is_published = db.Column(db.Boolean, default=False)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
+
+    # Filter metadata, filled in on every save (utils/test_meta.py)
+    provider       = db.Column(db.String(40))   # "cambridge" (utils/providers.py)
+    book           = db.Column(db.Integer)      # 21
+    test_number    = db.Column(db.Integer)      # 1-4
+    question_types = db.Column(db.JSON)         # filter keys, utils/question_types.py
 
     # Relationship
     attempts = db.relationship('ReadingAttempt', backref='test', lazy=True, cascade='all, delete-orphan')
@@ -41,3 +48,6 @@ class ReadingAttempt(db.Model):
 
     def __repr__(self):
         return f'<ReadingAttempt {self.id} score={self.score}>'
+
+
+test_meta.attach(ReadingTest, 'reading')

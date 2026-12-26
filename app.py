@@ -95,6 +95,8 @@ def create_app():
         from utils.db_migrate import ensure_columns, fix_listening_titles
         ensure_columns(db)
         fix_listening_titles(db)
+        from utils.test_meta import refresh_all
+        refresh_all(db)  # provider, book, test number and question types on every test
 
     # Register Blueprints
     app.register_blueprint(writing_task2_bp, url_prefix='/api/writing/task2')

@@ -1,4 +1,5 @@
 from models import db
+from utils import test_meta
 from uuid import uuid4
 from datetime import datetime
 
@@ -37,6 +38,10 @@ class SpeakingTest(db.Model):
     is_published = db.Column(db.Boolean, default=False)
     created_at   = db.Column(db.DateTime, default=datetime.utcnow)
 
+    # Filter metadata, filled in on every save (utils/test_meta.py)
+    provider       = db.Column(db.String(40))   # "cambridge" (utils/providers.py)
+    question_types = db.Column(db.JSON)         # filter keys, utils/question_types.py
+
     def part(self, number):
         """The part dict for Part 1, 2 or 3, or None."""
         for p in (self.test_json or {}).get('parts', []):
@@ -56,6 +61,8 @@ class SpeakingTest(db.Model):
             'source_book':  self.source_book,
             'book':         self.book,
             'test_number':  self.test_number,
+            'provider':     self.provider,
+            'question_types': self.question_types or [],
             'is_published': self.is_published,
             'part1':        topic(1),
             'part2':        topic(2),
@@ -64,3 +71,6 @@ class SpeakingTest(db.Model):
 
     def __repr__(self):
         return f'<SpeakingTest {self.slug}>'
+
+
+test_meta.attach(SpeakingTest, 'speaking')

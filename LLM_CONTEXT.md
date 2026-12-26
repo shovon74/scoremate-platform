@@ -112,7 +112,9 @@ ScoreMate/
 │   └── gemini_service.py           # Singleton GeminiService
 │
 ├── utils/
-│   └── decorators.py               # @role_required decorator
+│   ├── decorators.py               # @role_required decorator
+│   ├── question_types.py, providers.py   # the lists used for filters
+│   └── test_meta.py                # provider/book/test_number/question_types on every test save
 │
 ├── static/css/                     # One CSS file per feature area
 ├── static/js/                      # home.js, test_lists.js, calculators.js, generators.js (public pages), test_shell.js + per-skill test scripts, builders
@@ -498,6 +500,14 @@ request conflicts with one, point out the conflict first.
   not the site a test was scraped from (Jumpinto, Engnovate).
 - Add a new type or provider to these lists before importing a test that uses
   it; `scripts/audit_test_data.py` (META) reports anything unknown.
+- Every test row has `provider`, `book`, `test_number` and `question_types`,
+  set on every save by `utils/test_meta.py` and refreshed at startup. Every
+  scraper writes `provider`, `book` and `test_number` into its built files
+  (plus `category`, or `track` for Writing); the audit rejects files without
+  them.
+- Slugs and URLs stay as they are. Filters will be query parameters on the
+  existing list pages (`/reading?provider=cambridge&type=tfng`); filtered
+  pages get a canonical link to the unfiltered page and stay out of the sitemap.
 
 ### Dashboard
 - Task 1, Task 2 and Speaking evaluations are saved as `EvaluationResult` rows,

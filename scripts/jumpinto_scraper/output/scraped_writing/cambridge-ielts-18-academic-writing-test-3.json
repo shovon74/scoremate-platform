@@ -3,9 +3,10 @@
   "slug": "cambridge-ielts-18-academic-writing-test-3",
   "source": "jumpinto",
   "series": "Cambridge IELTS 18",
-  "track": "academic",
+  "provider": "cambridge",
   "book": 18,
   "test_number": 3,
+  "track": "academic",
   "tasks": [
     {
       "task": 1,

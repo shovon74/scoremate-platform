@@ -290,6 +290,8 @@ def upload_test(client: ScoreMateClient, json_path: Path) -> dict:
             "slug": slug,
             "category": test_data.get("category", "academic"),
             "source_book": test_data.get("source_book", ""),
+            "book": test_data.get("book"),
+            "test_number": test_data.get("test_number"),
             "total_questions": test_data.get("total_questions", 40),
             "time_limit": test_data.get("time_limit", 30 if MODULE == "listening" else 60),
             "has_transcript": bool(test_data.get("has_transcript", False)),

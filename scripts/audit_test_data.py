@@ -29,7 +29,10 @@ and an "and explain ..." closing; no HTML, spacing typos or audio links; known f
 (no model answer); no cue card or topic used by two tests.
 
 Metadata checks (META, the built files of all four modules and the DB tables): every stored
-question type is in utils/question_types.py.
+question type is in utils/question_types.py; every test has a provider listed in
+utils/providers.py that matches its book name, and a book and test number that match its slug;
+Reading and Listening files have a category (Writing: track); in the DB, the filter columns
+are filled in and match the test (they are refreshed at app startup).
 
 Usage (repo root):  python scripts/audit_test_data.py [path/to/scoremate.db]
 """
@@ -37,7 +40,8 @@ import sqlite3, json, re, sys, collections
 from pathlib import Path
 sys.path.insert(0, '.')
 from blueprints.listening.scoring import normalize, answer_variants
-from utils.question_types import STORED, unknown_types
+from utils.question_types import STORED, question_types, unknown_types
+from utils.providers import PROVIDERS, book_and_test, provider_for
 db = sqlite3.connect(sys.argv[1] if len(sys.argv) > 1 else 'scoremate.db')
 FILL = {'note_completion','summary_completion','sentence_completion','table_completion','flow_chart_completion',
         'short_answer','diagram_labeling','form_completion'}
@@ -255,19 +259,41 @@ META_FILES = {
 }
 
 
-def audit_meta(module, slug, d, P):
-    # Writing files keep tasks at the top level, like the DB's test_json
+def audit_meta(module, slug, d, P, row=None):
+    # d: a built file, or the DB's test_json (both keep parts/tasks at the top level)
     unknown = unknown_types(module, d)
-    if unknown: P.append(f'{module}: question types not in utils/question_types.py: {unknown}')
+    if unknown: P.append(f'question types not in utils/question_types.py: {unknown}')
+    meta = row if row is not None else d
+    book_name = meta.get('source_book') or meta.get('series')
+    provider = meta.get('provider')
+    if provider not in PROVIDERS: P.append(f'provider {provider!r} not in utils/providers.py')
+    elif provider != provider_for(book_name): P.append(f'provider {provider!r} does not match {book_name!r}')
+    if (meta.get('book'), meta.get('test_number')) != book_and_test(slug):
+        P.append(f'book {meta.get("book")!r} / test {meta.get("test_number")!r} do not match the slug')
+    if row is None and module in ('reading', 'listening') and meta.get('category') not in ('academic', 'general'):
+        P.append(f'category {meta.get("category")!r}')
+    if row is None and module == 'writing' and meta.get('track') not in ('academic', 'general'):
+        P.append(f'track {meta.get("track")!r}')
+    if row is not None:
+        stored = json.loads(row['question_types']) if row.get('question_types') else None
+        if stored != question_types(module, d):
+            P.append(f'question_types {stored!r} out of date: restart the app to refresh them')
 
 
 for module, folder in META_FILES.items():
     for f in sorted(Path(folder).glob('*.json')):
         audit_meta(module, f.stem, json.loads(f.read_text(encoding='utf-8')), problems[('meta', f'{module} file {f.stem}')])
+db.row_factory = sqlite3.Row
 for module in META_FILES:
-    if db.execute(f"select 1 from sqlite_master where type='table' and name='{module}_test'").fetchone():
-        for slug, tj in db.execute(f"select slug, test_json from {module}_test order by slug"):
-            audit_meta(module, slug, json.loads(tj), problems[('meta', f'{module} db {slug}')])
+    table = f'{module}_test'
+    if not db.execute(f"select 1 from sqlite_master where type='table' and name='{table}'").fetchone():
+        continue
+    if 'question_types' not in {c[1] for c in db.execute(f'pragma table_info({table})')}:
+        problems[('meta', f'{module} db')].append('no filter columns yet: start the app once to add them')
+        continue
+    for r in db.execute(f'select * from {table} order by slug'):
+        row = dict(r)
+        audit_meta(module, row['slug'], json.loads(row['test_json']), problems[('meta', f'{module} db {row["slug"]}')], row)
 
 bad = {k: v for k, v in problems.items() if v}
 for skill in ('reading', 'listening', 'writing', 'writing-db', 'speaking', 'speaking-db', 'meta'):

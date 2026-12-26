@@ -9,6 +9,14 @@ from utils.decorators import role_required
 
 reading_admin_bp = Blueprint('reading_admin', __name__)
 
+
+def _int_or_none(v):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
+
+
 ALLOWED_IMAGE_EXTENSIONS = {'png', 'jpg', 'jpeg', 'gif', 'webp', 'svg'}
 
 
@@ -102,6 +110,8 @@ def save_test():
         source_book=data.get('source_book'),
         total_questions=data.get('total_questions', 0),
         time_limit=data.get('time_limit', 60),
+        book=_int_or_none(data.get('book')),            # else read from the slug
+        test_number=_int_or_none(data.get('test_number')),
         test_json=test_json,
         is_published=bool(data.get('is_published', False)),
     )
@@ -138,6 +148,9 @@ def update_test(test_id):
 
     if 'title'           in data: test.title           = data['title'].strip()
     if 'category'        in data: test.category        = data['category']
+    if 'source_book'     in data: test.source_book     = data['source_book']
+    if 'book'            in data: test.book            = _int_or_none(data['book'])
+    if 'test_number'     in data: test.test_number     = _int_or_none(data['test_number'])
     if 'time_limit'      in data: test.time_limit       = int(data['time_limit'])
     if 'is_published'    in data: test.is_published     = bool(data['is_published'])
     if 'total_questions' in data: test.total_questions  = int(data['total_questions'])

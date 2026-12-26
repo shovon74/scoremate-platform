@@ -3,6 +3,9 @@
   "slug": "cambridge-ielts-17-academic-reading-test-1",
   "category": "academic",
   "source_book": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "book": 17,
+  "test_number": 1,
   "total_questions": 40,
   "time_limit": 60,
   "parts": [

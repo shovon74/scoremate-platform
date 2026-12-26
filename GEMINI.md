@@ -62,7 +62,11 @@ ScoreMate/
 │   └── gemini_service.py           # Singleton GeminiService — all Gemini API calls
 │
 ├── utils/
-│   └── decorators.py               # @role_required decorator
+│   ├── decorators.py               # @role_required decorator
+│   ├── question_types.py           # The one list of question types (filter keys, names, stored-key map)
+│   ├── providers.py                # The one list of providers (book series): Cambridge IELTS
+│   ├── test_meta.py                # Fills provider, book, test_number, question_types on every test save
+│   └── db_migrate.py               # Adds missing columns at startup
 │
 ├── static/
 │   ├── css/
@@ -265,12 +269,15 @@ Admin (super admin): `/admin/writing/*` and `/admin/speaking/*` — list, `save`
 ### `models/speaking.py`
 - **`SpeakingTest`**: `id` (UUID), `title`, `slug` (unique), `source_book`, `book`, `test_number`, `test_json` (`{"parts": [...]}`: Part 1 and 3 hold `topics` with `questions`, Part 2 holds a `cue_card` with `intro`, `points`, `closing`; each part has `stop` (recording limit, seconds), `prep`, `encourage`, `aim`), `is_published`. No category: the same test serves Academic and General Training
 
+### Filter columns (all four test models)
+Every test row has `provider` (key from `utils/providers.py`, worked out from `source_book`), `book`, `test_number` (kept when the upload gives them, otherwise read from the slug) and `question_types` (sorted filter keys from `utils/question_types.py`, worked out from `test_json`; Speaking: `[]`). `utils/test_meta.py` sets them in SQLAlchemy `before_insert` / `before_update` events, so every save path (admin API, builders, uploads) keeps them right, and `refresh_all()` at startup fills in older rows and applies changes to the lists. Stored type keys are never renamed: the lists map them (Reading `mcq_choose_2` and Listening `mcq_multiple` both filter as `mcq_multiple`; Listening `matching_information` is `matching`). Every built test file carries `provider`, `book` and `test_number` too, and `scripts/audit_test_data.py` (META) checks files and DB. No filter UI yet.
+
 ### `models/reading.py`
-- **`ReadingTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `total_questions` (default 40), `time_limit` (minutes, default 60), `test_json` (JSON), `is_published` (bool)
+- **`ReadingTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `total_questions` (default 40), `time_limit` (minutes, default 60), `test_json` (JSON), `is_published` (bool), plus the filter columns above
 - **`ReadingAttempt`**: `id` (UUID), `user_id` (FK→users), `test_id` (FK→reading_test), `answers_json` ({q_number: answer}), `score` (int), `band_score` (float), `time_taken` (seconds), `completed_at`
 
 ### `models/listening.py`
-- **`ListeningTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `total_questions` (default 40), `time_limit` (minutes, default 30), `has_transcript` (bool — enables "Locate Answer" feature), `test_json` (JSON), `is_published` (bool), `created_at`
+- **`ListeningTest`**: `id` (UUID), `title`, `slug` (unique), `category` (academic|general), `source_book`, `total_questions` (default 40), `time_limit` (minutes, default 30), `has_transcript` (bool — enables "Locate Answer" feature), `test_json` (JSON), `is_published` (bool), `created_at`, plus the filter columns above
 - **`ListeningAttempt`**: `id` (UUID), `user_id` (FK→users), `test_id` (FK→listening_test), `answers_json` ({q_number: answer}), `score` (int), `band_score` (float), `time_taken` (seconds), `completed_at`
 
 ---

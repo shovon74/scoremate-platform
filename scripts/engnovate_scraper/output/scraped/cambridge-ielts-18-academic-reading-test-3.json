@@ -3,6 +3,9 @@
   "slug": "cambridge-ielts-18-academic-reading-test-3",
   "category": "academic",
   "source_book": "Cambridge IELTS 18",
+  "provider": "cambridge",
+  "book": 18,
+  "test_number": 3,
   "total_questions": 40,
   "time_limit": 60,
   "parts": [

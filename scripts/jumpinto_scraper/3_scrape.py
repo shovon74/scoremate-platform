@@ -1230,6 +1230,9 @@ def write_test(test_num: int, parts: list) -> dict:
         "slug":            slug,
         "category":        "academic",
         "source_book":     f"Cambridge IELTS {BOOK}",
+        "provider":        "cambridge",   # utils/providers.py
+        "book":            int(BOOK),
+        "test_number":     int(test_num),
         "total_questions": 40,
         "time_limit":      60,
         "parts":           parts,

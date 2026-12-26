@@ -3,9 +3,10 @@
   "slug": "cambridge-ielts-20-academic-writing-test-2",
   "source": "jumpinto",
   "series": "Cambridge IELTS 20",
-  "track": "academic",
+  "provider": "cambridge",
   "book": 20,
   "test_number": 2,
+  "track": "academic",
   "tasks": [
     {
       "task": 1,

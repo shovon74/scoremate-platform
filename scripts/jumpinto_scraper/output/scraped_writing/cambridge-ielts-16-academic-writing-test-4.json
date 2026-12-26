@@ -3,9 +3,10 @@
   "slug": "cambridge-ielts-16-academic-writing-test-4",
   "source": "jumpinto",
   "series": "Cambridge IELTS 16",
-  "track": "academic",
+  "provider": "cambridge",
   "book": 16,
   "test_number": 4,
+  "track": "academic",
   "tasks": [
     {
       "task": 1,

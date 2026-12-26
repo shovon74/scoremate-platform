@@ -237,6 +237,7 @@ def build_test(book, test):
         "slug": slug,
         "source": "jumpinto",
         "series": f"Cambridge IELTS {book}",
+        "provider": "cambridge",   # utils/providers.py
         "track": "academic",
         "book": int(book),
         "test_number": test,

@@ -3,6 +3,9 @@
   "slug": "cambridge-ielts-21-academic-reading-test-3",
   "category": "academic",
   "source_book": "Cambridge IELTS 21",
+  "provider": "cambridge",
+  "book": 21,
+  "test_number": 3,
   "total_questions": 40,
   "time_limit": 60,
   "parts": [

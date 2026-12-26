@@ -518,6 +518,9 @@ def build_test(book, test):
         "slug":            slug,
         "category":        "academic",
         "source_book":     f"Cambridge IELTS {book}",
+        "provider":        "cambridge",   # utils/providers.py
+        "book":            int(book),
+        "test_number":     int(test),
         "total_questions": 40,
         "time_limit":      30,
         "has_transcript":  True,

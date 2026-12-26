@@ -1176,6 +1176,9 @@ async def scrape_test(page, test_info: dict) -> "Optional[dict]":
         "slug"            : slug,
         "category"        : "academic",
         "source_book"     : f"Cambridge IELTS {book}",
+        "provider"        : "cambridge",   # utils/providers.py
+        "book"            : int(book),
+        "test_number"     : int(tnum),
         "total_questions" : 40,
         "time_limit"      : 60,
         "parts"           : parts,
