@@ -10,3 +10,15 @@
   - No exam flow: no question sets, no Part 2 one-minute preparation timer, no multi-question Part 1/Part 3 sessions.
   - Test shell (T-Speaking mockup): add the Prepare → Speak → Feedback steps in the bottom bar. Until then the bottom bar shows part status only.
   - The fake "Accuracy" gauge and random per-word confidence scores were removed in the Clean Blue redesign (step 5); any replacement must use real measurements.
+- [ ] Inline essay annotation in Writing results: highlight sentences of the submitted text with colour-coded notes (red grammar, amber word choice, green strong phrases), so feedback is actionable.
+- [ ] Personalised study plan from the target band captured at signup (e.g. "targeting 7.0: a 6-week plan, Week 1 Writing Task 2 x 3, Speaking Part 1 x 2").
+- [ ] Check the "Tips" nav link: build the Tips page or hide the link until it exists.
+- [ ] Check that the Writing and Speaking results show the four criterion scores, 2-3 improvement suggestions and a comparison with the target band (from the old Notion ToDo, P2). Add what is missing.
+
+## Ideas (not planned)
+
+- [ ] Writing improvement suggestions.
+- [ ] Weakness tracking across attempts.
+- [ ] Saved mistakes list.
+- [ ] Prompt-based re-evaluation of a writing answer.
+- [ ] Speaking tutor (reference: ieltsnext.com).
