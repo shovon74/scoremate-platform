@@ -134,7 +134,7 @@ ScoreMate/
 │       ├── 1_explore_api.py
 │       ├── 2_capture_answers.py
 │       ├── 3_scrape.py
-│       ├── 4_build_tests.py        # Main offline assembler (official answer keys embedded)
+│       ├── 4_build_tests.py        # Obsolete, do not run (wrong answer keys)
 │       ├── 5_scrape_listening.py, 6_fetch_audio.py   # Listening tests and audio
 │       ├── 7_scrape_writing.py     # Writing bank (Task 1 + Task 2, chart images)
 │       ├── 8_scrape_speaking.py    # Speaking bank (Parts 1-3, text only)
@@ -229,14 +229,13 @@ python scripts/upload_tests.py --slug cambridge-ielts-20-academic-reading-test-4
 
 ### Pipeline B — Jumpinto Scraper (`scripts/jumpinto_scraper/`)
 
-Used for Cambridge IELTS 19 Academic. Site: `jumpinto.com`.
+Used for Cambridge IELTS 16–21 Academic Reading. Site: `jumpinto.com`.
 
-**Key design decision:** Official Cambridge answer keys are embedded directly in `4_build_tests.py` (dict `OFFICIAL_ANSWERS`). We do NOT extract answers from the site UI — unreliable and complex. All passage/question data comes from the captured API responses in `output/api_responses/` (committed to repo).
+**Do not run `4_build_tests.py`.** Its hand-typed `OFFICIAL_ANSWERS` table is wrong and it overwrites the correct Cambridge 19 files (see "Failed Attempts and Lessons"). `3_scrape.py` captures the questions, passages and answer keys for all Reading books.
 
 ```bash
-# All API data already captured — just run the builder:
-python scripts/jumpinto_scraper/4_build_tests.py           # builds all 4 tests
-python scripts/jumpinto_scraper/4_build_tests.py --test 2  # single test
+python scripts/jumpinto_scraper/3_scrape.py --book 21 --test 1    # capture one test (submits an attempt on the Jumpinto account)
+python scripts/jumpinto_scraper/3_scrape.py --book 21 --offline   # rebuild from output/raw_api/ (untracked: only on the machine that captured it)
 
 # Then copy and upload:
 cp scripts/jumpinto_scraper/output/scraped/*.json scripts/engnovate_scraper/output/scraped/
@@ -492,6 +491,99 @@ request conflicts with one, point out the conflict first.
 ### Dashboard
 - Task 1, Task 2 and Speaking evaluations are saved as `EvaluationResult` rows,
   so the dashboard shows real data.
+
+---
+
+## Failed Attempts and Lessons (do not repeat)
+
+Collected from earlier work sessions. Each entry says what went wrong, why, and
+what works instead.
+
+### Scraping Jumpinto
+- **Hand-typed answer key (Cambridge 19 Reading).** The `OFFICIAL_ANSWERS` table
+  in `4_build_tests.py` is wrong for most questions. **Do not run that script:**
+  it overwrites the correct Cambridge 19 files. The current keys were captured
+  with `3_scrape.py`. Quick check for any key: every fill-in answer must appear
+  in its passage or transcript.
+- **Reading answers from the page text.** Regex on the page after submit found
+  only 20 of 40 answers. Longer sleeps and extra listeners did not help, because
+  the response arrived after the wait ended. What works: wrap the confirm click
+  in `page.expect_response()` and read `correct_answer` from the
+  `submit-answer-by-task` response.
+- **Building the passage after submit.** Jumpinto preloads the next part, so
+  passages were rotated or repeated between parts. Take the passage before
+  submit and accept only responses whose `task_part` matches.
+- **`el.className.includes()` on every element** crashes on SVG icons, where
+  `className` is not a string.
+- **Flattening notes and tables.** Nested sections lost headings and whole answer
+  boxes, and one table showed raw `{'items': ...}` text. Number every `<input>`
+  in order, keep the section structure, and run `scripts/audit_test_data.py`
+  after every import.
+- **Trusting Jumpinto's answer-location tags.** They often mark the reply, not the
+  line with the answer. The listening build also checks 1–2 lines around the tag.
+- **Headless browsers and plain HTTP requests** are blocked by Cloudflare. Use a
+  visible browser. Pages sometimes load without data, so retry the part.
+- **Side effect:** reading capture submits a real attempt on the Jumpinto account
+  for each part. Listening, Writing and Speaking capture submit nothing. Use
+  `--offline` to rebuild from saved responses.
+
+### Uploading tests
+- **Calling `/publish` after an upload** unpublished tests that were already live,
+  because it is a toggle. Send `is_published: true` in the save request.
+- **Fixing the JSON file only** changes nothing for students. The site reads the
+  database, so upload the test again. Every other database needs it too.
+- **Diagram images were dropped without an error** because the uploader read the
+  wrong field of the upload reply. Check that the image loads after an upload.
+
+### Scoring
+- **Separate Reading and Listening answer checks.** Reading compared whole strings,
+  so answers stored as "colour | color" could never be right. Both now use the
+  Listening checker.
+- **A Reading band table typed separately** gave bands up to one too high (29/40
+  gave 7.5 instead of 6.5). A test now compares it with the calculator's tables.
+  Fixing a table does not fix saved bands: run `scripts/recalc_reading_bands.py`.
+- **Invented measurements.** The old Speaking "Accuracy" gauge and per-word
+  percentages were random numbers. Never show a figure that nothing measured.
+- **Scoring pronunciation from a transcript** was a guess: the AI never heard the
+  student. Send the recording as well.
+- **Returning AI errors as text** showed raw API errors to students and even passed
+  failures off as feedback. Log the real error with a reference id and show a
+  plain message.
+
+### Student pages
+- **Hash routing** ran the router two or three times per click, so every Listening
+  test appeared twice. Real paths replaced it. Do not bring it back.
+- **Global element styles** (`header { margin-bottom; animation }`) leaked into the
+  test header and left a gap. Scope styles to a class.
+- **Sending `transcript` to the student page** revealed the answers, and so did
+  answer tags left in the transcript segments. Strip both before submit.
+- **A builder that saves only the fields it knows** deleted `numbers`,
+  `transcript_segments` and `audio_duration`. Merge edits into the loaded data.
+- **"The change does not show"** was a cached script. Static links now carry
+  `?v=<mtime>`, so always use `url_for('static', ...)`.
+- **Blocking `/dashboard` and `/auth` in `robots.txt`** was planned and dropped: a
+  search engine must be able to fetch a page to see its `noindex`.
+
+### Local setup (Windows)
+- **Python 3.14:** installing the requirements failed, with no prebuilt
+  `pydantic_core` or `jiter` packages at the time. Python 3.11 works.
+- **Scripts that print ✓ or emoji** crash in a cp1252 console. Set
+  `PYTHONIOENCODING=utf-8`.
+- **Fixed ports for test servers** are sometimes blocked by Windows. Let the system
+  pick a free port.
+- The app runs on port **5000** and sign-up is at **`/auth/signup`**. Older notes
+  that say 5001 or `/auth/register` are wrong.
+- **A new database has no admin.** Sign up as the uploader's test account and
+  promote it with `scripts/manage_roles.py` before uploading.
+- **Test on a copy of `scoremate.db`** with a scratch server, not on the real one.
+
+### Known and not fixed
+- Cambridge 19 Listening Test 4, Q3–4: two form rows are joined
+  ("numberto collect").
+- The Speaking prompt has no band descriptors and its example scores (7.0–8.0) may
+  pull results toward 7. See `TODO.md`.
+- Never tested: a full 30-minute Listening Mock in real time, and the fallback for
+  stalled audio in a browser.
 
 ---
 
