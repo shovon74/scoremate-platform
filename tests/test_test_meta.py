@@ -77,14 +77,19 @@ def test_a_saved_test_gets_its_filter_columns(app):  # noqa: F811
         assert (t.provider, t.book, t.test_number) == ('cambridge', 21, 1)
         assert t.question_types == question_types('reading', {'parts': d['parts']})
 
-        # Editing the questions or the book name updates them; a given book number is kept
+        # Editing the questions updates the types; a listed provider and a given book number are kept
         t.test_json = {'parts': [{'question_groups': [{'type': 'ynng'}]}]}
         t.source_book = 'Some Other Series 3'
         t.book = 99
         db.session.commit()
         assert t.question_types == ['ynng']
-        assert t.provider is None
+        assert t.provider == 'cambridge'
         assert t.book == 99
+
+        # A provider that is not in the list is replaced by the one the book name gives
+        t.provider = 'nobody'
+        db.session.commit()
+        assert t.provider is None
 
 
 def test_startup_refresh_fills_in_old_rows(app):  # noqa: F811
@@ -104,6 +109,23 @@ def test_startup_refresh_fills_in_old_rows(app):  # noqa: F811
         t = SpeakingTest.query.one()
         assert (t.provider, t.book, t.test_number, t.question_types) == ('cambridge', 18, 2, [])
         assert refresh_all(db) == 0
+
+
+def test_a_chosen_provider_wins_over_the_book_name(app):  # noqa: F811
+    from models import db
+    from models.writing import WritingTest
+    with app.app_context():
+        t = WritingTest(title='Own test', slug='my-own-writing', source_book='Cambridge IELTS 21',
+                        provider='scoremate', test_json={'tasks': []})
+        db.session.add(t)
+        db.session.commit()
+        assert t.provider == 'scoremate'
+        # It survives later edits and the startup refresh
+        from utils.test_meta import refresh_all
+        t.title = 'Own test, edited'
+        db.session.commit()
+        assert refresh_all(db) == 0
+        assert t.provider == 'scoremate'
 
 
 def test_admin_upload_keeps_book_and_test_number(app, admin):  # noqa: F811

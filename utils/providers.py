@@ -1,9 +1,12 @@
 """
 The test providers (the book series a test comes from), for filters and checks.
 
-A provider is the publisher's series, such as Cambridge IELTS. It is not the
-site a test was scraped from: Jumpinto and Engnovate are sources, and both
-gave us Cambridge tests.
+A provider is the publisher's series, such as Cambridge IELTS, or ScoreMate
+for tests we write ourselves. It is not the site a test was scraped from:
+Jumpinto and Engnovate are sources, and both gave us Cambridge tests.
+
+An admin picks the provider when making a test by hand; that choice is kept.
+A test saved without one (the scrapers) gets it from `source_book`.
 
 A small list in code is enough while only we add providers. Add an entry here
 before importing tests from a new series; the audit reports tests whose
@@ -18,6 +21,11 @@ PROVIDERS = {
         'description': 'Past exam papers from the official Cambridge IELTS books, the closest '
                        'practice to the real test.',
         'series': 'Cambridge IELTS',
+    },
+    'scoremate': {
+        'name': 'ScoreMate',
+        'description': 'Practice tests written by the ScoreMate team.',
+        'series': 'ScoreMate',
     },
 }
 

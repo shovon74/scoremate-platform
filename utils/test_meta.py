@@ -3,7 +3,8 @@ Filter metadata on every test row: provider, book, test_number, question_types.
 
 They are worked out from the row itself each time it is saved (SQLAlchemy
 events), so they never drift from the test:
-  - provider        from source_book ("Cambridge IELTS 21" -> "cambridge"), see utils/providers.py
+  - provider        kept when it is one of utils/providers.py (an admin chose it);
+                    otherwise from source_book ("Cambridge IELTS 21" -> "cambridge")
   - book, test_number  kept when given, otherwise read from the slug
   - question_types  from test_json, see utils/question_types.py
 
@@ -12,7 +13,7 @@ types changed because the lists changed. It runs at startup.
 """
 from sqlalchemy import event
 
-from utils.providers import book_and_test, provider_for
+from utils.providers import PROVIDERS, book_and_test, provider_for
 from utils.question_types import question_types
 
 _MODELS = {}  # module -> model class
@@ -20,8 +21,9 @@ _MODELS = {}  # module -> model class
 
 def fill_meta(test, module):
     """Set the metadata fields on a test row. Returns True if anything changed."""
-    want = {'provider': provider_for(test.source_book),
-            'question_types': question_types(module, test.test_json)}
+    want = {'question_types': question_types(module, test.test_json)}
+    if test.provider not in PROVIDERS:
+        want['provider'] = provider_for(test.source_book)
     book, number = book_and_test(test.slug)
     if test.book is None and book is not None:
         want['book'] = book

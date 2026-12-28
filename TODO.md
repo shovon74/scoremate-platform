@@ -15,6 +15,20 @@
 - [ ] Check the "Tips" nav link: build the Tips page or hide the link until it exists.
 - [ ] Check that the Writing and Speaking results show the four criterion scores, 2-3 improvement suggestions and a comparison with the target band (from the old Notion ToDo, P2). Add what is missing.
 
+## Admin: provider and track (Part A, agreed 2026-12-28)
+
+Comes before scraping the General Training Reading and Writing tests. One commit per step.
+
+- [x] Step 1: add `scoremate` to `utils/providers.py`; a provider in that list is kept on save
+  (an admin chose it), and `source_book` fills it in only when it is empty or unknown (`utils/test_meta.py`).
+- [ ] Step 2: Reading and Listening builders: a required Provider dropdown (from `utils/providers.py`).
+  Reading also gets a required Track (`academic` / `general`); the current category field becomes it.
+- [ ] Step 3: Writing and Speaking admin: a required Provider dropdown; Writing also gets a required Track.
+- [ ] Step 4: filters on all four admin test lists, as query parameters (`/admin/reading?status=draft&provider=cambridge&book=21`):
+  provider, published/draft and book on all four; track on Reading and Writing.
+- Later, separate steps: General Writing Task 1 as a letter (no chart image, letter type); then the
+  General Training Reading and Writing scrape and upload from Jumpinto.
+
 ## Ideas (not planned)
 
 - [ ] Writing improvement suggestions.

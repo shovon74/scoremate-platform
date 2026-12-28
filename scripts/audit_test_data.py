@@ -30,7 +30,8 @@ and an "and explain ..." closing; no HTML, spacing typos or audio links; known f
 
 Metadata checks (META, the built files of all four modules and the DB tables): every stored
 question type is in utils/question_types.py; every test has a provider listed in
-utils/providers.py that matches its book name, and a book and test number that match its slug;
+utils/providers.py (in a built file it must also match the book name; in the DB an admin may
+have chosen another), and a book and test number that match its slug;
 Reading and Listening files have a category (Writing: track); in the DB, the filter columns
 are filled in and match the test (they are refreshed at app startup).
 
@@ -267,7 +268,7 @@ def audit_meta(module, slug, d, P, row=None):
     book_name = meta.get('source_book') or meta.get('series')
     provider = meta.get('provider')
     if provider not in PROVIDERS: P.append(f'provider {provider!r} not in utils/providers.py')
-    elif provider != provider_for(book_name): P.append(f'provider {provider!r} does not match {book_name!r}')
+    elif row is None and provider != provider_for(book_name): P.append(f'provider {provider!r} does not match {book_name!r}')
     if (meta.get('book'), meta.get('test_number')) != book_and_test(slug):
         P.append(f'book {meta.get("book")!r} / test {meta.get("test_number")!r} do not match the slug')
     if row is None and module in ('reading', 'listening') and meta.get('category') not in ('academic', 'general'):
