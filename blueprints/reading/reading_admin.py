@@ -6,6 +6,7 @@ from models import db
 from models.user import User
 from models.reading import ReadingTest
 from utils.decorators import role_required
+from utils.providers import PROVIDERS, meta_error
 
 reading_admin_bp = Blueprint('reading_admin', __name__)
 
@@ -73,7 +74,7 @@ def list_tests_page():
 @role_required(User.ROLE_SUPER_ADMIN)
 def create_form():
     """GET /admin/reading/create — Render the quiz builder for a new test."""
-    return render_template('admin/reading_builder.html', test_data=None)
+    return render_template('admin/reading_builder.html', test_data=None, providers=PROVIDERS)
 
 
 @reading_admin_bp.route('/save', methods=['POST'])
@@ -99,6 +100,9 @@ def save_test():
         return jsonify({'success': False, 'error': 'test_json is required'}), 400
 
     # Check for duplicate slug
+    if (err := meta_error(data, track=True)):
+        return jsonify({'success': False, 'error': err}), 400
+
     existing = ReadingTest.query.filter_by(slug=slug).first()
     if existing:
         return jsonify({'success': False, 'error': f'Slug "{slug}" already exists'}), 409
@@ -108,6 +112,7 @@ def save_test():
         slug=slug,
         category=data.get('category', 'academic'),
         source_book=data.get('source_book'),
+        provider=data.get('provider') or None,   # else from source_book
         total_questions=data.get('total_questions', 0),
         time_limit=data.get('time_limit', 60),
         book=_int_or_none(data.get('book')),            # else read from the slug
@@ -139,6 +144,9 @@ def update_test(test_id):
     if not data:
         return jsonify({'success': False, 'error': 'JSON body required'}), 400
 
+    if (err := meta_error(data, track=True)):
+        return jsonify({'success': False, 'error': err}), 400
+
     new_slug = data.get('slug', '').strip()
     if new_slug and new_slug != test.slug:
         conflict = ReadingTest.query.filter_by(slug=new_slug).first()
@@ -149,6 +157,7 @@ def update_test(test_id):
     if 'title'           in data: test.title           = data['title'].strip()
     if 'category'        in data: test.category        = data['category']
     if 'source_book'     in data: test.source_book     = data['source_book']
+    if data.get('provider'):      test.provider        = data['provider']
     if 'book'            in data: test.book            = _int_or_none(data['book'])
     if 'test_number'     in data: test.test_number     = _int_or_none(data['test_number'])
     if 'time_limit'      in data: test.time_limit       = int(data['time_limit'])
@@ -181,11 +190,12 @@ def edit_form(test_id):
         'slug':        test.slug,
         'description': '',
         'category':    test.category,
+        'provider':    test.provider,
         'time_limit':  test.time_limit,
         'is_published': test.is_published,
         'test_json':   test.test_json,
     }
-    return render_template('admin/reading_builder.html', test_data=test_data)
+    return render_template('admin/reading_builder.html', test_data=test_data, providers=PROVIDERS)
 
 
 @reading_admin_bp.route('/<test_id>/publish', methods=['POST'])

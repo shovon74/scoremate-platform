@@ -21,7 +21,7 @@ Comes before scraping the General Training Reading and Writing tests. One commit
 
 - [x] Step 1: add `scoremate` to `utils/providers.py`; a provider in that list is kept on save
   (an admin chose it), and `source_book` fills it in only when it is empty or unknown (`utils/test_meta.py`).
-- [ ] Step 2: Reading and Listening builders: a required Provider dropdown (from `utils/providers.py`).
+- [x] Step 2: Reading and Listening builders: a required Provider dropdown (from `utils/providers.py`).
   Reading also gets a required Track (`academic` / `general`); the current category field becomes it.
 - [ ] Step 3: Writing and Speaking admin: a required Provider dropdown; Writing also gets a required Track.
 - [ ] Step 4: filters on all four admin test lists, as query parameters (`/admin/reading?status=draft&provider=cambridge&book=21`):

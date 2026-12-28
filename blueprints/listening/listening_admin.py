@@ -6,6 +6,7 @@ from models import db
 from models.user import User
 from models.listening import ListeningTest
 from utils.decorators import role_required
+from utils.providers import PROVIDERS, meta_error
 
 listening_admin_bp = Blueprint('listening_admin', __name__)
 
@@ -83,7 +84,7 @@ def list_tests_page():
 @role_required(User.ROLE_SUPER_ADMIN)
 def create_form():
     """GET /admin/listening/create — Render the builder for a new test."""
-    return render_template('admin/listening_builder.html', test_data=None)
+    return render_template('admin/listening_builder.html', test_data=None, providers=PROVIDERS)
 
 
 # ── Save new test ─────────────────────────────────────────────────────────────
@@ -109,6 +110,9 @@ def save_test():
     if not test_json:
         return jsonify({'success': False, 'error': 'test_json is required'}), 400
 
+    if (err := meta_error(data)):
+        return jsonify({'success': False, 'error': err}), 400
+
     # Duplicate slug check
     if ListeningTest.query.filter_by(slug=slug).first():
         return jsonify({'success': False, 'error': f'Slug "{slug}" already exists'}), 409
@@ -118,6 +122,7 @@ def save_test():
         slug            = slug,
         category        = data.get('category', 'academic'),
         source_book     = data.get('source_book', ''),
+        provider        = data.get('provider') or None,   # else from source_book
         total_questions = int(data.get('total_questions', 40)),
         time_limit      = int(data.get('time_limit', 30)),
         book            = _int_or_none(data.get('book')),          # else read from the slug
@@ -152,6 +157,9 @@ def update_test(test_id):
     if not data:
         return jsonify({'success': False, 'error': 'JSON body required'}), 400
 
+    if (err := meta_error(data)):
+        return jsonify({'success': False, 'error': err}), 400
+
     new_slug = data.get('slug', '').strip()
     if new_slug and new_slug != test.slug:
         if ListeningTest.query.filter_by(slug=new_slug).first():
@@ -161,6 +169,7 @@ def update_test(test_id):
     if 'title'           in data: test.title           = data['title'].strip()
     if 'category'        in data: test.category        = data['category']
     if 'source_book'     in data: test.source_book     = data['source_book']
+    if data.get('provider'):      test.provider        = data['provider']
     if 'book'            in data: test.book            = _int_or_none(data['book'])
     if 'test_number'     in data: test.test_number     = _int_or_none(data['test_number'])
     if 'time_limit'      in data: test.time_limit      = int(data['time_limit'])
@@ -196,13 +205,14 @@ def edit_form(test_id):
         'slug':           test.slug,
         'category':       test.category,
         'source_book':    test.source_book,
+        'provider':       test.provider,
         'time_limit':     test.time_limit,
         'total_questions':test.total_questions,
         'has_transcript': test.has_transcript,
         'is_published':   test.is_published,
         'test_json':      test.test_json,
     }
-    return render_template('admin/listening_builder.html', test_data=test_data)
+    return render_template('admin/listening_builder.html', test_data=test_data, providers=PROVIDERS)
 
 
 # ── Publish toggle ─────────────────────────────────────────────────────────────

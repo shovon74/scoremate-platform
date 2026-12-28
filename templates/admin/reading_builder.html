@@ -111,8 +111,18 @@
             </div>
           </div>
           <div class="form-group">
-            <label for="testCategory">Category</label>
+            <label for="testProvider">Provider *</label>
+            <select id="testProvider" class="form-select">
+              <option value="">Choose a provider</option>
+              {%- for key, p in providers.items() %}
+              <option value="{{ key }}">{{ p.name }}</option>
+              {%- endfor %}
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="testCategory">Track *</label>
             <select id="testCategory" class="form-select">
+              <option value="">Choose a track</option>
               <option value="academic">Academic</option>
               <option value="general">General Training</option>
             </select>

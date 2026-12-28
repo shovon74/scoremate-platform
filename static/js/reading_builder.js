@@ -66,7 +66,8 @@ const B = {
   slug:         '',
   description:  '',
   time_limit:   60,
-  category:     'academic',
+  category:     '',      // track: 'academic' | 'general', chosen by the admin
+  provider:     '',      // a key of utils/providers.py, chosen by the admin
   is_published: false,
 
   // Fixed 3 parts
@@ -100,7 +101,8 @@ function loadFromTestData(test) {
   B.slug         = test.slug         || '';
   B.description  = test.description  || '';
   B.time_limit   = test.time_limit   || 60;
-  B.category     = test.category     || 'academic';
+  B.category     = test.category     || '';
+  B.provider     = test.provider     || '';
   B.is_published = test.is_published || false;
 
   B.parts = [
@@ -256,11 +258,14 @@ async function togglePublish() {
 async function saveTest() {
   if (!B.title.trim()) { showToast('Title is required.', 'error'); switchTab('basic'); return; }
   if (!B.slug.trim())  { showToast('Slug is required.',  'error'); switchTab('basic'); return; }
+  if (!B.provider)     { showToast('Choose a provider.',  'error'); switchTab('basic'); return; }
+  if (!B.category)     { showToast('Choose a track.',     'error'); switchTab('basic'); return; }
 
   const payload = {
     title:           B.title.trim(),
     slug:            B.slug.trim(),
     category:        B.category,
+    provider:        B.provider,
     time_limit:      B.time_limit,
     is_published:    B.is_published,
     total_questions: _countTotalQuestions(),
@@ -1323,6 +1328,53 @@ function openModal(id) {
 function closeModal(id) {
   const el = document.getElementById(id);
   if (el) el.classList.add('hidden');
+}
+
+/* ─────────────────────────────────────────────────────────
+   Basic tab — sync UI ↔ state
+───────────────────────────────────────────────────────── */
+function syncBasicToUI() {
+  document.getElementById('testTitle').value       = B.title;
+  document.getElementById('testSlug').value        = B.slug;
+  document.getElementById('testDescription').value = B.description;
+  document.getElementById('testTime').value        = B.time_limit;
+  document.getElementById('testProvider').value    = B.provider;
+  document.getElementById('testCategory').value    = B.category;
+  document.getElementById('testStatus').value      = B.is_published ? 'published' : 'draft';
+  _syncHeaderTitle();
+}
+
+function syncBasicFromUI() {
+  B.title        = document.getElementById('testTitle').value.trim();
+  B.slug         = document.getElementById('testSlug').value.trim();
+  B.description  = document.getElementById('testDescription').value.trim();
+  B.time_limit   = parseInt(document.getElementById('testTime').value) || 60;
+  B.provider     = document.getElementById('testProvider').value;
+  B.category     = document.getElementById('testCategory').value;
+  B.is_published = document.getElementById('testStatus').value === 'published';
+}
+
+function _syncHeaderTitle() {
+  const titleEl = document.getElementById('headerTitle');
+  const badgeEl = document.getElementById('statusBadge');
+  if (titleEl) titleEl.textContent = B.title || 'New Reading Test';
+  if (badgeEl) {
+    badgeEl.textContent = B.is_published ? 'Published' : 'Draft';
+    badgeEl.className   = `status-badge ${B.is_published ? 'published' : 'draft'}`;
+  }
+}
+
+function _snapshotBasic() {
+  B._basicSnapshot = {
+    title: B.title, slug: B.slug, description: B.description, time_limit: B.time_limit,
+    provider: B.provider, category: B.category, is_published: B.is_published,
+  };
+}
+
+function _restoreBasicSnapshot() {
+  if (!B._basicSnapshot) return;
+  Object.assign(B, B._basicSnapshot);
+  syncBasicToUI();
 }
 
 /* ─────────────────────────────────────────────────────────

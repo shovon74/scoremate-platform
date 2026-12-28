@@ -39,6 +39,23 @@ def provider_for(source_book):
     return None
 
 
+TRACKS = ('academic', 'general')
+
+
+def meta_error(data, track=False):
+    """Check the provider (and, for Reading and Writing, the track) of an admin save request.
+
+    Both are optional in the request, so the scrapers' uploads keep working: a missing provider
+    is filled in from source_book on save. A value that is sent must be valid. Returns the error
+    message, or None.
+    """
+    if data.get('provider') and data['provider'] not in PROVIDERS:
+        return f"Unknown provider {data['provider']!r}"
+    if track and 'category' in data and data['category'] not in TRACKS:
+        return f"Track must be one of {', '.join(TRACKS)}"
+    return None
+
+
 _SLUG = re.compile(r'-(\d+)-(?:[a-z]+-)*test-(\d+)$')
 
 

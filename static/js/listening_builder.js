@@ -60,7 +60,8 @@ const LB = {
   slug:           '',
   source_book:    '',
   time_limit:     30,
-  category:       'academic',
+  category:       'academic',   // not edited: Listening has no track
+  provider:       '',           // a key of utils/providers.py, chosen by the admin
   is_published:   false,
   has_transcript: false,
 
@@ -119,6 +120,7 @@ function loadFromTestData(test) {
   LB.source_book    = test.source_book    || '';
   LB.time_limit     = test.time_limit     || 30;
   LB.category       = test.category       || 'academic';
+  LB.provider       = test.provider       || '';
   LB.is_published   = test.is_published   || false;
   LB.has_transcript = test.has_transcript || false;
 
@@ -268,12 +270,14 @@ async function togglePublish() {
 async function saveTest() {
   if (!LB.title.trim()) { showToast('Title is required.', 'error'); switchTab('basic'); return; }
   if (!LB.slug.trim())  { showToast('Slug is required.',  'error'); switchTab('basic'); return; }
+  if (!LB.provider)     { showToast('Choose a provider.', 'error'); switchTab('basic'); return; }
 
   const payload = {
     title:           LB.title.trim(),
     slug:            LB.slug.trim(),
     source_book:     LB.source_book.trim(),
     category:        LB.category,
+    provider:        LB.provider,
     time_limit:      LB.time_limit,
     is_published:    LB.is_published,
     has_transcript:  LB.has_transcript,
@@ -329,7 +333,7 @@ function syncBasicToUI() {
   document.getElementById('testSlug').value       = LB.slug;
   document.getElementById('testSourceBook').value = LB.source_book;
   document.getElementById('testTime').value       = LB.time_limit;
-  document.getElementById('testCategory').value   = LB.category;
+  document.getElementById('testProvider').value   = LB.provider;
   document.getElementById('testStatus').value     = LB.is_published ? 'published' : 'draft';
   document.getElementById('hasTranscriptToggle').checked = LB.has_transcript;
   _syncHeaderTitle();
@@ -340,7 +344,7 @@ function syncBasicFromUI() {
   LB.slug           = document.getElementById('testSlug').value.trim();
   LB.source_book    = document.getElementById('testSourceBook').value.trim();
   LB.time_limit     = parseInt(document.getElementById('testTime').value) || 30;
-  LB.category       = document.getElementById('testCategory').value;
+  LB.provider       = document.getElementById('testProvider').value;
   LB.is_published   = document.getElementById('testStatus').value === 'published';
   LB.has_transcript = document.getElementById('hasTranscriptToggle').checked;
 }
@@ -358,7 +362,7 @@ function _syncHeaderTitle() {
 function _snapshotBasic() {
   LB._basicSnapshot = {
     title: LB.title, slug: LB.slug, source_book: LB.source_book,
-    time_limit: LB.time_limit, category: LB.category,
+    time_limit: LB.time_limit, provider: LB.provider,
     is_published: LB.is_published, has_transcript: LB.has_transcript,
   };
 }
