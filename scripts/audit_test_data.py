@@ -147,7 +147,11 @@ def audit_writing(slug, d, P, where):
         for hit in re.finditer(rf'\b[a-z]+ (?:{SENTENCE_STARTS})\b', text):
             P.append(f'{T}: check {hit.group(0)!r}: missing full stop?')
         if not t.get('title'): P.append(f'{T}: no title')
-        if not re.fullmatch(rf"https://www\.jumpinto\.com/ielts/practice/{track}/{d.get('book')}/{d.get('test_number')}/writing/{n}", t.get('source_url') or ''):
+        # Academic from Jumpinto; General Training from Engnovate (Jumpinto has none)
+        want_url = (rf"https://engnovate\.com/ielts-writing-tests/cambridge-ielts-{d.get('book')}-general-training-writing-test-{d.get('test_number')}/"
+                    if track == 'general' else
+                    rf"https://www\.jumpinto\.com/ielts/practice/{track}/{d.get('book')}/{d.get('test_number')}/writing/{n}")
+        if not re.fullmatch(want_url, t.get('source_url') or ''):
             P.append(f"{T}: source_url {t.get('source_url')!r}")
         if n == 1 and track == 'general':
             # A letter: no chart, a letter type, and the prompt asks for a letter

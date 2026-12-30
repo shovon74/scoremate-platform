@@ -260,7 +260,9 @@ def upload_test(client: ScoreMateClient, json_path: Path) -> dict:
 
     # Reshape for the backend API
     if MODULE == "writing":
-        if any(t.get("task") == 1 and not t.get("image_url") for t in test_data.get("tasks", [])):
+        # Academic Task 1 needs its chart; a General Training Task 1 is a letter with no image
+        if test_data.get("track", "academic") == "academic" and any(
+                t.get("task") == 1 and not t.get("image_url") for t in test_data.get("tasks", [])):
             print("    ❌  Task 1 chart image missing: run 7_scrape_writing.py on this machine first")
             log["error"] = "Task 1 image missing"
             return log

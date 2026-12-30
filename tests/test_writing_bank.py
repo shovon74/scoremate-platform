@@ -42,12 +42,18 @@ def _payload(book=21, test=1, published=True):
 
 def test_scraped_files_match_the_model_shape():
     files = sorted(SCRAPED.glob('*.json'))
-    assert len(files) == 24  # Cambridge 16-21, tests 1-4
+    academic = [f for f in files if '-academic-' in f.name]
+    assert len(academic) == 24  # Jumpinto, Cambridge 16-21, tests 1-4
+    assert len(files) - len(academic) <= 20  # General from Engnovate, Cambridge 16-20, tests 1-4
     for f in files:
         d = json.loads(f.read_text(encoding='utf-8'))
         assert [t['task'] for t in d['tasks']] == [1, 2]
-        assert all('sample' not in t for t in d['tasks'])  # Jumpinto's model answer is never kept
-        assert d['tasks'][0]['image_url'].startswith('LOCAL:') and d['tasks'][1]['image_url'] is None
+        assert all('sample' not in t for t in d['tasks'])  # a site's model answer is never kept
+        if d['track'] == 'academic':
+            assert d['tasks'][0]['image_url'].startswith('LOCAL:')
+        else:  # a letter: no chart
+            assert d['tasks'][0]['image_url'] is None and d['tasks'][0]['letter_type']
+        assert d['tasks'][1]['image_url'] is None
 
 
 def test_admin_api_needs_super_admin(app, student):  # noqa: F811
