@@ -471,8 +471,10 @@ request conflicts with one, point out the conflict first.
 ### Writing
 - One task per page: Task 1 is 20 minutes, Task 2 is 40 minutes. A combined
   60-minute test is a later idea (`TODO.md`).
-- Bank: Jumpinto only, Cambridge 16–21. Academic now; General Training is next
-  (scraping not done yet). Chart images stay untracked.
+- Bank: Jumpinto, Cambridge 16–21, Academic only. Jumpinto has no General
+  Training Writing (checked 2026-12-30), so the General bank stays empty for
+  now; Engnovate will be checked after General Reading. Chart images stay
+  untracked.
 - General Training Task 1 is a letter: no chart, and a `letter_type`
   (`formal`, `semi_formal`, `informal`), set by the scraper from the prompt.
   `/writing` lists Academic bank tests and `/writing/general` General ones.
@@ -513,9 +515,13 @@ request conflicts with one, point out the conflict first.
 - Admin test lists get filters as query parameters: provider, published/draft
   and book, plus track on Reading and Writing (Writing and Speaking once their
   list pages exist).
-- Next work: scraping General Training Reading and Writing from Jumpinto (no
-  General Listening or Speaking). Done: the admin provider/track fields and
-  General Writing letter support. The admin list filters are deferred (`TODO.md`).
+- Next work: scraping General Training Reading from Jumpinto (books 16–21,
+  tests 1–4), then checking Engnovate for General Writing. No General Listening
+  or Speaking. Done: the admin provider/track fields and General Writing letter
+  support. The admin list filters are deferred (`TODO.md`).
+- Jumpinto General Training Reading: `/ielts/practice/general-training/...`,
+  API `series_type=general-training`. A test has 5 parts (Cambridge 17 Test 1
+  has 6), not 3. The Reading builder keeps every part a test has.
 - Add a new type or provider to these lists before importing a test that uses
   it; `scripts/audit_test_data.py` (META) reports anything unknown.
 - Every test row has `provider`, `book`, `test_number` and `question_types`,

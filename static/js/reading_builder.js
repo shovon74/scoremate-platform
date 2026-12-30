@@ -70,7 +70,7 @@ const B = {
   provider:     '',      // a key of utils/providers.py, chosen by the admin
   is_published: false,
 
-  // Fixed 3 parts
+  // A new test starts with 3 parts (Academic); an edited test keeps its own count
   parts: [
     { part_number: 1, title: 'Passage 1', content: '' },
     { part_number: 2, title: 'Passage 2', content: '' },
@@ -105,17 +105,16 @@ function loadFromTestData(test) {
   B.provider     = test.provider     || '';
   B.is_published = test.is_published || false;
 
-  B.parts = [
-    { part_number: 1, title: 'Passage 1', content: '' },
-    { part_number: 2, title: 'Passage 2', content: '' },
-    { part_number: 3, title: 'Passage 3', content: '' },
-  ];
-
   const data = test.test_json || {};
+
+  // Academic tests have 3 parts, General Training 5 or 6: keep every part the test has
+  const count = Math.max(3, ...(data.parts || []).map((part, idx) => part.part_number || (idx + 1)));
+  B.parts = Array.from({ length: count }, (_, i) => (
+    { part_number: i + 1, title: `Passage ${i + 1}`, content: '' }));
 
   (data.parts || []).forEach((part, idx) => {
     const partIdx = (part.part_number || (idx + 1)) - 1;
-    if (partIdx < 0 || partIdx > 2) return;
+    if (partIdx < 0 || partIdx >= B.parts.length) return;
 
     B.parts[partIdx].title = part.passage?.title || `Passage ${partIdx + 1}`;
 
@@ -317,6 +316,12 @@ function switchTab(name) {
    Passage & Questions tab UI Logic
    ───────────────────────────────────────────────────────── */
 function _syncPartTabs() {
+  // One tab per part (3 for Academic, more for General Training)
+  const wrap = document.getElementById('partSelectorTabs');
+  if (wrap && wrap.children.length !== B.parts.length) {
+    wrap.innerHTML = B.parts.map(p =>
+      `<button class="part-selector-tab" data-part="${p.part_number}">Part ${p.part_number}</button>`).join('');
+  }
   document.querySelectorAll('.part-selector-tab').forEach(tab => {
     tab.classList.toggle('active', parseInt(tab.dataset.part) === B._activePartNumber);
   });
