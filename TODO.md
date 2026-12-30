@@ -47,13 +47,15 @@ Comes before scraping the General Training Reading and Writing tests. One commit
   `utils/question_types.py`; `/writing/general` lists the General bank; the audit accepts General files
   (no image, a letter type, the prompt asks for a letter). Scoring a bank letter is not tested in a browser yet
   (needs a real `GEMINI_API_KEY`).
-- [ ] Next: the General Training Reading scrape and upload from Jumpinto (books 16–21, tests 1–4, 5 parts each,
+- [x] General Training Reading from Jumpinto (done 2026-12-31): books 16–21, tests 1–4, 5 parts each,
   6 for Cambridge 17 Test 1; capture submits one attempt per part on the Jumpinto account).
   - [x] The Reading builder keeps every part (it used to drop Parts 4+ on save).
   - [x] `3_scrape.py --track general-training`, any number of parts (counted from Jumpinto's API). Academic
     `--offline` rebuilds of books 16-21 are byte-identical to before.
-  - [ ] Capture one General test, audit it, then the rest; upload.
-- [ ] General Writing: Jumpinto has none (checked 2026-12-30). Check Engnovate after General Reading. A scraper
+  - [x] Captured all 24 (116 + 5 attempts on the Jumpinto account), audited, uploaded and published.
+  - [x] The uploader's folder (`engnovate_scraper/output/scraped/`) had 10 stale Academic files; synced with
+    the live versions from `jumpinto_scraper/output/scraped/`. Upload a single test with `--slug`.
+- [ ] Next: General Writing. Jumpinto has none (checked 2026-12-30); check Engnovate. A scraper
   must set `letter_type` from the prompt, with an override list like `CHART_OVERRIDES`.
 
 ## Ideas (not planned)

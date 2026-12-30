@@ -231,7 +231,9 @@ python scripts/upload_tests.py --slug cambridge-ielts-20-academic-reading-test-4
 
 ### Pipeline B — Jumpinto Scraper (`scripts/jumpinto_scraper/`)
 
-Used for Cambridge IELTS 16–21 Academic Reading. Site: `jumpinto.com`.
+Used for Cambridge IELTS 16–21 Reading, Academic (3 parts) and General Training
+(`--track general-training`, 5 parts, 6 for Cambridge 17 Test 1): 24 tests each, all live.
+Site: `jumpinto.com`.
 
 **Do not run `4_build_tests.py`.** Its hand-typed `OFFICIAL_ANSWERS` table is wrong and it overwrites the correct Cambridge 19 files (see "Failed Attempts and Lessons"). `3_scrape.py` captures the questions, passages and answer keys for all Reading books.
 
@@ -516,10 +518,10 @@ request conflicts with one, point out the conflict first.
 - Admin test lists get filters as query parameters: provider, published/draft
   and book, plus track on Reading and Writing (Writing and Speaking once their
   list pages exist).
-- Next work: scraping General Training Reading from Jumpinto (books 16–21,
-  tests 1–4), then checking Engnovate for General Writing. No General Listening
-  or Speaking. Done: the admin provider/track fields and General Writing letter
-  support. The admin list filters are deferred (`TODO.md`).
+- Next work: checking Engnovate for General Writing. No General Listening or
+  Speaking. Done: the admin provider/track fields, General Writing letter
+  support, and General Training Reading (Cambridge 16–21, 24 tests, live). The
+  admin list filters are deferred (`TODO.md`).
 - Jumpinto General Training Reading: `/ielts/practice/general-training/...`,
   API `series_type=general-training`. A test has 5 parts (Cambridge 17 Test 1
   has 6), not 3. The Reading builder keeps every part a test has.
@@ -579,6 +581,12 @@ what works instead.
   because it is a toggle. Send `is_published: true` in the save request.
 - **Fixing the JSON file only** changes nothing for students. The site reads the
   database, so upload the test again. Every other database needs it too.
+- **Two copies of the Reading files.** `upload_tests.py` reads
+  `engnovate_scraper/output/scraped/`, but fixes were made in
+  `jumpinto_scraper/output/scraped/`, so 10 Academic copies went stale. A full
+  upload would have overwritten good live tests (found in a rehearsal on a
+  scratch server, 2026-12-31). Copy fixed files across, rehearse with
+  `--url <scratch server>`, and upload single tests with `--slug`.
 - **Diagram images were dropped without an error** because the uploader read the
   wrong field of the upload reply. Check that the image loads after an upload.
 
