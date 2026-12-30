@@ -1,12 +1,13 @@
 """Admin API for the Speaking test bank (/admin/speaking/*), same shape as the
 Writing admin API so scripts/upload_tests.py --module speaking can create,
 update and publish tests. Speaking tests have no images."""
-from flask import Blueprint, request, jsonify
+from flask import Blueprint, request, jsonify, render_template
 from flask_login import login_required
 from models import db
 from models.user import User
 from models.speaking import SpeakingTest
 from utils.decorators import role_required
+from utils.providers import meta_error
 
 speaking_admin_bp = Blueprint('speaking_admin', __name__)
 
@@ -48,7 +49,7 @@ def _validate(data, partial=False):
                 error = _questions_error(n, p)
                 if error:
                     return error
-    return None
+    return meta_error(data)
 
 
 def _int_or_none(v):
@@ -67,6 +68,15 @@ def list_tests():
     return jsonify({'success': True, 'tests': [t.summary() for t in tests]})
 
 
+@speaking_admin_bp.route('/list')
+@login_required
+@role_required(User.ROLE_SUPER_ADMIN)
+def list_tests_page():
+    """GET /admin/speaking/list — placeholder until the Speaking admin pages are built (TODO.md)."""
+    return render_template('admin/coming_soon.html', heading='Speaking Tests', module='speaking',
+                           icon='ti-microphone', active_page='speaking_tests')
+
+
 @speaking_admin_bp.route('/save', methods=['POST'])
 @login_required
 @role_required(User.ROLE_SUPER_ADMIN)
@@ -83,6 +93,7 @@ def save_test():
         title        = data['title'].strip(),
         slug         = slug,
         source_book  = data.get('source_book', ''),
+        provider     = data.get('provider') or None,   # else from source_book
         book         = _int_or_none(data.get('book')),
         test_number  = _int_or_none(data.get('test_number')),
         test_json    = data['test_json'],
@@ -112,6 +123,8 @@ def update_test(test_id):
     for field in ('title', 'source_book'):
         if field in data:
             setattr(test, field, str(data[field]).strip())
+    if data.get('provider'):
+        test.provider = data['provider']
     for field in ('book', 'test_number'):
         if field in data:
             setattr(test, field, _int_or_none(data[field]))

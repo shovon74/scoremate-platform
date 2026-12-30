@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ heading }} — ScoreMate Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+  <script>(function(){ var t=localStorage.getItem('sm-theme')||'light'; document.documentElement.setAttribute('data-theme',t); })();</script>
+  <style>
+    .sm-soon-main { padding: 36px; min-height: 100vh; background: var(--admin-bg); }
+    .sm-soon-main h1 { font-size: 1.4rem; font-weight: 800; margin: 0 0 24px; }
+    .sm-soon-card {
+      max-width: 560px; padding: 32px; text-align: center;
+      background: var(--admin-card); border: 1px solid var(--admin-border); border-radius: 12px;
+    }
+    .sm-soon-card .ti { font-size: 2.2rem; color: #6366f1; }
+    .sm-soon-card h2 { font-size: 1.05rem; font-weight: 700; margin: 12px 0 6px; }
+    .sm-soon-card p  { font-size: .9rem; color: #64748b; margin: 0; line-height: 1.5; }
+  </style>
+</head>
+<body class="admin-body">
+
+{% include 'sidebar.html' %}
+
+<main class="sm-soon-main">
+  <h1>{{ heading }}</h1>
+  <div class="sm-soon-card">
+    <i class="ti {{ icon }}"></i>
+    <h2>Still being built</h2>
+    <p>This page is not ready yet. Here you will be able to create, edit and publish
+       {{ module }} tests. Until then, {{ module }} tests are added with the upload script.</p>
+  </div>
+</main>
+
+</body>
+</html>

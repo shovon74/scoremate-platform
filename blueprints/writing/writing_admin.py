@@ -2,13 +2,14 @@
 Listening admin API so scripts/upload_tests.py --module writing
 can create, update and publish tests and upload their chart images."""
 import os
-from flask import Blueprint, request, jsonify, current_app
+from flask import Blueprint, request, jsonify, render_template, current_app
 from flask_login import login_required
 from werkzeug.utils import secure_filename
 from models import db
 from models.user import User
 from models.writing import WritingTest
 from utils.decorators import role_required
+from utils.providers import meta_error
 
 writing_admin_bp = Blueprint('writing_admin', __name__)
 
@@ -34,7 +35,7 @@ def _validate(data, partial=False):
                 return f"Task {t.get('task')}: prompt lines are required"
     if data.get('category', 'academic') not in ('academic', 'general'):
         return 'category must be academic or general'
-    return None
+    return meta_error(data)
 
 
 def _int_or_none(v):
@@ -51,6 +52,15 @@ def list_tests():
     """GET /admin/writing/ — JSON list of all writing tests."""
     tests = WritingTest.query.order_by(WritingTest.book.desc(), WritingTest.test_number).all()
     return jsonify({'success': True, 'tests': [t.summary() for t in tests]})
+
+
+@writing_admin_bp.route('/list')
+@login_required
+@role_required(User.ROLE_SUPER_ADMIN)
+def list_tests_page():
+    """GET /admin/writing/list — placeholder until the Writing admin pages are built (TODO.md)."""
+    return render_template('admin/coming_soon.html', heading='Writing Tests', module='writing',
+                           icon='ti-pencil', active_page='writing_tests')
 
 
 @writing_admin_bp.route('/save', methods=['POST'])
@@ -70,6 +80,7 @@ def save_test():
         slug         = slug,
         category     = data.get('category', 'academic'),
         source_book  = data.get('source_book', ''),
+        provider     = data.get('provider') or None,   # else from source_book
         book         = _int_or_none(data.get('book')),
         test_number  = _int_or_none(data.get('test_number')),
         test_json    = data['test_json'],
@@ -99,6 +110,8 @@ def update_test(test_id):
     for field in ('title', 'category', 'source_book'):
         if field in data:
             setattr(test, field, str(data[field]).strip())
+    if data.get('provider'):
+        test.provider = data['provider']
     for field in ('book', 'test_number'):
         if field in data:
             setattr(test, field, _int_or_none(data[field]))

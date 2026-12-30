@@ -23,9 +23,15 @@ Comes before scraping the General Training Reading and Writing tests. One commit
   (an admin chose it), and `source_book` fills it in only when it is empty or unknown (`utils/test_meta.py`).
 - [x] Step 2: Reading and Listening builders: a required Provider dropdown (from `utils/providers.py`).
   Reading also gets a required Track (`academic` / `general`); the current category field becomes it.
-- [ ] Step 3: Writing and Speaking admin: a required Provider dropdown; Writing also gets a required Track.
-- [ ] Step 4: filters on all four admin test lists, as query parameters (`/admin/reading?status=draft&provider=cambridge&book=21`):
-  provider, published/draft and book on all four; track on Reading and Writing.
+- [x] Step 3: Writing and Speaking admin API (`/admin/writing/*`, `/admin/speaking/*`) accepts `provider` and
+  refuses an unknown one; Writing already checks the track. There are no Writing or Speaking admin pages yet,
+  so there is no dropdown (see the builders below).
+- [ ] Step 4 (deferred 2026-12-30, do later): filters on the Reading and Listening admin test lists, as query parameters
+  (`/admin/reading?status=draft&provider=cambridge&book=21`): provider, published/draft and book; track on Reading.
+- [ ] Writing and Speaking admin pages (separate work, several steps): a list page with the same filters (Writing
+  also by track), sidebar links, and a builder for manual tests with a required Provider dropdown (Writing also a
+  required Track). Writing: title, Task 1 prompt and chart image, Task 2 prompt and essay type. Speaking: Part 1
+  and Part 3 topics with questions, Part 2 cue card. Today these tests can only be uploaded through the API.
 - Later, separate steps: General Writing Task 1 as a letter (no chart image, letter type); then the
   General Training Reading and Writing scrape and upload from Jumpinto.
 

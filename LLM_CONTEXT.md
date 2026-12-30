@@ -502,14 +502,18 @@ request conflicts with one, point out the conflict first.
 - An admin making a test by hand must choose its provider (all four modules) and
   its track (`academic` / `general`, Reading and Writing only). The chosen
   provider wins; `source_book` fills it in only when it is empty or unknown, as
-  for scraped tests. Scrapers set provider and track themselves.
+  for scraped tests. Scrapers set provider and track themselves. Writing and
+  Speaking have no admin pages yet: their admin API accepts `provider`, and the
+  builders are planned in `TODO.md`.
 - Listening and Speaking need no track: the same tests serve both. The student
   track toggle only filters Reading and Writing, on the server.
 - Admin test lists get filters as query parameters: provider, published/draft
-  and book on all four, plus track on Reading and Writing.
-- Next work, in order: the admin provider/track fields and filters (`TODO.md`),
-  then General Writing Task 1 as a letter, then scraping General Training
-  Reading and Writing from Jumpinto (no General Listening or Speaking).
+  and book, plus track on Reading and Writing (Writing and Speaking once their
+  list pages exist).
+- Next work, in order: General Writing Task 1 as a letter, then scraping
+  General Training Reading and Writing from Jumpinto (no General Listening or
+  Speaking). The admin provider/track fields are done; the admin list filters
+  are deferred (`TODO.md`).
 - Add a new type or provider to these lists before importing a test that uses
   it; `scripts/audit_test_data.py` (META) reports anything unknown.
 - Every test row has `provider`, `book`, `test_number` and `question_types`,

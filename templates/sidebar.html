@@ -25,6 +25,12 @@
             <a href="{{ url_for('listening_admin.list_tests_page') }}" class="sb-item {% if active_page == 'listening_tests' %}active{% endif %}">
                 <i class="ti ti-headphones"></i>Listening Tests
             </a>
+            <a href="{{ url_for('writing_admin.list_tests_page') }}" class="sb-item {% if active_page == 'writing_tests' %}active{% endif %}">
+                <i class="ti ti-pencil"></i>Writing Tests
+            </a>
+            <a href="{{ url_for('speaking_admin.list_tests_page') }}" class="sb-item {% if active_page == 'speaking_tests' %}active{% endif %}">
+                <i class="ti ti-microphone"></i>Speaking Tests
+            </a>
         {% else %}
             <!-- Student Section -->
             <a href="{{ url_for('dashboard') }}" class="sb-item {% if active_page == 'dashboard' %}active{% endif %}" id="sbDashboard">

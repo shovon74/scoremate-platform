@@ -67,3 +67,35 @@ def test_builders_offer_the_provider_list(app, admin):  # noqa: F811
         assert 'id="testProvider"' in html and 'value="scoremate"' in html, page
     assert 'Choose a track' in client.get('/admin/reading/create').get_data(as_text=True)
     assert 'id="testCategory"' not in client.get('/admin/listening/create').get_data(as_text=True)
+
+
+def test_writing_and_speaking_api_take_a_provider(app, admin):  # noqa: F811
+    import json
+    from pathlib import Path
+    from models.speaking import SpeakingTest
+    from models.writing import WritingTest
+    root = Path(__file__).resolve().parent.parent / 'scripts/jumpinto_scraper/output'
+    client = _client(app, admin)
+    for module, Model, folder, key in (('writing', WritingTest, 'scraped_writing', 'tasks'),
+                                       ('speaking', SpeakingTest, 'scraped_speaking', 'parts')):
+        d = json.loads(sorted((root / folder).glob('*.json'))[0].read_text(encoding='utf-8'))
+        body = {'title': 'Own test', 'slug': f'own-{module}', 'source_book': 'Cambridge IELTS 21',
+                'test_json': {key: d[key]}}
+        assert client.post(f'/admin/{module}/save', json={**body, 'provider': 'nobody'}).status_code == 400
+        r = client.post(f'/admin/{module}/save', json={**body, 'provider': 'scoremate'})
+        assert r.status_code == 201, r.get_json()
+        test_id = r.get_json()['test_id']
+        assert client.put(f'/admin/{module}/{test_id}', json={'provider': 'nobody'}).status_code == 400
+        assert client.put(f'/admin/{module}/{test_id}', json={'title': 'Edited'}).status_code == 200
+        with app.app_context():
+            assert Model.query.filter_by(slug=f'own-{module}').one().provider == 'scoremate'
+
+
+def test_sidebar_links_writing_and_speaking_to_a_still_being_built_page(app, admin):  # noqa: F811
+    client = _client(app, admin)
+    for module in ('writing', 'speaking'):
+        r = client.get(f'/admin/{module}/list')
+        assert r.status_code == 200
+        html = r.get_data(as_text=True)
+        assert 'Still being built' in html
+        assert f'href="/admin/{module}/list"' in html  # the sidebar link
