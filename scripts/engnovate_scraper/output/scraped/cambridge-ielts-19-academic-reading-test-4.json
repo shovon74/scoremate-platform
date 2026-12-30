@@ -48,7 +48,7 @@
             {
               "number": 1,
               "text": "Forty years ago, there were fewer butterflies in Britain than at present.",
-              "answer": "TRUE",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -56,7 +56,7 @@
             {
               "number": 2,
               "text": "Caterpillars are eaten by a number of different predators.",
-              "answer": "FALSE",
+              "answer": "TRUE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -64,7 +64,7 @@
             {
               "number": 3,
               "text": "'Phenology' is a term used to describe a creature's ability to alter the location of a lifecycle event.",
-              "answer": "NOT GIVEN",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -72,7 +72,7 @@
             {
               "number": 4,
               "text": "Some species of butterfly have a reduced lifespan due to spring temperature increases.",
-              "answer": "FALSE",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -80,7 +80,7 @@
             {
               "number": 5,
               "text": "There is a clear reason for the adaptations that butterflies are making to climate change.",
-              "answer": "TRUE",
+              "answer": "FALSE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -88,7 +88,7 @@
             {
               "number": 6,
               "text": "The data used in the study was taken from the work of amateur butterfly watchers.",
-              "answer": "NOT GIVEN",
+              "answer": "TRUE",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -108,7 +108,7 @@
             {
               "number": 7,
               "text": "",
-              "answer": "habitat",
+              "answer": "colonies",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -116,7 +116,7 @@
             {
               "number": 8,
               "text": "",
-              "answer": "temperature",
+              "answer": "spring",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -124,7 +124,7 @@
             {
               "number": 9,
               "text": "",
-              "answer": "timing",
+              "answer": "endangered",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -132,7 +132,7 @@
             {
               "number": 10,
               "text": "",
-              "answer": "flowers",
+              "answer": "habitat | habitats",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -140,7 +140,7 @@
             {
               "number": 11,
               "text": "",
-              "answer": "parasites",
+              "answer": "Europe",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -148,7 +148,7 @@
             {
               "number": 12,
               "text": "",
-              "answer": "migration",
+              "answer": "southern",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -156,7 +156,7 @@
             {
               "number": 13,
               "text": "",
-              "answer": "extinction",
+              "answer": "diet",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -256,7 +256,7 @@
             {
               "number": 14,
               "text": "reference to the rapidly increasing need for one raw material in the transport industry",
-              "answer": "E",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -264,7 +264,7 @@
             {
               "number": 15,
               "text": "a rough estimate of the area of the Earth covered by the oceans",
-              "answer": "B",
+              "answer": "F",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -272,7 +272,7 @@
             {
               "number": 16,
               "text": "how a particular underwater habitat, where minerals and organisms co-exist, is formed",
-              "answer": "D",
+              "answer": "E",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -280,7 +280,7 @@
             {
               "number": 17,
               "text": "reference to the fact that the countries of the world have yet to agree on rules for the exploration of the seabed",
-              "answer": "G",
+              "answer": "D",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -322,7 +322,7 @@
             {
               "number": 18,
               "text": "A move away from the exploration of heavily mined reserves on land is a good idea.",
-              "answer": "B",
+              "answer": "D",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -330,7 +330,7 @@
             {
               "number": 19,
               "text": "The negative effects of undersea exploration on local areas and their inhabitants are being ignored.",
-              "answer": "D",
+              "answer": "B",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -354,7 +354,7 @@
             {
               "number": 22,
               "text": "More is known about outer space than about what lies beneath the oceans.",
-              "answer": "C",
+              "answer": "B",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -362,7 +362,7 @@
             {
               "number": 23,
               "text": "There is one marine life habitat where experts agree mining should not take place.",
-              "answer": "F",
+              "answer": "C",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -383,7 +383,7 @@
             {
               "number": 24,
               "text": "",
-              "answer": "sediment",
+              "answer": "waste",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -391,7 +391,7 @@
             {
               "number": 25,
               "text": "",
-              "answer": "permits",
+              "answer": "machinery",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -399,7 +399,7 @@
             {
               "number": 26,
               "text": "",
-              "answer": "ecosystems",
+              "answer": "caution",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -473,7 +473,7 @@
             {
               "number": 28,
               "text": "What point is made about Richard Dawkins' book The Selfish Gene?",
-              "answer": "B",
+              "answer": "C",
               "options": [
                 {
                   "letter": "A",
@@ -498,7 +498,7 @@
             {
               "number": 29,
               "text": "What does the writer suggest about the prehistoric era in the fourth paragraph?",
-              "answer": "D",
+              "answer": "B",
               "options": [
                 {
                   "letter": "A",
@@ -560,7 +560,7 @@
             {
               "number": 31,
               "text": "",
-              "answer": "cooperation",
+              "answer": "egalitarianism",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -568,7 +568,7 @@
             {
               "number": 32,
               "text": "",
-              "answer": "genes",
+              "answer": "status",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -576,7 +576,7 @@
             {
               "number": 33,
               "text": "",
-              "answer": "population",
+              "answer": "hunting",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -584,7 +584,7 @@
             {
               "number": 34,
               "text": "",
-              "answer": "competition",
+              "answer": "domineering",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -592,7 +592,7 @@
             {
               "number": 35,
               "text": "",
-              "answer": "survival",
+              "answer": "autonomy",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -612,7 +612,7 @@
             {
               "number": 36,
               "text": "Some anthropologists are mistaken about the point when the number of societies such as the “!Kung” began to decline.",
-              "answer": "YES",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -620,7 +620,7 @@
             {
               "number": 37,
               "text": "Humans who developed warlike traits in prehistory would have had an advantage over those who did not.",
-              "answer": "NOT GIVEN",
+              "answer": "NO",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -628,7 +628,7 @@
             {
               "number": 38,
               "text": "Being peaceful and cooperative is a natural way for people to behave.",
-              "answer": "NO",
+              "answer": "YES",
               "options": null,
               "image_url": null,
               "explanation": ""
@@ -636,7 +636,7 @@
             {
               "number": 39,
               "text": "Negative traits are more apparent in some modern cultures than in others.",
-              "answer": "YES",
+              "answer": "NOT GIVEN",
               "options": null,
               "image_url": null,
               "explanation": ""
