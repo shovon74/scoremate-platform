@@ -1,0 +1,747 @@
+{
+  "title": "Cambridge IELTS 19 General Training Reading Test 1",
+  "slug": "cambridge-ielts-19-general-reading-test-1",
+  "category": "general",
+  "source_book": "Cambridge IELTS 19",
+  "provider": "cambridge",
+  "book": 19,
+  "test_number": 1,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Gobridge Tramlink - Frequently Asked Questions",
+        "subtitle": "(FAQs)",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Here are some of the frequently asked questions about the tram service in Gobridge town."
+            ]
+          },
+          {
+            "label": "When do the trams run?",
+            "heading": "",
+            "paragraphs": [
+              "Gobridge Tramlink operates a network of trams that run throughout the year and provide links to main services, stations and the airport. Timetables are reviewed in October and March, and may alter slightly so check before you travel. Our first tram from the city centre leaves from Marvin Square at 6.30 am, half an hour after the first city bus service."
+            ]
+          },
+          {
+            "label": "Can I get a tram from the airport?",
+            "heading": "",
+            "paragraphs": [
+              "Trams from the airport to the city centre start running at 6.15 am and leave every fifteen minutes until 7.30 pm when the evening schedule takes over. Trams then run to the main railway station at 35-minute intervals and end at 11.35 pm. If your flight arrives later than this, the number 207 airport bus runs every hour through the night."
+            ]
+          },
+          {
+            "label": "What do I do if I don't have a ticket?",
+            "heading": "",
+            "paragraphs": [
+              "Tickets are not sold by anyone on the tram. Ticket vending machines are located at all tram shelters. Check your route and make sure you buy the correct price ticket. If the vending machine does not work, you should push the red button on the machine and speak into the microphone. A member of staff will either fix the machine straight away or contact the tram inspector onboard your tram. He or she cannot sell you a ticket, but you will not be obliged to pay the £8 on-board fine for not having one."
+            ]
+          },
+          {
+            "label": "Can I take my bike on the tram?",
+            "heading": "",
+            "paragraphs": [
+              "Each tram is licensed to carry a maximum of two bicycles, though drivers may refuse to allow cyclists to get on if the tram is crowded. Bicycles may only be taken on the trams during off-peak travel periods: up to 7.30 am, between 10 am and 2.30 pm and after 7 pm. Festivals and other large events may also mean that bicycles are prohibited as trams carry extra passengers at these times. Once on board, riders should remain with their bicycles throughout the journey and ensure they do not obstruct the entrance, exit or any other area of public access."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "1-7",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "The city buses start operating later than the trams.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "You can get a tram from the airport to the city centre up to midnight.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "The 207 bus service stops at the main railway station.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "The cost of a tram ticket varies depending on your journey.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "Bicycles are allowed on the trams between 7.30 am and 10 am.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "Additional trams run during the Gobridge festival period.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "Cyclists may be asked to leave the tram if they block the exit.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Adorable knitwear",
+        "subtitle": "Online customer reviews",
+        "sections": [
+          {
+            "label": "A Mary-Anne",
+            "heading": "",
+            "paragraphs": [
+              "I spent a while thinking about buying this sweater because of the price, but I'm glad I finally did. It's a long sweater but that's good as I'm quite tall. I normally find that the sleeves are too short when I try on a top, but not with this one. I tend to take medium but went for large, which was a wise decision as there is plenty of room for a T-shirt underneath when I wear it with jeans."
+            ]
+          },
+          {
+            "label": "B Davina",
+            "heading": "",
+            "paragraphs": [
+              "These sweaters are an ideal weight for office wear. The purple one is pretty, though I expected a lighter shade from the picture. I wear a US size 12 / UK 16, and the medium is big enough to fit over a shirt with room to spare. It has long sleeves that I love to roll up at the wrist. I'm now trying to resist the temptation to buy it in grey too."
+            ]
+          },
+          {
+            "label": "C Naga",
+            "heading": "",
+            "paragraphs": [
+              "This knitted sweater looks great in the pictures. I ordered the olive green with stripes and, although I wasn't sure it was going to look right on me, I was pleasantly surprised when I put it on. It's very soft and I love the long past-the-wrist sleeves too. I opted for the medium, but it was too tight so I exchanged it."
+            ]
+          },
+          {
+            "label": "D Libby",
+            "heading": "",
+            "paragraphs": [
+              "This is the third of your sweaters that I've bought over the past two years. It's true to size and perfect for the winter months, though I should add that its loose knit means it's best to avoid playing with cats or young dogs when you're wearing it as they could pull threads in the body or sleeves."
+            ]
+          },
+          {
+            "label": "E Laura",
+            "heading": "",
+            "paragraphs": [
+              "I couldn't decide which colour to get so I bought the deep blue and the charcoal grey, with every intention of sending one of them back. That didn't happen, of course! I would say both colours match the online pictures. I bought size small, and the length is perfect for me, despite the unnecessarily long sleeves! These sweaters are lovely to wear with jeans but also stylish enough to wear to work."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "8-14",
+          "instructions": "<p>Look at the five online customer reviews of sweaters, A-E.</p><p>For which review are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 8,
+              "text": "The colour of the sweater did not match the website image.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "The customer took some time to decide on the purchase.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "The customer initially bought the wrong size.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "The customer changed her mind about returning a sweater.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "The customer bought a bigger size than she usually does.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "The sweater can be worn for smart or casual occasions.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "The customer was worried that the sweater wouldn't suit her.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "How to become a great leader",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Stepping into a new management role can be unnerving. Here's how to inspire your team:",
+              "Set the tone of your leadership style from the outset. Be confident, self-assured and respectful with everyone you meet. Speak as you want to be spoken to, and remember to listen. The first few weeks is when people develop their perceptions of you, so work hard to earn their trust. This will be key to effective change and progress.",
+              "Part of a leader's brief is to set bold goals. They could take years to achieve, but they need to be specific enough that everyone in the organisation understands them, buys into them and is willing to work together to achieve them.",
+              "Don't do everything yourself. Great leaders surround themselves with talented individuals and they should trust them to make things happen. If things need changing, tell people and involve them in making the changes by participating in the design of a new strategy. If the team is too cautious to embrace change, give them one more chance but be clearer about what you want.",
+              "Stamp out the 'them and us' culture. In many organisations, employees feel distant from senior management. The message must be plain: we all work together, but leaders need to work hard to ensure this filters through to everyone in the organisation.",
+              "Allow time for innovation. It's important to give staff time to come up with new ideas and solutions that will fix new problems. However, be clear that a decision is expected; set a time limit and stick to it.",
+              "It is likely that the formula that makes the business you are managing successful will have been created many years ago - but it's important to remember how the business started. Honour those early pioneers and instil a sense of pride across the organisation.",
+              "Leaders need to accept that some risk may be required if the situation calls for it. Playing it safe is never a good business rule, and leaders must make sure their business stays ahead by being prepared to act quickly.",
+              "Show you are passionate and enthusiastic. People spend a large part of their lives working for an organisation, and having a leader who is genuinely thrilled about its future is hugely inspiring."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "15-21",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p>Initially,a leader needs to focus on gaining the [[15]] of the staff.</p>\n<p>A leader should decide on [[16]] that their staff are happy to fulfil.</p>\n<p>Leaders should involve their staff in the process of producing a different [[17]].</p>\n<p>If tricky issues arise,leaders should give staff the space to find [[18]] to them.</p>\n<p>Leaders need to encourage their staff to feel [[19]] in the past achievements of the company.</p>\n<p>It is important for leaders to agree to a certain degree of [[20]] when necessary.</p>\n<p>If leaders find the [[21]] of the company exciting,their staff will be more motivated to work hard.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "trust",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "goals",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "strategy",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "solutions",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "pride",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "risk",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "future",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Resigning from a job in a professional manner",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "When you take the decision to resign and move on to another job, you might really want to dance your way out of the door, or get your own back by criticising your boss to the whole office. But you need to resist these temptations because in future you might find you're working with your ex-line manager or other colleagues in a different company."
+            ]
+          },
+          {
+            "label": "Letting your manager know",
+            "heading": "",
+            "paragraphs": [
+              "Show courtesy by telling your boss first. Request a meeting to say that you're leaving, following up soon after with an official letter. Before the meeting with your boss, write a list of ongoing tasks along with status updates and suggestions concerning completion. Use the meeting to clarify any other points, such as your notice period and leaving date, and how you will inform others (colleagues or external clients, contacts and suppliers). Ask about a reference too; your employer may only supply the most basic type but your line manager might also give you a more personal one. Making sure you get a good one can make subsequent job hunting less stressful."
+            ]
+          },
+          {
+            "label": "Preparation",
+            "heading": "",
+            "paragraphs": [
+              "Work out how you can ensure a smooth transition and minimise disruption to your employer. There may be a range of things you can do to hand over professionally, such as completing projects, working out the priorities with your line manager, and leaving clear documentation for the successor in your post concerning processes or software."
+            ]
+          },
+          {
+            "label": "Your letter of resignation",
+            "heading": "",
+            "paragraphs": [
+              "Keep your letter short. You don't need to give lots of explanations or justification for why you're leaving. Don't be tempted to address the failings of the company or your boss, either. Instead, thanking your employer for the job and mentioning what you appreciated about it is a graceful touch. Here's an idea of what to include:",
+              "Inform the employer that you wish to resign and confirm the agreed final date at work.",
+              "Mention any particular career-building projects you worked on or opportunities to develop skills and contribute to the employer's goals and successes. You can also mention your appreciation at being able to work in a great team.",
+              "State your willingness to finish existing projects and hand over your work smoothly."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "22-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>The best way to resign</h4>\n<ul>\n<li>Avoid all [[22]] to resign in an angry way. Instead follow this procedure:</li>\n</ul>\n<p><strong>Arrange a meeting with the boss to:</strong></p>\n<ul>\n<li>mention any projects which are underway and give ideas for their [[23]].</li>\n<li>discuss how much notice you need to give before you go.</li>\n<li>request information on the type of [[24]] you will receive.</li>\n</ul>\n<p><strong>Steps you can take before you leave:</strong></p>\n<ul>\n<li>Work to cause as little [[25]] as possible to the organisation.</li>\n<li>Make sure your successor has adequate guidance on the organisation's systems.</li>\n</ul>\n<p><strong>In the resignation letter:</strong></p>\n<ul>\n<li>avoid mentioning any [[26]] in the organisation.</li>\n<li>show appreciation for aspects of the job, e.g., the chance to improve your [[27]].</li>\n<li>indicate your wish to leave everything in good order.</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 22,
+              "text": "",
+              "answer": "temptations",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "completion",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "reference",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "disruption",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "failings",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "skills",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Emojis",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "Language always changes, of course. This is one of the few constants about it. But it's arguably changing at a faster rate now than at any previous moment in its history. And emojis - the set of picture characters that people use to punctuate their online correspondence - are at the forefront of this frenzy for change.",
+              "As a form of global communication, emojis only began their growth in 2011. Four years later, it was estimated that they were being used by over 90 per cent of the online population. In excess of six billion were being sent every day. Their prevalence in the culture was such that Oxford Dictionaries recently chose one as their word of the year. 'Words of the Year' are those judged to be reflective of the 'ethos, mood, or preoccupations of that particular year'. They're very much of their time. And often, once that time has passed, they fade from people's consciousness almost as quickly as they arose.",
+              "There's a good chance, then, that the emoji chosen by Oxford Dictionaries - the 'face with tears of joy' - will also appear to be dated in a few years. But the reasons for this offer a fascinating insight into the way that society is evolving. The little yellow circle with dots for eyes acts as a surprisingly good lens through which to view the history of human communication, and to predict its future."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "There are two main reasons why language changes. One is to do with the way that language mirrors the changes in how we relate to each other. As an expression of identity, language is adapted by different groups and different generations to reflect their own sense of self. It also needs to constantly assimilate fresh concepts as these evolve.",
+              "Words are being created for these reasons all the time. But what's interesting about emojis is that they've contributed to this ever-expanding storehouse in a different way. At this point in our history, the gaps in our vocabulary are being filled not simply by new words, but by an absolutely new system of expression."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "The second major reason that language changes is down to technology - specifically, the ways in which the technologies we use have an effect on the process of communication itself. Both hardware and new technologies result in us subtly changing the way we interact with each other and also altering the shape of the language we use.",
+              "Emojis have evolved as a solution to the needs of mobile communication. In particular, they compensate for the way that computer-mediated messaging on smartphones can sometimes tend towards the emotionally empty. Whereas face-to-face, or even voice-to-voice, conversations can express emotional closeness through facial expression or tone of voice, this is easy to miss when messages are rendered in a few short words on a small screen. Emojis are a means of restoring this emotional framing to an interaction - punctuating your message with a smile."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "But unlike almost any other type of language system, emojis have something akin to a built-in obsolescence. Just as smartphones and their operating systems have a frequent refresh rate, emojis also get routine enhancements. The emojis you have on your phone now will undergo subtle redesigns over the course of time, and extra characters will be added. Because of this, their usefulness is artificially limited.",
+              "In the context of communication systems, this is something that's never previously been the case. Twenty years ago, people might have bought a new landline phone when they were tired of the design of their old phone or if they wanted to get one with whatever latest innovation was going around - an inbuilt answering machine, say. But they didn't have to upgrade the language they were using as well.",
+              "Emojis, on the other hand, are a case study of how technology and the human capacity for communication are working together - of how the onward march of technology exists at the intersection of consumerism, innovation and design. Moreover, the fact that they're at the front line of a relentless wave of technologically driven change in communications practices encourages - if not necessitates - a great amount of creativity in the way they're used."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "Finally, there's the way they've become implicated in almost all aspects of modern society, from politics and marketing to art and entertainment. Emojis are the subject of musicals and Hollywood films. They're the inspiration for fashion design, art and architecture. They're a staple in advertising and commerce. Understanding why they've become so popular, and how they work, can not only explain something about the nature of language; it can also help us to understand our relationship with technology, society and ourselves."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_headings",
+          "question_range": "28-32",
+          "instructions": "<p>The text on pages 25 and 26 has five sections, A-E.</p><p>Choose the correct heading for each section.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "i",
+              "text": "Why emojis may have a short life"
+            },
+            {
+              "letter": "ii",
+              "text": "Ways in which new emojis are designed and made available"
+            },
+            {
+              "letter": "iii",
+              "text": "How words and emojis both fulfil new needs in our society"
+            },
+            {
+              "letter": "iv",
+              "text": "How emojis are regarded in different ways by different cultures"
+            },
+            {
+              "letter": "v",
+              "text": "The use of emojis in different fields and what this means for us"
+            },
+            {
+              "letter": "vi",
+              "text": "The rapid spread of a new way of interacting"
+            },
+            {
+              "letter": "vii",
+              "text": "How and where emojis were first invented"
+            },
+            {
+              "letter": "viii",
+              "text": "The value of emojis for making feelings clear"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Section A",
+              "answer": "vi",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "Section B",
+              "answer": "iii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "Section C",
+              "answer": "viii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "Section D",
+              "answer": "i",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Section E",
+              "answer": "v",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section",
+          "option_pool_label": "List of Headings"
+        },
+        {
+          "group_id": "g2",
+          "type": "summary_completion",
+          "question_range": "33-37",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>The importance of the 'face with tears of joy'</h4><p>It is probable that before long, an emoji such as the 'face with tears of joy' will seem [[33]]. This is of interest as it tells us about developments in [[34]], providing an effective way to focus on both the [[35]] and the future of human communication. Changes in language reflect changes in people's relationships. They reflect the ways in which the [[36]] of groups and generations changes over time, and they allow new [[37]] to be included. However, emojis are interesting as they are a system that expresses these ideas in a completely new way.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 33,
+              "text": "",
+              "answer": "dated",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "text": "",
+              "answer": "society",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "history",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "identity",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "concepts",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_single",
+          "question_range": "38-40",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 38,
+              "text": "What does the writer say about 'Words of the Year'?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "They include increasing numbers of emojis."
+                },
+                {
+                  "letter": "B",
+                  "text": "They are soon forgotten by the public."
+                },
+                {
+                  "letter": "C",
+                  "text": "They are required to have social significance."
+                },
+                {
+                  "letter": "D",
+                  "text": "They are invented by the writers of dictionaries."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "The writer says that the usefulness of emojis is limited because",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "they are constantly being changed."
+                },
+                {
+                  "letter": "B",
+                  "text": "they may not be correctly interpreted."
+                },
+                {
+                  "letter": "C",
+                  "text": "they are difficult for some people to update."
+                },
+                {
+                  "letter": "D",
+                  "text": "they are linked to specific operating systems."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "What would be the best subtitle for this text?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Will emojis take over from words one day?"
+                },
+                {
+                  "letter": "B",
+                  "text": "How can emojis be made more meaningful?"
+                },
+                {
+                  "letter": "C",
+                  "text": "Are emojis used too much in our society today?"
+                },
+                {
+                  "letter": "D",
+                  "text": "What do emojis tell us about the world we live in?"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

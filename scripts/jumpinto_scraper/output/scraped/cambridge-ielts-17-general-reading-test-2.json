@@ -1,0 +1,733 @@
+{
+  "title": "Cambridge IELTS 17 General Training Reading Test 2",
+  "slug": "cambridge-ielts-17-general-reading-test-2",
+  "category": "general",
+  "source_book": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "book": 17,
+  "test_number": 2,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Want to rent a property?",
+        "subtitle": "Here is a brief description of some rental property agencies to choose from",
+        "sections": [
+          {
+            "label": "A Aynho Properties",
+            "heading": "",
+            "paragraphs": [
+              "with over 50 years experience, we offer a comprehensive sales and lettings service. Our firm has been based in Shipton Street since its foundation and so we have a thorough knowledge of the surrounding neighbourhood. Our staff make every effort to match clients' needs to an appropriate property, whether you are looking to rent an apartment, a bungalow or a house."
+            ]
+          },
+          {
+            "label": "B Danesdale Agency",
+            "heading": "",
+            "paragraphs": [
+              "As soon as you walk in our door, we will make every effort to find the right flat for you to rent. Everything we do is based on good practice - you supply written references and pay the rent on time, and in return we'll visit the property every four months to ensure it is maintained and that any necessary repairs are done."
+            ]
+          },
+          {
+            "label": "C Jakesford Properties",
+            "heading": "",
+            "paragraphs": [
+              "As a family-run business with over 20 years' experience in the property market, we pride ourselves on treating every client with kindness and consideration. The landlords on our books have been selected with great care so that you can be sure they will look after your interests. Thousands of customers from all over the world have written to us to express their appreciation for the service we have offered them."
+            ]
+          },
+          {
+            "label": "D Kasama Letting",
+            "heading": "",
+            "paragraphs": [
+              "Our highly experienced team works hard to provide peace of mind for both tenants and landlords. James Kettering, our customer liaison officer, is always at the end of the phone to answer any queries you may have. We also have an administration officer, who deals with contracts, rents and personal queries."
+            ]
+          },
+          {
+            "label": "E Leftfield Letting",
+            "heading": "",
+            "paragraphs": [
+              "While the main objective of some letting agents is to get as much money as possible for their properties, we aim to secure a fair deal for tenants and a trouble-free service for landlords. We use modern marketing techniques that include price comparisons for similar properties with other agencies in the area so that you can make a fully informed decision."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-5",
+          "instructions": "<p>Look at the five descriptions of rental property agencies, A-E.</p><p>For which agency are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "The agency expects customers to provide letters of recommendation.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "The agency provides certain information on properties held by its competitors.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "The agency began business in its present location.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "Employees have specific roles at the agency.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "The agency carefully chooses the property owners that it works with.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Cycle lights",
+        "subtitle": "What are the legal requirements?",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "You must have approved front and rear lights that are lit, clean and working properly when cycling between sunset and sunrise. It's no defence to say that it was past sunset but not yet dark. The legal lighting obligations for cyclists are determined by sunset and sunrise times - not the 'hours of darkness', which start 30 minutes after the former, end 30 minutes before the latter and dictate when motorists must switch from sidelights to headlights.",
+              "Cycling UK's guide to cycling regulations explains the Road Vehicles Lighting Regulations in detail, but in summary you need a white light at the front and a red light at the rear, visible from the front and rear respectively and fixed to your bike. A light obscured by a saddlebag isn't legal and neither is a torch on your head, though there's nothing to stop you using a head-torch as an additional light.",
+              "The regulations also now allow flashing lights, provided they flash between 60 and 240 times per minute. The legal requirements for reflectors include a red rear reflector and four amber pedal reflectors, one at the front and rear of each pedal. Common sense might suggest that a reflective heel strip or ankle band could replace an amber pedal reflector, but unfortunately, these do not meet the legal requirements. This is an annoying problem for riders who use bikes where the feet are attached to the pedals and cannot slip. These pedals are not designed with enough space to accommodate reflectors and make this an area of legislation in need of change.",
+              "Unlike with other vehicles, lights are not a legal requirement for cyclists when there is seriously reduced visibility during the daytime, although we wouldn't recommend cycling through dense fog without lighting up."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "6-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 6,
+              "text": "It is illegal to cycle after sunset without bike lights.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "Front and rear lights can be attached to the rider.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "text": "A torch worn on a cyclist's head must be white.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "There are some legal restrictions on flashing lights.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "Reflectors are most commonly available in packs of four.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "Reflective heel strips are allowed instead of pedal reflectors.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "The law concerning the design of pedals is unsatisfactory.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "Cycling during the daytime is safer than cycling at night.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "It is against the law to cycle in daytime fog without lights.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Maintaining a safe environment for employees working on computers",
+        "subtitle": "Under health and safety law, you must ensure that the working environment meets certain minimum requirements",
+        "sections": [
+          {
+            "label": "Workstation furniture",
+            "heading": "",
+            "paragraphs": [
+              "The work desk or work surface should be big enough to allow the user to arrange the screen, keyboard and documents, etc. in a flexible way. It should be stable and positioned so that it's comfortable when an employee uses a document holder, but also big enough to let the user work comfortably and to alter their position."
+            ]
+          },
+          {
+            "label": "The working environment",
+            "heading": "",
+            "paragraphs": [
+              "You need to assess noise levels. The equipment shouldn't be so noisy that it distracts the user. If you can't use quieter equipment, consider soundproofing or moving the equipment. You could use partitions between noisy equipment and the rest of the workstation as an alternative.",
+              "Lighting is also an important consideration. Surrounding windows must have curtains or blinds which users can adjust to prevent reflected glare. If needed, provide users with lighting appropriate to their tasks and particular workstation. Users should have control over their lighting to prevent reflected glare.",
+              "Temperature-wise, the equipment should not give out so much heat that the user becomes uncomfortable, so monitor this. It's also important that you maintain ventilation, and you control humidity so that it is at a level which keeps the user comfortable."
+            ]
+          },
+          {
+            "label": "Task design and rest breaks",
+            "heading": "",
+            "paragraphs": [
+              "Good design of the task can be as important as the right choice of furniture and equipment. Whenever possible you should design jobs so that employees have a mix of activities and some control over which tasks they perform and when. You should match staffing levels to workload so that individuals are neither overworked nor underworked and give employees some say in the way work is carried out and the planning that goes into it.",
+              "An employee's need for rest breaks will vary depending on the type of work they are doing and how intensely they are working. As a general rule, however, short, frequent breaks are better than longer, less frequent ones. A 5-10-minute break after 50-60 minutes' work is better than a 15-20-minute break after two hours. The employee should, at times, have a choice over when to take breaks and they should be encouraged to do non-work activities during their break, ideally away from the workstation."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "15-20",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p><strong>Furniture</strong></p>\n<ul>\n<li>Desk size should facilitate:<ul><li>the flexible arrangement of computer items</li><li>the easy use of a holder for documents</li><li>change in the user's [[15]]</li></ul></li>\n</ul>\n<p><strong>Environment</strong></p>\n<ul>\n<li>Employers should:<ul><li>move, soundproof, or separate noisy equipment using [[16]]</li><li>reduce glare from nearby [[17]] e.g., using adjustable blinds</li><li>provide suitable lighting</li><li>ensure a comfortable temperature:<ul><li>check [[18]] from equipment</li><li>check air flow and quality in working area</li></ul></li></ul></li>\n</ul>\n<p><strong>Tasks and breaks</strong></p>\n<ul>\n<li>Employees should have:<ul><li>a variety of tasks to choose from</li><li>a fair workload</li><li>an input into task achievement and [[19]]</li><li>regular, short breaks, at times of their own [[20]]</li><li>breaks not located at their workstation</li></ul></li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "position",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "partitions",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "windows",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "heat",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "planning",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "choice",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Using portable ladders",
+        "subtitle": "Workers use portable ladders for a variety of jobs outside, such as first- and second-floor window cleaning and building repairs",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Employers need to oversee all ladders that are owned by their company. Detailed visual inspections should be carried out on a regular basis, and they should have an up-to-date record of these. Before starting a job, employers are also responsible for ensuring any ladder is the right length to meet the needs of the task; reaching out from the very top of a ladder is highly dangerous. Once you get a ladder, you, as user of the ladder, should conduct a pre-use check each working day. Conducting pre-use checks should have been part of your training and should be done in accordance with the manufacturer's guidelines. When doing a check, it is important to focus on the steps and make sure they are not loose as this could cause an accident. Similarly, a cracked joint in the ladder could cause it to fail.",
+              "Almost all falls from ladders happen because the ladder moves unexpectedly. The key factor in preventing falls from ladders is to ensure your ladder is stable whilst being used. First, make sure that you choose level ground on which to set up your ladder. There are specially designed tools you can use to ensure this - don't just use a piece of wood. Second, check the ground surface is dirt-free and solid, so the feet can grip and the ladder doesn't sink.",
+              "Before you go up your ladder, look at the surrounding environment. Make sure the ladder cannot be struck by vehicles. If necessary, safeguard the area by placing red and white cones around it. Ensure it will not be pushed over by other hazards such as opening doors. Doors and windows may need to be secured where possible.",
+              "Finally, think about the hazards to the general public and make sure they cannot walk underneath it or get too near to it. A 'danger' sign at the base is often the best way of doing this.",
+              "To secure the ladder, tie it to a suitable point, such as a window or railing, making sure both sides are attached. Where this is not practical, secure it to the wall near the base of the ladder with ties; avoid using blocks to wedge the ladder in place as they can easily move."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "21-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p>Employers should keep a [[21]] of ladder safety inspections.</p>\n<p>Employers should check the [[22]] of a ladder is suitable for the job.</p>\n<p>The [[23]] and joints of the ladder need particularly close inspection.</p>\n<p>Make sure the [[24]] of the ladder are resting on a clean, hard surface.</p>\n<p>Protect the ladder from vehicles by using [[25]].</p>\n<p>Use [[26]] to keep people away from the ladder.</p>\n<p>Keep the ladder in place using ties, rather than [[27]].</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "",
+              "answer": "record",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "text": "",
+              "answer": "length",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "steps",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "feet",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "cones",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "sign",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "blocks",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "The story of the Fosbury Flop",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "On October 20, 1968, a 21-year-old university student from the USA called Dick Fosbury completely transformed the sport of high jumping with a gold-medal and Olympic-record jump of 2.24 meters at the Mexico City games. Fosbury accomplished this fabulous feat by sailing over the crossbar head first and backward! As colorfully described that day by the Los Angeles Times, \"Fosbury goes over the bar like a guy being pushed out of a 30-story window.\""
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "At first, when asked about how this unorthodox manoeuvre originated, Fosbury would joke with sportswriters, informing some that, because of his university background in physics and engineering, he had initially designed the Flop on paper, and telling others that he had accidentally discovered this technique when he once tripped and fell backward on his take-off. However, in later interviews, Fosbury revealed that the technique actually unfolded over many years and involved countless trials and errors. \"It was simply a natural technique that evolved,\" he said. \"I never thought about how to change it, and I'm sure my coach was going crazy because it kept evolving. I didn't know anyone else in the world would be able to use it.\""
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "Fosbury explained that when he first learned to high jump at the age of 10 or 11, he tried jumping with the \"scissors\" style. He said, \"I used that style until I went into high school, where my coach explained that I was never going to get anywhere with that technique. He started me with the 'belly roll' technique. However, I was really lousy with that style. I expressed my frustration to coach and he said that if I really wanted, I could still use the 'scissors'.\"",
+              "So, in his next competition, Fosbury went back to the \"scissors\" style. He explained: \"As the bar was raised each time, I began to lift my hips up and my shoulders went back in reaction to that. At the end of the competition, I had improved my best by 15 cm to 1 m 78 and even placed third! The next two years in high school with my curved approach, I began to lead with my shoulder and eventually was going over head first like today's Floppers.\""
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "In this way, the Flop evolved, not from design, but from a trial-and-error process which combined repeated effort with the biomechanics of Fosbury's gangling 1 m 93 physique. Sports Illustrated writer Richard Hoffer wrote: \"It was on-site engineering, his body and mind working together, making reflexive adjustments with only one goal, getting over the bar.\" Hoffer explained that although Fosbury's arms and legs seemed to be all over the place, those movements that served to get him a centimeter higher were retained, while the others were gradually eliminated as the technique evolved."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "What did Fosbury think of the seeming awkwardness of his Flop? \"I believe that the Flop was a natural style,\" he said, \"And I was just the first to find it. I can say that because the Canadian jumper Debbie Brill was a few years younger than I was and also developed the same technique, only a few years after me and without ever having seen me.\"",
+              "A striking coincidence? Yes, indeed. But, perhaps not as striking as the fact that a high school student called Bruce Quande was photographed on May 24, 1963 flopping backward over the crossbar. This was the same month that Fosbury recalls having flopped for the first time in the competition when he was at high school!"
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "But completing the Flop successfully was only half the battle; the return to earth still had to be negotiated. Few would even consider such an experiment knowing they'd have to land on their necks. When Fosbury was jumping in high school, he had to land in pits which were filled with wood chips, sawdust, or sand. On one occasion, Fosbury hit his head on the wooden border of the pit. Another time he landed totally out of the pit, flat on his back, knocking the wind out of him. The next year, Fosbury's high school became the first in the region to install foam rubber in its high jump pit, thereby cushioning the jumper's fall and encouraging the use of the potentially dangerous Flop. The Fosbury Flop and cushioned landing areas thus appear to have co-evolved."
+            ]
+          },
+          {
+            "label": "G",
+            "heading": "",
+            "paragraphs": [
+              "Fosbury explains how he came to name the Flop. \"I'm very proud that I received the naming rights. But the term by which the style is known did not appear overnight. To tell the truth, the first time that I was interviewed and asked 'What do you call this?' I used my engineering analytical side and I referred to it as a 'back layout.' It was not interesting, and the journalist didn't even write it down. I noted this. The next time that I was interviewed, that's when I said: 'Well, at home in my town they call it the Fosbury Flop' - and everyone wrote it down. I was the first one to call it that, but it came from a caption on a newspaper photo that said: 'Fosbury flops over bar.' The context was that our town was on a river, very popular for fishing, an hour from the Pacific Ocean. And when you land a fish on the bank, it's flopping. That's the action, and so it's a good description by a journalist, and I remembered it.\""
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "28-32",
+          "instructions": "<p>The text has seven sections, A-G.</p><p>Which section mentions the following?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            },
+            {
+              "letter": "G",
+              "text": "Section G"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 28,
+              "text": "a suggestion that Fosbury should change his way of jumping",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "a reference to an opportunity offered to Fosbury that made him feel honoured",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "a reference to the fact that Fosbury was a very influential high jumper",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "conflicting explanations given by Fosbury for the way the idea for the Fosbury Flop began",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "a reference to a time when Fosbury was dissatisfied with his athletic performance",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "33-36",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 33,
+              "text": "When interviewed about his development of the Fosbury Flop, Dick Fosbury",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "always insisted that he had carefully designed it on scientific principles."
+                },
+                {
+                  "letter": "B",
+                  "text": "said he wanted to develop a technique that only he could use."
+                },
+                {
+                  "letter": "C",
+                  "text": "claimed it was inspired by an injury he suffered while making a jump."
+                },
+                {
+                  "letter": "D",
+                  "text": "stated that it had been done gradually without any overall plan."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "text": "Fosbury achieved a sudden improvement in the height he could jump when he",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "started to adapt the 'scissors' technique."
+                },
+                {
+                  "letter": "B",
+                  "text": "became much more determined to win competitions."
+                },
+                {
+                  "letter": "C",
+                  "text": "decided to abandon the 'scissors' technique."
+                },
+                {
+                  "letter": "D",
+                  "text": "found a new way of using the 'belly roll' style."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "When describing the way that Fosbury's jump evolved, Richard Hoffer stressed that",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Fosbury's height slowed down his progress."
+                },
+                {
+                  "letter": "B",
+                  "text": "the process was more controlled than it appeared."
+                },
+                {
+                  "letter": "C",
+                  "text": "Fosbury was not really aware of his own technique."
+                },
+                {
+                  "letter": "D",
+                  "text": "the process included specialist input from engineers."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "Fosbury defended his idea that his style of jumping was 'natural' by pointing out that",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "it was achievable by younger jumpers."
+                },
+                {
+                  "letter": "B",
+                  "text": "it was copied successfully by other athletes."
+                },
+                {
+                  "letter": "C",
+                  "text": "it was achievable without any special training."
+                },
+                {
+                  "letter": "D",
+                  "text": "it was independently discovered by other athletes."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "summary_completion",
+          "question_range": "37-40",
+          "instructions": "",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<h4>How the Fosbury Flop got its name</h4><p>When first interviewed, Fosbury called his jumping style a [[37]], but he realised that this had not made an impression on the [[38]]. In his next interview, he used a name taken from the description given to a newspaper photo - and this was the name that everyone noted. He says the name was appropriate because his town is near a [[39]] and a [[40]] does a similar type of 'flopping' movement when brought to land.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "",
+              "answer": "back layout",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "journalist",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "river",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "fish",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

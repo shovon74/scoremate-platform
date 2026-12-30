@@ -1,0 +1,708 @@
+{
+  "title": "Cambridge IELTS 16 General Training Reading Test 1",
+  "slug": "cambridge-ielts-16-general-reading-test-1",
+  "category": "general",
+  "source_book": "Cambridge IELTS 16",
+  "provider": "cambridge",
+  "book": 16,
+  "test_number": 1,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Helping pupils to choose optional subjects when they're aged 14-15: what some pupils say",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A Krishnan",
+            "heading": "",
+            "paragraphs": [
+              "I'm studying Spanish, because it's important to learn foreign languages - and I'm very pleased when I can watch a video in class and understand it. Mr Peckham really pushes us, and offers us extra assignments, to help us improve. That's good for me, because otherwise I'd be quite lazy."
+            ]
+          },
+          {
+            "label": "B Lucy",
+            "heading": "",
+            "paragraphs": [
+              "History is my favourite subject, and it's fascinating to see how what we learn about the past is relevant to what's going on in the world now. It's made me understand much more about politics, for instance. My plan is to study history at university, and maybe go into the diplomatic service, so I can apply a knowledge of history."
+            ]
+          },
+          {
+            "label": "C Mark",
+            "heading": "",
+            "paragraphs": [
+              "Thursdays are my favourite days, because that's when we have computing. It's the high spot of the week for me - I love learning how to program. I began when I was about eight, so when I started doing it at school, I didn't think I'd have any problem with it, but I was quite wrong! When I leave school, I'm going into my family retail business, so sadly I can't see myself becoming a programmer."
+            ]
+          },
+          {
+            "label": "D Violeta",
+            "heading": "",
+            "paragraphs": [
+              "My parents both work in leisure and tourism, and they've always talked about their work a lot at home. I find it fascinating. I'm studying it at school, and the teacher is very knowledgeable, though I think we spend too much time listening to her; I'd like to meet more people working in the sector, and learn from their experience."
+            ]
+          },
+          {
+            "label": "E Walid",
+            "heading": "",
+            "paragraphs": [
+              "I've always been keen on art, so I chose it as an optional subject, though I was afraid the lessons might be a bit dull. I needn't have worried, though - our teacher gets us to do lots of fun things, so there's no risk of getting bored. At the end of the year the class puts on an exhibition for the school, and I'm looking forward to showing some of my work to other people."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-6",
+          "instructions": "<p>Look at the five comments about lessons, A-E.</p><p>For which comments are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 1,
+              "text": "This pupil is interested in the subject despite the way it is taught.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "This pupil is hoping to have a career that makes use of the subject.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "This pupil finds the subject harder than they expected.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "This pupil finds the lessons very entertaining.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "This pupil appreciates the benefit of doing challenging work.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "This pupil has realised the connection between two things.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "It's almost time for the next Ripton Festival!",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "As usual, the festival will be held in the last weekend of June, this year on Saturday to Monday, 27-29 June. Ever since last year's festival, the committee has been hard at work to make this year's the best ever! The theme is Ripton through the ages. Scenes will be acted out showing how the town has developed since it was first established. But there's also plenty that's up-to-date, from the latest music to local crafts.",
+              "The Craft Fair is a regular part of the festival. Come and meet professional artists, designers and craftsmen and women, who will display their jewellery, paintings, ceramics, and much more. They'll also take orders, so if you want one of them to make something especially for you, just ask! You'll get it within a month of the festival ending.",
+              "The Saturday barbecue will start at 2 pm and continue until 10 pm, with a bouncy castle for kids. The barbecue will be held in Palmer's Field, or in the town hall if there's rain. Book your tickets now, as they always sell out very quickly! Entry for under 16s is free all day; adults can come for free until 6 pm and pay 5 after that. There'll be live music throughout, with local amateur bands in the afternoon and professional musicians in the evening.",
+              "On Sunday we're delighted to introduce an afternoon of boat races, arranged by the Ripton Rowing Club. The spectator area by the bridge has plenty of room to stand and cheer the boats home, in addition to a number of benches. The winners of the races will be presented with trophies by the mayor of Ripton.",
+              "All money raised by the festival will go to support the sports clubs in Ripton."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "7-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 7,
+              "text": "The festival is held every year.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "text": "This year's festival focuses on the town's history.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "Goods displayed in the craft fair are unlike ones found in shops.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "The barbecue will be cancelled if it rains.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "Adults can attend the barbecue at any time without charge.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "Amateur musicians will perform during the whole of the barbecue.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "Seating is available for watching the boat races.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "People attending the festival will be asked to donate some money",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Reducing injuries on the farm",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Farms tend to be full of activity. There are always jobs to be done and some tasks require physical manual work. While it is good for people to be active, there are risk factors associated with this, and efforts need to be made to reduce them.",
+              "The first risk relates to the carrying of an excessive load or weight. This places undue demands on the spine and can cause permanent damage. Examples of tasks that involve this risk are moving 50-kilogramme fertiliser bags from one site to another or carrying heavy buckets of animal feed around fields. According to the UK Health and Safety Executive, activities such as these 'should be avoided at all times'. Their documentation states that other methods should be considered, such as breaking down the load into smaller containers prior to movement or transporting the materials using a tractor or other vehicle. The risk posed by excessive force is made worse if the person lifting is also bending over as this increases pressure on the discs in the back.",
+              "If a load is bulky or hard to grasp, such as a lively or agitated animal, it will be more difficult to hold while lifting and carrying. The holder may adopt an awkward posture, which is tiring and increases the risk of injury. Sometimes a load has to be held away from the body because there is a large obstacle in the area and the person lifting needs to be able to see where their feet are going. This results in increased stress on the back; holding a load at arm's length imposes about five times the stress of a close-to-the-body position. In such cases, handling aids should be purchased that can take the weight off the load and minimise the potential for injury.",
+              "Another risk that relates to awkward posture is repetitive bending when carrying out a task. An example might be repairing a gate that has collapsed onto the ground. This type of activity increases the stress on the lower back because the back muscles have to support the weight of the upper body. The farmer should think about whether the job can be performed on a workbench, reducing the need for prolonged awkward posture."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "table_completion",
+          "question_range": "15-20",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Risks and how to avoid them</h4>\n<table class=\"completion-table\">\n<tr><th>Risk factor</th><th>Examples of farm activities</th><th>Risk reduction measures to consider</th></tr>\n<tr><td>Heavy loads</td><td><ul><li>Lifting sacks of [[15]]</li><li>Carrying food for animals</li></ul></td><td><ul><li>Divide into containers that weigh less</li><li>Use a vehicle such as a tractor</li></ul></td></tr>\n<tr><td>Awkward posture</td><td><ul><li>Lifting a restless [[16]]</li><li>Moving something around a big [[17]]</li></ul></td><td>Buy particular [[18]] to help with support</td></tr>\n<tr><td>A lot of [[19]] while working</td><td>Fixing a fallen [[20]]</td><td>Use a workbench instead</td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "fertiliser | fertilizer",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "animal",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "obstacle",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "aids",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "bending",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "gate",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Good customer service in retail",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Without customers, your retail business would not exist. It stands to reason, therefore, that how you treat your customers has a direct impact on your profit margins.",
+              "Some customers just want to browse and not be bothered by sales staff. Try to be sensitive to how much help a customer wants; be proactive in offering help without being annoying. Suggest a product that naturally accompanies what the customer is considering or point out products for which there are special offers, but don't pressure a customer into buying an item they don't want.",
+              "Build up a comprehensive knowledge of all the products in your shop, including the pros and cons of products that are alike but that have been produced under a range of brand names. If you have run out of a particular item, make sure you know when the next orders are coming in. Negativity can put customers off instantly. If a customer asks a question to which the answer is 'no', do not just leave it at that - follow it with a positive, for example: 'we're expecting more of that product in on Tuesday'.",
+              "Meanwhile, if you see a product in the wrong place on a shelf, don't ignore it - put it back where it belongs. This attention to presentation keeps the shop tidy, giving the right impression to your customers. Likewise, if you notice a fault with a product, remove it and replace it with another.",
+              "When necessary, be discreet. For example, if the customer's credit card is declined at the till, keep your voice down and enquire about an alternative payment method quietly so that the customer doesn't feel humiliated. If they experience uncomfortable emotions in your shop, it's unlikely that they'll come back.",
+              "Finally, good manners are probably the most important aspect of dealing with customers. Treat each person with respect at all times, even when you are faced with rudeness. Being discourteous yourself will only add more fuel to the fire.",
+              "Build a reputation for polite, helpful staff and you'll find that customers not only keep giving you their custom, but also tell their friends about you."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "21-27",
+          "instructions": "",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<p>A [[21]] approach to selling is fine as long as you do not irritate the customer.</p>\n<p>Recommend additional products and [[22]] without being too forceful.</p>\n<p>Know how to compare similar products which have different [[23]].</p>\n<p>Avoid [[24]] by always saying more than 'no'.</p>\n<p>Keep an eye on the [[25]] of goods on the shelves.</p>\n<p>If a customer has problems paying with their [[26]], handle the problem with care.</p>\n<p>Any [[27]] from a customer should not affect how you treat them.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "",
+              "answer": "proactive",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "text": "",
+              "answer": "special offers",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "brand names",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "negativity",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "presentation",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "credit card",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "rudeness",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Plastic is no longer fantastic",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "In 2017, Carlos Ferrando, a Spanish engineer-turned-entrepreneur, saw a piece of art in a museum that profoundly affected him. 'What Lies Under', a photographic composition by Indonesian digital artist Ferdi Rizkiyanto, shows a child crouching by the edge of the ocean and 'lifting up' a wave, to reveal a cluster of assorted plastic waste, from polyethylene bags to water bottles. The artwork, designed to raise public awareness, left Ferrando angry - and fuelled with entrepreneurial ideas."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "Ferrando runs a Spanish-based design company, Closca, that produces an ingenious foldable bicycle helmet. But he has now also designed a stylish glass water bottle with a stretchy silicone strap and magnetic closure mechanism that means it can be attached to almost anything, from a bike to a bag to a pushchair handle. The product comes with an app that tells people where they can fill their bottles with water for free."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "The intention is to persuade people to stop buying water in plastic bottles, thus saving consumers money and reducing the plastic waste piling up in our oceans. 'Bottled water is now a $100 billion business, and 81 percent of the bottles are not recycled. It's a complete waste - water is only 1.5 percent of the price of the bottle!' Ferrando cries. Indeed, environmentalists estimate that by 2050 there will be more plastic in our oceans than fish and that's mainly down to such bottles. 'We are trying to create a sense that being environmentally sophisticated is a status symbol,' he adds. 'We want people to clip their bottles onto what they are wearing, to show that they are recycling - and to look cool.'"
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "Ferrando's story is fascinating because it seems like an indicator of something unexpected. Three decades ago, conspicuous consumption - the purchase of luxuries, such as handbags, shoes, cars, etc. on a lavish scale - heightened people's social status. Indeed, the closing decades of the 20th century were a time when it seemed that anything could be turned into a commodity. Hence the fact that water became a consumer item, sold in plastic bottles, instead of just emerging, for free, from a tap."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "Today, though, conspicuous extravagance no longer seems desirable among consumers. Now, recycling is fashionable - as is cycling rather than driving. Plastic water bottles have become so common that they do not command status; instead, what many millennials - young people born in the late 20th century - prefer to post on social media are 'real' (refillable) bottles or even the once widespread Thermos bottles. Some teenagers currently think that these stainless-steel vacuum-insulated water bottles that are coming back onto the market are ultra 'cool'; never mind the fact that they feel oddly out-of-date to anyone over the age of 40 or that teenagers in the 1970s would have avoided ever being seen with one."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "It is uncertain whether Closca will succeed in its goal. Although its foldable bike helmet is available in some outlets in New York, including the Museum of Modern Art, it can be very hard for any design entrepreneur to really take off in the global mass market, though not as hard as it might have been in the past. If an entrepreneur had wanted to fund a smart invention a few decades ago, he or she would have had to either raise a bank loan, borrow money from a family member or use a credit card. Things have moved on slightly since then."
+            ]
+          },
+          {
+            "label": "G",
+            "heading": "",
+            "paragraphs": [
+              "Entrepreneurs are still using the last two options, but some are also tapping into the ever-growing pot of money that is becoming available in the management world for 'corporate social responsibility' (CSR) investments. And then there are other options for those who wish to raise money straight away. Ferrando posted details about his water-bottle venture on a large, recognised platform for funding creative projects. He appealed for people to donate $30,000 of seed money - the money he needed to get his project going - and promised to give a bottle to anyone who provided more than $39 in 'donations'. If he received the funds, he stated that the company would produce bottles in grey and white; if $60,000 was raised, a multicoloured one would be made. Using this approach, none of the donors has a stake in his idea, nor does he have any debt. Instead, it is almost a pre-sale of the product, in a manner that tests demand in advance and creates a potential crowd of enthusiasts. This old-fashioned community funding with a digital twist is supporting a growing array of projects ranging from films to card games, videos, watches and so on. And, at last count, Closca had raised some $52,838 from 803 backers. Maybe, 20 years from now, it will be the plastic bottle that seems peculiarly old-fashioned."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_headings",
+          "question_range": "28-34",
+          "instructions": "<p>The text has seven paragraphs, A-G.</p><p>Choose the correct heading for each paragraph from the list of headings below.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "i",
+              "text": "A time when opportunities were limited"
+            },
+            {
+              "letter": "ii",
+              "text": "The reasons why Ferrando's product is needed"
+            },
+            {
+              "letter": "iii",
+              "text": "A no-risk solution"
+            },
+            {
+              "letter": "iv",
+              "text": "Two inventions and some physical details"
+            },
+            {
+              "letter": "v",
+              "text": "The contrasting views of different generations"
+            },
+            {
+              "letter": "vi",
+              "text": "A disturbing experience"
+            },
+            {
+              "letter": "vii",
+              "text": "The problems with replacing a consumer item"
+            },
+            {
+              "letter": "viii",
+              "text": "Looking back at why water was bottled"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Paragraph A",
+              "answer": "vi",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "Paragraph B",
+              "answer": "iv",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "Paragraph C",
+              "answer": "ii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "Paragraph D",
+              "answer": "viii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Paragraph E",
+              "answer": "v",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "Paragraph F",
+              "answer": "i",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "text": "Paragraph G",
+              "answer": "iii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "paragraph",
+          "option_pool_label": "List of Headings"
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "35-37",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 35,
+              "text": "What does Ferrando say about his glass water bottle?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It matches his bicycle helmet."
+                },
+                {
+                  "letter": "B",
+                  "text": "It is cheaper than a plastic bottle."
+                },
+                {
+                  "letter": "C",
+                  "text": "He has designed it to suit all ages."
+                },
+                {
+                  "letter": "D",
+                  "text": "He wants people to be proud to show it."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "What does the writer find fascinating about Ferrando's story?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the youthfulness of his ideas"
+                },
+                {
+                  "letter": "B",
+                  "text": "the old-fashioned nature of his products"
+                },
+                {
+                  "letter": "C",
+                  "text": "the choice it is creating for consumers"
+                },
+                {
+                  "letter": "D",
+                  "text": "the change it is revealing in people's attitudes"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 37,
+              "text": "What does the writer suggest about Closca's bike helmet?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It has both functional and artistic value."
+                },
+                {
+                  "letter": "B",
+                  "text": "Its main appeal is to older people."
+                },
+                {
+                  "letter": "C",
+                  "text": "It has had extraordinary success worldwide."
+                },
+                {
+                  "letter": "D",
+                  "text": "It is a more exciting invention than the glass bottle."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "summary_completion",
+          "question_range": "38-40",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Funding a smart invention</h4><p>Thirty years ago, the methods used by creators to fund their projects involved getting money from the bank or from someone in the [[38]] Banks today are still a useful source of finance, but investments may also be sought from 'corporate social responsibility' projects. In order to get immediate funding, the method Ferrando took was to use a well-known [[39]] to advertise his product and request financial support. People who gave a certain figure or over were offered a free gift. In addition, Ferrando advised his donors that his company would create bottles in two colours, followed by a [[40]] bottle once they had received a more significant amount. In this way, Ferrando avoided debt and found out how many people might want his products before manufacturing them.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 38,
+              "text": "",
+              "answer": "family",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "platform",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "multicoloured | multi-coloured | multicolored | multi-colored",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "title": "Cambridge IELTS 17 General Training Reading Test 3",
+  "slug": "cambridge-ielts-17-general-reading-test-3",
+  "category": "general",
+  "source_book": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "book": 17,
+  "test_number": 3,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Local countryside walks",
+        "subtitle": "The following walks have coloured marker posts to guide you",
+        "sections": [
+          {
+            "label": "A Grove Mill",
+            "heading": "",
+            "paragraphs": [
+              "Take either the yellow path or the blue path - both eventually come out at the old Water Mill and are at about the same level of difficulty. There is a shallow stream which runs alongside the yellow path. Dogs enjoy a swim here if it's hot, and there are trees to help keep you cool while you wait."
+            ]
+          },
+          {
+            "label": "B Blackhill Trail",
+            "heading": "",
+            "paragraphs": [
+              "Follow the marker posts carefully as you make your way through some dense forest. If you take a wrong turn, as walkers often do, your walk could end up being a lot longer than you expected. The sun may be shining, but there is plenty of damp undergrowth, so wear a tough pair of hiking boots if you don't want your feet to get wet. It isn't advisable to take small dogs on this trail."
+            ]
+          },
+          {
+            "label": "C Fern way",
+            "heading": "",
+            "paragraphs": [
+              "The route is winding but fairly flat and doesn't require any special footwear or equipment. It is accessed by a gate with a strong bolt to keep sheep and cows in the field. The path is lined on both sides by firs and some majestic redwoods that date back to the nineteenth century. There are benches along the way, where you can rest and admire the beauty of the area."
+            ]
+          },
+          {
+            "label": "D Bay Red Valley",
+            "heading": "",
+            "paragraphs": [
+              "Be prepared to go up and down a bit on this route. The first section is uphill, then the path flattens out - but not for long, so you need to be fairly fit. The exercise is worth it, though, as there are some spectacular views across the valley. There is a viewing platform, from which you may be lucky enough to see one of the herds of deer that roam the area."
+            ]
+          },
+          {
+            "label": "E Brownwater Trail",
+            "heading": "",
+            "paragraphs": [
+              "A circular path will take you past tree and plant species from around the world that are cared for by a dedicated team of volunteers. If you bring your dog, keep it on a lead as the smaller shrubs can be easily destroyed. The path itself is open and unprotected, so be sure to wear a hat or you could get sunburnt."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-6",
+          "instructions": "<p>Look at the five descriptions of walks, A-E.</p><p>For which walk are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 1,
+              "text": "There is very little shade.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "There are some steep sections.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "There is a choice of route on this walk.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "There is a special site for watching wildlife.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "Dogs must not be allowed to run freely.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "You can sit down in several places.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Poppi Properties",
+        "subtitle": "Review by Sally Hanugoldi",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "I have had a terrible experience with Poppi Properties and as an ex-tenant, I advise you to go elsewhere if you want to rent or buy a property - as I have now done. When I initially viewed my Poppi Properties flat, I was accompanied by Lillee Eggerton, one of the two staff who run the company. The flat was located close to the office where I have been working for the past year, so I went there before the working day had begun. I knew immediately that it was the right property for me because of the convenient location, and a few days later I paid the deposit and the first two months' rent. The flat was on the 12th floor, which I admit was a surprise to me as I thought it was lower when I first read about it, but Lillee was very encouraging, and I felt confident that I was making the right choice. At this point, she was professional and kind, but once I had moved into the property, I discovered that she was far less approachable than she had been during the viewing period and whenever I tried to contact her, she was unavailable.",
+              "At the start of my tenancy, a number of issues were unsatisfactory in the property. For example, as a new tenant, you have a right to expect your flat to be clean. In fact, carpets should be professionally cleaned, but mine had not even been hoovered. I had hoped that this problem would be addressed quickly, but nothing happened and so I did the job myself. Similarly, the oven worked when I switched it on, but it was black inside and smelt horrible. The company did nothing, so in the end I just avoided using the oven while I lived there. Several times, I asked to speak to the landlord directly but was told this was not possible. No one should have to put up with these problems, particularly when Poppi Properties charge such high rents!"
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "7-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 7,
+              "text": "Sally Hanugoldi is still renting a property with Poppi Properties.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "text": "Sally Hanugoldi was the first person to view the flat.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "Sally made a quick decision to rent the property.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "The flat was on a lower level than Sally had expected.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "Lillee's behaviour towards Sally changed over time.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "The flat that Sally rented from Poppi Properties was unfurnished.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "Sally employed someone to clean her carpets.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "The landlord raised Sally's rent while she was living in the flat.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Procedure for making a complaint at work",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "If you have a problem or complaint at work, you might want to take this up with your employer. This is called 'raising a grievance'.",
+              "Often the best way to sort out a problem is to request an informal meeting with your immediate manager to explain your concerns. You may find it is possible to sort the problem out in this way without having to take any further action. However, if you do not feel your problem has been solved, you may decide to raise a formal grievance. In this case you should first try to find out your company's grievance procedure. You should be able to find details of this in your Company Handbook, HR or Personnel manual, or on your company's HR intranet site.",
+              "The next step will probably be to write to your employer. Explain your problem, and if you can think of a possible solution for resolving it, give details of this. When you have written your letter, check that you have written the date, and retain a copy so that you have a record of what you wrote. Your employer should arrange an initial meeting at a reasonable time and place to discuss your grievance. You are entitled to ask either a colleague from work or a trade union representative to go to the meeting with you. After the meeting, your employer should write to you, telling you what they have decided to do about your grievance.",
+              "If you don't agree with your employer's decision, you have the right to appeal against it. This must be done in writing. A further meeting should then be called, which should be led by a more senior manager if possible. If you are still not satisfied with the decision made at this meeting, you may consider whether one way to solve the problem might be through mediation. This may be done inside the company or by an external agent. Alternatively, you can make an employment tribunal claim. You must do this no more than three months after the time when the event you are complaining about happened. If your application is received after this time limit, the tribunal will not usually accept it."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "flow_chart_completion",
+          "question_range": "15-21",
+          "instructions": "",
+          "constraint": "ONE WORD AND/OR A NUMBER",
+          "context_html": "<h4>Raising a grievance at work</h4>\n<div class=\"flowchart-box\">Ask to see your immediate manager on an [[15]] basis.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">If not satisfied, find details of your company's grievance procedure.This may be in a handbook, a [[16]] or on an intranet site.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Write to your employer with details of your complaint.You may also suggest a [[17]].Make sure there is a date on your letter and keep a copy.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Your employer should hold a meeting.You have the right to be accompanied by a [[18]] or a trade union representative.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Your employer should then inform you of the decision in writing.If you are not happy with the decision, you can appeal in writing.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Your employer should then arrange a further meeting.Where possible, this should be led by a manager who is [[19]] to the previous one.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">think about the possibility of [[20]]make an employment tribunal claim. This must be done within [[21]] months of the date of the event.</div>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "informal",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "manual",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "solution",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "colleague",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "senior",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "mediation",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "3 | three",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Driving a taxi or private hire vehicle",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Taxis are an important part of any town or city's transport system. Taxis have a licence plate and roof sign that states they are a taxi. As a taxi driver, you might be booked in advance, wait on a taxi rank or pick up passengers while on the move. You could combine normal 'pick-up' jobs with prearranged contracts such as regular trips for schoolchildren or those unable to drive. You might also make longer-distance trips such as taking people to airports. The other type of passenger transport is a private hire vehicle. As a private hire driver, you can only collect passengers who have pre-booked through your operator. You cannot be flagged down in the street.",
+              "When working in a taxi or private hire vehicle, you would:",
+              "- take job details over the radio from the operator at the office or by an in-car computer",
+              "- help to load and unload passengers' luggage",
+              "- assist passengers with any physical conditions that make it difficult for them to get in and out of the vehicle",
+              "- take payments",
+              "- keep the vehicle clean and roadworthy",
+              "- keep accounts and records, if self-employed."
+            ]
+          },
+          {
+            "label": "Working conditions and skills",
+            "heading": "",
+            "paragraphs": [
+              "You would spend most of your time on the road, sometimes in heavy traffic, and you would be constantly on the move. The job allows you to choose your hours, but you will find more work in the evenings. You would work between 40 and 60 hours a week if full time. In the UK, 17% of taxi drivers are employed full time, 17% are employed part time and 66% are self-employed. As well as being a skilled driver, you need to be good at communicating with people and helping customers. You must be tactful when dealing with problems and have good time management and numeracy skills."
+            ]
+          },
+          {
+            "label": "Requirements",
+            "heading": "",
+            "paragraphs": [
+              "You will need a special licence from your local authority to be a taxi driver or private car hire driver. For this, you usually need to be over 21 years old, to have a clean current driving licence and to have been driving for at least 12 months. You may also need to pass a test of knowledge about the local geography. If you are using your own vehicle, it will also need a special licence.",
+              "Many employers value additional driver training which could include the Advanced Driving Test offered by the Institute of Advanced Motorists. Evidence of basic mechanical skills, such as RQF level 4, would also be welcome."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "22-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p>Private hire drivers only take passengers by arrangement with an [[22]].</p>\n<p>A driver's job may involve helping those with [[23]] problems.</p>\n<p>Working hours for drivers may vary, but the greatest demand is in the [[24]].</p>\n<p>The majority of drivers are [[25]].</p>\n<p>A driver needs to be familiar with the [[26]] of the area.</p>\n<p>It may be useful if a driver has evidence of some [[27]] ability.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 22,
+              "text": "",
+              "answer": "operator",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "physical",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "evenings",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "self-employed",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "geography",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "mechanical",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Forced rhubarb",
+        "subtitle": "Rhubarb has large fan-shaped leaves and long, green edible stalks, which are commonly cooked with sugar to make pies and other desserts. One type of rhubarb is grown in the dark to produce longer, rosier stalks and this is called 'forced rhubarb'",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "In the north of England, a cold winter is good news for some, and not just snowmen and woolly hat makers. According to Yorkshire farmer David Westwood, this year's forced rhubarb is the best for years. Westwood, a softly spoken Yorkshireman, should know. He's been growing and selling rhubarb for 62 years, since he started picking on the farm aged 11. His son Jonathan works on the farm too, making him the sixth generation of the Westwoods to grow the pink stems or 'petioles' as they are otherwise known."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "We meet at his farm, a few miles from the city of Wakefield, which with the cities of Bradford and Leeds form the three points of the Rhubarb Triangle, the heart of the British rhubarb industry. 'It doesn't grow as well anywhere else,' insists Westwood. He has a number of theories as to why this is. The loam soil on a clay base is perfect for the roots or 'crowns' which rhubarb grows from. In Victorian times - the mid-to-late 1800s - when rhubarb's popularity was at its peak, the local coal mines provided cheap fuel for heating the sheds, a crucial part of the forcing process, which involves depriving the plants of light as they develop. At the same time, the effluence from the industry enriched the soil for farmers. On top of that, according to Westwood, the high levels of pollution in the air would have been ideal for the rhubarb, as 'rhubarb loves soot'."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "Westwood's farm produces both the greenish outdoor rhubarb, the kind that grows well in gardens all over the country, and the startlingly pink forced rhubarb. It's this that is the 'cream of the crop', the upper class of the rhubarb family. Forced rhubarb is the one that's most likely to convert rhubarb-haters who've been traumatised by harshly flavoured school pies made from green overgrown outdoor stems. The slender magenta spears, with a sherbet-tangy flavour and delicate texture, are a far cry from that coarse, bitter stuff. It's also a rare local fruit (although technically a vegetable) at a time when imports dominate, and a welcome splash of colour in the drab winter months. No wonder chefs and food writers have fallen in love with forced rhubarb all over again. It's enjoying a remarkable renaissance, for only 20 years ago it was in such decline that Westwood, one of the last 12 growers left from a peak of 200, was considering abandoning it."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "There are certainly simpler ways to grow food. First the plant roots, or crowns, are grown outside for more than two years. Then, at the start of their third winter, they are left in the ground until it is cold enough to break the crowns' dormancy. This is one of the factors that gives British rhubarb the edge over imports from the Netherlands, which arrive in the country a scene-stealing couple of weeks before the Yorkshire crop. To bring them to market that early, the Dutch crowns are fed with gibberellic acid, to replace the hormones naturally generated by a period of cold weather. Westwood is relaxed on the subject of the imported rhubarb, remarking only: 'It's good-looking all right, but the flavour's nowhere near.' Back in Yorkshire, sometime around the middle of November, the crowns are dug up, transferred to sheds with earthen floors, and watered in. The light is blocked out completely and the heating is turned on. In the warm and dark, the shoots appear so quickly that the buds can be heard gently popping. Within three weeks or so, the first round of picking, or 'pulling' as it's known, can begin."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "In Westwood's 1920s rhubarb sheds, it is pitch black. I slip and slide on the narrow troughs that serve as paths between the beds of rhubarb crowns. It's a relief when a team of 'pullers' arrive, all local men, some of whom have been working for Westwood for 40 years. Each carries a sturdy candle, and their pale, flickering light reveals a sea of yellow leaves stretching 40 metres to the far wall. The men walk the beds plucking the satiny stems expertly, choosing only the ones that have reached the length of an arm. Then, cradling the fuchsia pink bundles in their arms, they move on to the next patch. It's an extraordinary sight in this age of mechanised, computerised agriculture. ' The pulling's done much the same way as it always has been,' Westwood says. 'Electric light spoils the colour.' A labour-intensive process, it goes some way to explain the admittedly eye-watering price of the best forced rhubarb - that and the heating, now from oil or propane rather than coal."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "So how was this arcane cold-dark-heat process, in use since Victorian times, discovered? Westwood's story is appealingly earthy. A gardener threw an old crown onto the horse stable muck pile. The manure was hot, and the plant was soon covered. The stable boy must have been puzzled by the startling pink spears that came pushing through the dirt a week or two later, but happily he had the good sense to gather them. Where there's muck there's money - and good eating indeed."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_headings",
+          "question_range": "28-33",
+          "instructions": "<p>The text has six paragraphs, A-F.</p><p>Choose the correct heading for each paragraph from the list of headings below.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "i",
+              "text": "The extra time is worth it"
+            },
+            {
+              "letter": "ii",
+              "text": "The preferred rhubarb for consumers"
+            },
+            {
+              "letter": "iii",
+              "text": "Yorkshire's declining air quality"
+            },
+            {
+              "letter": "iv",
+              "text": "Observing the selection process"
+            },
+            {
+              "letter": "v",
+              "text": "Suggesting a possible beginning"
+            },
+            {
+              "letter": "vi",
+              "text": "A long-standing family business"
+            },
+            {
+              "letter": "vii",
+              "text": "The best region for forced rhubarb"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Paragraph A",
+              "answer": "vi",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "Paragraph B",
+              "answer": "vii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "Paragraph C",
+              "answer": "ii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "Paragraph D",
+              "answer": "i",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Paragraph E",
+              "answer": "iv",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "Paragraph F",
+              "answer": "v",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "paragraph",
+          "option_pool_label": "List of Headings"
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "34-36",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 34,
+              "text": "What aspect of forced rhubarb does the writer praise in Paragraph C?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "its suitability for pies"
+                },
+                {
+                  "letter": "B",
+                  "text": "the smoothness of its stems"
+                },
+                {
+                  "letter": "C",
+                  "text": "its superiority over other types of rhubarb"
+                },
+                {
+                  "letter": "D",
+                  "text": "the number of places it can be successfully grown"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "Why does the writer think forced rhubarb has become more popular among cooking experts?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It is cheap and easy to grow."
+                },
+                {
+                  "letter": "B",
+                  "text": "It is attractive and pleasant to eat."
+                },
+                {
+                  "letter": "C",
+                  "text": "Local farmers are producing more of it."
+                },
+                {
+                  "letter": "D",
+                  "text": "Imported varieties are in limited supply."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "In the final paragraph, the writer suggests that forced rhubarb was first produced",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "by accident."
+                },
+                {
+                  "letter": "B",
+                  "text": "as animal feed."
+                },
+                {
+                  "letter": "C",
+                  "text": "through trial and error."
+                },
+                {
+                  "letter": "D",
+                  "text": "while growing something else."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "summary_completion",
+          "question_range": "37-40",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Growing forced rhubarb</h4><p>During November, rhubarb crowns are removed from the soil and replanted in dark sheds that have plenty of heating. These conditions encourage such fast growth that the buds make a [[37]] sound as the pink stalks appear. The growing period lasts around three weeks. After that, the rhubarb can be picked by a group of people known as [[38]]. They use a [[39]] to inspect the stems and to make sure they are as long as a human [[40]], before handling them with expert skill.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "",
+              "answer": "popping",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "pullers",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "candle",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "arm",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

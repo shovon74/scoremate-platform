@@ -1,0 +1,762 @@
+{
+  "title": "Cambridge IELTS 20 General Training Reading Test 1",
+  "slug": "cambridge-ielts-20-general-reading-test-1",
+  "category": "general",
+  "source_book": "Cambridge IELTS 20",
+  "provider": "cambridge",
+  "book": 20,
+  "test_number": 1,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Top campsites to visit",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A Woodside Park",
+            "heading": "",
+            "paragraphs": [
+              "This campsite, which opens in the summer months only, is in the middle of a country park. The site is next to a large lake and there's woodland nearby to explore. If you don't fancy sleeping in a tent, you can book a pod. These are all heated and furnished with beds. Facilities on site include hot showers and a small shop."
+            ]
+          },
+          {
+            "label": "B Treetops Farm",
+            "heading": "",
+            "paragraphs": [
+              "This campsite, which is on a working farm, is open all year. The site itself is a car-free zone and you'll need to park near the farmhouse and carry your belongings and tent to the camping area. The facilities are simple but the washrooms, which are closed daily for an hour from midday for cleaning, have free hot water for showers."
+            ]
+          },
+          {
+            "label": "C The Downs",
+            "heading": "",
+            "paragraphs": [
+              "This campsite, which is open from April to November but closed during the coldest months, is surrounded by beautiful countryside that's perfect for cycling and walking. Facilities on site include a laundry room as well as showers and a small shop. There's a pub that serves hot food each evening in the nearby village, which is only a ten-minute drive away."
+            ]
+          },
+          {
+            "label": "D Bluewater Bay",
+            "heading": "",
+            "paragraphs": [
+              "This perfectly flat grass campsite, which is open in the summer months only, is only a few minutes' walk from the beach. There's a shower room on site and also a farm shop (which is open until 8 pm), where you can buy anything you need for a BBQ. If you haven't got a tent, the site offers pre-pitched ones that can be rented by the day."
+            ]
+          },
+          {
+            "label": "E Dean Park",
+            "heading": "",
+            "paragraphs": [
+              "This large campsite, which is open all year, offers a range of facilities. As well as several shower rooms and a café serving cooked meals daily, there's an indoor pool and games room. For anyone keen on countryside walks there are miles of footpaths in the nearby national park."
+            ]
+          },
+          {
+            "label": "F Rock Harbour",
+            "heading": "",
+            "paragraphs": [
+              "This small, family-owned campsite has space for 50 tents and is only open in the summer. It's just a five-minute walk to the sea so is perfect for anyone looking for a beach holiday. There's a small shop on site and there's always someone in the campsite office from 9 am to 9 pm if you need assistance or have a problem."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-5",
+          "instructions": "<p>Look at the six reviews of campsites, A-F.</p><p>For which campsite are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "You can pay to hire a tent at this campsite.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "There is a short period each day when you cannot use the showers.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "There is a place on site where you can wash clothes.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "A member of staff is available all day to help visitors.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "Visitors to this campsite can go swimming in the winter.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Cycling in Plymouth",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Cycling in the city is relatively stress free. As well as providing a growing number of cycle paths that are traffic free, local government has also added dedicated cycle lanes to many routes. A journey in the city by bike is generally quicker than the same journey by car - especially at peak times, and you can travel door to door, which saves additional time. A further benefit of cycling is that it's cheaper than running a car - even if you include the cost of an occasional taxi. It's also good for you: you'll need to cycle for a recommended minimum of twenty minutes a day if you want to improve your overall fitness.",
+              "If you've only recently decided to take up cycling, summer is a good time to start. However, the weather is rarely so bad in Plymouth that it will stop you cycling. To get started, you can hire a bike - various apps are available where you are charged by the hour. If you want to buy a bike, you should think first about the size you'll need and what you plan to use it for - commuting, shopping or recreation. When selecting your bike, it's helpful to remember that ones with lighter frames and good gears make cycling easier, but are more expensive.",
+              "Although most train companies allow bikes on their trains, there are peak-time restrictions. Therefore, if you want to take a bike on a local train at peak times, you will need one that folds up. Even outside peak times, most trains have limited space for bikes of any kind so a reservation in advance of your journey is essential.",
+              "If you plan to maintain your bike, you'll also need to buy certain equipment: a pump, a spare inner tube, and tyre levers for mending punctures. If you get a puncture, see if you can find out the cause, such as a piece of broken glass, and remove it. If you need to replace an inner tube, its size is usually shown on the tyre."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "6-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 6,
+              "text": "The number of traffic-free cycle paths in the city is increasing.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "You are likely to reach your destination faster if you drive in the city than if you cycle.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "text": "There are numerous days in the winter when the weather prevents you cycling.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "Using a bike app to hire a bike is very popular.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "You will have to pay a higher price to buy a bike that is light.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "Only folding bikes can be taken on local trains at any time.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "You need to book to take a bike on a train at least a week before you travel.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "If you are repairing a puncture, you will need a piece of equipment called a tyre lever.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "Broken glass is the most common cause of tyre punctures.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Learning to conduct difficult conversations in the workplace",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Many of us struggle to say what we need to at work. Whether it's asking for a pay rise or confronting a co-worker over unsatisfactory behaviour, these conversations can be difficult to have without appearing offensive.",
+              "There are several reasons why we don't raise difficult topics at work. Perhaps we've learned not to rock the boat, we fear being responsible for conflict, or we think that nothing will change even if we do pluck up the courage to speak out. So we stay quiet.",
+              "Here are some tips on how to tackle your next difficult conversation:",
+              "First, you need to plan what you're going to say. Think about how long you need for the conversation and where to have it. The right environment is key - you don't want somewhere too formal that will intimidate your colleague, or somewhere too casual where you may be overheard.",
+              "The second thing you need to do is write down the key messages you want to get across in the conversation. Practise saying them out loud (I like to record them on my phone and play them back). You are not preparing a script, but this preparation helps you to be brief and clear. If you are particularly nervous, rehearse what you plan to say in front of a friend so you know you are coming across as you wish to.",
+              "The language you use is also important. Consider the difference between these two phrases: 'Steve, we're very close to deadline date and you told me you're a bit behind. I'd like to support you and agree a way to get the deadlines met.' and 'Steve, you're behind again. This has got to stop!' If you use the first example, you come across as looking for solutions together. That creates trust and openness. The second example is less likely to get a successful outcome.",
+              "Finally, put yourself in the other person's shoes - however frustrating that person might be. The useless boss who never gives you feedback is simply struggling with her own extremely heavy workload. The team member who only has negative comments to make in the team meeting simply doesn't have the skills to ask for what he wants directly.",
+              "To manage your emotions during a difficult conversation, it helps to calm things down by taking some long breaths. And finally, if you feel under pressure, remember to respond slowly rather than reacting quickly."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "15-21",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p>A lot of people find it hard to challenge colleagues about their poor [[15]].</p>\n<p>People are often afraid of causing [[16]] with colleagues if they raise tricky issues.</p>\n<p>It is important to select the most suitable [[17]] for a difficult talk.</p>\n<p>It may help to consult a [[18]] for feedback on how you are communicating the main points.</p>\n<p>It often works best if the speaker sounds as if they want to find [[19]] to the problem under discussion.</p>\n<p>A line manager that fails to communicate may have an excessive [[20]].</p>\n<p>If colleagues never have anything good to say, they may lack the appropriate [[21]] to make requests appropriately.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "behaviour | behavior",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "conflict",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "environment",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "friend",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "solutions",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "workload",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "skills",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Making a success out of a new business",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Running your own business can be very rewarding, but success is not always guaranteed. Half of small businesses fail in the first couple of years, according to official reports, but there are certain steps you can take to give your business the best chance.",
+              "First, does your business have a clear mission, yearly goals and a long-term business plan? Ensure your goals are specific, measurable and achievable. Introduce regular reviews of these goals and set new ones when appropriate. Most importantly, communicate your mission and goals to your employees. Their livelihood is tied to the success of your business, so make sure they know what they need to do to keep your business healthy.",
+              "A shortage of cash is generally what sinks small businesses, so learning to monitor your cashflow is critical. Check the dates of major outgoings, such as tax and payments for rent and rates, to ensure that you have enough cash for when these need to be paid.",
+              "If you're setting up a partnership, choosing the right person is vital. Once you have made your choice, put in place an agreement which sets out the rights and responsibilities of each partner in the business. The agreement should also deal with what happens when difficulties arise; for example, does one partner have the ability to buy the other out? Or should the business simply be closed down - which could result in the end of a successful business?",
+              "Knowing your market and accurately assessing the potential demand for a product is the key to an idea succeeding or failing. If your product has a very limited market, you won't be able to sell enough to create a successful business. You should take time to understand who your competitors are and identify what distinguishes your business from theirs. Perhaps you can provide a better service or compete on price. It all boils down to understanding why customers would rather buy from you than other companies in the field.",
+              "There is a lot to think about when starting your own business, but avoiding these common pitfalls will give your business a good chance of success."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "22-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Creating a successful business</h4>\n<ul>\n<li>Statistically, out of all new business ventures, [[22]] will not survive two years.</li>\n<li>To avoid this possibility:<ul><li>set clear targets and<ul><li>arrange frequent [[23]] to ensure these goals are still practicable</li><li>make sure all [[24]] are fully aware of them</li></ul></li><li>ensure the projected cashflow will be adequate to get through the year by<ul><li>noting [[25]] for paying tax and other outgoings</li></ul></li><li>select business partners carefully and draw up a document stating<ul><li>their [[26]] and what they are responsible for doing in the business</li><li>the procedure to follow if the business faces difficulties</li></ul></li><li>research the market:<ul><li>find out how your product differs from what [[27]] offer</li><li>consider if the price of the product could be lowered</li></ul></li></ul></li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 22,
+              "text": "",
+              "answer": "half",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "reviews",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "employees",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "dates",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "rights",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "competitors",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "A group of excited children are instructing community archaeologist Colin Shepherd when to drop a china mug on the floor so that they can see how it breaks on impact. They will use the results of this experiment to better understand an archaeological find: the broken pieces of an old marmalade jar, last used for breakfast around 100 years ago. The children had recently excavated the jar from woodland as part of an archaeological investigation."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "When schoolchildren are invited to visit archaeological excavations, they rarely have much specific knowledge about the site's history. They are normally given straightforward tasks like washing and sorting finds, that is, any discoveries that are of archaeological interest. What is less common is to find primary school pupils working as partners with an archaeologist. Our project lets primary school children take a joint role in an archaeological investigation, working actively alongside an expert in the field."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "The children's archaeological investigations were part of a larger project initiated by a community group which works to study and preserve the landscape of the Bennachie hills region in Aberdeenshire, Scotland. The main project was developed with a team from the University of Aberdeen and funded by a Community Heritage fund and the National Lottery. It focused on the history and archaeology of an abandoned mid-19th-century settlement, located on common ground on the lower slopes of the Bennachie hills. Colin Shepherd set up two additional archaeological projects with local primary school children and their teachers. Each project investigated the history of the place in which the pupils live and go to school."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "At one of the schools, the excavation took place in woodland where pupils usually take part in outdoor learning. Before the archaeology project began, the children viewed the woodland as existing only in the present. Through their work, they became aware of its history and the people who lived and worked on the land near their school in the past. Taking on the role of historians and working with primary source materials, such as maps, census returns and tax payments, the children were able to develop their own lines of enquiry. Their research suggested that there had been a water mill in the area, so their excavations set out to find it. The children, working with the community archaeologist, found evidence for this. They also discovered the remains of a 19th- or 20th-century midden, or rubbish dump, containing many pieces of broken pottery."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "My role as a teacher educator specialising in history education was to work alongside pupils and staff to create an exhibition for their families and the general public. Following a visit to the university to see the museum there, the children produced a timeline of everything they had found to show the period in history to which each item belonged. They went on to invent a 'guess the object' game to engage visitors in their discoveries. The children were given the use of the museum's replica of a 17th-century collector's cabinet for their exhibition. During the identification of the pottery pieces, one was identified as coming from the distinctive Seaton workshop in Aberdeen, so a complete example was borrowed from the museum and included in the cabinet alongside it. Because it used a high-quality display cabinet, the children's exhibition gained a similar status to that of a real museum for the parents and community members who came to see it."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "The project meant the children could lead their own historical investigations and expand their understanding of the places in which they live and the heritage of their family and community. This is a key principle in the Social Studies section of Scotland's Curriculum for Excellence, the national framework for learning for children between the ages of three and 18. Not only did the children learn the history of the place, they learned to understand the process of creating historical knowledge. Through their museum visit, they learned how to select items for display and to think about how to talk to other people about the history they had created."
+            ]
+          },
+          {
+            "label": "G",
+            "heading": "",
+            "paragraphs": [
+              "Setting up the exhibition and showing it to people aided conversations between children and their community. One of the children discovered that their great-grandfather had once owned the Seaton workshop. The grandmother of another child recounted her memories of making oatmeal porridge in a small bowl decorated with the same floral design as a pottery piece on display. The archaeological investigations carried out by the children created a real-life context for them to play an active part in learning - educating not just themselves but their community too."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "28-32",
+          "instructions": "<p>The text has seven paragraphs, A-G.</p><p>Which paragraph mentions the following?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "letter": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "letter": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "letter": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "letter": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "letter": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "letter": "G",
+              "text": "Paragraph G"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "how unusual it is for archaeologists and children to have equal responsibilities",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "the relevance of the children's achievements to a country's educational requirements",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "the location of the archaeologists' main project",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "place where a large amount of archaeological material was found",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "a relative's connection to a local business",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "paragraph"
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "33-36",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 33,
+              "text": "The experiment described in paragraph A is designed to show",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "why objects break up when they are left in woodland."
+                },
+                {
+                  "letter": "B",
+                  "text": "how modern objects differ from those made in the past."
+                },
+                {
+                  "letter": "C",
+                  "text": "what happens to a breakable object when it hits the ground."
+                },
+                {
+                  "letter": "D",
+                  "text": "how long it takes to put a broken object back together again."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "text": "In paragraph B, what does the writer say most schoolchildren do when they visit archaeological sites?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "They meet with experts at the site."
+                },
+                {
+                  "letter": "B",
+                  "text": "They talk to people living near the site."
+                },
+                {
+                  "letter": "C",
+                  "text": "They are given information about the site."
+                },
+                {
+                  "letter": "D",
+                  "text": "They engage in simple activities at the site."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "The water mill is an example of something that the children",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "had read about in history lessons."
+                },
+                {
+                  "letter": "B",
+                  "text": "discovered using written documents."
+                },
+                {
+                  "letter": "C",
+                  "text": "had heard about from local people."
+                },
+                {
+                  "letter": "D",
+                  "text": "remembered from previous activities."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "What does the writer say about one child's grandmother?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "She recognised the pattern on some pottery."
+                },
+                {
+                  "letter": "B",
+                  "text": "She showed the children how to decorate pottery."
+                },
+                {
+                  "letter": "C",
+                  "text": "She regularly cooked using a pot that was very old."
+                },
+                {
+                  "letter": "D",
+                  "text": "She offered the children an old pot that she had kept."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "summary_completion",
+          "question_range": "37-39",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>The children's exhibition</h4><p>The writer helped the children to exhibit what they had found. First the children went to look at the exhibits on display at the [[37]] museum. After that, they placed their discoveries on a timeline to show the age of the objects, Then they created a [[38]] for visitors to test their knowledge of the items. The children were allowed to use a cabinet that belonged to the museum to display all the things they had found. One piece of pottery was recognised as being made at a particular [[39]]. It was placed next to an unbroken example of the pottery. The quality of the display area raised the status of the children's exhibition for everyone who went to see it.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "",
+              "answer": "university",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "game",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "workshop",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g4",
+          "type": "mcq_single",
+          "question_range": "40-40",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 40,
+              "text": "What would be a suitable title for the article?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Children make an exciting archaeological discovery"
+                },
+                {
+                  "letter": "B",
+                  "text": "Archaeology is becoming a new hobby for children"
+                },
+                {
+                  "letter": "C",
+                  "text": "The benefits for children of working with archaeologists"
+                },
+                {
+                  "letter": "D",
+                  "text": "Communities appreciate the teachings of archaeologists"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

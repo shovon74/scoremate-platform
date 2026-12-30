@@ -1,0 +1,735 @@
+{
+  "title": "Cambridge IELTS 16 General Training Reading Test 3",
+  "slug": "cambridge-ielts-16-general-reading-test-3",
+  "category": "general",
+  "source_book": "Cambridge IELTS 16",
+  "provider": "cambridge",
+  "book": 16,
+  "test_number": 3,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Maps showing walks starting from Bingham Town Hall",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "The walk described in this leaflet takes you to one of the many places in the district where bricks were made for hundreds of years, until it was closed in the late 19th century. This brickworks is now the largest and best-known nature reserve in the area. Please note that the ground is very uneven, and under-sixes should not be taken on this walk."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "This walk will take you to the top of Burley Hill, along a nice easy path that people of all ages will be able to manage. From the summit you can see for a great distance to the north and west, across a landscape that includes half a dozen lakes and the entrance to Butter Caves. Bear in mind, though, that mist often comes in from the sea and covers the hilltop."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "This route leads you through the village of Cottesloe, which was created in the 1930s and is famous for its strange-looking houses and ceramics factory, which is still the largest employer in the area. An artificial lake was originally created beside the village, and has since been filled in and turned into an adventure playground. After you leave Cottesloe, you have a choice of routes to return to the starting point, so either continue via Thurley Park, or if it's raining, take the shorter direct route."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "This walk is ideal in fine weather, as it takes you to the shore of a lake, at a spot convenient for swimming. Children will want to enjoy themselves in the adventure playground nearby. From there you continue to Starling Cottage, which draws people from around the world to visit the home, from 1920 to 1927, of the poet Barbara Cottam."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "If you want an easy, undemanding walk over flat ground, this walk will suit you perfectly. It passes the entrance to the famous Butter Caves visitor attraction, so you can combine a visit there with the walk, or just take shelter if it starts raining! On the final stage of the walk you pass through Wimpole, the village where Richard Merton, the architect of a number of local buildings, lived for much of his life."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-5",
+          "instructions": "<p>The text has five paragraphs, A-E.</p><p>Which paragraph mentions the following?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "letter": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "letter": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "letter": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "letter": "E",
+              "text": "Paragraph E"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 1,
+              "text": "the chance to go into caves",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "the chance to spend time beside a lake",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "some unusual architecture",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "unsuitability for young children",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "the length of the walk depending on the weather",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "paragraph"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "The Maplehampton scarecrow competition - a great success!",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "There was once a time when farmers all over the country put scarecrows in fields of growing crops. A traditional scarecrow was a model - usually life-size - of a man or woman dressed in old clothes, and their purpose was to frighten the birds away; though how successful they were is a matter of opinion!",
+              "Maplehampton's scarecrow competition took place on September 12th. Local farmers supplied everything needed to make a scarecrow - like pieces of wood to form a frame, and straw to stuff the scarecrow. The scarecrows were dressed in old clothes which the competitors brought with them.",
+              "The festival was held in the village hall, instead of outdoors as planned, due to the unusually high temperature. There were two classes, one for adults and one for children, all of them working in small teams. Over 20 teams took part, each creating one scarecrow. They were encouraged by an audience of around 50, and had ideas and guidance from local artist Tracey Sanzo.",
+              "The scarecrows were judged by a team of people from the village. The winning children's team made a scarecrow that looked like a giant bird - which would surely keep every real bird away! The winning adult team's scarecrow was dressed as an alien from another planet, and its face was painted to make it look very frightening - at least to human beings!",
+              "After the judging, many of the participants and the spectators had a picnic which they had brought. Some of the scarecrows then went home to their creators' gardens. Alice Cameron, a local farmer, liked one of the scarecrows so much, she bought it to stand on her balcony: she said she didn't need it to scare birds away from her crops, as only bird-scarers that made a noise were effective. She just wanted to be able to see it!",
+              "The event raised over £300 for village funds."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "6-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 6,
+              "text": "Traditionally, most scarecrows were the same size as a human being.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "The competition in September was the first one in Maplehampton.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "text": "The farmers who provided materials could take part in the competition.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "Old clothes were supplied to the people who made the scarecrows.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "The venue for the competition was changed because of the weather.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "Competitors could get advice on making their scarecrows.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "In the judges' opinion, the scarecrow dressed as an alien was better than the giant bird.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "The competition organisers supplied a picnic for the competitors and spectators.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "Alice Cameron bought a scarecrow to frighten birds away from her crops.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Qualities that make a great barista",
+        "subtitle": "How to become a great maker and server of espresso-based coffee drinks",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Truly great baristas take the time to develop the key skills that will enable them to deliver the highest possible quality of coffee-based beverage and service. As a barista, you must make a concerted effort to listen to your clientele and make sure the drinks you produce are correct in all respects. This is particularly important when you consider the sheer range and complexity of modern coffee drinks, which may start from a single (or double) shot of espresso but can include many additional elements. If you become distracted by the conversation that is going on nearby, you may ultimately miss the mark from a service perspective.",
+              "One thing that separates a great from a good barista is that the former is constantly busy and has a strong work ethic. You will often catch a great barista rinsing out the filter in their machines, for example, as this erodes the build-up of burnt coffee oil that can begin to impact on the quality and taste of each espresso shot. Similarly, do not be surprised to hear the sound of the coffee grinder at work. This highlights the keen attention to detail that distinguishes skilled baristas, as they have the desire and the awareness to make every drink with completely fresh ground coffee. This type of attentiveness helps baristas to get the most from the coffee that they use, as many of the delicate aromas found in espresso are lost when exposed to the open air.",
+              "Timing is everything when it comes to producing the perfect cup of coffee. A great barista knows precisely when to finish the extraction of espresso, at the point when the balance of flavour has reached its optimum levels. They also understand how important this is; those who act too soon are left with a drink without flavour while those who delay the finish risk burning the beverage and tainting it with a bitter after-taste.",
+              "When it comes to customer service, there is so much more to a coffee shop experience than drinking perfectly roasted blends. The atmosphere and the ambience also play a central role, and the interaction that the customer has with their barista sets the tone for an enjoyable experience. Great baristas ask their customers how their day is going or what they're going to do later; they read local newspapers and keep up with issues that really matter, all of which make a real difference in a competitive marketplace."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "15-22",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Notes on being a great barista</h4>\n<p><strong>Serving the customer</strong></p>\n<ul>\n<li>Be sure you make drinks that are [[15]] for the customer</li>\n<li>Ignore any [[16]] around you</li>\n</ul>\n<p><strong>Using the equipment</strong></p>\n<ul>\n<li>Clean the machine [[17]] regularly</li>\n<li>Grinding<ul><li>always use ground coffee that is [[18]]</li><li>remember that air causes the smell to fade</li></ul></li>\n</ul>\n<p><strong>Making the coffee</strong></p>\n<ul>\n<li>Know when to stop making the espresso<ul><li>too early reduces the [[19]]</li><li>too late makes the coffee [[20]]</li></ul></li>\n</ul>\n<p><strong>Giving good customer service</strong></p>\n<ul>\n<li>Talk to your customers<ul><li>ask about the customers' [[21]]</li><li>know something about the important [[22]] in the area</li></ul></li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "correct",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "conversation",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "filter",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "fresh",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "flavour | flavor",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "bitter",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "day",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "text": "",
+              "answer": "issues",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Running a meeting",
+        "subtitle": "If you're running a meeting for the first time, here are a few tips to help you",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Prior to the meeting, think about the seating and arrange it in an appropriate way. A circle can work well for informal meetings, but sometimes the furniture cannot be re-arranged or rows are more suitable. Consider the participants and decide what is best. Before people arrive, it's a good idea to designate someone to stand at the entrance and greet everyone.",
+              "If the meeting is small, start by requesting everyone to introduce themselves and to give a bit of relevant information in addition to their name. This may be what they do or why they are there. For all meetings, you need to introduce the chairperson, i.e., yourself, and any other outside speakers you have invited.",
+              "Next, make sure everyone can see the agenda or has a copy of it. Briefly run through the items then take one point at a time, and make sure the group doesn't stray from that point until it has been dealt with. Encourage participation at all times so that attendees can contribute but don't let everyone talk at the same time. Try to keep discussions positive, but don't ignore conflicts - find a solution for them and make sure they are resolved before they grow.",
+              "Summarise points regularly and make clear action points. Write these down and don't forget to note who's doing what, and by when. Encourage everyone to feel able to volunteer for tasks and roles. It can help if the more experienced members of the group offer to share skills and knowledge, but don't let the same people take on all the work as this can lead to tension within the group.",
+              "At the end, remember to thank everyone for turning up and contributing. It can be nice to follow the meeting with a social activity like sharing a meal or going to a café."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "flow_chart_completion",
+          "question_range": "23-27",
+          "instructions": "",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<h4>Tips for running a meeting</h4>\n<div class=\"flowchart-box\">Arrange seats according to the type of meeting and participants</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">In small meetings, ask people for some [[23]] as they introduce themselves</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Make sure the [[24]] is available to everyone</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Involve people in the discussion and solve any [[25]] quickly if they arise</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Note action points and who is responsible for them</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Avoid [[26]] by involving a range of people in tasks</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Thank people for coming, and possibly have some kind of [[27]] afterwards</div>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 23,
+              "text": "",
+              "answer": "information | relevant information",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "agenda | meeting agenda",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "conflicts",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "tension",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "social activity",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Feathers as decoration in European history",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "Today, we do not generally associate feathers with the military in Europe, yet history shows that in fact feathers have played an intriguing role in European military clothing. The Bersaglieri of the Italian Army, for example, still wear a bunch of long black feathers in their hats hanging down to one side, while British fusiliers have a clipped feather plume whose colour varies according to their regiment. The Royalists in the English Civil War adorned their headgear with ostrich feathers. 'Historically, feathers were an incredibly expressive accessory for men,' observes Cambridge historian, Professor Ulinka Rublack. 'Nobody has really looked at why this was the case. That's a story that I want to tell.'",
+              "Rublack is beginning to study the use of featherwork in early modern fashion as part of a joint project between the Universities of Cambridge, Basel and Bern. To the outsider, its preoccupations (her co-researchers are studying gold, glass and veils) might seem surprising. Yet such materials sustained significant economies and expertise."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "Rublack has spotted that something unusual started to happen with feathers during the 16th century. In 1500, they were barely worn at all in Europe; 100 years later they had become an indispensable accessory for the fashionable European man. In prosperous trading centres, the citizens started wearing hats bedecked with feathers from cranes and swallows. Headgear was specially manufactured so that feathers could be inserted more easily. By 1573, Plantin's Flemish-French dictionary was even obliged to offer words to describe people who chose not to wear them, recommending such terms as: 'the featherless' and 'unfeathered'.",
+              "Featherworking became big business. From Prague and Nuremberg to Paris and Madrid, people started to make a living from decorating feathers for clothing. Impressive efforts went into dyeing them. A 1548 recipe recommends using ashes, lead monoxide and river water to create a 'very beautiful' black, for example."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "Why this happened will become clearer as Rublack's project develops. One crucial driver, however, was exploration - the discovery of new lands, especially in South America. Compared with many of the other species that early European colonists encountered, exotic birds could be captured, transported and kept with relative ease. Europe experienced a sudden 'bird-craze', as exotic birds became a relatively common sight in the continent's largest markets.",
+              "Given the link with new territories and conquest, ruling elites wore feathers partly to express their power and reach. But there were also more complex reasons. In 1599, for example, Duke Frederick of Württemberg held a display at his court at which he personally appeared wearing a costume covered in exotic feathers and representing the Americas. This was not just a symbol of power, but of cultural connectedness, Rublack suggests: 'The message seems to be that he was embracing the global in a duchy that was quite insular and territorial.'"
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "Nor were feathers worn by the powerful alone. In 1530, a legislative assembly at Augsburg imposed restrictions on peasants and traders adopting what it clearly felt should be an elite fashion. The measure did not last, perhaps because health manuals of the era recommended feathers could keep the wearer safe from 'bad' air - cold, miasma, damp or excessive heat - all of which were regarded as hazardous. During the 1550s, Eleanor of Toledo had hats made from peacock feathers to keep her dry in the rain. Gradually, feathers came to indicate that the wearer was healthy and civilised. Artists and musicians took to wearing them as a mark of subtlety and style."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "As with most fads, this enthusiasm eventually wore off. By the mid-17th century, feathers were out of style, with one striking exception. Within the armies of Europe feathers remained an essential part of military costume.",
+              "Rublack thinks that there may have been several reasons for this strange contradiction. 'It's associated with the notion of graceful warfaring,' she says. 'This was a period when there were no standing armies and it was hard to draft soldiers. One solution was to aestheticise the military, to make it seem graceful and powerful.' Feathers became associated with the idea of an art of warfare.",
+              "They were also already a part of military garb among many native American peoples and in the Ottoman empire. Rublack believes that just as some of these cultures considered the feathers of certain birds to be highly significant, and sometimes sacred, European soldiers saw the feathers as imparting noble passions, bravery and courage."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "In time, her research may therefore reveal a tension about the ongoing use of feathers in this unlikely context. But, as she also notes, she is perhaps the first historian to have spotted the curious emotional resonance of feathers in military fashion at all. All this shows a sea-change in methodologies: historians now chart the ways in which our identities are shaped through deep connections with 'stuff' - the material objects that are parts of our lives."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_headings",
+          "question_range": "28-33",
+          "instructions": "<p>The text has six sections, A-F.</p><p>Choose the correct heading for each section from the list of headings below.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "i",
+              "text": "The link between feathers and a wider international awareness"
+            },
+            {
+              "letter": "ii",
+              "text": "An unsuitable decoration for military purposes"
+            },
+            {
+              "letter": "iii",
+              "text": "A significant rise in the popularity of feathers"
+            },
+            {
+              "letter": "iv",
+              "text": "Growing disapproval of the trapping of birds for their feathers"
+            },
+            {
+              "letter": "v",
+              "text": "A new approach to researching the past"
+            },
+            {
+              "letter": "vi",
+              "text": "Feathers as protection and as a symbol of sophistication"
+            },
+            {
+              "letter": "vii",
+              "text": "An interesting relationship between the wearing of feathers and gender"
+            },
+            {
+              "letter": "viii",
+              "text": "A reason for the continued use of feathers by soldiers"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Section A",
+              "answer": "vii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "Section B",
+              "answer": "iii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "Section C",
+              "answer": "i",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "Section D",
+              "answer": "vi",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Section E",
+              "answer": "viii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "Section F",
+              "answer": "v",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section",
+          "option_pool_label": "List of Headings"
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "34-36",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 34,
+              "text": "In Section B, what information is given about the use of feathers in the 16th century?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Some were not real feathers, but imitations."
+                },
+                {
+                  "letter": "B",
+                  "text": "They were sometimes coloured artificially."
+                },
+                {
+                  "letter": "C",
+                  "text": "Birds were specially bred for their feathers."
+                },
+                {
+                  "letter": "D",
+                  "text": "There was some disapproval of their use for decoration."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "Rublack suggests the feather costume worn by Duke Frederick in 1599 represented",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "a lack of sensitivity to American traditions."
+                },
+                {
+                  "letter": "B",
+                  "text": "a rejection of the beliefs held by those around him."
+                },
+                {
+                  "letter": "C",
+                  "text": "a positive attitude towards the culture of the Americas."
+                },
+                {
+                  "letter": "D",
+                  "text": "a wish to follow a fashion of the time."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "According to Rublack, one reason why feathers survived in European military costume was because",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "birds were seen as having religious significance."
+                },
+                {
+                  "letter": "B",
+                  "text": "feathers suggested certain qualities about military activities."
+                },
+                {
+                  "letter": "C",
+                  "text": "the power of feathers was feared by other cultures."
+                },
+                {
+                  "letter": "D",
+                  "text": "soldiers came to associate particular birds with warlike qualities."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "matching_sentence_endings",
+          "question_range": "37-40",
+          "instructions": "<p>Complete each sentence with the correct ending, A-G, below.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "lost popularity in the 16th century."
+            },
+            {
+              "letter": "B",
+              "text": "were used as protection from bad weather."
+            },
+            {
+              "letter": "C",
+              "text": "are worn today by some soldiers."
+            },
+            {
+              "letter": "D",
+              "text": "could only be worn by men of noble birth."
+            },
+            {
+              "letter": "E",
+              "text": "were used to create an outfit worn by a person of high status."
+            },
+            {
+              "letter": "F",
+              "text": "were once awarded for military achievements."
+            },
+            {
+              "letter": "G",
+              "text": "became popular decorations for urban dwellers in the 16th century."
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "Hats decorated with long black feathers",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "Feathers from cranes and swallows",
+              "answer": "G",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "Feathers from exotic birds",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "Peacock feathers",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "option_pool_label": ""
+        }
+      ]
+    }
+  ]
+}

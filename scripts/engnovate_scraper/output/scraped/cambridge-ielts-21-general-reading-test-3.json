@@ -1,0 +1,750 @@
+{
+  "title": "Cambridge IELTS 21 General Training Reading Test 3",
+  "slug": "cambridge-ielts-21-general-reading-test-3",
+  "category": "general",
+  "source_book": "Cambridge IELTS 21",
+  "provider": "cambridge",
+  "book": 21,
+  "test_number": 3,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Supermarket reviews",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "A Sharpsavers",
+              "Customers are impressed with this supermarket's environmentally-friendly packaging as well as the attractive in-store cafés for customers. A wider range of goods has recently been introduced and there are also plans for online shopping facilities in the near future.",
+              "B Carltons",
+              "This is generally accepted as the best of all the supermarkets for value for money. Stock range isn't as wide as in some other supermarkets, but this doesn't appear to put customers off - in fact they say they're happy that they don't have to spend time making decisions on what brand to buy.",
+              "C TruCost",
+              "Customers like the regular discounts at this supermarket although the fruit and vegetables on sale are sometimes a bit past their best. A new app now allows customers to shop from any location, but a few setbacks have been reported when using this.",
+              "D Fressons",
+              "This supermarket is known for its local produce and customers also like the layout of its stores and the easy availability of parking, but checkout queuing times are a problem. Products also tend to be more expensive than in some other supermarkets, and some customers say they can't afford to shop there regularly.",
+              "E ValuMart",
+              "This supermarket has relatively poor ratings for its in-store shopping, with complaints about inconvenient opening hours and many items being out of stock. However, customers are impressed with how straightforward the website is to use, and the availability of delivery slots.",
+              "F Greenbaums",
+              "This is overall the most popular supermarket with shoppers, who appreciate the wide range of products available and their excellent quality. The staff here are also extremely helpful, although other supermarkets may be more competitive in their pricing."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-8",
+          "instructions": "<p>Look at the six supermarket reviews, A-F.</p><p>For which supermarket are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 1,
+              "text": "The items on sale are of a high standard.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "Customers have to wait a long time before they can pay.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "Some of the food is not always very fresh.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "The products bought are well worth the price.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "There is now a greater variety of products available.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "The limited choice available can be an advantage.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "It is easy to order goods online.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "text": "Customers praise the service provided by employees.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Getting a credit card",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "To qualify for a credit card you will need to give information about where you live and how much you earn. Before offering you a card, the card provider will do a credit check to investigate whether you have any history of outstanding debts. The amount it allows you to spend - your credit limit - will be based on this and your other circumstances. Credit limits tend to be modest to begin with but are often increased by banks over time. The card provider will also stipulate a minimum monthly repayment you need to make. You should avoid only paying the minimum your provider asks for each month, as interest has to be paid on outstanding balances.",
+              "Many cards have some form of insurance built into them, covering damage to goods purchased with the card or cancellation of a flight or holiday. This is free, but there are usually conditions attached so read the small print if you intend to rely on the cover. Bear in mind that you don't have to pay the full amount on your card to get protection - the key thing is the price of the product you are buying. For example, if you're buying a £500 flight, and pay £100 on your card and £400 in cash, your credit card will protect you for the full amount.",
+              "When choosing a card the easiest option is to go to your bank, but it may not offer the best deal for your circumstances. Instead you should consider how you will use the card and look for one that suits your needs. Store cards are usually available at the point of sale and can be used to make a purchase once a credit check and application form have been completed, which can take as little as 10 minutes. Retailers often offer incentives to sign up for their cards, which may include an introductory discount on goods. However, interest rates on these cards tend to be high. Affinity cards are credit cards with the logo of a charitable organisation on them. The charity will receive donations based on your spending. These don't tend to add up to much, and if the card has an uncompetitive interest rate you may be better off choosing a cheaper card and making donations separately."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "9-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 9,
+              "text": "It may be a good idea to repay only the minimum amount required each month.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "You should take out insurance in case you lose your card.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "You should make yourself aware of any restrictions on insurance claims you make using your card.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "You can only claim insurance for the full cost of a product or service if you paid for it all on your credit card.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "A card provided by your bank may offer more security than one from another provider.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "You can generally get a store card quite quickly while you are in the store.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "First day orientation for university staff members",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "Transport and Parking",
+            "heading": "",
+            "paragraphs": [
+              "There are various bus and train links to the university and discounted tickets are available for staff. We also offer bike storage on campus and a cycle-to-work scheme.",
+              "Further information on transport options is available from the Environment Team or can be found in the Travel Options leaflet.",
+              "If you intend to travel to work by car, you should check whether parking facilities are available at your location and apply for a permit where applicable."
+            ]
+          },
+          {
+            "label": "Your IT Account",
+            "heading": "",
+            "paragraphs": [
+              "Please liaise with your departmental IT contact to set up your university IT account, password and username. IT Services will be able to do this once the Recruitment Team have generated an employee number for you. You will then be able to log in to a university PC, as well as use Blackboard, Wi-Fi and many other IT systems and services.",
+              "If you require further assistance, contact the IT Service Desk."
+            ]
+          },
+          {
+            "label": "Your University Card",
+            "heading": "",
+            "paragraphs": [
+              "You need your University Card for proof of ID to enter buildings and areas where you work, and to gain access to smart printers and other resources. To obtain a card you will need to be registered with the Human Resource database and have your university IT account. Before you place a request for a card, please ensure that your details are correct by checking and updating your record using Employee Self Service. To obtain your card, please go to the Security Lodge, where a photo will be taken and the card produced immediately. Alternatively, if you upload a passport-style photo, your department can request the card via an email to Security. Please note that this email will need to include your name and payroll number."
+            ]
+          },
+          {
+            "label": "Employee Self Service",
+            "heading": "",
+            "paragraphs": [
+              "Employee Self Service (ESS) allows staff to validate and update their staff record. This facility is particularly useful for checking your payslips, but you may wish to opt out of ESS correspondence."
+            ]
+          },
+          {
+            "label": "Induction",
+            "heading": "",
+            "paragraphs": [
+              "Inductions are typically arranged by each department and you should get in touch with your departmental contact for more information. In addition to this, you can also use the Employee Portal to sign up for the yearly university-wide Information Day."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "15-21",
+          "instructions": "",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<p>You qualify for [[15]] for public transport if you work for the university.</p>\n<p>For more details about the different ways to get to the university, you should contact the [[16]].</p>\n<p>If you are using your own vehicle, you may need to obtain a [[17]].</p>\n<p>You need to be given your [[18]] before you can create your university IT account.</p>\n<p>A University Card is necessary for the use of equipment such as [[19]].</p>\n<p>You can collect your University Card from the [[20]].</p>\n<p>The Employee Self Service feature is recommended for viewing [[21]].</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "discounted tickets",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "environment team",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "permit | parking permit",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "employee number",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "printers | smart printers",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "security lodge",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "payslips | your payslips",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Information for theatre staff managers",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "INTRODUCTION",
+            "heading": "",
+            "paragraphs": [
+              "This is the information required by those responsible for the theatre staff who have contact with the audience during any production at The Place Theatre. It is important that the designated manager, and ideally also their deputy, be familiar with the contents."
+            ]
+          },
+          {
+            "label": "PERSONNEL",
+            "heading": "",
+            "paragraphs": [
+              "Common practice shows it is most appropriate to have at least six, and no more than eight, theatre staff available to ensure sufficient coverage of all public areas. These staff should be committed to their role and arrive within good time to be briefed and positioned before the audience starts to arrive.",
+              "One or two members of staff should remain in the foyer to prepare for the interval. One of these should be the manager."
+            ]
+          },
+          {
+            "label": "BOX OFFICE",
+            "heading": "",
+            "paragraphs": [
+              "Before the audience arrives the box office will need to be opened and the lights switched on, which is done by a switch located on the left, directly outside the box office. The power for the box office will also need to be turned on, using the switch labelled Terminal. The computer then needs to be turned on; this can be done by pressing the power button located underneath the counter on the top of a small black unit."
+            ]
+          },
+          {
+            "label": "NOTICEBOARDS",
+            "heading": "",
+            "paragraphs": [
+              "There are two small boards: one next to the box office, and the other on the wall by the main auditorium door. These are for notices to audiences, such as requests for mobiles to be switched off while the show is on, or warnings about lighting special effects. It is essential that notices such as these are put up for the sake of audience safety.",
+              "There are two large boards on the wall opposite the bar - these are for publicity for forthcoming productions. There are also numerous display boards behind the bar listing the current bar prices for the staff and audience to refer to."
+            ]
+          },
+          {
+            "label": "AUDITORIUM",
+            "heading": "",
+            "paragraphs": [
+              "There are two wheelchair bays, each wide enough to accommodate one wheelchair plus a chair for a companion. The three seats by the main foyer door should be left vacant for latecomers. The staff member who is sitting by the main doors into the foyer is responsible for seating these people.",
+              "Items of food may be taken into the auditorium at the discretion of the manager. Drinks are allowed into the auditorium; however, these might result in spills which should be dealt with as soon as they are noticed."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "22-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Information for theatre staff managers</h4>\n<p><strong>Personnel</strong></p>\n<ul>\n<li>note that:<ul><li>a minimum of six staff members should be on duty</li><li>some staff are required to make sure all is ready before the interval</li></ul></li>\n</ul>\n<p><strong>Box office</strong></p>\n<ul>\n<li>turn on<ul><li>the lights (using the switch to the [[22]] of the office)</li><li>the power</li><li>the computer (switch found below the [[23]])</li></ul></li>\n</ul>\n<p><strong>Noticeboards</strong></p>\n<ul>\n<li>give instructions about use of mobiles during performances</li>\n<li>display posters about future [[24]]</li>\n</ul>\n<p><strong>Auditorium</strong></p>\n<ul>\n<li>remember to keep some places available for [[25]]</li>\n<li>decide if [[26]] is permitted inside</li>\n<li>make sure [[27]] are cleaned up</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 22,
+              "text": "",
+              "answer": "left",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "counter",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "productions",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "latecomers",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "food",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "spills",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Algonquin Provincial Park"
+            ]
+          },
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "Algonquin Provincial Park is located in south-central Ontario, Canada, and covers 7,653 square kilometres. Its size, combined with its nearness to the major cities of Toronto and Ottawa, make Algonquin one of the most popular parks in the province. Access to the park is by way of Highway 60, the most common route, as it travels through the southern portion of the park connecting the East Gate to the West Gate. The East Gate is located just west of the town of Whitney, while the West Gate is located just east of the town of Dwight, which is 45 kilometres from the town of Huntsville. The Trans-Canada highway bypasses it to the north."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "In 1893 it was established as a national park under the Federal government. Its name was later changed to Algonquin Provincial Park when it fell under the jurisdiction of the provincial government. In the 19th century, large white pine and red pine trees were cut down to produce lumber for domestic and American markets, as well as some square timber for export to Great Britain. This activity was closely followed by the establishment of small numbers of homesteaders and farmers in the area. Even at that time, however, the region's beauty was recognized by nature preservationists. It is here that the types of trees change from the coniferous forests of Southern Ontario to the deciduous forests of Northern Ontario. It was acknowledged in 1992 for its several heritage values including: its role in the development of park resource management; the pioneering of visitor interpretation programs; its role in inspiring artists; and its development of historic structures such as cottages, camps, a railway station and museum buildings."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "The Ottawa, Arnprior and Parry Sound Railway was constructed through the park in 1896, and provided the first easy access to the area. In an attempt to make the park more attractive to vacationers, Hotel Algonquin was opened at Joe Lake where fishing was the main attraction. Then the Grand Trunk Railway opened its first hotel, the Highland Inn, near Park Headquarters. Built on a hill behind Algonquin Park Station and focusing on winter activities, the two-storey year-round resort was an immediate success. Soon after, a number of business people built other guest lodges in the park. Nominigan Camp, consisting of a main lodge with six cabins of log construction, a favourite of canoers, was established on Smoke Lake. Camp Minnesing on Burnt Island Lake was created as a wilderness lodge. Later, Highland Inn was enlarged and new camps were added."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "The beauty of Algonquin Park attracted painters such as Tom Thomson, who along with other members of the Canadian elite painters known as the Group of Seven, found the environment inspiring. Thomson served as a guide in the park, often working from Mowat Lodge. He did much of his painting at Canoe Lake, a favourite site overlooking the central portion of the lake. A cairn and totem pole memorial, erected by friends of the painter, stands on Hayhurst Point, near the north end of the lake where he died. Another noted Canadian painter who died in the park was Ken Danby, a celebrated painter of highly realistic portrayals of everyday life. Contemporary painters continue to display a love of nature and a profound appreciation of the natural world through their awe-inspiring works of the park's landscapes."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "Algonquin became popular during the 1950s and 60s for year-round open-air pastimes. Visitors eager to see the diversity of wildlife and explore the 2400 lakes and 1200km of streams and rivers contributed to the establishment of canoeing routes, fishing, horseback riding and cross-country skiing. To preserve wildlife and wilderness areas, and to minimize contact with people, many ideal locations could only be accessed by canoe or on foot. More than 53 species of mammals, 272 species of birds, 31 species of reptiles and amphibians, and 54 species of fish consider Algonquin home. Also, the park developed a visitor centre which now features exhibits about the natural and cultural history of the park. There are nineteen interpretive trails, ranging in length from 0.8km to 13km, and each trail provides a self-guided pamphlet which is meant to introduce visitors to a different aspect of the park's ecology or history."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "As recreational use of the park increased, it became clear that a long-term plan to manage the park was required. Six years of consultation with park guests resulted in the Algonquin Master Plan. It was an organizational plan that sought to ensure that the park could continue indefinitely to serve all the competing park interests. Three major changes have come about as a result of this plan. First, the park is now divided into regions with different specified purposes and uses: Nature Reserve and Historic; Wilderness; Development, Recreation-Utilization. The second change was to segregate logging, as much as possible, from recreational users of the park. This would help to maintain the park's natural environment and integrity. Thirdly, rules were put in place to limit the impact of recreational use of the park. For example, recyclables are banned in the interior. Also there are restrictions on the number of people who can enter per day and there are limits to the number of people occupying a campsite. Finally, the use of motor boats is limited to a few of the larger and more accessible lakes. The master plan continues to be reviewed and updated on a regular basis."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_headings",
+          "question_range": "28-33",
+          "instructions": "<p>The text has six paragraphs, A–F.</p><p>Choose the correct heading for each paragraph from the list of headings below.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "i",
+              "text": "Redefining Policies"
+            },
+            {
+              "letter": "ii",
+              "text": "Geographic Setting"
+            },
+            {
+              "letter": "iii",
+              "text": "Encouraging Tourism"
+            },
+            {
+              "letter": "iv",
+              "text": "Tree Harvesting"
+            },
+            {
+              "letter": "v",
+              "text": "Outdoor Activities"
+            },
+            {
+              "letter": "vi",
+              "text": "Funding Shortages"
+            },
+            {
+              "letter": "vii",
+              "text": "A Favourite Subject for Artists"
+            },
+            {
+              "letter": "viii",
+              "text": "Camping Locations"
+            },
+            {
+              "letter": "ix",
+              "text": "Gaining Official Status"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Paragraph A",
+              "answer": "ii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "Paragraph B",
+              "answer": "ix",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "Paragraph C",
+              "answer": "iii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "Paragraph D",
+              "answer": "vii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Paragraph E",
+              "answer": "v",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "Paragraph F",
+              "answer": "i",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "paragraph",
+          "option_pool_label": "List of Headings"
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "34-36",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 34,
+              "text": "Which of the following factors makes the park so popular?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "The park provides the most direct route between Whitney and Dwight."
+                },
+                {
+                  "letter": "B",
+                  "text": "The park is between two southern routes."
+                },
+                {
+                  "letter": "C",
+                  "text": "The park is easily accessed by highways."
+                },
+                {
+                  "letter": "D",
+                  "text": "The park is easily reached from two urban centres."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "The writer suggests the holiday facilities were",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "developed simultaneously."
+                },
+                {
+                  "letter": "B",
+                  "text": "owned by the railway companies."
+                },
+                {
+                  "letter": "C",
+                  "text": "positioned around park lakes."
+                },
+                {
+                  "letter": "D",
+                  "text": "built to appeal to a variety of people."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "What does the writer suggest about Algonquin Park in paragraph D?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Only artistic people appreciated it."
+                },
+                {
+                  "letter": "B",
+                  "text": "Famous Canadians are buried there."
+                },
+                {
+                  "letter": "C",
+                  "text": "The environment is stimulating to creative people."
+                },
+                {
+                  "letter": "D",
+                  "text": "The most popular place in Algonquin Park is Canoe Lake."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "summary_completion",
+          "question_range": "37-40",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Algonquin master plan</h4><p>A master plan was developed after [[37]] with Algonquin visitors in order to benefit all concerned. One consequence of the master plan was the separation into distinct [[38]]. For example, leisure activities were organised away from the logging industry. In addition, in an effort to minimise any negative impact on the park, regulations were made prohibiting guests from bringing [[39]] into the park. Further, limits were placed on the number of individuals who could stay at each [[40]].</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "",
+              "answer": "consultation",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "regions | areas",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "recyclables",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "campsite",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "title": "Cambridge IELTS 18 General Training Reading Test 3",
+  "slug": "cambridge-ielts-18-general-reading-test-3",
+  "category": "general",
+  "source_book": "Cambridge IELTS 18",
+  "provider": "cambridge",
+  "book": 18,
+  "test_number": 3,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Manly Beaches",
+        "subtitle": "Next time you visit Manly, 30 minutes by ferry from the centre of Australia's biggest city, Sydney, some of these less famous beaches",
+        "sections": [
+          {
+            "label": "A Fairy Bower",
+            "heading": "",
+            "paragraphs": [
+              "Located in a marine protection area, the water is perfect for paddling, snorkelling or even scuba diving. There is a small gift shop for unusual souvenirs, and a kiosk that rents stand-up paddleboards. Buses do not stop nearby so a walk is necessary."
+            ]
+          },
+          {
+            "label": "B North Steyne",
+            "heading": "",
+            "paragraphs": [
+              "This popular beach is a little further from the ferry than the main beach and it always feels less crowded. North Steyne has professional lifeguards on duty, but the surf can be hazardous so check conditions if swimming with young ones. If you want to try surfing for the first time, Manly Surf School operates out of the surf club located on the beach. Please note that boards reserved for students and are not available for rent."
+            ]
+          },
+          {
+            "label": "C Delwood",
+            "heading": "",
+            "paragraphs": [
+              "Delwood's secluded cove is a scenic walk from the ferry along the harbour walkway. There are no shops, so bring a picnic and have a peaceful swim off the rocks. You'll probably have the beach to yourself."
+            ]
+          },
+          {
+            "label": "D Little Manly",
+            "heading": "",
+            "paragraphs": [
+              "This popular harbour beach has a net that encloses the swimming area. It is a good option for families as the protected area makes it easy to keep an eye on kids playing in the water. There is also a large playground, a public barbecue that anyone can use and toilet facilities, which make this a great spot for a family day out."
+            ]
+          },
+          {
+            "label": "E East Esplanade",
+            "heading": "",
+            "paragraphs": [
+              "Located next to Manly Wharf, East Esplanade is a popular spot all day. There is no beach closer to the ferry or buses than this one. Kayakers meet for a paddle here as the sun rises, and daytrippers sit on the sand during the day. People get together on the grass after work, and bring drinks, snacks and music to watch the sun go down."
+            ]
+          },
+          {
+            "label": "F Shelly Beach",
+            "heading": "",
+            "paragraphs": [
+              "This is the best spot if you don't like big waves. Rent a beach chair or head straight to the Boathouse Cafe, the perfect place for breakfast or lunch. Please note that Shelly Beach gets overly crowded at times, so avoid it on a sunny weekend afternoon."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-7",
+          "instructions": "<p>Look at the six beach descriptions, A-F.</p><p>For which beaches are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 1,
+              "text": "You can buy food at this beach.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "You can learn to do a sport at this beach.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "This beach can be uncomfortably busy.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "Adults can supervise their children without much difficulty at this beach.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "This beach is nearest to public transport.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "People are employed to supervise swimmers at this beach.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "You can hire sports equipment at this beach.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Sydney Water: advice for customers paying a bill",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "About your bill",
+            "heading": "",
+            "paragraphs": [
+              "Sydney Water services over five million people in greater Sydney, and if you own a property, you'll get a bill from us. Generally, this is just for your water and wastewater services, but there could be other charges. We send most bills quarterly, after we've read the meter. If your property has no meter, we send the bill at the start of each quarter."
+            ]
+          },
+          {
+            "label": "When do we send the bill?",
+            "heading": "",
+            "paragraphs": [
+              "If you'd like monthly bills, simply ask us to read your meter monthly. It costs $32.52 a quarter to be billed this way and this additional fee will appear on the first bill each quarter. To arrange it, just call us on 13 20 92."
+            ]
+          },
+          {
+            "label": "What if you can't pay the bill？",
+            "heading": "",
+            "paragraphs": [
+              "We understand that it might be hard to pay your bill. If you're having difficulties, we have a range of options to help. If you receive a pension, we may give you a reduction on your bill, but you must own and live in your home to qualify for this."
+            ]
+          },
+          {
+            "label": "How can you get your billing history?",
+            "heading": "",
+            "paragraphs": [
+              "When you register for Sydney Water's online billing facility, eBill, you'll be able to see your past bills at any time. Once you're registered, you'll stop getting paper bills and start getting electronic ones.",
+              "Simply cancel your registration after you have saved the electronic bills you need. Then you'll go back to paper bills, but you won't have access to the online bills after you cancel.",
+              "Simply contact us and we'll give you a statement that shows the amounts we charged you and the payments we received on your last five bills.",
+              "If you need information that's older than your last five bills, you need to pay $28.04 for a 'billing record search statement'."
+            ]
+          },
+          {
+            "label": "How do you stop a charge on a bill?",
+            "heading": "",
+            "paragraphs": [
+              "We'll stop fixed charge on your bill if a licensed plumber cuts off your water or wastewater service. Your plumber must apply for this disconnection and follow Sydney Water's standard procedures."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "8-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 8,
+              "text": "All property owners receive Sydney Water bills.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "Customers who don't have a water meter must pay an extra charge.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "Customers who choose to receive a bill every month pay extra.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "Pensioners who live in rented accommodation might get a discount.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "Customers registered for eBill receive both paper and electronic bills.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "Customers who request information from the period before their last five bills must pay a fee.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "A fixed charge can be avoided when the water supply is disconnected by a licensed plumber.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Company car parking policy",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "DG Contracts recognises that many people working in the organisation require a vehicle for business purposes and aims to provide parking facilities for as many individuals as possible. However, car parking provision is limited. DG Contracts therefore actively encourages staff to reduce their carbon footprint by using public transport, walking or cycling, or by organising ways of sharing the use of cars.",
+              "The car parking policy aims to allocate parking on a fair and equitable basis with spaces being given first to those employees who claim above a certain mileage of travel for business purposes. Individuals who are allocated a parking space will be issued with a parking permit and a number which corresponds to a car parking space. If there are any non-allocated car parking spaces, these can be utilised by employees on a first-come, first-served basis. In some cases, designated parking areas are required for company vehicles, which must be parked securely at night. However, employees may park in these areas in the daytime.",
+              "If any individual leaves the company prior to the expiry of their parking permit, this will be handed on to the member of staff who acts as their replacement, assuming that this person requires it. If any individual who has been issued a parking permit takes maternity leave or is signed off work for a lengthy period, their parking permit will be reallocated to the staff member appointed as cover for this individual during their absence.",
+              "Employees who park their cars in a DG company car park do so at their own risk and must follow the rules laid down in the parking policy. If you have any complaints concerning any aspect of car parking at DG company car parks, please address them to the HR Manager."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "15-20",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p>Parking is limited, so the use of alternative methods of transport and the [[15]] of cars is encouraged.</p>\n<p>Staff with the highest [[16]] are given parking spaces first.</p>\n<p>Some parking spaces are reserved for company vehicles during the [[17]] but may be used by staff at other times.</p>\n<p>If an employee leaves the company permanently, their parking space will normally be given to their [[18]].</p>\n<p>If an employee takes extended leave, their parking space will be given to the person who provides [[19]] for the absent employee.</p>\n<p>All [[20]] about car parking should be sent to the HR Manager.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "sharing",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "mileage",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "night",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "replacement",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "cover",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "complaints",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Ensuring safety in the office",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "It's fairly obvious that safety and health hazards can exist on worksites filled with heavy machine and equipment. However, a surprising number of hazards can also be present in the office.",
+              "The most common types of injuries are slips, trips and falls. Boxes, files and other items piled in walkways can create a tripping hazard. Be certain that all materials are safely stored in their proper location to prevent build-up of clutter. Further, in addition to posing an electrical hazard, stretching wires across walkways creates a tripping hazard, so ensure they are properly secured and covered.",
+              "Standing on rolling office chairs is a significant fall hazard. Workers who need to reach something at an elevated height should use a stepladder, which must be fully opened and placed on level ground.",
+              "Workers can collide when making turns in the hallways and around blind corners. This can be prevented by installing mirrors in these places so workers can see who is coming. Floors may also present a hazard. Marble tile can become very slippery, particularly when wet. The use of carpets can help to reduce falls and can be especially helpful at main doors, where workers are likely to be coming in with wet shoes.",
+              "Another type of injury comes from workers being struck by an object. Filing cabinets may be in danger of tipping over if drawers are left open, and filing cabinets and desks may also create a tripping hazard if they are not properly closed. High piles of materials and equipment can cause major injuries if they are knocked over. Heavy objects should always be stored close to the ground, and the load capacity of shelves should never be exceeded.",
+              "Because office workers spend most of their day seated at a desk, they are prone to strains and other injuries related to posture and repetitive movement. Desks, seating, monitor stands, etc. should all be adjustable in order to accommodate the widest possible range of employees. Typing from hard copy can lead to neck strain if a worker is forced to look down repeatedly to the desk at the document being copied and back to the computer screen. This can be prevented by providing holders, which help to prevent muscle imbalance by positioning the document at the same level as the screen. Another cause of neck injuries is incorrect placement of the computer mouse - this should always be kept beside the keyboard, and at the same level."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "21-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Making sure offices are safe</h4>\n<p><strong>To prevent slips, trips, falls and collisions, ensure that</strong></p>\n<ul>\n<li>boxes, files, etc. correctly stored</li>\n<li>items such as [[21]] do not create a tripping hazard</li>\n<li>workers do not use [[22]] to reach high objects</li>\n<li>[[23]] are fixed at corners</li>\n<li>floors are covered by [[24]], especially at entrances</li>\n</ul>\n<p><strong>To prevent injuries caused by objects, ensure that</strong></p>\n<ul>\n<li>[[25]] in office furniture are kept closed</li>\n<li>objects which are heavy are kept near the floor</li>\n</ul>\n<p><strong>To prevent injuries due to posture and repetitive movement, ensure that</strong></p>\n<ul>\n<li>office furniture is [[26]]</li>\n<li>[[27]] are provided for documents</li>\n<li>the mouse is placed next to the computer keyboard</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "",
+              "answer": "wires",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "text": "",
+              "answer": "chairs",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "mirrors",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "carpets",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "drawers",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "adjustable",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "holders",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Roman Roads",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "The long straight roads built by the Romans have, in many cases, become just as famous in history as their greatest emperors and generals. Building upon more ancient routes and creating a huge number of new ones, Roman engineers were fearless in their plans to join one point to another in as straight a line as possible, whatever the difficulties in geography and the costs in manpower. Consequently, roads required bridges, tunnels, viaducts and many other architectural and engineering features to create a series of breathtaking but highly useful monuments, which spread from Europe to eastern parts of the Roman empire."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "The Romans did not invent roads, but, as in so many other areas, they took an idea which went back as far as the Bronze Age and extended that concept, daring to squeeze from it the fullest possible potential. The first and most famous great Roman road was the Via Appia, or Appian Way.",
+              "Constructed from 312 BCE, and covering 196 kilometres, it linked Rome to ancient Capua in Italy in as straight a line as possible and was appropriately known to the Romans as the Regina Viarum or 'Queen of Roads'. Much like a modern highway, it bypassed small towns along the way, and it largely ignored geographical obstacles. The road would later be extended to 569 kilometres in length."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "The network of public Roman roads covered over 120,000 kilometres. Besides permitting the rapid deployment of troops and, more importantly, the wheeled vehicles which supplied them with food and equipment, Roman roads allowed for an increase in trade and cultural exchange. Roads were also one of the ways Rome could demonstrate its authority. For this reason, many roads began and ended in a triumphal arch, and the imperial prestige associated with a road project was demonstrated in the fact that roads were very often named after the officials who funded them; for example, the Via Appia takes its name from the Roman magistrate Appius Claudius Caecus."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "To achieve the objective of constructing the shortest routes possible between two points, all manner of engineering difficulties had to be overcome. Once extensive surveying had been carried out, to ensure the proposed route was actually straight and to determine what various engineering methods were needed, marshes had to be drained, forests cut through, creeks diverted, bedrock channelled, mountainsides cut into, rivers crossed with bridges, valleys traversed with viaducts and tunnels built through mountains. When all that was done, roads had to be levelled, reinforced with support walls or terracing and then, of course, maintained, which they were for over 800 years."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "Major roads were around a standard 4.2 metres wide, which was enough space for two vehicles to pass each other. First a trench was dug in the earth, and a layer of large stones was used to form the foundation. This was followed by a substantial deposit of smaller broken materials - often crushed brick was used for this purpose, and on top of this, a layer of fine gravel was added. This upper section of the road was referred to as the nucleus and was then surfaced with blocks or slabs. Mountain roads might also have ridges running across the surface of the slabs, to give animals better grip, and have ruts cut into the stone to guide wheeled vehicles.",
+              "Roads were purposely inclined slightly from the centre down to the kerb to allow rainwater to run off along the sides. Many also had parallel ditches that collected the runoff and formed a drainage canal on each side of the road. A path of packed gravel for pedestrians typically ran along each side of the road, varying in width from 1 to 3 metres. Separating the path from the road were the kerb stones, which were regular upright slabs. Busier stretches of main roads had areas where vehicles could pull over, and some of these had services for travellers and their animals. Milestones were also set up at regular intervals along the road and these often recorded who was responsible for the upkeep of that stretch of the road and what repairs had been made."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "Lasting symbols of the imagination of Roman engineers are the many arched bridges and viaducts still standing today that helped achieve the engineers' straight-line goal. The Romans built to last, and the piers of bridges which crossed rivers, for example, were often built with a resistant prow-shape and used massive durable blocks of stone, while the upper parts might be built of stone blocks strengthened with iron clamps. Perhaps the most impressive bridge was at Narni; 180 metres long, 8 metres wide and as high as 33 metres, it had 4 massive semicircular arches, one of which, stretching 32.1 metres, ranks as one of the longest block-arch spans in the ancient world. Recently hit by earthquakes, it is now having to undergo restoration work to repair the effects.",
+              "Such was the engineering and surveying skill of the Romans that many of their roads have provided the basis for hundreds of today's routes across Europe and the Middle East. Many roads in Italy still use the original Roman name for certain stretches, and some bridges, such as at Tre Ponti in Venice, still carry road traffic today."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "28-33",
+          "instructions": "<p>The text has six sections, A-F.</p><p>Which section mentions the following?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 28,
+              "text": "the various functions of Roman roads",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "reference to some current remains of Roman road building",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "a description of preparations for building a road",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "the period in history when road building began",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "the consequence of damage caused by a natural disaster",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "the total distance once crossed by Roman roads",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "34-37",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 34,
+              "text": "Which aspect of Roman road building does the writer mention in Section A?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "the strength and permanence of the roads"
+                },
+                {
+                  "letter": "B",
+                  "text": "the magnificence and practicality of the roads"
+                },
+                {
+                  "letter": "C",
+                  "text": "the number of people involved in building"
+                },
+                {
+                  "letter": "D",
+                  "text": "the powerful people who financed the roads"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "The writer compares the Appian Way to a modern highway because",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "it was lengthened over time."
+                },
+                {
+                  "letter": "B",
+                  "text": "it took a long time to construct."
+                },
+                {
+                  "letter": "C",
+                  "text": "it was used by a large number of travellers."
+                },
+                {
+                  "letter": "D",
+                  "text": "it was designed to avoid certain areas."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "According to the writer, the purpose of the triumphal arches was to",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "display the power of Rome."
+                },
+                {
+                  "letter": "B",
+                  "text": "celebrate the opening of a road."
+                },
+                {
+                  "letter": "C",
+                  "text": "show the name of important roads."
+                },
+                {
+                  "letter": "D",
+                  "text": "provide access for important officials."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 37,
+              "text": "What common use of a milestone is mentioned in Section E?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "indicating to travellers the total length of the road"
+                },
+                {
+                  "letter": "B",
+                  "text": "highlighting areas of the road that needed repair"
+                },
+                {
+                  "letter": "C",
+                  "text": "noting details regarding the maintenance of the road"
+                },
+                {
+                  "letter": "D",
+                  "text": "marking rest places along the road for travellers and their animals"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "diagram_labeling",
+          "question_range": "38-40",
+          "instructions": "<p>Label the diagram below.</p>",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<ul><li>Nucleus made of [[38]]Stone slabs - may be ridged to help [[39]] using the roadLayer of materials such as [[40]]</li></ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 38,
+              "text": "Nucleus made of __________Stone slabs - may be ridged to help … using the roadLayer of materials such as …",
+              "answer": "gravel | fine gravel",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "Nucleus made of __________Stone slabs - may be ridged to help … using the roadLayer of materials such as …",
+              "answer": "animals",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "Nucleus made of __________Stone slabs - may be ridged to help … using the roadLayer of materials such as …",
+              "answer": "brick | crushed brick",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "image_url": "LOCAL:scripts/jumpinto_scraper/output/images/g18t3r5.jpg"
+        }
+      ]
+    }
+  ]
+}

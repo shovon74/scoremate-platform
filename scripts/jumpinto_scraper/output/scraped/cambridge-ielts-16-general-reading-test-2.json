@@ -1,0 +1,737 @@
+{
+  "title": "Cambridge IELTS 16 General Training Reading Test 2",
+  "slug": "cambridge-ielts-16-general-reading-test-2",
+  "category": "general",
+  "source_book": "Cambridge IELTS 16",
+  "provider": "cambridge",
+  "book": 16,
+  "test_number": 2,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "How to choose your builder",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Building a new home is a significant investment, and it's essential to find the right builder for the job. Before you look for a builder, it's important to develop a comprehensive budget and have clear plans. Once you have a design in mind, it is time to start narrowing down your builder shortlist, and this starts with assessing how qualified each builder is. In Australia, this means checking that the builder holds a residential building licence. Most states have their own building authority who you can contact to check a builder's licence.",
+              "You can also check if the builder is a member of an industry association such as the Housing Industry Association (HIA), and whether they have won any industry awards. For instance, the HIA runs a state and national awards programme, with a category that recognises the level of customer service that a builder delivers.",
+              "Most experts agree that display homes (homes constructed by the builder that are open to the public) offer a great opportunity to study their work up close. Display homes are usually offered by major project builders who work on a large scale and can deliver good quality and value. You can also talk to the salesperson and find out about the home design and what is and isn't included in the sale price. And it may be possible to talk to other customers you meet there and ask their opinion of the workmanship in the display home.",
+              "Finally, avoid signing any business contract before you have read and understood it thoroughly. Ask your builder to use a standard building contract that has been designed to comply with the Domestic Building Contracts Act, and to be fair to both client and builder. You have five business days within which you may withdraw from the contract after signing it."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "1-7",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "After selecting a builder, you should decide on the design of your new house.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "In Australia, you can make sure that a builder has the appropriate licence.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "The best builders usually belong to the Housing Industry Association.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "The HIA gives an award to builders whose standards of customer service are very high.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "Builders who work on smaller projects are more likely to have display homes.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "It is advisable to have a contract which is in accordance with the Domestic Building Contracts Act.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "A contract is legally binding from the time it has been signed.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Island adventure activities",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A Rib riding",
+            "heading": "",
+            "paragraphs": [
+              "Conquer stormy seas on a high-speed ride in an RIB (Rigid Inflatable Boat). These powerful boats cut through choppy waters with ease. You'll need to hold on tight as the boat bounces across the wake of awesome cruise liners in one of the world's busiest shipping lanes."
+            ]
+          },
+          {
+            "label": "B Horse riding",
+            "heading": "",
+            "paragraphs": [
+              "Experience the thrill of riding on horseback along peaceful country lanes and secluded bridleways with the help of expert guides. Even a novice can quickly take the reins and feel the thrill of riding one of nature's most magnificent beasts."
+            ]
+          },
+          {
+            "label": "C Kayaking",
+            "heading": "",
+            "paragraphs": [
+              "Test your kayak nerves paddling around a deserted military fort built on a rocky outcrop out at sea, then explore the island's busy harbours before gliding back to dry land where a hot shower and a cup of tea await."
+            ]
+          },
+          {
+            "label": "D Cycling",
+            "heading": "",
+            "paragraphs": [
+              "Test your endurance on the famous Round the Island Cycle Route. Grit your teeth and tackle the brutal hills in the south of the island, or for something less challenging, discover our car-free cycle tracks on former railway lines."
+            ]
+          },
+          {
+            "label": "E Segway riding",
+            "heading": "",
+            "paragraphs": [
+              "Have you got what it takes to master a Segway? In theory, these quirky electric machines are simple to control, with users leaning forwards to go faster and back to slow down. In reality, you'll need some practice before you can master the skill and glide around the island."
+            ]
+          },
+          {
+            "label": "F Tree climbing",
+            "heading": "",
+            "paragraphs": [
+              "A climb into the canopy of a 25-metre oak tree is an amazing experience.",
+              "Supported by a rope and harness, you can stand on branches no bigger than your wrist, and swing out between the boughs, or simply take the opportunity to lie in a tree-top hammock and absorb the stunning bird's eye views."
+            ]
+          },
+          {
+            "label": "G Coasteering",
+            "heading": "",
+            "paragraphs": [
+              "Tackle the spectacular coast in the north of the island. Scrabble over the rocks around cliff edges as the waves crash around you, dive through submerged caves and emerge onto a beach once used by smugglers. This is a thrilling experience, but not an adventure to attempt alone."
+            ]
+          },
+          {
+            "label": "H Mountain boarding",
+            "heading": "",
+            "paragraphs": [
+              "First developed as an off-season alternative to winter sports and now a sport in its own right, mountain boarding has the speed of snowboarding but with a harder landing when you fall. After a bit of practice and a few bruises, you'll learn to control the ride and can join the few people who can call themselves mountain boarders."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "8-14",
+          "instructions": "<p>Look at the eight advertisements for adventure sports on an island, A-H.</p><p>For which adventure sport are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            },
+            {
+              "letter": "G",
+              "text": "Section G"
+            },
+            {
+              "letter": "H",
+              "text": "Section H"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 8,
+              "text": "You will be provided with safety equipment.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "You may get some minor injuries doing this activity.",
+              "answer": "H",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "You can see a disused, isolated building.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "You can relax and look down from above in an unusual location.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "You will take an exciting trip in rough water close to big ships.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "You can choose easy options or more difficult ones.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "You may find this more difficult than you expect.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Barrington Music Service: Business and Development Manager",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Barrington Music Service organises a wide range of music activities for children and young people resident in and around Barrington. It provides singing and specialist instrumental lessons in schools, and it owns a collection of instruments for use in schools, some of which are available for hire by the parents of children having lessons. The Service also arranges a number of music-related events, including festivals bringing together choirs and soloists from schools in both Barrington and other areas. The Music Service provides administrative and financial support for the Barrington Youth Orchestra, which takes part in workshops with professional artists and gives performances.",
+              "Barrington Music Service is seeking to recruit a Business and Development Manager to manage the administrative function and build on the success of the Service. We are looking for an individual with a passion for delivering the best possible music provision for the benefit of our children and young people.",
+              "As the Business and Development Manager, you will be responsible for managing the administrative and financial systems of the Music Service, ensuring it does not exceed its budget, which is currently around £1m a year. You will take the lead on marketing the Service and ensuring the generation of new income. The Music Service is involved in several partnerships with schools and with music and community organisations in the district, and you will be expected to increase the number and scope of these, as well as take the lead in fundraising. The Service recently embarked on a programme to broaden what is taught in school music lessons, to include instruments and musical styles from around the world, and you will be required to further develop this emphasis on diversity.",
+              "You will need to improve systems for ensuring that the records of the Service's activities are accurate, and maintain a database of all music teachers, students, and instruments belonging to the Service.",
+              "The person appointed will have experience of a supervisory role and the skills to motivate members of a team. You will have an understanding of accounting, at a non-specialist level, and of standard financial procedures. High-level IT skills and excellent verbal and written communication skills are essential. Although experience in music education is not crucial, good knowledge of the field, or of other areas of arts management, would be an advantage."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "15-20",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Barrington Music Service</h4>\n<p><strong>Activities</strong></p>\n<ul>\n<li>organises music lessons</li>\n<li>enables the hire of instruments</li>\n<li>events such as [[15]] for local and visiting schools</li>\n<li>supports Barrington Youth Orchestra</li>\n</ul>\n<p><strong>Post of Business and Development Manager</strong></p>\n<ul>\n<li>Person appointed will<ul><li>manage the administration of the Service</li><li>be responsible for keeping to the [[16]]</li><li>build [[17]] with other organisations</li><li>be proactive in fundraising</li><li>increase the focus on [[18]] in school music lessons (e.g., international styles)</li><li>make sure records and a [[19]] is kept up-to-date</li></ul></li>\n<li>Person appointed must have<ul><li>ability to supervise and motivate others</li><li>basic knowledge of [[20]]</li><li>other relevant skills</li></ul></li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "festivals",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "budget",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "partnerships",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "diversity",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "database",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "accounting",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Health and safety in small businesses",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "The rate of accidents at work is almost 75% higher in small businesses than in larger companies. One possible reason is that many managers of small businesses have an inadequate knowledge of health and safety issues.",
+              "Many managers of small businesses claim their situation is made worse by bureaucracy, arguing that the huge number of regulations - not just on health and safety but also on tax, the minimum wage, and much, much more - makes their work difficult.",
+              "Many managers are simply not aware of their responsibilities. They are too busy running their companies to read manuals, employ consultants or go to seminars. Moreover, the average business person doesn't know where and how to get information.",
+              "The Federation of Small Businesses argues that the special nature of small businesses should be recognised by health and safety inspectors, with an emphasis on education and how to comply with the law, rather than simply on enforcement. For instance, inspectors could make employers aware of what they really need to know, rather than swamping them with mountains of leaflets which may not be relevant.",
+              "Improvements are being made, however. The Health and Safety Executive has issued a free guide to the most important health and safety laws for employers. All employers must have their own health and safety policy statement and, for businesses with more than five employees, this must be in writing. It should be specific to the business and clear about the arrangements for and organisation of health and safety at work.",
+              "It should state a strategy, detail how it will be implemented and by whom, and say when it will be reviewed and updated. It is advisable to involve employees in this process, as they have direct experience.",
+              "Assessing and identifying risks is the starting point. But to comply with the law, businesses must train their employees about health and safety, and provide information to others who need to know, such as the contractors working for them. These are often smaller companies that carry out most of the dangerous work. Helping them to get into good safety habits makes it easier for them to tender for work from big companies.",
+              "Other advice from the Health and Safety Executive for small businesses tackles specific issues, such as helping small companies to deal with work-related stress."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "21-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p>One cause of health and safety problems in small businesses is that managers do not have enough relevant [[21]].</p>\n<p>Managers complain they have too many [[22]] to deal with.</p>\n<p>Managers may not fully understand their [[23]].</p>\n<p>Businesses sometimes feel that inspectors give them far too many [[24]].</p>\n<p>Businesses above a certain size must produce a written [[25]] of their health and safety policy.</p>\n<p>A company's health and safety policy is relevant to both its employees and its [[26]].</p>\n<p>The Health and Safety Executive can advise small businesses on problems of [[27]] among their employees.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 21,
+              "text": "",
+              "answer": "knowledge",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "text": "",
+              "answer": "regulations",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "responsibilities",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "leaflets",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "statement",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "contractors",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "stress",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Jobs in ancient Egypt",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "In order to be engaged in the higher professions in ancient Egypt, a person had to be literate and so first had to become a scribe. The apprenticeship for this job lasted many years and was tough and challenging. It principally involved memorizing hieroglyphic symbols and practicing handwritten lettering. Scribes noted the everyday activities in ancient Egypt and wrote about everything from grain stocks to tax records. Therefore, most of our information on this rich culture comes from their records. Most scribes were men from privileged backgrounds. The occupation of scribe was among the most sought-after in ancient Egypt. Craftspeople endeavored to get their sons into the school for scribes, but they were rarely successful.",
+              "As in many civilizations, the lower classes provided the means for those above them to live comfortable lives. You needed to work if you wanted to eat, but there was no shortage of jobs at any time in Egypt's history. The commonplace items taken for granted today, such as a brush or bowl, had to be made by hand; laundry had to be washed by hand, clothing sewn, and sandals made from papyrus and palm leaves. In order to make these and have paper to write on, papyrus plants had to be harvested, processed, and distributed and all these jobs needed workers. There were rewards and sometimes difficulties. The reed cutter, for example, who harvested papyrus plants along the Nile, had to bear in mind that he worked in an area that was also home to wildlife that, at times, could prove fatal.",
+              "At the bottom rung of all these jobs were the people who served as the basis for the entire economy: the farmers. Farmers usually did not own the land they worked. They were given food, implements, and living quarters as payment for their labor. Although there were many more glamorous jobs than farming, farmers were the backbone of the Egyptian economy and sustained everyone else.",
+              "The details of lower-class jobs are known from medical reports on the treatment of injuries, letters, and documents written on various professions, literary works, tomb inscriptions, and artistic representations. This evidence presents a comprehensive view of daily work in ancient Egypt - how the jobs were done, and sometimes how people felt about the work. In general, the Egyptians seem to have felt pride in their work no matter what their occupation. Everyone had something to contribute to the community, and no skills seem to have been considered non-essential. The potter who produced cups and bowls was as important to the community as the scribe, and the amulet-maker as vital as the pharmacist.",
+              "Part of making a living, regardless of one's special skills, was taking part in the king's monumental building projects. Although it is commonly believed that the great monuments and temples of Egypt were achieved through slave labor, there is absolutely no evidence to support this. The pyramids and other monuments were built by Egyptian laborers who either donated their time as community service or were paid for their labor, and Egyptians from every occupation could be called on to do this.",
+              "Stone had to first be quarried and this required workers to split the blocks from the rock cliffs. It was done by inserting wooden wedges in the rock which would swell and cause the stone to break from the face. The often huge blocks were then pushed onto sleds, devices better suited than wheeled vehicles to moving weighty objects over shifting sand. They were then rolled to a different location where they could be cut and shaped. This job was done by skilled stonemasons working with copper chisels and wooden mallets. As the chisels could get blunt, a specialist in sharpening would take the tool, sharpen it, and bring it back. This would have been constant daily work as the masons could wear down their tools on a single block.",
+              "The blocks were then moved into position by unskilled laborers. These people were mostly farmers who could do nothing with their land during the months when the Nile River overflowed its banks. Egyptologists Bob Brier and Hoyt Hobbs explain: 'For two months annually, workmen gathered by the tens of thousands from all over the country to transport the blocks a permanent crew had quarried during the rest of the year. Overseers organized the men into teams to transport the stones on the sleds.' Once the pyramid was complete, the inner chambers needed to be decorated by scribes who painted elaborate images on the walls. Interior work on tombs and temples also required sculptors who could expertly cut away the stone around certain figures or scenes that had been painted.",
+              "While these artists were highly skilled, everyone - no matter what their job for the rest of the year - was expected to contribute to communal projects. This practice was in keeping with the value of ma'at (harmony and balance) which was central to Egyptian culture. One was expected to care for others as much as oneself and contributing to the common good was an expression of this. There is no doubt there were many people who did not love their job every day, but the Egyptian government was aware of how hard the people worked and so staged a number of festivals throughout the year to show gratitude and give them days off to relax."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "mcq_single",
+          "question_range": "28-32",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "What does the writer say about scribes in ancient Egypt?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Their working days were very long."
+                },
+                {
+                  "letter": "B",
+                  "text": "The topics they wrote about were very varied."
+                },
+                {
+                  "letter": "C",
+                  "text": "Many of them were once ordinary working people."
+                },
+                {
+                  "letter": "D",
+                  "text": "Few of them realised the true value of their occupation."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "What is the writer doing in the second paragraph?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "explaining why jobs were plentiful in ancient Egypt"
+                },
+                {
+                  "letter": "B",
+                  "text": "pointing out how honest workers were in ancient Egypt"
+                },
+                {
+                  "letter": "C",
+                  "text": "comparing manual and professional work in ancient Egypt"
+                },
+                {
+                  "letter": "D",
+                  "text": "noting the range of duties an individual worker had in ancient Egypt"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "What is the writer doing in the fifth paragraph?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "explaining a problem"
+                },
+                {
+                  "letter": "B",
+                  "text": "describing a change"
+                },
+                {
+                  "letter": "C",
+                  "text": "rejecting a popular view"
+                },
+                {
+                  "letter": "D",
+                  "text": "criticising a past activity"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "The writer refers to the value of ma'at in order to explain",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "how the work of artists reflected beliefs in ancient Egypt."
+                },
+                {
+                  "letter": "B",
+                  "text": "how ancient Egyptians viewed their role in society."
+                },
+                {
+                  "letter": "C",
+                  "text": "why the opinions of certain people were valued in ancient Egypt."
+                },
+                {
+                  "letter": "D",
+                  "text": "why ancient Egyptians expressed their views so readily."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Which word best describes the attitude of the Egyptian government toward its workers?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "strict"
+                },
+                {
+                  "letter": "B",
+                  "text": "patient"
+                },
+                {
+                  "letter": "C",
+                  "text": "negligent"
+                },
+                {
+                  "letter": "D",
+                  "text": "appreciative"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g2",
+          "type": "matching_features",
+          "question_range": "33-36",
+          "instructions": "<p>Look at the following statements (Questions 33-36) and the list of jobs below.</p><p>Match each statement with the correct job, A-G.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "scribe"
+            },
+            {
+              "letter": "B",
+              "text": "reed cutter"
+            },
+            {
+              "letter": "C",
+              "text": "farmer"
+            },
+            {
+              "letter": "D",
+              "text": "potter"
+            },
+            {
+              "letter": "E",
+              "text": "stonemason"
+            },
+            {
+              "letter": "F",
+              "text": "overseer"
+            },
+            {
+              "letter": "G",
+              "text": "sculptor"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 33,
+              "text": "was unable to work at certain times",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "text": "divided workers into groups",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "faced daily hazards",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "underwent a long period of training",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "option_pool_label": "List of Jobs"
+        },
+        {
+          "group_id": "g3",
+          "type": "summary_completion",
+          "question_range": "37-40",
+          "instructions": "",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<h4>The king's building projects</h4><p>Labourers who worked on the king's buildings were local people who chose to participate in [[37]] or who received payment. The work involved breaking up stone cliffs using wooden wedges. The large pieces of stone were then transported to another site on sleds, which moved easily over the [[38]]. Here, the blocks could be cut and shaped using tools made of [[39]] and wood. Some of these had to be sharpened regularly. Eventually, the stone was moved into place to create a building. The job of moving the stone was often done by [[40]] or other unskilled workers.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "",
+              "answer": "community service",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "",
+              "answer": "shifting sand",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "",
+              "answer": "copper",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "",
+              "answer": "farmers",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

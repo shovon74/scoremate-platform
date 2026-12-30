@@ -1,0 +1,728 @@
+{
+  "title": "Cambridge IELTS 20 General Training Reading Test 4",
+  "slug": "cambridge-ielts-20-general-reading-test-4",
+  "category": "general",
+  "source_book": "Cambridge IELTS 20",
+  "provider": "cambridge",
+  "book": 20,
+  "test_number": 4,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "The best bags for taking things to the sports centre or gym",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A Fjällräven vardag duffel 30",
+            "heading": "",
+            "paragraphs": [
+              "This premium outdoor brand has a newly released lightweight bag in its product range. Constructed from the brand's special water-resistant fabric, it's also great from an eco-perspective, as it's made from 65 per cent recycled polyester and 35 per cent organic cotton. This bag is definitely strong, and you'll be able to squeeze it into a tight space without worrying about damaging it."
+            ]
+          },
+          {
+            "label": "B Filson medium rugged twill duffel bag",
+            "heading": "",
+            "paragraphs": [
+              "This brand has a great tradition of producing simply the best quality gear. If you're inclined to treat yourself to a bag that should last you a lifetime, this is for you. Admittedly it's likely you'll need to save up for this one, but it's well worth it."
+            ]
+          },
+          {
+            "label": "C Deuter trans alpine pro 28",
+            "heading": "",
+            "paragraphs": [
+              "This pack has got so many features, which does, however, make it on the heavier side. For example, the pouch at the back is expandable to put your bike helmet (or trainers / towel / other sizeable gear) in, and the side pockets are perfect for water bottles."
+            ]
+          },
+          {
+            "label": "D Columbia unisex convey 25l rolltop daypack",
+            "heading": "",
+            "paragraphs": [
+              "The full-width zip means you can easily push stuff in. There's one main compartment which also has a separate padded sleeve for a tablet plus an extra zip pocket for valuables at the top and convenient metal rings to attach items like bike helmets if required."
+            ]
+          },
+          {
+            "label": "E The North Face base camp duffel",
+            "heading": "",
+            "paragraphs": [
+              "This top-of-the-range bag has a very generous 50 litre storage capacity. If that's too much for you, there's always the trimmer 31 litre equivalent (which retails a little cheaper). There's an internal pocket to separate some gear out and an extra small external zip pocket on one of the ends."
+            ]
+          },
+          {
+            "label": "F Under Armour sports style duffel",
+            "heading": "",
+            "paragraphs": [
+              "A simple yet effective and stylish bag. At 24 litres it's neat in size, and a separate smaller waterproof compartment at one of the ends is ideal for putting damp gear in so that everything else is unaffected by it. It also comes with a removable strap so you can wear it over one shoulder. It's a decent option for an everyday gym bag that won't break the bank."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-7",
+          "instructions": "<p>Look at the six reviews of gym bags, A-F.</p><p>For which gym bag are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 1,
+              "text": "Owners of this bag can put wet swimwear in it and keep other items dry.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "This bag will not wear out quickly.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "If someone is looking for an environmentally friendly bag, this one would be appropriate.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "People can choose from two different sizes of this bag.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "This bag would suit someone who does not want to spend too much.",
+              "answer": "F",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "This bag has only just appeared on the market.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "This bag weighs more than some other gym bags.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Why not try coasteering in North Devon?",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Coasteering is an adventure sport which involves coastal exploration. When you try coasteering from our centre, you go along the local coast, staying at sea level. You do this by, for example, running over rough ground, climbing rocks, swimming, and jumping off cliffs into the sea. In this way you can explore the impact zone, which is the area where the sea and the land meet, and you will get an entirely new view of the coast and on some days you may even be able to observe a variety of marine wildlife.",
+              "Our centre is located in the centre of the village of Croyde in the south-west of England, which has some very beautiful coastal scenery. From our centre you're transported to the coasteering location on Baggy Point. Once you've completed your coasteering experience, we'll return you to our centre, which has changing facilities and warm showers, and you can also get a drink or snack in the café.",
+              "Your coasteering guide will check the tide and conditions at sea before your trip. Checks on your safety equipment to make sure it fits effectively are important too. If your guide feels that the risks are too high, then your trip will be rescheduled. It should be noted that the minimum age is 8 years old.",
+              "We have a range of experiences for participants to try, such as the family coasteering route, which includes a variety of exciting things to look at. Then there is the adventurer challenge and the more challenging thrill-seeker route. Coastal adventures can be arranged as a part of a group or in a private session. The choice is entirely yours. Sessions are £40 per person, which covers the use of wetsuits, helmets and a buoyancy aid to help you float in the sea. Towels can be hired for a small fee. You'll need to bring a pair of shorts to wear over your wetsuit to protect it when you slide over rocks and a pair of trainers to help you grip on slippery surfaces.",
+              "If you're also interested in surfing, you can add lessons to your coasteering sessions at our centre in Croyde."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "8-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 8,
+              "text": "The coasteering centre guarantees participants will see animals in the sea during their session.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "Participants need to walk from the centre in Croyde to the start of their coasteering session.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "Refreshments in the café are included in the fee for the course.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "The thrill-seeker route is the most popular one.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "Participants need to pay extra to hire the necessary items of safety equipment.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "The centre recommends participants put on a particular type of footwear.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "It is possible to combine coasteering with learning another sport.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Opportunities for graduates - freelance writing",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "If you want to start a career in writing or journalism, freelancing could be for you. Here is some advice on finding opportunities, and building your portfolio:",
+              "There are more graduates than ever entering an increasingly diminished market, so they are having to be more creative in the ways they get income and gain experience in their chosen field. For those with a talent for writing, working freelance can be worthwhile.",
+              "When starting out, many people turn to specialist websites listing a range of current writing projects offered by different organisations, which freelancers can apply to complete. These sites can be useful but just make sure any organisation is genuine first. Otherwise you might find you've spent hours on work which you never get paid for.",
+              "When looking to get work for magazines and newspapers, keep the pitches - in which you present what you could write for them - brief and interesting. Even if you're sending your fifth in a row of rejected ones, be polite and professional."
+            ]
+          },
+          {
+            "label": "The advantages",
+            "heading": "",
+            "paragraphs": [
+              "The positives of freelancing as a graduate are numerous. It's incredibly satisfying to be working for yourself and having the responsibility of determining your own workload. Making a living doing what you love is hugely rewarding, and of course the flexibility of the work hours may suit you. New graduates are generally used to working unusual hours, so if you're most comfortable working late at night or at the weekend, then freelancing may be the way to go. Depending on how much work you manage to get, which can vary wildly, especially when you're just starting out, it also leaves it open for you to get a part-time job, however basic, which would bring in a regular amount."
+            ]
+          },
+          {
+            "label": "The disadvantages",
+            "heading": "",
+            "paragraphs": [
+              "It is not steady and it is not always profitable. Graduate writers are notorious for working for no actual payment, and it's because there are so many people willing to do it that companies simply assume that it's acceptable, and of course this suits the companies.",
+              "Freelancing is probably not for people who lack motivation. If you don't go looking for work, spending your days shooting off emails, then it is very unlikely the work will come to you. For most people, freelancing does not provide regular work at the beginning. So if you find it stressful not getting paid at the end of every week or month, then it's worth looking at other options."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "note_completion",
+          "question_range": "15-21",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>How to become a freelance writer</h4>\n<ul>\n<li>Freelancing gives would-be writers a chance to get some paid experience</li>\n</ul>\n<p><strong>Sources of work</strong></p>\n<ul>\n<li>specialist websites:<ul><li>best to check out that potential employers are [[15]] before agreeing to do any work</li></ul></li>\n<li>the press:<ul><li>ensure all [[16]] are persuasive and kept to a minimum length</li></ul></li>\n</ul>\n<p><strong>Advantages of freelance writing</strong></p>\n<ul>\n<li>the power to decide on the size of the [[17]]</li>\n<li>the [[18]] in the scheduling of the work</li>\n<li>the chance to commit to a second [[19]] to generate income</li>\n</ul>\n<p><strong>Disadvantages of freelance writing</strong></p>\n<ul>\n<li>it is largely expected that young freelancers will be happy to complete assignments without [[20]]</li>\n<li>graduates whose [[21]] is limited may not get any work</li>\n<li>it may be hard trying to live without money coming in at fixed times</li>\n</ul>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "genuine",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "pitches",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "workload",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "flexibility",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "job",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "payment",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "motivation",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "How to make sure your CV catches the hiring manager's eye",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "To be successful in today's job market, it pays to put yourself in the shoes of the hiring manager. After all, their perception of your CV could result in a job interview or a rejection.",
+              "Hiring managers are pushed for time, so they will usually spend a few seconds skimming your CV for must-have terms before they decide to commit to reading it fully. To pass this preliminary test, make sure your CV is extremely easy to read and is divided into appropriate sections.",
+              "Never make readers wade through large amounts of writing or you will risk losing their interest quickly. You should also research your target role thoroughly to identify what skills are most needed and ensure these are clearly included near the beginning of your CV. Providing a pleasant reading experience and reflecting the company's needs in your CV will create a perfect first impression.",
+              "Once managers have scanned your CV quickly, they will look at your present or most recent post. This is easily the best way to assess you, so managers will review this part of your CV thoroughly. Give this description your full attention and think about the questions that managers will want answers to, such as 'Where do you sit within the organisation?' and 'How do you contribute to the company?'",
+              "Many job seekers make bold claims in their CVs, but very few back them up with facts. Demonstrate the scale of your responsibilities by including numbers such as the size of budget you control, or the number of locations you work in. These numbers provide a scale that everybody can understand and leave readers in no doubt of the level you work at. You can also prove your impact by including quantifiable achievements you have had. Perhaps you have generated sales of £300k within six months, or maybe you have delivered a project that affected 3 million customers.",
+              "Even the smallest weakness can deter managers from shortlisting you. Obvious spelling and grammar mistakes will be warning signs, but they will also be on the lookout for gaps in the list of posts you have held, or facts that just don't add up. Proofread your CV thoroughly, including all of your dates, and don't be tempted to add any white lies. Keep everything looking as professional as possible and don't give them any reason to doubt you."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "sentence_completion",
+          "question_range": "22-27",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<p>The writer should make sure that they have separated the CV into suitable [[22]].</p>\n<p>If the text of a CV is too long, there is a risk that the reader's [[23]] will not be held.</p>\n<p>It is advisable to highlight the essential [[24]] for the post early on in the CV.</p>\n<p>Writers should support statements in their CV with facts, for example how big is the [[25]] that they are in charge of.</p>\n<p>It is worth giving details of any past [[26]], together with any relevant statistics.</p>\n<p>Checking that no [[27]] appear in the language used in the CV is vital.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 22,
+              "text": "",
+              "answer": "sections",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "interest",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "skills",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "budget",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "achievements",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "mistakes",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "How archaeologists made some exciting discoveries in southeast Turkey",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "It's a sad fact of archaeological life that we can often only find things when they're about to be lost forever. Construction of the Ilisu Dam, on the river Tigris in southeast Turkey, is now complete, and the flooding of 300 km² of land behind it has begun. The dam will provide much needed water and electricity to the local region, but it will flood up to 500 archaeological sites. However, its construction has also provided a great opportunity to learn about the past of this region, because when the dam was proposed in the early 1990s, the government invited teams of local and international archaeologists to work in the Tigris valley upstream of Ilisu to recover as much as they could before the dam was completed. The result was a series of intensive survey projects, followed by more than twenty excavations, which amazingly came across places with archaeological remains ranging from deep prehistory to the Ottoman period. The area to be flooded is now the best-studied archaeological landscape in eastern Turkey."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "One of the biggest Ilisu Dam salvage excavations was at the site of Ziyaret Tepe, an imposing mound rising 22 metres above the plain, within which lies the ancient Assyrian city of Tušhan.",
+              "Tušhan was a provincial centre which guarded the northern border of the mighty Assyrian Empire for almost 300 years (882-611 BCE). It never approached the grandeur of the Assyrian capital Nineveh, but it was part of the Assyrian network of imperial control which imposed authority over conquered regions. Tušhan was home not just to Assyrian settlers, but to deportees from all over the empire, who had been uprooted from their homelands as a further means of subjugation."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "Archaeological work at Ziyaret Tepe began in 1997 and ran for eighteen years. The results of all those long hot summers in the field are now finally ready to be presented, with the publication of the project's first book. It provides the most complete picture of an Assyrian imperial town yet known. It includes a mass of information on the governor's palace at Tušhan, which sat on the eastern side of the high mound. It was built under King Ashurnasirpal II, who boasted about its construction in an inscription found not far away. Unlike Ashurnasirpal's magnificent palace at Nimrud, Tušhan's provincial palace had no raised stone carvings of historical figures. Instead, its white plastered walls were decorated with finely painted geometric patterns in blue, red, orange and black. The reception suite was equipped with a trackway for a moveable heating brazier and with neatly tiled bathrooms, giving it a touch of luxury.",
+              "The remains of some of the governors themselves may have been found. Under the paving of the palace, five intact burials of human ashes were excavated. Whether or not these were the governors of Tušhan, they were certainly important people, whose bodies had been burnt on beds with ivory fittings, and provided with bronze bowls, lamps and ornaments. Intriguingly, cremation was not an Assyrian practice and these burials suggest that Tušhan's ruling elite had either adopted local customs, or were not themselves Assyrians."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "To the south of the high mound, Tušhan had a substantial lower town and this is where the real work of the city took place. Over many seasons, the excavation team uncovered a series of sizeable structures, all set around large courtyards paved with beautiful black and white mosaics made of thousands of small, plain black or white pebbles collected from local river beds. Most were high-status homes but one had more complex functions. The entrance chamber to this building yielded hundreds of tiny tokens in a range of forms standing for different numbers and commodities. These are thought to have been used for keeping records as merchandise and people passed in and out. The administrative function of the building was confirmed when an archive of 28 tablets with cuneiform writing was found. These include lists of different personnel, but most concern the movement of barley. These transactions are visible throughout the building in the form of standardised weights and huge jars to keep it in. This building was the commercial and administrative centre of Tušhan."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "The frontier character of the city, which stood on the border with hostile Shubria, is clear from the massive fortifications which surrounded both the high mound and the lower town. The mudbrick city wall was two kilometres long and almost three metres thick, with a substantial ditch in front of it. Despite these precautions, Tušhan fell with the rest of the Assyrian Empire. The imperial capital at Nineveh fell after a dramatic siege in 612 BCE, after which the remaining Assyrian forces retreated steadily north-westward towards the site of the empire's last stand at the city of Harran. In the path of the army of Medes and Babylonians as they marched up the Tigris river lay Tušhan."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "Now Tušhan faces another threat, as the water from the Ilisu Dam advances along the same route as that used by the Medes and Babylonians 2,600 years ago. It remains to be seen to what extent the site will eventually be flooded, but even though its physical remains may be lost, along with the other Ilisu sites, there is some consolation in the fact that a rich record of the town of Tušhan, some of its history, its people and way of life, is now preserved in the archives and publications of the Ziyaret Tepe project."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_headings",
+          "question_range": "28-33",
+          "instructions": "<p>The text has six sections, A-F.</p><p>Choose the correct heading for each section from the list of headings below.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "i",
+              "text": "Defences which proved inadequate"
+            },
+            {
+              "letter": "ii",
+              "text": "Why Tušhan's governors were so important"
+            },
+            {
+              "letter": "iii",
+              "text": "An approaching force of a different type"
+            },
+            {
+              "letter": "iv",
+              "text": "A detailed description of one building on the site"
+            },
+            {
+              "letter": "v",
+              "text": "An important link in the chain of defences"
+            },
+            {
+              "letter": "vi",
+              "text": "How domestic buildings in the lower town were furnished"
+            },
+            {
+              "letter": "vii",
+              "text": "The main reason for the archaeological investigations"
+            },
+            {
+              "letter": "viii",
+              "text": "Where the trade deals were done"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Section A",
+              "answer": "vii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "Section B",
+              "answer": "v",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "Section C",
+              "answer": "iv",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "Section D",
+              "answer": "viii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Section E",
+              "answer": "i",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "Section F",
+              "answer": "iii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section",
+          "option_pool_label": "List of Headings"
+        },
+        {
+          "group_id": "g2",
+          "type": "summary_completion",
+          "question_range": "34-37",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Tušhan's lower town</h4><p>Below the mound where the governor's palace stood was a large lower town. Archaeologists found some houses of considerable size there, which had spacious courtyards in the middle. These had attractively patterned [[34]] on the floors. Archaeologists discovered a large number of differently shaped artefacts in one of the buildings. They discovered a large number of very small [[35]] which represented a variety of goods and quantities. They were probably adopted by the townspeople to maintain [[36]] of goods as well as men and women, that entered and left the town. Later, a number of inscribed tablets were discovered, which mostly recorded the transport of [[37]]. This trade was also evident in the remains of some enormous jars that were found, which had been used for storage.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 34,
+              "text": "",
+              "answer": "mosaics",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "tokens",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "records",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 37,
+              "text": "",
+              "answer": "barley",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_single",
+          "question_range": "38-40",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 38,
+              "text": "What do we learn about the ancient city of Tušhan?",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It was built in an area which the Assyrians had taken over."
+                },
+                {
+                  "letter": "B",
+                  "text": "It was an impressive city the same size as Nineveh."
+                },
+                {
+                  "letter": "C",
+                  "text": "It was situated in the middle of the northern region of Assyria."
+                },
+                {
+                  "letter": "D",
+                  "text": "It was inhabited mainly by Assyrian soldiers and their families."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "Why do archaeologists consider the burials under the palace significant?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Assyrian cremations did not generally include any bronze bowls."
+                },
+                {
+                  "letter": "B",
+                  "text": "They indicate that some governors may have been foreigners."
+                },
+                {
+                  "letter": "C",
+                  "text": "The furniture that was found there was unusual for the period."
+                },
+                {
+                  "letter": "D",
+                  "text": "They were the only bodies that were excavated in Tušhan."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "In Section F, what conclusion does the writer come to?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "It is clear that Tušhan will soon be completely under water."
+                },
+                {
+                  "letter": "B",
+                  "text": "Everything is now known about the history of the Tušhan area."
+                },
+                {
+                  "letter": "C",
+                  "text": "Other cities will be researched through the Ziyaret Tepe project."
+                },
+                {
+                  "letter": "D",
+                  "text": "It is likely that documents will be the only source of information on Tušhan."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

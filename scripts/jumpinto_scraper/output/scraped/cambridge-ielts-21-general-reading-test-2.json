@@ -1,0 +1,826 @@
+{
+  "title": "Cambridge IELTS 21 General Training Reading Test 2",
+  "slug": "cambridge-ielts-21-general-reading-test-2",
+  "category": "general",
+  "source_book": "Cambridge IELTS 21",
+  "provider": "cambridge",
+  "book": 21,
+  "test_number": 2,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Customer service standards for the county libraries",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "We want to make you welcome in our libraries.",
+            "heading": "",
+            "paragraphs": [
+              "We will:",
+              "- wear badges, which will show that we work in the library, and state the position we hold",
+              "- always greet you, acknowledge those waiting for our attention, and try to avoid long queues",
+              "- deal with the person in front of us before answering the telephone",
+              "- publicise our opening hours and give at least six weeks' notice of any planned changes to those hours - however, we may need to close the library at short notice in an emergency",
+              "- provide clear directional signs to areas of the library, keep counter and display areas tidy, straight shelves daily and make 90% of returns available on the day of return",
+              "- help you to make use of our automated reservations service",
+              "- carry out a planned programme of library refurbishment that will be reviewed annually.",
+              "In return, we will expect similar courtesy and respect from you, our customer."
+            ]
+          },
+          {
+            "label": "Communication methods",
+            "heading": "",
+            "paragraphs": [
+              "In addition to visiting the library you may access our services in a variety of ways, e.g. by telephone or email."
+            ]
+          },
+          {
+            "label": "On the telephone",
+            "heading": "",
+            "paragraphs": [
+              "We will:",
+              "- aim to answer calls within 10 rings, or provide a messaging service",
+              "- answer clearly, giving the name of the library and/or department",
+              "- let you know what is happening - if your enquiry cannot be dealt with immediately, we will call back within an agreed time",
+              "- deal with messages as quickly as possible, at least twice a day when the library is open.",
+              "We may choose to end a telephone call if a caller becomes abusive, but only after giving due warning of what we are going to do and why."
+            ]
+          },
+          {
+            "label": "Email enquiries",
+            "heading": "",
+            "paragraphs": [
+              "We will:",
+              "- acknowledge emails within seven days of receipt but we may not be able to respond fully within this time. However, we will let you know when you can expect a full response.",
+              "- give all comments and complaints our full consideration, and pass them on to Sue Jones, the Chief Librarian, when appropriate."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "1-6",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 1,
+              "text": "All library staff are required to display their job titles.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "Library staff may interrupt their conversation with a customer in the library in order to answer the phone.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "Books that have been reserved will be kept behind the counter ready for collection.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "There is a schedule for improving the library every year.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "If someone phoning the library is rude, library staff will immediately put the phone down.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "Library staff will give complete answers to all written enquiries within a week.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Places to eat in Riverton",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "Don't miss the re-opening of the newly-refurbished Strollers Restaurant next month. Its menus, serving locally-produced food, will change seasonally. The bar, with its relaxed atmosphere, will be the ideal setting for that pre-meal drink. Whether you choose from the cocktail or wine list, you will be spoilt for choice."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "Located near the main high street, within a pedestrianised area, Al Pomodoro offers an authentic taste of Italy. It overlooks the stunning 800-year-old City Parish Church. The atmosphere is relaxed, and you can eat on the terrace all year round (be sure to dress warmly on chilly evenings!). There is a varied menu with vegetarian options and fresh fish at reasonable prices. The house wines are also good value. Closed Mondays."
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "The Old Tavern is a popular meeting point before and after events at the city's stadium. If you can't get a ticket for the big match, you can see it on one of the giant screens whilst still soaking up the atmosphere; it is a great place to chill out in deep sofas. The Old Tavern also offers a range of meals and snacks, all freshly prepared, starting from just £3.50."
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "Situated in the city centre, the Thai Palace is one of the best restaurants in Riverton. It has a good mix of regular customers, including some well-known faces from music, sport and the media. It sources much of its produce locally, and blends Welsh lamb and beef with fresh herbs and spices flown in each week from Thailand. The friendly waiters wear a different Thai costume each week and provide attentive service. The restaurant caters for groups of all sizes, from meals for two to conference dinners."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "Go to Riverton Hall for an evening in historic surroundings. In the famous Banqueting Hall, which seats up to 150, you can enjoy the best of the local food. On arrival you will be welcomed with mead, a traditional medieval drink. Hosts will serve your meal and keep you entertained with a selection of folk songs. A set menu of four courses - at a price of £55 a person - will be served together with wine or soft drinks."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "7-14",
+          "instructions": "<p>Look at the five advertisements for eating places, A-E.</p><p>For which place are the following statements true?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 7,
+              "text": "You can see celebrities eating at this place.",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "text": "This place offers a wide range of wines.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "You have to walk to this place.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "Everyone pays the same amount for their meal at this place.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "This place has very comfortable seating.",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "You can listen to music at this place.",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "You can have your meal outside at this place.",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "This place is currently closed.",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "J&G's commitments to candidates",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "As a well-established employment agency with a strong track record in helping candidates to find temporary employment assignments, J&G is committed to:"
+            ]
+          },
+          {
+            "label": "1. Offering you tailored assignments",
+            "heading": "",
+            "paragraphs": [
+              "J&G commits to working closely with you to confirm your assignment expectations, while helping you to ensure that these are achievable. We will also ensure that assignments offered to you are appropriate for your skills set."
+            ]
+          },
+          {
+            "label": "2. Keeping you informed",
+            "heading": "",
+            "paragraphs": [
+              "We will keep you informed throughout all stages of the recruitment process.",
+              "We will do our best to find you suitable temporary roles, and give you updates on positions available, feedback during and following an assignment and useful advice for your future development. We will inform you as soon as possible about when temporary assignments will end."
+            ]
+          },
+          {
+            "label": "3. Developing your skills and experience",
+            "heading": "",
+            "paragraphs": [
+              "J&G commits to ensuring that, prior to attending interviews with potential employers, you are briefed and given advice on interview techniques. After you have completed nine months' continuous employment with us, we will carry out a Career Development assessment with you."
+            ]
+          },
+          {
+            "label": "4. Helping you avoid accidents at work",
+            "heading": "",
+            "paragraphs": [
+              "J&G commits to informing you of any health and safety regulations, and will contact your employer immediately if you make us aware of any health and safety issues. If you find you are facing significant danger in an assignment, we will give you our full support and make it a priority to search for another assignment for you."
+            ]
+          },
+          {
+            "label": "5. Recruiting without discrimination",
+            "heading": "",
+            "paragraphs": [
+              "J&G commits to recruiting without discrimination - we base our selection decisions on professional criteria only. We are proud of our record in ensuring that staff are employed purely on the basis of whether they can do the job."
+            ]
+          },
+          {
+            "label": "6. Helping you benefit from the advantages J&G offers",
+            "heading": "",
+            "paragraphs": [
+              "J&G commits to offering you access to advantages such as database training, as well as loyalty programmes providing discounts on purchases from a number of major retailers, exclusively available to J&G employees. J&G commits to offering you access to further developmental tools, skills set refreshers, advice and assistance whenever you wish throughout your professional career."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "table_completion",
+          "question_range": "15-21",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<table class=\"completion-table\">\n<tr><th>COMMITMENT</th><th>DETAILS</th></tr>\n<tr><td>Tailored assignments</td><td><ul><li>to meet your [[15]] regarding assignments</li><li>to provide work that uses your skills</li></ul></td></tr>\n<tr><td>Information</td><td><ul><li>to give updates, [[16]] and advice</li><li>to give notice of end of assignments</li></ul></td></tr>\n<tr><td>Skills development</td><td><ul><li>to help you prepare for [[17]]</li><li>to evaluate your progress</li></ul></td></tr>\n<tr><td>Avoiding accidents</td><td><ul><li>to help you to ensure your safety at work</li><li>to back you up if you are in serious [[18]]</li></ul></td></tr>\n<tr><td>Non-discriminatory recruitment</td><td><ul><li>to consider only [[19]] matters when recruiting</li></ul></td></tr>\n<tr><td>Advantages</td><td><ul><li>to offer you training, e.g. in using a [[20]]</li><li>to offer you [[21]] when buying from certain stores</li></ul></td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "expectations",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "feedback",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "interview | interviews",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "danger",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "professional",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "database",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "discounts",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Pool cars - guidance notes",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Pool cars are provided to allow staff to undertake company business without having to use their own private vehicle. Pool cars are provided predominantly for business mileage only. A small amount of private mileage may be incurred by an individual, but this must be declared on the log sheet and will be recharged to the individual through the payroll system."
+            ]
+          },
+          {
+            "label": "Booking procedure",
+            "heading": "",
+            "paragraphs": [
+              "Before booking a pool car, please ensure that you obtain the permission of your line manager. He/she will be contacted when you make the booking, to check that this has been authorised.",
+              "Pool cars can be booked by contacting the Helpdesk, either by email (helpdesk@KFK.com) or telephone (01793-525252). It is advisable to give as much notice as possible when making a booking, as otherwise you may find that no pool car is available when you need it."
+            ]
+          },
+          {
+            "label": "Collection process",
+            "heading": "",
+            "paragraphs": [
+              "The keys and logbook must be collected from Reception during normal working hours (8.30am to 5.30pm). If you need to collect the car outside these hours, you must make alternative arrangements with the Helpdesk."
+            ]
+          },
+          {
+            "label": "Where are the pool cars kept?",
+            "heading": "",
+            "paragraphs": [
+              "Cars are kept in the lower basement car park. Enter by the stairs closest to the Octagon building. There is a security keypad on the door, where you will need to enter the code shown on the inside front cover of the pool car logbook. Pool cars are always parked in marked bays and nowhere else in the car park."
+            ]
+          },
+          {
+            "label": "Before driving off",
+            "heading": "",
+            "paragraphs": [
+              "Please check the vehicle before driving off. Any faults must be reported to the Helpdesk immediately. You should enter into the logbook the mileage that is indicated, and check it is identical to the end mileage recorded by the previous driver. If this is not the case, you should report this upon returning the vehicle."
+            ]
+          },
+          {
+            "label": "Exiting the car park",
+            "heading": "",
+            "paragraphs": [
+              "Inside the front cover of the logbook is an access card. This will need to be swiped through the card reader to raise the exit shutter. The shutter closes automatically when the car has driven through."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "flow_chart_completion",
+          "question_range": "22-27",
+          "instructions": "",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<h4>Borrowing a pool car</h4>\n<div class=\"flowchart-box\">Ask your [[22]] for authorisation</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">To book, email or call the [[23]]</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">During working hours, go to Reception for the keys and logbook</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">To enter the lower basement car park, use the [[24]] given in the logbook</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Collect the car from one of the [[25]] in the car park</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Check the car and inform the Helpdesk about any [[26]] at once</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Write the current [[27]] in the logbook</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Use the access card (inside the logbook) to leave the car park</div>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 22,
+              "text": "",
+              "answer": "line manager",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "Helpdesk",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "code | security code",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "marked bays",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "faults",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "mileage | mileage indicated",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Why some mammals have developed a cooperative approach to raising their young",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A",
+            "heading": "",
+            "paragraphs": [
+              "Meerkats are one of the most cooperative species of mammal on the planet. Their home is in the flat, arid landscape of the huge Kalahari Desert in Southern Africa where there is no water throughout many months of the year. The scarcity of food and the difficulty of finding anywhere suitable to hide from predators have led them to live in groups where they share the roles of food hunters. Meerkats live in large families of up to 50 individuals, but only one dominant male and female will breed, while their pups are fed and raised by the others in the group. The subordinate females produce milk for the pups and take care of them in their underground burrows during the first three weeks of life. For the next three months these females continue to provide their nutrition by giving away up to 40% of the food they find."
+            ]
+          },
+          {
+            "label": "B",
+            "heading": "",
+            "paragraphs": [
+              "This strategy is hugely successful - dominant female meerkats can produce up to 20 pups in a year, increasing their group's size so they can hold precious land against rival families. But the evolution of this strategy makes little sense when individuals are typically out to help themselves. In most animals, the drive for survival and to pass on their own genes means few will help to raise the offspring of others and in some cases, such as lions and some monkeys, they will even kill the young of rivals. 'It's easy to understand why animals compete,' said Professor Tim Clutton-Brock, a zoologist at the University of Cambridge. 'It is less easy to understand why in some cases individuals might spend a large section of their lives helping other individuals.'"
+            ]
+          },
+          {
+            "label": "C",
+            "heading": "",
+            "paragraphs": [
+              "This is what Prof. Clutton-Brock and his colleagues set out to understand as part of an ambitious six-year project. They observed and monitored more than 700 wild meerkats from 30 different groups in the Kalahari, taking genetic and hormone samples of the animals throughout their lives. They found that meerkats show an unusually high level of kinship to others in their group compared to that found in other social animals, such as African hunting dogs and primates. In other words, almost all members of a meerkat group are brothers and sisters. As the meerkats within a group all share copies of the same genes, it means they also have a vested interest in ensuring that their mother's offspring reach adulthood, says Prof. Clutton-Brock. He explains that other females can ensure the genes they share are passed on by helping to raise their brothers and sisters. 'It makes cooperation much stronger.'"
+            ]
+          },
+          {
+            "label": "D",
+            "heading": "",
+            "paragraphs": [
+              "In other social animals, such as chimpanzees and baboons, kinship is much lower within groups. This means that higher primates, including humans, have to engage in far more social manoeuvring and alliance-forming within their group, Prof. Clutton-Brock says. This could have been one of the driving forces for the increases in intelligence and brain size seen in humans. 'Most of the animals that live in groups with low levels of kinship tend to be what we would regard as cognitively developed,' said Prof. Clutton-Brock. Even humans live in groups with very low average levels of relatedness. The moral is that if you are living in a group where not everyone is closely related to you and might be looking to disadvantage you if they get a chance, you need to be clever."
+            ]
+          },
+          {
+            "label": "E",
+            "heading": "",
+            "paragraphs": [
+              "Other cooperative animals have evolved different strategies to help ensure the group sticks together. Banded mongooses, the meerkats' larger cousins, create a 'veil of ignorance' that helps to ensure the group work together to raise their young. Unlike meerkats, four to six females breed at the same time. While younger females typically mate a few days after the older ones, they synchronise their pregnancies so all the females give birth on exactly the same morning. The communal litter is then raised by the group.",
+              "Professor Michael Cant, an evolutionary biologist at the University of Exeter, UK, who has been studying mongooses since 1995, says, 'Synchronising to give birth at the same moment is a way to avoid infanticide. We think none of the females know who their own pups are so they care for all of them just in case they are their own.' It is a selfish act that leads to something like a true community."
+            ]
+          },
+          {
+            "label": "F",
+            "heading": "",
+            "paragraphs": [
+              "To examine this behaviour in more detail, Prof. Cant and his team fed half of the breeding females in each mongoose group with additional nutrient-rich food during pregnancy. They found that while the mothers that had been fed the extra food gave birth to larger pups, they then worked extra hard to raise the offspring of mothers who had not had the extra food, levelling out the differences between them. ' [Banded] mongooses always [seem to] do the opposite of what we think they should do,' said Prof. Cant, whose assumption had been that pups who were bigger at birth would benefit from their head start in life. Instead, the females focused on raising the weakest individuals. Further results due to be published later also show that those whose mothers were not fed extra food during pregnancy may actually end up doing better in later life.",
+              "Prof. Cant believes that the results could also have implications for testing theories of cooperation in humans. 'Humans are cooperative breeders - our offspring are raised by grandparents and siblings as well as their parents.'"
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_headings",
+          "question_range": "28-33",
+          "instructions": "<p>The text has six sections, A-F.</p><p>Choose the correct heading for each section from the list of headings below.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "i",
+              "text": "Characteristics meerkats have recently developed"
+            },
+            {
+              "letter": "ii",
+              "text": "A previous theory disproved"
+            },
+            {
+              "letter": "iii",
+              "text": "The strong bond between a mother and her pup"
+            },
+            {
+              "letter": "iv",
+              "text": "An unusual approach that assists in territorial defence"
+            },
+            {
+              "letter": "v",
+              "text": "How to progress without many family connections"
+            },
+            {
+              "letter": "vi",
+              "text": "Cooperation between species"
+            },
+            {
+              "letter": "vii",
+              "text": "The benefits of operating to an identical timetable"
+            },
+            {
+              "letter": "viii",
+              "text": "A remarkable number of siblings"
+            },
+            {
+              "letter": "ix",
+              "text": "Community life in a very harsh environment"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "Section A",
+              "answer": "ix",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "Section B",
+              "answer": "iv",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "Section C",
+              "answer": "viii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "Section D",
+              "answer": "v",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "text": "Section E",
+              "answer": "vii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "Section F",
+              "answer": "ii",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section",
+          "option_pool_label": "List of Headings"
+        },
+        {
+          "group_id": "g2",
+          "type": "summary_completion",
+          "question_range": "34-36",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>The breeding habits of meerkats in the Kalahari Desert</h4><p>Meerkats have to survive without [[34]] for long periods, and there is little available for them to eat in the desert. There are also not many places in the bare landscape where they can safely keep clear of [[35]]. As a result, the meerkats have developed an unusual communal lifestyle. The dominant female is the only one to give birth to young, and these are looked after by other females who provide them with [[36]] initially and keep them safe in burrows. After that stage, the subordinate females collect food for the young until they can find it for themselves.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 34,
+              "text": "",
+              "answer": "water",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "",
+              "answer": "predators",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "",
+              "answer": "milk",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "mcq_single",
+          "question_range": "37-40",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "In Section B, when describing how meerkats breed, Professor Clutton-Brock is",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "concerned that this may lead to aggression within the group."
+                },
+                {
+                  "letter": "B",
+                  "text": "doubtful that there will be enough food to support bigger groups."
+                },
+                {
+                  "letter": "C",
+                  "text": "puzzled by the way they have evolved to assist the members of the group."
+                },
+                {
+                  "letter": "D",
+                  "text": "amazed by the way a group can defend itself against other larger species."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "What conclusion did Professor Clutton-Brock reach during his study of meerkats?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Groups are genetically related to other groups in the area."
+                },
+                {
+                  "letter": "B",
+                  "text": "Females will only look after pups that look the same as them."
+                },
+                {
+                  "letter": "C",
+                  "text": "Pups ignore others in the group that do not have the same mother."
+                },
+                {
+                  "letter": "D",
+                  "text": "Females secure the survival of their genes by nursing the group's pups."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "What does Professor Clutton-Brock think is important about lower kinship groups?",
+              "answer": "C",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "Members value the support of others more."
+                },
+                {
+                  "letter": "B",
+                  "text": "Co-operation can no longer be relied on in families."
+                },
+                {
+                  "letter": "C",
+                  "text": "Members have to become smarter in order to do well."
+                },
+                {
+                  "letter": "D",
+                  "text": "Cleverness is regarded as the key characteristic of a leader."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "Following his team's experiment with feeding mongooses, Professor Cant",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "admits to being constantly surprised by the behaviour of the species."
+                },
+                {
+                  "letter": "B",
+                  "text": "finds the mothers' efforts to help the weakest pups admirable."
+                },
+                {
+                  "letter": "C",
+                  "text": "thinks it could show some human carers in a negative light."
+                },
+                {
+                  "letter": "D",
+                  "text": "is unsure what later findings of the study will reveal."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

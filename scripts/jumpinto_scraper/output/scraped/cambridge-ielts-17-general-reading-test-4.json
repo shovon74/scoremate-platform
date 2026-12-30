@@ -1,0 +1,704 @@
+{
+  "title": "Cambridge IELTS 17 General Training Reading Test 4",
+  "slug": "cambridge-ielts-17-general-reading-test-4",
+  "category": "general",
+  "source_book": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "book": 17,
+  "test_number": 4,
+  "total_questions": 40,
+  "time_limit": 60,
+  "parts": [
+    {
+      "part_number": 1,
+      "passage": {
+        "title": "Outdoor activities for all the family",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "A Perry Forest",
+            "heading": "",
+            "paragraphs": [
+              "Our walks cater for all ages and all degrees of fitness, and are suitable for children as well as adults. Every Saturday and Sunday throughout the year our experts lead several walks. So whether you want a short stroll on level ground, or a more challenging walk to the top of Shepherds Hill, we have something for you."
+            ]
+          },
+          {
+            "label": "B Pugsley Beach Nature Reserve",
+            "heading": "",
+            "paragraphs": [
+              "The reserve has plenty of wildlife, whatever the time of year, with its numerous species of birds, and plants that grow hardly anywhere else, but the autumn is when hundreds of grey seals arrive on the beach to have their young. The covered viewing area offers spectacular close-up views of all this, and hot drinks and snacks are available to help you keep warm."
+            ]
+          },
+          {
+            "label": "C Marston Hall",
+            "heading": "",
+            "paragraphs": [
+              "If you ever wonder what wildlife trusts do for the environment, come to Marston Hall, where our rangers will show you how they manage wildlife habitats, from providing feeding boxes for squirrels to creating ponds for frogs and many other creatures. They'll also take you on a short walk through the ancient pine forest in search of animal tracks and signs."
+            ]
+          },
+          {
+            "label": "D Craven Discovery Centre",
+            "heading": "",
+            "paragraphs": [
+              "Here at the discovery centre, youngsters are introduced to the animals in our petting zoo, where they can stroke or feed the sheep, rabbits, ponies and other residents. Then they're taken on a walk through the wood. Meanwhile, the adults can take part in one of our woodland activities, such as learning basic woodworking skills."
+            ]
+          },
+          {
+            "label": "E Shelford Family Wild Outing",
+            "heading": "",
+            "paragraphs": [
+              "Go birdwatching or catch insects as daylight fades, then have a gentle jog along the River Wale by moonlight, and end by toasting marshmallows on a campfire. It's all part of a Family wild outing in Shelford, organised by the local wildlife trust. Ideal for both adults and children."
+            ]
+          },
+          {
+            "label": "F Garston Park",
+            "heading": "",
+            "paragraphs": [
+              "Come to Garston Park when the sun has set and explore the solar system. Ideal for children - and their parents - who are interested in astronomy. Our experts will help you to find your way among the stars, and then we gather in the visitor centre for refreshments. Please note that events are cancelled if the weather is cloudy."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "matching_information",
+          "question_range": "1-7",
+          "instructions": "<p>The text has six advertisements, A-F.</p><p>Which advertisement mentions the following?</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "Section A"
+            },
+            {
+              "letter": "B",
+              "text": "Section B"
+            },
+            {
+              "letter": "C",
+              "text": "Section C"
+            },
+            {
+              "letter": "D",
+              "text": "Section D"
+            },
+            {
+              "letter": "E",
+              "text": "Section E"
+            },
+            {
+              "letter": "F",
+              "text": "Section F"
+            }
+          ],
+          "allow_reuse": true,
+          "questions": [
+            {
+              "number": 1,
+              "text": "running in the evening",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "text": "seeing newborn animals",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "text": "parents and children doing different activities at the same time",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "text": "choosing from alternative routes",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "text": "learning about how other people help animals",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "text": "an event occurring only at a certain time of the year",
+              "answer": "B",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "text": "identifying where animals have been",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "section_type": "section"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "passage": {
+        "title": "Hinchingbrooke School Sixth Form",
+        "subtitle": "",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Hinchingbrooke School consists of the lower school, for students aged 11 to 16, and the sixth form, for ages 16 to 18+. In the sixth form we provide a strong programme of guidance for students, whether they are planning on going to university, into training or straight into the workplace. We have a high rate of success with applications to universities, including growing success in recent years for medical school applicants.",
+              "While the majority of sixth-form students enter from the lower school, recent significant expansion of the sixth form is largely the result of an increase in applicants from other schools in the area. We pride ourselves on giving these external students a particularly warm welcome. We welcome your interest in joining our sixth form and look forward to offering you a place if you satisfy our minimum entry requirements.",
+              "If you are an internal student, please apply through the MyChoice16 application system. This is also where external students need to view course information. If you are an external student whose current school does not use MyChoice16 for online applications, please see our website for an application form to the school. We hold an annual Open Evening in the autumn term when you can come and view our facilities and ask any questions you may have.",
+              "Care, guidance and support in the sixth form at Hinchingbrooke is something of which we are very proud, and each of our students is treated as an individual. You will be assigned a professional sixth-form tutor who will provide you with support and guidance, and will be responsible for helping you make sensible choices about your future career path.",
+              "You will meet with your tutor at a fixed time every fortnight to discuss progress and any concerns you or your subject teachers may have about your effort and achievement. You will also set targets for yourself, in agreement with your tutor and subject teachers, and your progress towards achieving these targets will be monitored in your tutor meetings."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "tfng",
+          "question_range": "8-14",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 8,
+              "text": "Some sixth-form students intend to start work immediately after leaving school.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "text": "An increasing number of students are accepted at medical school.",
+              "answer": "TRUE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "text": "Most sixth-form students come from other schools.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "text": "External applicants have an interview before they can be accepted.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "text": "Applications to the sixth form can only be made through the MyChoice16 website.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "text": "External applicants can talk to current students at the Open Evening.",
+              "answer": "NOT GIVEN",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "text": "Students meet their tutor whenever one of them requests a meeting.",
+              "answer": "FALSE",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "passage": {
+        "title": "Tree cutters at work",
+        "subtitle": "Tree surgeon Ivars Balodis describes the teamwork involved in cutting down a large tree",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "Today the tree-cutting team consists of myself, Gary and Mikael. We're going to cut down a tall tree that is inside the boundary of a busy timber yard. It's Saturday - not a working day for the yard - and it is far easier to remove a tree when no-one else is around. As supervisor, I first pop into our office to sort out the paperwork for the day, which includes the risk assessments. Then I look at the most up-to-date weather forecast as wind and rain make our job much more difficult. Luckily, we've picked a good day.",
+              "Next, we load up the equipment - things like petrol-driven chainsaws of varying sizes, helmets and waterproofs, spades, rakes and other tools, etc. must all go on the truck before the three of us set off. On arrival at the site, we have a quick discussion on the procedure for the day. After that, one of us - today it's Gary - goes up the tree to quickly select his anchor point. This is the position from which he'll cut down the tree. It must be high enough to enable access throughout the tree's branches, but also have sufficient strength to support the climber. The first few big branches can be cut from the tree in large pieces and dropped into the yard, so we make good progress during the morning and start our wood pile there.",
+              "Having removed the more accessible branches, we have lunch and then set up a simple system to reach the smaller upper branches. This involves placing a pulley in the tree and using thick rope to drag the branches down. When they're cut, these will fall further away - outside the boundary of the yard. On the other side of the perimeter fence is a wide grass verge and then a footpath, where I set up a number of signs to alert the public to our activities. Working alongside a road requires vigilance, so I monitor the movements of pedestrians, and as Gary starts work, I watch what he's doing, so I can ensure safety. Once the branches are on the ground, I throw them back over the fence to Mikael, who cuts them up and feeds the machine that dices them into very small pieces called wood chippings."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "flow_chart_completion",
+          "question_range": "15-21",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>Cutting down a big tree</h4>\n<div class=\"flowchart-box\">The site supervisor checks the paperwork and the latest information on the weather first.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">Chainsaws, clothing and all [[15]] are then loaded onto the lorry.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">The team talk briefly at the site about the overall [[16]] before the work begins.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">The climber's anchor point must have the necessary height and [[17]] for the job.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">The first branches are cut and placed in a pile in the yard.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">A pulley and some [[18]] assist in the removal of the top branches.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">At this point, signs are placed on the [[19]].</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">For safety, the actions of both the tree cutter and [[20]] must be regularly checked.</div>\n<div class=\"flowchart-arrow\">&#8595;</div>\n<div class=\"flowchart-box\">A special machine creates [[21]] out of some of the wood.</div>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 15,
+              "text": "",
+              "answer": "tools",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "text": "",
+              "answer": "procedure",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "text": "",
+              "answer": "strength",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "text": "",
+              "answer": "rope",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "text": "",
+              "answer": "footpath",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "text": "",
+              "answer": "pedestrians",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "text": "",
+              "answer": "chippings",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 4,
+      "passage": {
+        "title": "Plumbing skills",
+        "subtitle": "Plumbers install and repair the equipment and pipes needed to carry water, gas and waste in homes and other buildings.",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "In a residential building, such as a block of flats, underfloor jobs that involve plumbing, mechanical and electrical systems are common. They may need to take place in a narrow space that is often only about 35 centimetres deep. In addition, the floors are typically covered with a wood product, engineered to resemble solid wood, that has very strict criteria as far as drilling and cutting are concerned. The plumber cannot just go in and cut holes and lay pipes. He must first think about what he is doing, read and understand the cutting chart that accompanies each of his tools and visualise how his work will impact on other tradespeople, before proceeding.",
+              "Commercial plumbers working on office buildings, hotels, restaurants, etc. have the same issues and co-ordination problems as residential plumbers, but often have to install equipment that is more sophisticated. This is because it forms part of integrated systems where mechanical work and plumbing work are combined. The equipment will have specific installation instructions, so it is critical that the plumber has the cognitive ability to understand these. In addition, often the structures are complex, and the floors and walls must be X-rayed prior to drilling in order to avoid hitting key elements such as reinforcing steel.",
+              "Service plumbers go in where others have been and often face situations where they must troubleshoot various possible causes of a plumbing problem. In order to do this effectively, they must have complete knowledge of, say, a customer's shower unit they are servicing, even if they did not install it! They must have the ability to translate the symptoms they can see, such as leaks and blockages, into the actual problem and then take the appropriate action to rectify the issue in a fast and cost-effective way. Often service plumbers encounter residential or commercial customers who are either facing great inconvenience or have had their operations severely disrupted because of a plumbing issue. Successful service plumbers not only need good mechanical skills, but they typically need very good people skills to provide the necessary support."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "table_completion",
+          "question_range": "22-27",
+          "instructions": "",
+          "constraint": "NO MORE THAN TWO WORDS",
+          "context_html": "<h4>The work of plumbers</h4>\n<table class=\"completion-table\">\n<tr><th>Type of plumber</th><th>Work-related issues</th><th>Skills/Actions needed</th></tr>\n<tr><td>Residential</td><td><ul><li>Working underfloor in a [[22]] area</li><li>Dealing with a wood product</li></ul></td><td><ul><li>Plan carefully</li><li>Always use the appropriate [[23]] for each tool</li><li>Consider how different [[24]] will be affected</li></ul></td></tr>\n<tr><td>Commercial</td><td><ul><li>Working with advanced equipment designed for integrated systems</li></ul></td><td><ul><li>Fully comprehend instructions</li><li>Take images of structures to locate important materials like [[25]]</li></ul></td></tr>\n<tr><td>Service</td><td><ul><li>Diagnosing problems and their causes</li><li>Fully understanding something someone else installed, e.g., a shower unit</li><li>Providing quick, [[26]] solutions</li></ul></td><td><ul><li>Deal well with people who have a lot of [[27]] or disruption as a result of their problems</li></ul></td></tr>\n</table>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 22,
+              "text": "",
+              "answer": "narrow",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "text": "",
+              "answer": "cutting chart",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "text": "",
+              "answer": "tradespeople",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "text": "",
+              "answer": "steel | reinforcing steel",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "text": "",
+              "answer": "cost-effective",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "text": "",
+              "answer": "inconvenience",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 5,
+      "passage": {
+        "title": "Why it is important to save species like the dormouse",
+        "subtitle": "A scheme to save the dormouse, a tiny woodland mammal, from extinction could lead to the reintroduction of larger lost species such as the wolf and sea eagle to the UK",
+        "sections": [
+          {
+            "label": "",
+            "heading": "",
+            "paragraphs": [
+              "More than 100 years after they were last recorded by naturalists in the Wensleydale valley in northern England, rare dormice have returned to a secret woodland location there. Twenty breeding pairs of rare hazel dormice were recently reintroduced as part of a national scheme to reverse the decline of one of Britain's most threatened mammals. This reintroduction, led by the People's Trust for Endangered Species (PTES) and supported by a coalition of conservation groups, is the 22nd in the last 23 years. Dormice depend on well-managed woodlands and healthy, connected hedgerows for their survival. But changes in land use since the 1940s have been so drastic that the dormice that remain have limited living space and are increasingly isolated.",
+              "Ahead of the release, the PTES found a site of dense, good-quality woodland while the captive-bred dormice waited in quarantine. After examination by vets, the dormice were placed in their 'soft release' accommodation in pairs. This consisted of secure wooden boxes fitted to trees and surrounded by a metre-square cage. For 10 days, the dormice were checked and given food daily, then a small opening was made, allowing them the freedom to explore, while retaining the security of the cage. Everything was removed in October, when the animals started preparing to go into hibernation for the winter.",
+              "'The hope is that we have a free-living population in the wood, but we won't know how they have fared until next year,' said Ian White of the PTES. Unsuitable habitat, captive-bred animals and incorrect management could all ruin the chances of success of such schemes. However, a distinctive factor of this release, White explained, is the intention of linking up with another released dormouse population three miles away by managing the land between. The goal is to create a wider landscape for dormice and that will make the population more robust.",
+              "Woodlands were traditionally managed through regularly cutting back certain trees to ground level to stimulate growth and provide firewood or timber for local residents. This system was known as coppicing, and as an added bonus it happened to provide varied food and plenty of light for dormice. But the practice has been largely lost, with much remaining woodland sliced up by roads, railways and fields. England also had more than 50% of its hedgerows dug up between 1946 and 1993 as small fields were combined to make larger ones and farmland was sold for building projects. All this has had an adverse effect on dormouse populations.",
+              "'It's very important that we reintroduce the dormouse because they are a good species to get people involved with conservation,' said White. 'They are a fascinating species that is rare but you can still see. They promote good woodland management and what's good for dormice is good for a large range of species...'",
+              "Helen Meech, the director of Rewilding Britain, an organisation campaigning to restore lost species and habitats to the British countryside, said that such reintroductions would increase people's familiarity with living with more wild animals once again. People's everyday wildlife experience is becoming limited to seeing grey squirrels and pigeons, she explained. 'We are increasingly disconnected from nature. In 30 to 40 years' time, we might get to the point where we can start to think about bringing back wolves, bison or moose, but let's start with species that will have a lighter impact for now.'",
+              "Over centuries, Britain has lost many key species that are critical for healthy ecosystems. Here are some of the species conservationists have reintroduced or are proposing to reintroduce...",
+              "The lynx is believed to have disappeared from Britain about 1,000 years ago. Experts say it would help control the fast-growing population of red deer, allowing forests to regenerate and support greater biodiversity. The preference of the lynx, a shy animal, to stay in its woodland habitat would make a threat to livestock or humans unlikely.",
+              "After an absence of 400 years, beavers are back in Britain. The Devon Beaver project cites improvements in biodiversity and water after the reintroduction of a pair near Okehampton in 2011. Scotland's first reintroduction, in Knapdale forest in 2009, was hailed an 'outstanding success', but an unlicensed free-living population in the river Tay has caused problems.",
+              "Lost to Britain in the 1700s, the wolf is the most controversial species proposed for reintroduction given its potential to kill agricultural livestock. But they are critical to the restoration of ecosystems that have been overgrazed by deer. Despite their fearsome reputation, they present a low risk to people. Because of the space a wolf population would need, the Scottish Highlands would be an obvious place for their reintroduction and could generate millions of pounds in tourism.",
+              "The sea eagle, also known as the white-tailed eagle, was driven to extinction in Britain earlier this century. A reintroduction programme has seen it return to the Inner Hebrides island of Mull. Proposals to bring it back to the east of England failed following concerns from landowners about the threat to livestock. Successful schemes in Europe have offered compensation for this.",
+              "Then there is the wild boar which disappeared in the 13th century because of hunting. They increase biodiversity and create space for trees and plants to grow, but can cause damage to crops and gardens. The species has been quietly re-establishing itself in the woodlands of Britain for several decades."
+            ]
+          }
+        ],
+        "glossary": [],
+        "footer": []
+      },
+      "question_groups": [
+        {
+          "group_id": "g1",
+          "type": "summary_completion",
+          "question_range": "28-31",
+          "instructions": "",
+          "constraint": "ONE WORD ONLY",
+          "context_html": "<h4>The procedure for the dormouse reintroduction in Wensleydale</h4><p>It was necessary to do some preparation before the 40 dormice could be released in Wensleydale. First, members of the PTES had to choose a suitable wooded area for them. Then [[28]] gave them a thorough check. The team divided the animals into [[29]] before introducing them to their temporary tree homes. These were boxes which were enclosed by cages. Initially, the dormice could not get out, but the team brought [[30]] on a regular basis. Once the dormice got used to their new environment, a gap was cut in the netting so they could go out and return when they wanted. Then, before the animals were ready to start their annual [[31]] in the autumn, the team took their temporary homes away; they intend to return and review the success of the project next year.</p>",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 28,
+              "text": "",
+              "answer": "vets",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "text": "",
+              "answer": "pairs",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "text": "",
+              "answer": "food",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "text": "",
+              "answer": "hibernation",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g2",
+          "type": "mcq_single",
+          "question_range": "32-36",
+          "instructions": "",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 32,
+              "text": "Ian White says that one aim of releasing 40 dormice in Wensleydale is to",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "allow the public to observe the animals in the future."
+                },
+                {
+                  "letter": "B",
+                  "text": "test whether the area is sufficient for a large group."
+                },
+                {
+                  "letter": "C",
+                  "text": "experiment with new methods of caring for them."
+                },
+                {
+                  "letter": "D",
+                  "text": "get the group to mix with others that live nearby."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "text": "Coppicing is mentioned in the fourth paragraph as an example of",
+              "answer": "A",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "how changes in their natural habitat have affected dormouse numbers."
+                },
+                {
+                  "letter": "B",
+                  "text": "what was often done in woodland in the past to help dormice survive."
+                },
+                {
+                  "letter": "C",
+                  "text": "the relative importance of woodland and hedges in the countryside."
+                },
+                {
+                  "letter": "D",
+                  "text": "the particular types of trees that grow best in the English climate."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "text": "Why does Ian White support the widespread reintroduction of dormice?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "They are animals that can easily be bred in captivity."
+                },
+                {
+                  "letter": "B",
+                  "text": "The steps taken to help them will also benefit many other animals."
+                },
+                {
+                  "letter": "C",
+                  "text": "The public will be more likely to go for walks in woods and fields."
+                },
+                {
+                  "letter": "D",
+                  "text": "They are animals that should particularly attract younger children."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "text": "What does Helen Meech hope that the dormice project will lead to?",
+              "answer": "B",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "an increase in the populations of the most common species"
+                },
+                {
+                  "letter": "B",
+                  "text": "a public who are used to sharing their environment with wildlife"
+                },
+                {
+                  "letter": "C",
+                  "text": "a general awareness of the need to reintroduce larger animals soon"
+                },
+                {
+                  "letter": "D",
+                  "text": "a willingness to spend time improving natural landscapes in the UK"
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "text": "What is suggested about wolves returning to the UK?",
+              "answer": "D",
+              "options": [
+                {
+                  "letter": "A",
+                  "text": "The best solution would be to keep them in a secure wildlife park."
+                },
+                {
+                  "letter": "B",
+                  "text": "They would definitely need to be kept far away from humans."
+                },
+                {
+                  "letter": "C",
+                  "text": "There is only one area of the UK which would accept them."
+                },
+                {
+                  "letter": "D",
+                  "text": "Their presence could revive some damaged environments."
+                }
+              ],
+              "image_url": null,
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "group_id": "g3",
+          "type": "matching_features",
+          "question_range": "37-40",
+          "instructions": "<p>Look at the following statements (Questions 37-40) and the list of animals below.</p><p>Match each statement with the correct animal, A-E.</p>",
+          "constraint": "",
+          "context_html": "",
+          "option_pool": [
+            {
+              "letter": "A",
+              "text": "The lynx"
+            },
+            {
+              "letter": "B",
+              "text": "The beaver"
+            },
+            {
+              "letter": "C",
+              "text": "The wolf"
+            },
+            {
+              "letter": "D",
+              "text": "The sea eagle"
+            },
+            {
+              "letter": "E",
+              "text": "The wild boar"
+            }
+          ],
+          "allow_reuse": false,
+          "questions": [
+            {
+              "number": 37,
+              "text": "This species has already begun to settle in the UK without human assistance",
+              "answer": "E",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "text": "This species would be particularly suitable for reintroduction as it is unlikely to try to come into contact with people",
+              "answer": "A",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "text": "It is possible that reintroducing this species could bring considerable financial benefits to one area",
+              "answer": "C",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "text": "Some countries which have already reintroduced this species have systems to repay farmers if it kills any of their animals",
+              "answer": "D",
+              "options": null,
+              "image_url": null,
+              "explanation": ""
+            }
+          ],
+          "option_pool_label": "List of Animals"
+        }
+      ]
+    }
+  ]
+}
