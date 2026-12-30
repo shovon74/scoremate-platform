@@ -471,8 +471,11 @@ request conflicts with one, point out the conflict first.
 ### Writing
 - One task per page: Task 1 is 20 minutes, Task 2 is 40 minutes. A combined
   60-minute test is a later idea (`TODO.md`).
-- Bank: Jumpinto only, Cambridge 16–21, Academic only for now. Chart images stay
-  untracked.
+- Bank: Jumpinto only, Cambridge 16–21. Academic now; General Training is next
+  (scraping not done yet). Chart images stay untracked.
+- General Training Task 1 is a letter: no chart, and a `letter_type`
+  (`formal`, `semi_formal`, `informal`), set by the scraper from the prompt.
+  `/writing` lists Academic bank tests and `/writing/general` General ones.
 - Never copy Jumpinto's model answers, examiner comments or `explain` text.
 - Keep the "your own question" mode alongside the bank.
 
@@ -494,7 +497,7 @@ request conflicts with one, point out the conflict first.
 - One list of question types: `utils/question_types.py`. Stored type keys are
   never renamed; `STORED` maps each module's key to one filter key (Reading
   `mcq_choose_2` and Listening `mcq_multiple` are both `mcq_multiple`). Writing
-  uses its chart and essay types; Speaking has none.
+  uses its chart (Academic) or letter (General) and essay types; Speaking has none.
 - One list of providers: `utils/providers.py`, a list in code: `cambridge` and
   `scoremate` (our own tests). New providers are added there, not from the admin
   panel. A provider is the book series (Cambridge IELTS), not the site a test was
@@ -510,10 +513,9 @@ request conflicts with one, point out the conflict first.
 - Admin test lists get filters as query parameters: provider, published/draft
   and book, plus track on Reading and Writing (Writing and Speaking once their
   list pages exist).
-- Next work, in order: General Writing Task 1 as a letter, then scraping
-  General Training Reading and Writing from Jumpinto (no General Listening or
-  Speaking). The admin provider/track fields are done; the admin list filters
-  are deferred (`TODO.md`).
+- Next work: scraping General Training Reading and Writing from Jumpinto (no
+  General Listening or Speaking). Done: the admin provider/track fields and
+  General Writing letter support. The admin list filters are deferred (`TODO.md`).
 - Add a new type or provider to these lists before importing a test that uses
   it; `scripts/audit_test_data.py` (META) reports anything unknown.
 - Every test row has `provider`, `book`, `test_number` and `question_types`,

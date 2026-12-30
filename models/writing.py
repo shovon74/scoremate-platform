@@ -47,7 +47,8 @@ class WritingTest(db.Model):
         """Metadata and a short look at each task, for lists."""
         def brief(n):
             t = self.task(n) or {}
-            return {'title': t.get('title'), 'chart_type': t.get('chart_type'), 'essay_type': t.get('essay_type')}
+            return {'title': t.get('title'), 'chart_type': t.get('chart_type'), 'letter_type': t.get('letter_type'),
+                    'essay_type': t.get('essay_type')}
         return {
             'id':           self.id,
             'title':        self.title,

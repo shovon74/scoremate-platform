@@ -22,11 +22,12 @@ from models.writing import WritingTest
 SHOWN_BOOKS = 3  # same as SHOWN_BOOKS in static/js/test_lists.js
 
 # Writing tags (scripts/jumpinto_scraper/7_scrape_writing.py) as card text,
-# same as CHART_NAMES / ESSAY_NAMES in static/js/test_lists.js
+# same as CHART_NAMES / LETTER_NAMES / ESSAY_NAMES in static/js/test_lists.js
 CHART_NAMES = {
     'line_graph': 'Line graph', 'bar_chart': 'Bar chart', 'pie_chart': 'Pie chart', 'table': 'Table',
     'map': 'Map', 'process': 'Process', 'mixed': 'Mixed charts', 'other': 'Chart',
 }
+LETTER_NAMES = {'formal': 'Formal letter', 'semi_formal': 'Semi-formal letter', 'informal': 'Informal letter'}
 ESSAY_NAMES = {
     'opinion': 'Opinion essay', 'discussion': 'Discussion essay',
     'advantages_disadvantages': 'Advantages and disadvantages', 'positive_negative': 'Positive or negative',
@@ -88,13 +89,16 @@ def listening_list():
     ])
 
 
-def writing_list():
-    """The Academic bank (the list lives on the Academic Writing page)."""
-    tests = WritingTest.query.filter_by(is_published=True, category='academic').all()
+def writing_list(track):
+    """The bank of one track: /writing lists Academic tests, /writing/general General Training."""
+    tests = WritingTest.query.filter_by(is_published=True).all()
     cards = []
     for t in tests:
+        if (t.category or 'academic') != track:
+            continue
         s = t.summary()
-        meta = ' · '.join(filter(None, [CHART_NAMES.get(s['task1'].get('chart_type')),
+        task1 = CHART_NAMES.get(s['task1'].get('chart_type')) or LETTER_NAMES.get(s['task1'].get('letter_type'))
+        meta = ' · '.join(filter(None, [task1,
                                         ESSAY_NAMES.get(s['task2'].get('essay_type'))])) or '2 tasks · 60 min'
         cards.append(_card(t.slug, t.title, t.source_book,
                            url_for('test_pages.writing_bank', slug=t.slug, task=1), meta))

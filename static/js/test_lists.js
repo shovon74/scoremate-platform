@@ -52,12 +52,11 @@
             href: slug => `/test/listening/${encodeURIComponent(slug)}`,
         },
         writing: {
-            section: 'academicHubSection',
-            api: '/api/writing/tests?category=academic',
+            section: 'writingBank', // its data-track names the track (/writing, /writing/general)
+            api: '/api/writing/tests',
             ids: { loading: 'whLoading', empty: 'whEmpty', grid: 'whGrid', tabs: null,
                    book: 'whBook', status: 'whStatus', cont: 'whContinue' },
             noun: 'writing',
-            track: 'academic', // the list lives on the Academic hub: no track toggle
             draftKey: slug => `sm-test:writing:${slug}`, // plus ":task1" / ":task2"
             draftModes: ['task1', 'task2'],
             hasWork: d => words(d.answer) > 0, // opening a task alone is not progress
@@ -81,7 +80,8 @@
                     cta: both ? 'Retake →' : 'Continue →',
                 };
             },
-            meta: t => [CHART_NAMES[t.task1 && t.task1.chart_type], ESSAY_NAMES[t.task2 && t.task2.essay_type]]
+            meta: t => [t.task1 && (CHART_NAMES[t.task1.chart_type] || LETTER_NAMES[t.task1.letter_type]),
+                        ESSAY_NAMES[t.task2 && t.task2.essay_type]]
                 .filter(Boolean).join(' · ') || '2 tasks · 60 min',
             href: (slug, draft, test) => {
                 const mine = (test && test.mine) || {};
@@ -139,6 +139,7 @@
         line_graph: 'Line graph', bar_chart: 'Bar chart', pie_chart: 'Pie chart', table: 'Table',
         map: 'Map', process: 'Process', mixed: 'Mixed charts', other: 'Chart',
     };
+    const LETTER_NAMES = { formal: 'Formal letter', semi_formal: 'Semi-formal letter', informal: 'Informal letter' };
     const ESSAY_NAMES = {
         opinion: 'Opinion essay', discussion: 'Discussion essay',
         advantages_disadvantages: 'Advantages and disadvantages', positive_negative: 'Positive or negative',

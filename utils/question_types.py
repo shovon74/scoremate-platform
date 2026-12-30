@@ -40,6 +40,10 @@ QUESTION_TYPES = {
     'process':                   'Process diagram',
     'chart':                     'Chart',
     'mixed':                     'Mixed charts',
+    # Writing Task 1, General Training (a letter)
+    'formal':                    'Formal letter',
+    'semi_formal':               'Semi-formal letter',
+    'informal':                  'Informal letter',
     # Writing Task 2
     'opinion':                   'Opinion (agree or disagree)',
     'discussion':                'Discussion (both views)',
@@ -48,6 +52,9 @@ QUESTION_TYPES = {
     'problem_solution':          'Problem and solution',
     'two_part':                  'Two-part question',
 }
+
+CHART_TYPES = ('line_graph', 'bar_chart', 'pie_chart', 'table', 'map', 'process', 'chart', 'mixed')
+LETTER_TYPES = ('formal', 'semi_formal', 'informal')
 
 # module -> {stored type key: filter key}
 STORED = {
@@ -79,7 +86,8 @@ STORED = {
         'drag_drop_matching': 'matching',
         'map_labelling': 'map_labelling',
     },
-    'writing_task1': {k: k for k in ('line_graph', 'bar_chart', 'pie_chart', 'table', 'map', 'process', 'chart', 'mixed')},
+    # Task 1: Academic stores chart_type, General Training stores letter_type
+    'writing_task1': {k: k for k in CHART_TYPES + LETTER_TYPES},
     'writing_task2': {k: k for k in ('opinion', 'discussion', 'advantages_disadvantages', 'positive_negative',
                                       'problem_solution', 'two_part')},
 }
@@ -96,7 +104,7 @@ def stored_types(module, test_json):
     elif module == 'writing':
         for task in data.get('tasks') or []:
             if task.get('task') == 1:
-                out.append((task.get('chart_type'), 'writing_task1'))
+                out.append((task.get('chart_type') or task.get('letter_type'), 'writing_task1'))
             elif task.get('task') == 2:
                 out.append((task.get('essay_type'), 'writing_task2'))
     return out

@@ -41,7 +41,7 @@ import sqlite3, json, re, sys, collections
 from pathlib import Path
 sys.path.insert(0, '.')
 from blueprints.listening.scoring import normalize, answer_variants
-from utils.question_types import STORED, question_types, unknown_types
+from utils.question_types import CHART_TYPES as _CHARTS, LETTER_TYPES as _LETTERS, STORED, question_types, unknown_types
 from utils.providers import PROVIDERS, book_and_test, provider_for
 db = sqlite3.connect(sys.argv[1] if len(sys.argv) > 1 else 'scoremate.db')
 FILL = {'note_completion','summary_completion','sentence_completion','table_completion','flow_chart_completion',
@@ -115,19 +115,23 @@ for table in ('reading_test', 'listening_test'):
 
 # ── Writing ──────────────────────────────────────────────────────────────
 W_RULES = {1: (20, 150), 2: (40, 250)}
-W_KEYS = {'task', 'minutes', 'min_words', 'title', 'prompt', 'image_url', 'source_url', 'chart_type', 'essay_type'}
-CHART_TYPES = set(STORED['writing_task1'])   # the one list: utils/question_types.py
+W_KEYS = {'task', 'minutes', 'min_words', 'title', 'prompt', 'image_url', 'source_url', 'chart_type', 'letter_type', 'essay_type'}
+CHART_TYPES = set(_CHARTS)                   # the one list: utils/question_types.py
+LETTER_TYPES = set(_LETTERS)                 # General Training Task 1
 ESSAY_TYPES = set(STORED['writing_task2'])
 SENTENCE_STARTS = r'Others|Some|Many|However|In|It|This|These|They|Therefore|Nowadays|Do|Discuss|What|Why|How|To'
 
 
 def audit_writing(slug, d, P, where):
-    m = re.fullmatch(r'cambridge-ielts-(\d+)-academic-writing-test-(\d)', slug)
+    m = re.fullmatch(r'cambridge-ielts-(\d+)-(academic|general)-writing-test-(\d)', slug)
+    track = m.group(2) if m else None
     if not m: P.append(f'slug {slug!r} not in the expected form')
-    elif (int(m.group(1)), int(m.group(2))) != (d.get('book'), d.get('test_number')):
+    elif (int(m.group(1)), int(m.group(3))) != (d.get('book'), d.get('test_number')):
         P.append(f"book/test {d.get('book')}/{d.get('test_number')} do not match the slug")
     if d.get('slug', slug) != slug: P.append(f"slug field {d.get('slug')!r} differs from {where}")
-    if d.get('track') != 'academic': P.append(f"track {d.get('track')!r}")
+    if d.get('track') not in ('academic', 'general') or (track and d.get('track') != track):
+        P.append(f"track {d.get('track')!r} (slug says {track!r})")
+    track = d.get('track')
     tasks = d.get('tasks') or []
     if [t.get('task') for t in tasks] != [1, 2]: P.append(f"tasks {[t.get('task') for t in tasks]}, expected [1, 2]"); return
     for t in tasks:
@@ -143,9 +147,15 @@ def audit_writing(slug, d, P, where):
         for hit in re.finditer(rf'\b[a-z]+ (?:{SENTENCE_STARTS})\b', text):
             P.append(f'{T}: check {hit.group(0)!r}: missing full stop?')
         if not t.get('title'): P.append(f'{T}: no title')
-        if not re.fullmatch(rf"https://www\.jumpinto\.com/ielts/practice/academic/{d.get('book')}/{d.get('test_number')}/writing/{n}", t.get('source_url') or ''):
+        if not re.fullmatch(rf"https://www\.jumpinto\.com/ielts/practice/{track}/{d.get('book')}/{d.get('test_number')}/writing/{n}", t.get('source_url') or ''):
             P.append(f"{T}: source_url {t.get('source_url')!r}")
-        if n == 1:
+        if n == 1 and track == 'general':
+            # A letter: no chart, a letter type, and the prompt asks for a letter
+            if t.get('image_url'): P.append('Task 1: General Training letter has an image')
+            if t.get('chart_type'): P.append('Task 1: General Training letter has a chart_type')
+            if t.get('letter_type') not in LETTER_TYPES: P.append(f"Task 1: letter_type {t.get('letter_type')!r}")
+            if not re.search(r'\bletter\b', text, re.I): P.append('Task 1: prompt does not ask for a letter')
+        elif n == 1:
             if not re.search(r'^Summarise the information by selecting and reporting the main features', prompt[-1]):
                 P.append('Task 1: no standard "Summarise ..." line')
             if t.get('chart_type') not in CHART_TYPES: P.append(f"Task 1: chart_type {t.get('chart_type')!r}")

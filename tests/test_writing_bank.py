@@ -208,3 +208,42 @@ def test_bank_results_name_the_test(app, admin, student, monkeypatch):  # noqa: 
         db.session.execute(db.text('ALTER TABLE evaluation_results DROP COLUMN test_slug'))
         db.session.commit()
         assert ensure_columns(db) == ['evaluation_results.test_slug']
+
+
+def _general_payload():
+    """A General Training test: Task 1 is a letter (no chart, a letter type)."""
+    p = _payload(21, 3)
+    p.update(title='Cambridge IELTS 21 General Writing Test 3', slug='cambridge-ielts-21-general-writing-test-3',
+             category='general')
+    t1 = p['test_json']['tasks'][0]
+    t1.update(image_url=None, chart_type=None, letter_type='formal',
+              prompt=['You recently stayed at a hotel and left a bag there.',
+                      'Write a letter to the hotel manager. In your letter, describe the bag.',
+                      'Begin your letter as follows: Dear Sir or Madam,'])
+    return p
+
+
+def test_general_bank_lists_letters_on_its_own_page(app, admin):  # noqa: F811
+    from utils.question_types import question_types
+    client = app.test_client()
+    _login(client, admin)
+    gen, acad = _general_payload(), _payload(21, 1)
+    for p in (gen, acad):
+        assert client.post('/admin/writing/save', json=p).status_code == 201
+
+    guest = app.test_client()
+    general = guest.get('/writing/general').get_data(as_text=True)
+    academic = guest.get('/writing').get_data(as_text=True)
+    assert f'/test/writing/{gen["slug"]}/task1' in general and f'/test/writing/{acad["slug"]}/task1' not in general
+    assert f'/test/writing/{acad["slug"]}/task1' in academic and f'/test/writing/{gen["slug"]}/task1' not in academic
+    assert 'Formal letter' in general
+    assert 'id="writingBank" data-track="general"' in general
+
+    # The letter page: no chart, the General Training name, Exit back to /writing/general
+    html = guest.get(f'/test/writing/{gen["slug"]}/task1').get_data(as_text=True)
+    assert 'Begin your letter as follows' in html and 'wtBankChart' not in html
+    assert 'General Training Test 3' in html
+    assert 'data-exit-url="/writing/general"' in html
+
+    t = question_types('writing', gen['test_json'])
+    assert 'formal' in t

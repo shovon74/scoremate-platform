@@ -32,8 +32,12 @@ Comes before scraping the General Training Reading and Writing tests. One commit
   also by track), sidebar links, and a builder for manual tests with a required Provider dropdown (Writing also a
   required Track). Writing: title, Task 1 prompt and chart image, Task 2 prompt and essay type. Speaking: Part 1
   and Part 3 topics with questions, Part 2 cue card. Today these tests can only be uploaded through the API.
-- Later, separate steps: General Writing Task 1 as a letter (no chart image, letter type); then the
-  General Training Reading and Writing scrape and upload from Jumpinto.
+- [x] General Writing Task 1 as a letter (2026-12-30): `letter_type` (`formal`, `semi_formal`, `informal`) in
+  `utils/question_types.py`; `/writing/general` lists the General bank; the audit accepts General files
+  (no image, a letter type, the prompt asks for a letter). Scoring a bank letter is not tested in a browser yet
+  (needs a real `GEMINI_API_KEY`).
+- [ ] Next: the General Training Reading and Writing scrape and upload from Jumpinto. The Writing scraper must
+  set `letter_type` from the prompt, with an override list like `CHART_OVERRIDES`.
 
 ## Ideas (not planned)
 

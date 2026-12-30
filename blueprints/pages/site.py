@@ -115,7 +115,7 @@ def writing(track=None):
         return resp
     track = track or 'academic'
     return render_page('pages/writing.html', f'writing-{track}', track=track,
-                       groups=writing_list() if track == 'academic' else [])
+                       groups=writing_list(track))
 
 
 @site_pages_bp.route('/speaking')
