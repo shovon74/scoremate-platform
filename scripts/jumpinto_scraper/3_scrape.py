@@ -1,7 +1,9 @@
 """
-3_scrape.py — Full Jumpinto Cambridge IELTS 19 Academic Reading Scraper
-========================================================================
-For each of the 4 tests × 3 parts = 12 reading pages:
+3_scrape.py — Jumpinto Cambridge IELTS Reading scraper (Academic and General Training)
+=====================================================================================
+Academic tests have 3 parts. General Training tests (--track general-training) have
+5, sometimes 6 (Sections 1 and 2 hold two short texts each); the part count is read
+from Jumpinto's API before the capture. For each reading page:
   1. Navigate to the page (Mock Test mode is default)
   2. Intercept get-test-question and get-test-text API calls (questions + passage)
   3. Click Mock Test → paper plane → Submit → capture POST answer response
@@ -25,6 +27,10 @@ Usage:
     source venv/bin/activate
     python scripts/jumpinto_scraper/3_scrape.py
     python scripts/jumpinto_scraper/3_scrape.py --test 1   # single test
+    python scripts/jumpinto_scraper/3_scrape.py --book 21 --track general-training --test 1
+
+General Training output: slug cambridge-ielts-<book>-general-reading-test-<n>, category
+"general" (ScoreMate's name for the track); raw captures book<B>_gt_test<T>_part<P>.json.
 """
 
 import json
@@ -44,7 +50,9 @@ AUTH_TOKEN = (
 BASE_URL   = "https://www.jumpinto.com"
 BOOK       = "19"
 TESTS      = [1, 2, 3, 4]
-PARTS      = [1, 2, 3]
+PARTS      = [1, 2, 3]                 # Academic; General Training reads its count from the API
+TRACK      = "academic"                # Jumpinto's series_type: "academic" | "general-training"
+MAX_PARTS  = 8                         # General Training: parts probed when counting
 
 SCRAPED_DIR = Path(__file__).parent / "output" / "scraped"
 RAW_DIR     = Path(__file__).parent / "output" / "raw_api"
@@ -61,8 +69,10 @@ def _download_image(img_name: str):
     IMG_DIR.mkdir(parents=True, exist_ok=True)
     dest = IMG_DIR / img_name
     if not dest.exists():
-        book = re.match(r"a(\d+)", img_name)
-        url = f"{BASE_URL}/resource/exam/ielts/image/a{book.group(1) if book else BOOK}/{img_name}"
+        # a16t4r1.jpg lives under image/a16/; a General Training image ("g16...") under image/g16/
+        book = re.match(r"([ag])(\d+)", img_name)
+        folder = f"{book.group(1)}{book.group(2)}" if book else f"a{BOOK}"
+        url = f"{BASE_URL}/resource/exam/ielts/image/{folder}/{img_name}"
         req = urllib.request.Request(url, headers={
             "User-Agent": "Mozilla/5.0",
             "Cookie": f"assessment_access_token={AUTH_TOKEN}",
@@ -1132,13 +1142,49 @@ def assemble_part(part_num: int, question_body: dict, text_body: dict, answers: 
     }
 
 
+def _general() -> bool:
+    return TRACK == "general-training"
+
+
+def _raw_key(test_num, part_num) -> str:
+    """Raw capture name; General Training gets "_gt" so it never overwrites an Academic capture."""
+    return f"book{BOOK}{'_gt' if _general() else ''}_test{test_num}_part{part_num}"
+
+
+def _slug(test_num) -> str:
+    return f"cambridge-ielts-{BOOK}-{'general' if _general() else 'academic'}-reading-test-{test_num}"
+
+
+def _track_name() -> str:
+    return "General Training" if _general() else "Academic"
+
+
+def count_parts(page: Page, test_num: int) -> list[int]:
+    """The part numbers of a test: Academic always 1-3; General Training asks Jumpinto's
+    get-test-text API (read-only) which parts exist, as 1..N with no gaps."""
+    if not _general():
+        return PARTS
+    found = page.evaluate("""async ([track, book, test, maxParts]) => {
+        const out = [];
+        for (let p = 1; p <= maxParts; p++) {
+            const r = await fetch(`/api/v1/assessment/ielts/practice/text/get-test-text?series_type=${track}`
+                + `&series_id=${book}&test_id=${test}&test_part=reading&task_part=${p}`, {credentials: 'include'});
+            const j = await r.json().catch(() => ({}));
+            if (j.code !== 2000) break;
+            out.push(p);
+        }
+        return out;
+    }""", [TRACK, BOOK, test_num, MAX_PARTS])
+    return found
+
+
 def scrape_part(page: Page, test_num: int, part_num: int) -> dict | None:
     """
     Scrape one reading part. Returns partial part data:
     {"part_number": N, "passage": {...}, "question_groups": [...]}
     """
-    key = f"book{BOOK}_test{test_num}_part{part_num}"
-    url = f"{BASE_URL}/ielts/practice/academic/{BOOK}/{test_num}/reading/{part_num}"
+    key = _raw_key(test_num, part_num)
+    url = f"{BASE_URL}/ielts/practice/{TRACK}/{BOOK}/{test_num}/reading/{part_num}"
     print(f"\n  → [{key}]")
 
     question_data = {}
@@ -1146,7 +1192,7 @@ def scrape_part(page: Page, test_num: int, part_num: int) -> dict | None:
 
     # Only accept responses for THIS part, first one wins: after submit the site
     # auto-loads the next part, which previously overwrote the passage.
-    part_marker = f"series_id={BOOK}&test_id={test_num}&test_part=reading&task_part={part_num}"
+    part_marker = f"series_type={TRACK}&series_id={BOOK}&test_id={test_num}&test_part=reading&task_part={part_num}"
 
     def on_resp(response):
         r_url = response.url
@@ -1202,13 +1248,19 @@ def scrape_part(page: Page, test_num: int, part_num: int) -> dict | None:
 
 
 def scrape_test(page: Page, test_num: int) -> dict | None:
-    """Scrape all 3 parts of a test and return the assembled test JSON."""
+    """Scrape every part of a test and return the assembled test JSON."""
     print(f"\n{'='*60}")
-    print(f"Cambridge IELTS {BOOK} Academic — Test {test_num}")
+    print(f"Cambridge IELTS {BOOK} {_track_name()} — Test {test_num}")
     print(f"{'='*60}")
 
+    part_nums = count_parts(page, test_num)
+    print(f"  Parts: {part_nums}")
+    if not part_nums:
+        print(f"  ❌  Jumpinto has no {_track_name()} reading for book {BOOK} test {test_num}")
+        return None
+
     parts = []
-    for part_num in PARTS:
+    for part_num in part_nums:
         part = scrape_part(page, test_num, part_num)
         if part:
             parts.append(part)
@@ -1217,18 +1269,21 @@ def scrape_test(page: Page, test_num: int) -> dict | None:
     if not parts:
         print(f"  ❌  No parts scraped for test {test_num}")
         return None
+    if len(parts) != len(part_nums):
+        print(f"  ❌  Only {len(parts)} of {len(part_nums)} parts scraped for test {test_num}: not saved")
+        return None
 
     return write_test(test_num, parts)
 
 
 def write_test(test_num: int, parts: list) -> dict:
-    title = f"Cambridge IELTS {BOOK} Academic Reading Test {test_num}"
-    slug  = f"cambridge-ielts-{BOOK}-academic-reading-test-{test_num}"
+    title = f"Cambridge IELTS {BOOK} {_track_name()} Reading Test {test_num}"
+    slug  = _slug(test_num)
 
     test_json = {
         "title":           title,
         "slug":            slug,
-        "category":        "academic",
+        "category":        "general" if _general() else "academic",
         "source_book":     f"Cambridge IELTS {BOOK}",
         "provider":        "cambridge",   # utils/providers.py
         "book":            int(BOOK),
@@ -1262,7 +1317,7 @@ def rebuild_offline(test_num: int) -> dict | None:
     Re-assemble a test from saved pre-submit raw captures (output/raw_api) and the answers
     already stored in its scraped JSON. No browser, no new mock submissions.
     """
-    slug = f"cambridge-ielts-{BOOK}-academic-reading-test-{test_num}"
+    slug = _slug(test_num)
     existing_path = SCRAPED_DIR / f"{slug}.json"
     if not existing_path.exists():
         print(f"  ❌  {existing_path.name} missing — needs a live scrape first")
@@ -1274,9 +1329,19 @@ def rebuild_offline(test_num: int) -> dict | None:
         for grp in part.get("question_groups", [])
         for q in grp.get("questions", [])
     }
+    if _general():
+        # Every saved part of the test, in order (5 or 6)
+        found = sorted(int(m.group(1)) for f in RAW_DIR.glob(f"{_raw_key(test_num, '*')}.json")
+                       if (m := re.search(r"_part(\d+)\.json$", f.name)))
+        part_nums = found if found == list(range(1, len(found) + 1)) else []
+        if not part_nums:
+            print(f"  ❌  no complete raw capture for {slug} — needs a live scrape first")
+            return None
+    else:
+        part_nums = PARTS
     parts = []
-    for part_num in PARTS:
-        key = f"book{BOOK}_test{test_num}_part{part_num}"
+    for part_num in part_nums:
+        key = _raw_key(test_num, part_num)
         raw_path = RAW_DIR / f"{key}.json"
         explore_path = Path(__file__).parent / "output" / "api_responses" / f"{key}.json"
         if raw_path.exists():
@@ -1294,20 +1359,23 @@ def rebuild_offline(test_num: int) -> dict | None:
             print(f"  ❌  no raw capture for {key} — needs a live scrape first")
             return None
         parts.append(assemble_part(part_num, q_body, t_body, answers))
-    print(f"Cambridge IELTS {BOOK} Academic — Test {test_num} (offline rebuild)")
+    print(f"Cambridge IELTS {BOOK} {_track_name()} — Test {test_num} (offline rebuild)")
     return write_test(test_num, parts)
 
 
 def main():
-    global BOOK
+    global BOOK, TRACK
     parser = argparse.ArgumentParser(description="Scrape Jumpinto Cambridge IELTS reading tests")
     parser.add_argument("--book", default=BOOK, help="Cambridge book number, e.g. 21")
+    parser.add_argument("--track", default="academic", choices=["academic", "general-training"],
+                        help="Jumpinto series: academic (3 parts) or general-training (5-6 parts)")
     parser.add_argument("--test", type=int, choices=[1,2,3,4], help="Scrape only this test number")
     parser.add_argument("--offline", action="store_true",
                         help="Rebuild from saved raw captures + existing answers (no browser)")
     args = parser.parse_args()
 
     BOOK = str(args.book)
+    TRACK = args.track
     tests_to_scrape = [args.test] if args.test else TESTS
 
     if args.offline:
@@ -1316,7 +1384,7 @@ def main():
         return
 
     print("=" * 60)
-    print(f"Jumpinto Scraper — Cambridge IELTS {BOOK} Academic Reading")
+    print(f"Jumpinto Scraper — Cambridge IELTS {BOOK} {_track_name()} Reading")
     print(f"Tests: {tests_to_scrape}")
     print("=" * 60)
     print("⚠️  Browser window will open. Keep it visible.")

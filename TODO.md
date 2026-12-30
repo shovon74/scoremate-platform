@@ -50,7 +50,9 @@ Comes before scraping the General Training Reading and Writing tests. One commit
 - [ ] Next: the General Training Reading scrape and upload from Jumpinto (books 16–21, tests 1–4, 5 parts each,
   6 for Cambridge 17 Test 1; capture submits one attempt per part on the Jumpinto account).
   - [x] The Reading builder keeps every part (it used to drop Parts 4+ on save).
-  - [ ] `3_scrape.py --track general-training`, any number of parts; capture one test, audit, then the rest.
+  - [x] `3_scrape.py --track general-training`, any number of parts (counted from Jumpinto's API). Academic
+    `--offline` rebuilds of books 16-21 are byte-identical to before.
+  - [ ] Capture one General test, audit it, then the rest; upload.
 - [ ] General Writing: Jumpinto has none (checked 2026-12-30). Check Engnovate after General Reading. A scraper
   must set `letter_type` from the prompt, with an override list like `CHART_OVERRIDES`.
 

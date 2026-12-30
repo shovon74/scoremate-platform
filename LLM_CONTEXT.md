@@ -238,6 +238,7 @@ Used for Cambridge IELTS 16–21 Academic Reading. Site: `jumpinto.com`.
 ```bash
 python scripts/jumpinto_scraper/3_scrape.py --book 21 --test 1    # capture one test (submits an attempt on the Jumpinto account)
 python scripts/jumpinto_scraper/3_scrape.py --book 21 --offline   # rebuild from output/raw_api/ (untracked: only on the machine that captured it)
+python scripts/jumpinto_scraper/3_scrape.py --book 21 --track general-training --test 1   # General Training: 5-6 parts, slug ...-general-reading-test-1
 
 # Then copy and upload:
 cp scripts/jumpinto_scraper/output/scraped/*.json scripts/engnovate_scraper/output/scraped/
