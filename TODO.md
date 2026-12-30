@@ -15,6 +15,17 @@
 - [ ] Check the "Tips" nav link: build the Tips page or hide the link until it exists.
 - [ ] Check that the Writing and Speaking results show the four criterion scores, 2-3 improvement suggestions and a comparison with the target band (from the old Notion ToDo, P2). Add what is missing.
 
+- [ ] Fix 3 Listening answer marks (Locate Answer / audioscript highlight after submit; scoring is not affected),
+  found by `scripts/audit_test_data.py` on 2026-12-30:
+  - Cambridge 20 Test 4 Q1: marks "It's actually on George Street." (a distractor); the answer is in the line
+    before, "stay at the Kings Hotel".
+  - Cambridge 18 Test 1 Q2: marks the reply "Isn't it the 25th ..."; the answer is in "It's the 24th of April".
+  - Cambridge 21 Test 4 Q10: marks the reply; "cinema" is in the line before.
+
+  Fix with an override table in `5_scrape_listening.py` (a JSON edit alone is undone by `--offline`), rebuild
+  those tests with `--offline` and upload them again. Also let the audit accept 3 checked false alarms
+  (C21 T2 Q6 "the 6th", C18 T4 Q9 "One fifteen", C19 T4 Q1 "K A E D E N") so new problems stand out.
+
 ## Admin: provider and track (Part A, agreed 2026-12-28)
 
 Comes before scraping the General Training Reading and Writing tests. One commit per step.
