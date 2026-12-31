@@ -60,7 +60,7 @@ Comes before scraping the General Training Reading and Writing tests. One commit
     `LETTER_OVERRIDES`, audit and uploader accept General letters.
   - [x] Captured Cambridge 16-20, tests 1-4 (20 tests; Engnovate has no Cambridge 21). Audited, and
     rehearsed the upload on a scratch server.
-  - [ ] Upload to the real database: `upload_tests.py --module writing --slug <slug>` per General test.
+  - [x] Uploaded to the real database (2026-12-31), one `--slug` at a time: 20 published, audit clean.
   - [x] The page shows "You do NOT need to write any addresses." on letters, and "Your email" on email tasks.
   - [x] Greetings for Cambridge 16-17, which Engnovate leaves out, added in `GREETINGS`.
   - [ ] Cambridge 18: the greeting line ("Begin your letter as follows: Dear ...") is still missing; add it to

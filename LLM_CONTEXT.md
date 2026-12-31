@@ -158,6 +158,7 @@ ScoreMate/
 | Writing Task 1 + Task 2 (Gemini eval) | ✅ Complete | |
 | Speaking eval + sample generation | ✅ Complete | Scores from the transcript and the recorded audio |
 | Writing test bank (Jumpinto, Cambridge 16–21 Academic) | ✅ Complete | 24 tests; Task 1 and 2 on separate pages; results saved per test |
+| Writing test bank (Engnovate, Cambridge 16–20 General Training) | ✅ Complete | 20 tests; Task 1 is a letter or an email |
 | Speaking test bank (Jumpinto) | ✅ Complete | Cambridge 16–21 captured (24 tests); upload with `upload_tests.py --module speaking` |
 | Auth (login/register/roles) | ✅ Complete | |
 | Unified sidebar + navbar | ✅ Complete | Shared partial; `active_page` var controls highlight |
@@ -527,11 +528,12 @@ request conflicts with one, point out the conflict first.
 - Admin test lists get filters as query parameters: provider, published/draft
   and book, plus track on Reading and Writing (Writing and Speaking once their
   list pages exist).
-- Next work: uploading General Writing (Engnovate, 20 tests, built and
-  audited). No General Listening or Speaking. Done: the admin provider/track
-  fields, General Writing letter support, and General Training Reading
-  (Cambridge 16–21, 24 tests, live). The
-  admin list filters are deferred (`TODO.md`).
+- General Training is done for Reading and Writing; there is no General
+  Listening or Speaking. Done: the admin provider/track fields, General Writing
+  letter support, General Training Reading (Cambridge 16–21, 24 tests, live)
+  and General Training Writing (Engnovate, Cambridge 16–20, 20 tests, live).
+  Still open: the Cambridge 18 greetings, and the admin list filters
+  (`TODO.md`).
 - Jumpinto General Training Reading: `/ielts/practice/general-training/...`,
   API `series_type=general-training`. A test has 5 parts (Cambridge 17 Test 1
   has 6), not 3. The Reading builder keeps every part a test has.
