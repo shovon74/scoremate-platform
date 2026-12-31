@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 19 General Training Writing Test 4",
+  "slug": "cambridge-ielts-19-general-writing-test-4",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 19",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 19,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to your manager",
+      "prompt": [
+        "You started in your present job two years ago. You now feel it is important for your career development to move to a different department in the same company.",
+        "Write a letter to your manager. In your letter:",
+        "• say what you have learned in your present job",
+        "• suggest how the company would benefit from moving you to a different department",
+        "• explain why you do not wish to leave the company",
+        "Begin your letter as follows:",
+        "Dear …,"
+      ],
+      "image_url": null,
+      "letter_type": "semi_formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-19-general-training-writing-test-4/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Nowadays famous people are photographed by professional photographers everywhere they go",
+      "prompt": [
+        "Nowadays famous people are photographed by professional photographers everywhere they go. Some people say this is a good thing because the public are interested in their lives. Other people think that photographers are wrong to follow famous people.",
+        "Discuss both these views and give your own opinion.",
+        "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+      ],
+      "image_url": null,
+      "essay_type": "discussion",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-19-general-training-writing-test-4/"
+    }
+  ]
+}

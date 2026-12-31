@@ -59,11 +59,13 @@ def raw_path(book, test):
 #  Capture (browser)
 # ══════════════════════════════════════════════════════════════════════════
 
-# Prompt lines per task; anything inside the sample answers is skipped.
+# Prompt lines per task, in page order; anything inside the sample answers is skipped.
+# Cambridge 19-20 pages give the bullet points as "• ..." paragraphs, 16-18 as <li>.
 READ_PROMPTS = """() => [...document.querySelectorAll('.ielts-writing-question-section')].map(s =>
-    [...s.querySelectorAll('.ielts-writing-question p')]
-        .filter(p => !p.closest('.ielts-writing-samples, .ielts-writing-samples-wrapper'))
-        .map(p => p.innerText))"""
+    [...s.querySelectorAll('.ielts-writing-question p, .ielts-writing-question li')]
+        .filter(e => !e.closest('.ielts-writing-samples, .ielts-writing-samples-wrapper'))
+        .filter(e => !(e.tagName === 'P' && e.closest('li')))
+        .map(e => (e.tagName === 'LI' ? '• ' : '') + e.innerText))"""
 
 
 def capture_test(page, book, test):
@@ -102,7 +104,21 @@ DROP_LINES = [
     r"You should spend about \d+ minutes on this task\.?",
     r"Write at least \d+ words\.?",
     r"Write about the following topic:?",
+    r"You do NOT need to write any addresses\.?",
 ]
+
+# Engnovate's Cambridge 16-17 pages leave out the greeting the book gives: (book, test) → greeting.
+# Cambridge 18 pages leave it out too, and are left without one.
+GREETINGS = {
+    (16, 1): "Dear Mrs Barrett,",
+    (16, 2): "Dear Sir or Madam,",
+    (16, 3): "Dear Sir or Madam,",
+    (16, 4): "Dear …,",
+    (17, 1): "Dear …,",
+    (17, 2): "Dear Mr and Mrs Collins,",
+    (17, 3): "Dear Sir or Madam,",
+    (17, 4): "Dear Sir or Madam,",
+}
 
 # Set by hand when the rules below get the letter type wrong: (book, test) → type
 LETTER_OVERRIDES = {}
@@ -114,7 +130,7 @@ TEXT_FIXES = {}
 def _clean(s):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     s = re.sub(r"^[•●▪·\-–]\s*", "• ", s)                 # one bullet style
-    s = re.sub(r"Dear \.{3,}\s*,?", "Dear …,", s)           # "Dear .........," as one ellipsis
+    s = re.sub(r"Dear [.…_\s]{3,},?$", "Dear …,", s)         # "Dear .....," "Dear ____ ," as one ellipsis
     return s
 
 
@@ -124,24 +140,38 @@ def prompt_lines(lines):
 
 
 def recipient(prompt):
-    m = re.search(r"Write a letter to ([^.]+)\.", " ".join(prompt))
-    return m.group(1).strip() if m else ""
+    m = re.search(r"Write an? (letter|email) to ([^.]+)\.", " ".join(prompt))
+    return (m.group(1), m.group(2).strip()) if m else ("", "")
 
 
 def letter_type(book, test, prompt):
+    """From the greeting when the prompt gives one, else from the recipient."""
     if (book, test) in LETTER_OVERRIDES:
         return LETTER_OVERRIDES[(book, test)]
-    text = " ".join(prompt)
-    if re.search(r"Dear Sir (?:or|/) ?Madam", text, re.I):
+    greeting = next((x for x in prompt if x.startswith("Dear ")), "")
+    if re.search(r"Dear Sir (?:or|/) ?Madam", greeting, re.I):
         return "formal"
-    if re.search(r"\b(?:friends?|cousin|penfriend|pen-friend)\b", recipient(prompt), re.I):
+    if greeting and greeting != "Dear …,":
+        return "semi_formal"   # a named person: "Dear Mrs Barrett,"
+    # "Dear …," or no greeting: the writer knows the reader; the recipient decides
+    to = recipient(prompt)[1]
+    if re.search(r"\b(?:friends?|friend's|cousin|penfriend|pen-friend)\b", to, re.I):
         return "informal"
+    if re.search(r"\b(?:editor|company|administrator|council|manager of)\b", to, re.I):
+        return "formal"    # someone the writer does not know
     return "semi_formal"
 
 
 def essay_type(prompt):
     kind = jw.essay_type(prompt)
-    if kind == "other" and re.search(r"what(?:'s| is) your opinion|what do you think", " ".join(prompt), re.I):
+    text = " ".join(prompt)
+    if kind not in ("other", "two_part"):
+        return kind
+    if re.search(r"discuss both (?:these )?(?:attitudes|opinions)", text, re.I):
+        return "discussion"
+    if re.search(r"good thing or a bad thing", text, re.I):
+        return "positive_negative"
+    if kind == "other" and re.search(r"what(?:'s| is) your opinion|what do you think", text, re.I):
         return "opinion"
     return kind
 
@@ -163,11 +193,16 @@ def build_task(book, test, task, lines, url):
     if not prompt:
         raise ValueError(f"book {book} test {test} task {task}: empty prompt")
     out = {"task": task, **TASK_RULES[task], "title": "", "prompt": prompt, "image_url": None}
+    if task == 1 and (book, test) in GREETINGS:
+        if any(x.startswith("Dear ") for x in prompt):
+            raise ValueError(f"book {book} test {test}: the page now has a greeting; remove it from GREETINGS")
+        kind = recipient(prompt)[0] or "letter"
+        prompt += [f"Begin your {kind} as follows:", GREETINGS[(book, test)]]
     if task == 1:
-        to = recipient(prompt)
+        kind, to = recipient(prompt)
         if not to:
-            raise ValueError(f"book {book} test {test}: Task 1 has no 'Write a letter to ...' line")
-        out["title"] = "Letter to " + to
+            raise ValueError(f"book {book} test {test}: Task 1 has no 'Write a letter/an email to ...' line")
+        out["title"] = f"{kind.capitalize()} to {to}"
         out["letter_type"] = letter_type(book, test, prompt)
     else:
         first = re.split(r"(?<=[.?!])\s", prompt[0])[0]

@@ -55,8 +55,16 @@ Comes before scraping the General Training Reading and Writing tests. One commit
   - [x] Captured all 24 (116 + 5 attempts on the Jumpinto account), audited, uploaded and published.
   - [x] The uploader's folder (`engnovate_scraper/output/scraped/`) had 10 stale Academic files; synced with
     the live versions from `jumpinto_scraper/output/scraped/`. Upload a single test with `--slug`.
-- [ ] Next: General Writing. Jumpinto has none (checked 2026-12-30); check Engnovate. A scraper
-  must set `letter_type` from the prompt, with an override list like `CHART_OVERRIDES`.
+- [ ] General Writing from Engnovate (Jumpinto has none): `scripts/engnovate_scraper/2_scrape_writing.py`.
+  - [x] Scraper (prompt text only, never Engnovate's sample answers), `letter_type` rules plus
+    `LETTER_OVERRIDES`, audit and uploader accept General letters.
+  - [x] Captured Cambridge 16-20, tests 1-4 (20 tests; Engnovate has no Cambridge 21). Audited, and
+    rehearsed the upload on a scratch server.
+  - [ ] Upload to the real database: `upload_tests.py --module writing --slug <slug>` per General test.
+  - [x] The page shows "You do NOT need to write any addresses." on letters, and "Your email" on email tasks.
+  - [x] Greetings for Cambridge 16-17, which Engnovate leaves out, added in `GREETINGS`.
+  - [ ] Cambridge 18: the greeting line ("Begin your letter as follows: Dear ...") is still missing; add it to
+    `GREETINGS` once the book's wording is known.
 
 ## Ideas (not planned)
 

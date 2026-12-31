@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 16 General Training Writing Test 1",
+  "slug": "cambridge-ielts-16-general-writing-test-1",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 16",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 16,
+  "test_number": 1,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to Mrs Barrett",
+      "prompt": [
+        "Mrs Barrett, an English-speaking woman who lives in your town, has advertised for someone to help her in her home for a few hours a day next summer.",
+        "Write a letter to Mrs Barrett. In your letter:",
+        "• Suggest how you could help her in her home",
+        "• Say why you would like to do this work",
+        "• Explain when you will and will not be available",
+        "Begin your letter as follows:",
+        "Dear Mrs Barrett,"
+      ],
+      "image_url": null,
+      "letter_type": "semi_formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-1/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Plastic bags, plastic bottles, and plastic packaging are bad for the environment",
+      "prompt": [
+        "Plastic bags, plastic bottles, and plastic packaging are bad for the environment.",
+        "What damage does plastic do to the environment?",
+        "What can be done by governments and individuals to solve this problem?"
+      ],
+      "image_url": null,
+      "essay_type": "two_part",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-1/"
+    }
+  ]
+}

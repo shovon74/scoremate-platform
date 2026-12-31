@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 20 General Training Writing Test 2",
+  "slug": "cambridge-ielts-20-general-writing-test-2",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 20",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 20,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to your friend's sister",
+      "prompt": [
+        "The younger sister of one of your friends is thinking about spending a year studying abroad as part of her university course. You did this recently, and she has asked you about your experience.",
+        "Write a letter to your friend's sister. In your letter",
+        "• tell her where you studied during your year abroad",
+        "• describe what you learnt about the country you studied in",
+        "• explain why your year abroad was helpful for your studies",
+        "Begin your letter as follows:",
+        "Dear …,"
+      ],
+      "image_url": null,
+      "letter_type": "informal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-20-general-training-writing-test-2/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "In many countries, family members work together in their family business",
+      "prompt": [
+        "In many countries, family members work together in their family business.",
+        "Do you think family businesses have more advantages than disadvantages?",
+        "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+      ],
+      "image_url": null,
+      "essay_type": "advantages_disadvantages",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-20-general-training-writing-test-2/"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 17 General Training Writing Test 1",
+  "slug": "cambridge-ielts-17-general-writing-test-1",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 17,
+  "test_number": 1,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Email to your friend",
+      "prompt": [
+        "Your English-speaking friend who lives in your town has asked for your advice about learning a new sport.",
+        "Write an email to your friend. In your email:",
+        "• Recommend a new sport that would be suitable for your friend to learn",
+        "• Explain how your friend could learn this sport",
+        "• Suggest that you learn this sport together.",
+        "Begin your email as follows:",
+        "Dear …,"
+      ],
+      "image_url": null,
+      "letter_type": "informal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-1/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "In the future, people may no longer be able to pay for things in shops using cash",
+      "prompt": [
+        "In the future, people may no longer be able to pay for things in shops using cash. All payments may have to be made by card or using phones.",
+        "Do you think this will happen one day?",
+        "Why do you think some people might not be happy to give up using cash?"
+      ],
+      "image_url": null,
+      "essay_type": "two_part",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-1/"
+    }
+  ]
+}

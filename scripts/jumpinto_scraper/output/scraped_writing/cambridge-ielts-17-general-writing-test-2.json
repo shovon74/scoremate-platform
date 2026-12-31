@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 17 General Training Writing Test 2",
+  "slug": "cambridge-ielts-17-general-writing-test-2",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 17,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to Chris's parents",
+      "prompt": [
+        "The parents of your Australian friend Chris have invited you to a surprise birthday party for him/her.",
+        "Write a letter to Chris's parents. In your letter:",
+        "• Say why you think Chris will enjoy the surprise party",
+        "• Explain why you won't be able to attend the party",
+        "• Give details of a plan to see Chris at a different time",
+        "Begin your letter as follows:",
+        "Dear Mr and Mrs Collins,"
+      ],
+      "image_url": null,
+      "letter_type": "semi_formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-2/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "In some countries, more and more people are hiring a personal fitness trainer, rather than playing sports or doing…",
+      "prompt": [
+        "In some countries, more and more people are hiring a personal fitness trainer, rather than playing sports or doing exercise classes.",
+        "What are the reasons for this?",
+        "Is this a positive or a negative development?"
+      ],
+      "image_url": null,
+      "essay_type": "positive_negative",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-2/"
+    }
+  ]
+}

@@ -40,7 +40,7 @@
 <article class="wt-prompt" id="wtPrompt">
     <header class="passage-head">
         <h2 class="passage-label">Writing Task {{ conf.task }}</h2>
-        <p class="passage-meta">You should spend about {{ conf.minutes }} minutes on this task. Write at least {{ conf.min_words }} words.</p>
+        <p class="passage-meta">You should spend about {{ conf.minutes }} minutes on this task. Write at least {{ conf.min_words }} words.{% if conf.no_addresses %} You do NOT need to write any addresses.{% endif %}</p>
     </header>
 
     {% if bank %}

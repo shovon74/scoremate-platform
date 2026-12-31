@@ -253,3 +253,28 @@ def test_general_bank_lists_letters_on_its_own_page(app, admin):  # noqa: F811
 
     t = question_types('writing', gen['test_json'])
     assert 'formal' in t
+
+
+def test_general_letter_and_email_wording(app, admin):  # noqa: F811
+    client = app.test_client()
+    _login(client, admin)
+    letter = _general_payload()
+    email = _general_payload()
+    email.update(slug='cambridge-ielts-21-general-writing-test-4', title='Cambridge IELTS 21 General Writing Test 4')
+    email['test_json']['tasks'][0].update(
+        letter_type='informal',
+        prompt=['Your friend wants advice about a new sport.', 'Write an email to your friend. In your email:',
+                '• suggest a sport', 'Begin your email as follows:', 'Dear …,'])
+    for p in (letter, email):
+        assert client.post('/admin/writing/save', json=p).status_code == 201
+
+    guest = app.test_client()
+    html = guest.get(f'/test/writing/{letter["slug"]}/task1').get_data(as_text=True)
+    assert 'You do NOT need to write any addresses.' in html and 'Your letter' in html
+    html = guest.get(f'/test/writing/{email["slug"]}/task1').get_data(as_text=True)
+    assert 'Your email' in html and 'Write your email here' in html and 'Your letter' not in html
+    assert 'You do NOT need to write any addresses.' not in html
+    # Academic Task 1 and Task 2 pages never show the addresses line
+    assert 'any addresses' not in guest.get(f'/test/writing/{letter["slug"]}/task2').get_data(as_text=True)
+    assert 'any addresses' not in guest.get('/test/writing/task1/academic').get_data(as_text=True)
+    assert 'any addresses' in guest.get('/test/writing/task1/general').get_data(as_text=True)

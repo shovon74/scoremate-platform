@@ -474,14 +474,23 @@ request conflicts with one, point out the conflict first.
 ### Writing
 - One task per page: Task 1 is 20 minutes, Task 2 is 40 minutes. A combined
   60-minute test is a later idea (`TODO.md`).
-- Bank: Jumpinto, Cambridge 16–21, Academic only. Jumpinto has no General
-  Training Writing (checked 2026-12-30), so the General bank stays empty for
-  now; Engnovate will be checked after General Reading. Chart images stay
-  untracked.
+- Bank: Academic from Jumpinto, Cambridge 16–21 (24 tests). General Training
+  from Engnovate, Cambridge 16–20 (20 tests; Engnovate has no Cambridge 21),
+  because Jumpinto has no General Training Writing (checked 2026-12-30).
+  Scraper: `scripts/engnovate_scraper/2_scrape_writing.py`; raw prompt lines in
+  `engnovate_scraper/output/raw_writing/`, built files in the same
+  `scraped_writing/` folder as Academic. Chart images stay untracked.
 - General Training Task 1 is a letter: no chart, and a `letter_type`
   (`formal`, `semi_formal`, `informal`), set by the scraper from the prompt.
+  The greeting decides it: "Dear Sir or Madam" is formal, a named person is
+  semi-formal; with "Dear …," or no greeting, the recipient decides (a friend
+  is informal). Engnovate leaves the greeting out of Cambridge 16–18; the
+  scraper adds it for 16–17 (`GREETINGS`); Cambridge 18 has none.
+- Some General Task 1s ask for an email: the page then says "Your email". The
+  page adds "You do NOT need to write any addresses." to letters, not emails.
   `/writing` lists Academic bank tests and `/writing/general` General ones.
-- Never copy Jumpinto's model answers, examiner comments or `explain` text.
+- Never copy Jumpinto's model answers, examiner comments or `explain` text, or
+  Engnovate's sample answers.
 - Keep the "your own question" mode alongside the bank.
 
 ### Speaking
@@ -518,9 +527,10 @@ request conflicts with one, point out the conflict first.
 - Admin test lists get filters as query parameters: provider, published/draft
   and book, plus track on Reading and Writing (Writing and Speaking once their
   list pages exist).
-- Next work: checking Engnovate for General Writing. No General Listening or
-  Speaking. Done: the admin provider/track fields, General Writing letter
-  support, and General Training Reading (Cambridge 16–21, 24 tests, live). The
+- Next work: uploading General Writing (Engnovate, 20 tests, built and
+  audited). No General Listening or Speaking. Done: the admin provider/track
+  fields, General Writing letter support, and General Training Reading
+  (Cambridge 16–21, 24 tests, live). The
   admin list filters are deferred (`TODO.md`).
 - Jumpinto General Training Reading: `/ielts/practice/general-training/...`,
   API `series_type=general-training`. A test has 5 parts (Cambridge 17 Test 1

@@ -1,0 +1,45 @@
+{
+  "title": "Cambridge IELTS 19 General Training Writing Test 2",
+  "slug": "cambridge-ielts-19-general-writing-test-2",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 19",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 19,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the event organiser, Luis",
+      "prompt": [
+        "You are a member of an International Students' club. The club is organising an event to celebrate popular food from around the world.",
+        "Write a letter to the event organiser, Luis. In your letter",
+        "• offer to make a popular dish from your country",
+        "• describe what this dish is",
+        "• explain why it should be included in the event",
+        "Begin your letter as follows:",
+        "Dear Luis,"
+      ],
+      "image_url": null,
+      "letter_type": "semi_formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-19-general-training-writing-test-2/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "It is sometimes possible to pay somebody to do things you don't want to do, or don't have time to do, for example…",
+      "prompt": [
+        "It is sometimes possible to pay somebody to do things you don't want to do, or don't have time to do, for example, household chores or looking after children.",
+        "Is this a good way of providing work for others?",
+        "Should people do these things themselves?",
+        "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+      ],
+      "image_url": null,
+      "essay_type": "two_part",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-19-general-training-writing-test-2/"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Cambridge IELTS 20 General Training Writing Test 4",
+  "slug": "cambridge-ielts-20-general-writing-test-4",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 20",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 20,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the removal company",
+      "prompt": [
+        "WRITING TASK 1",
+        "You recently used a company to help you move your furniture and possessions to your new apartment. The removal company has now asked for your feedback about the service they provided.",
+        "Write a letter to the removal company. In your letter",
+        "• explain what went well on the day you moved house",
+        "• praise an employee who was particularly helpful",
+        "• mention an aspect of the service that you were not happy with",
+        "Begin your letter as follows:",
+        "Dear Sir or Madam,"
+      ],
+      "image_url": null,
+      "letter_type": "formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-20-general-training-writing-test-4/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "WRITING TASK 2",
+      "prompt": [
+        "WRITING TASK 2",
+        "In some parts of the world, people buy far too many clothes.",
+        "What are the reasons for this?",
+        "How can people be persuaded to reduce the number of clothes they buy?",
+        "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+      ],
+      "image_url": null,
+      "essay_type": "two_part",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-20-general-training-writing-test-4/"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Cambridge IELTS 18 General Training Writing Test 4",
+  "slug": "cambridge-ielts-18-general-writing-test-4",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 18",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 18,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to your employer",
+      "prompt": [
+        "You recently attended a training course for your work. Your employer has asked you for your feedback on the training course.",
+        "Write a letter to your employer. In your letter:",
+        "• Remind your employer what the course was about",
+        "• Explain why the course was useful to you in your work",
+        "• Suggest why the course may not be suitable for some of your other colleagues"
+      ],
+      "image_url": null,
+      "letter_type": "semi_formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-18-general-training-writing-test-4/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Some people dislike changes in their society and in their own lives, and want things to stay the same",
+      "prompt": [
+        "Some people dislike changes in their society and in their own lives, and want things to stay the same.",
+        "Why do some people want things to stay the same?",
+        "Why should change be regarded as something positive?"
+      ],
+      "image_url": null,
+      "essay_type": "two_part",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-18-general-training-writing-test-4/"
+    }
+  ]
+}

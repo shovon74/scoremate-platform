@@ -1,0 +1,42 @@
+{
+  "title": "Cambridge IELTS 18 General Training Writing Test 3",
+  "slug": "cambridge-ielts-18-general-writing-test-3",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 18",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 18,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the train company",
+      "prompt": [
+        "You recently bought some train tickets for a journey a week in advance. When you went to the station to catch the train, you were told you could not use the tickets and the staff were very unhelpful to you.",
+        "Write a letter to the train company. In your letter:",
+        "• Describe the problem you had with the tickets",
+        "• Say why you were unhappy with the staff",
+        "• Suggest what action the train company should take"
+      ],
+      "image_url": null,
+      "letter_type": "formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-18-general-training-writing-test-3/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "In the past, most working people had only one job",
+      "prompt": [
+        "In the past, most working people had only one job. However, nowadays, more and more people have more than one job at the same time.",
+        "What are the reasons for this development?",
+        "What are the advantages and disadvantages of having more than one job?"
+      ],
+      "image_url": null,
+      "essay_type": "advantages_disadvantages",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-18-general-training-writing-test-3/"
+    }
+  ]
+}

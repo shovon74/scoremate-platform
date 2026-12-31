@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 16 General Training Writing Test 3",
+  "slug": "cambridge-ielts-16-general-writing-test-3",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 16",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 16,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the editor of the magazine about the book that influenced you most",
+      "prompt": [
+        "A magazine wants to include contributions from its readers for an article called 'The book that influenced me most'.",
+        "Write a letter to the editor of the magazine about the book that influenced you most. In your letter",
+        "• Describe what this book was about",
+        "• Explain how this book influenced you",
+        "• Say whether this book would be likely to influence other people",
+        "Begin your letter as follows:",
+        "Dear Sir or Madam,"
+      ],
+      "image_url": null,
+      "letter_type": "formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-3/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Some people spend most of their lives living close to where they were born",
+      "prompt": [
+        "Some people spend most of their lives living close to where they were born.",
+        "What might be the reasons for this?",
+        "What are the advantages and disadvantages?"
+      ],
+      "image_url": null,
+      "essay_type": "advantages_disadvantages",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-3/"
+    }
+  ]
+}

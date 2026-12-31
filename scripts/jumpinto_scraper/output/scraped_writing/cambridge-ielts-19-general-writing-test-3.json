@@ -1,0 +1,45 @@
+{
+  "title": "Cambridge IELTS 19 General Training Writing Test 3",
+  "slug": "cambridge-ielts-19-general-writing-test-3",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 19",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 19,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the owner of your apartment",
+      "prompt": [
+        "Five months ago, you started renting an apartment on a six-month agreement. You now wish to stay in the apartment for longer than the six months you originally agreed with the owner.",
+        "Write a letter to the owner of your apartment. In your letter:",
+        "• Say how long you now want to rent the apartment for",
+        "• Explain why your plans have changed",
+        "• Tell the owner about a problem in the apartment",
+        "Begin your letter as follows:",
+        "Dear …,"
+      ],
+      "image_url": null,
+      "letter_type": "semi_formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-19-general-training-writing-test-3/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Some consumers are increasingly choosing to buy goods that are produced in their local area, rather than imported goods",
+      "prompt": [
+        "Some consumers are increasingly choosing to buy goods that are produced in their local area, rather than imported goods.",
+        "What are the reasons for this?",
+        "Is this a positive or a negative trend?",
+        "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+      ],
+      "image_url": null,
+      "essay_type": "positive_negative",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-19-general-training-writing-test-3/"
+    }
+  ]
+}

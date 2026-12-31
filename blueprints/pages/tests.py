@@ -138,6 +138,7 @@ WRITING_TASKS = {
         'question_placeholder': 'Paste the Task 1 situation and bullet points here…',
         'answer_label': 'Your letter', 'answer_placeholder': 'Write your letter here…',
         'noun': 'letter', 'chart': False, 'model_endpoint': 'site_pages.letter_generator',
+        'no_addresses': True,  # the exam says so on every letter task
         'checklist': ['Purpose clear in the first lines', 'Every bullet point covered',
                       'Tone fits the reader'],
     },
@@ -320,6 +321,10 @@ def writing_bank(slug, task):
         'test_name': short_test_name(test.title, test.source_book, test.category),
         'chart': False,  # the chart comes with the test: nothing to upload
     }
+    if track == 'general' and task == 1 and re.search(r'\bWrite an email\b', ' '.join(item['prompt'])):
+        # Some General Training tasks ask for an email, not a letter
+        conf.update(noun='email', answer_label='Your email', answer_placeholder='Write your email here…',
+                    no_addresses=False)
     bank = {
         'slug': test.slug,
         'prompt': [line for line in item['prompt'] if str(line).strip()],

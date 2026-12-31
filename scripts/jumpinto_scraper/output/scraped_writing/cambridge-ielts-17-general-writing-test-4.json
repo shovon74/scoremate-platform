@@ -1,0 +1,43 @@
+{
+  "title": "Cambridge IELTS 17 General Training Writing Test 4",
+  "slug": "cambridge-ielts-17-general-writing-test-4",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 17,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Email to the company that you bought the clothing from",
+      "prompt": [
+        "You have bought some clothing online and are not satisfied with your purchase.",
+        "Write an email to the company that you bought the clothing from. In your email:",
+        "• Give details of the purchase",
+        "• Describe the problem",
+        "• Explain why you need a replacement urgently",
+        "Begin your email as follows:",
+        "Dear Sir or Madam,"
+      ],
+      "image_url": null,
+      "letter_type": "formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-4/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Some people think that it’s a good idea to socialise with work colleagues during evenings and weekends",
+      "prompt": [
+        "Some people think that it’s a good idea to socialise with work colleagues during evenings and weekends. Other people think it’s important to keep working life completely separate from social life.",
+        "Discuss both these views and give your own opinion."
+      ],
+      "image_url": null,
+      "essay_type": "discussion",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-4/"
+    }
+  ]
+}

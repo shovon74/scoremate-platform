@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 20 General Training Writing Test 3",
+  "slug": "cambridge-ielts-20-general-writing-test-3",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 20",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 20,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to this famous actor",
+      "prompt": [
+        "You work for an entertainment company which plans to open a new theatre soon. You want to invite a famous actor to open the new theatre.",
+        "Write a letter to this famous actor. In your letter",
+        "• give some information about the new theatre",
+        "• invite her/him to open the new theatre",
+        "• explain why she/he would be a good person to open the theatre",
+        "Begin your letter as follows:",
+        "Dear …,"
+      ],
+      "image_url": null,
+      "letter_type": "semi_formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-20-general-training-writing-test-3/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Nowadays it's possible for people to buy many products or pay for treatments that help them to look younger",
+      "prompt": [
+        "Nowadays it's possible for people to buy many products or pay for treatments that help them to look younger.",
+        "Is this a good thing or a bad thing?",
+        "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+      ],
+      "image_url": null,
+      "essay_type": "positive_negative",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-20-general-training-writing-test-3/"
+    }
+  ]
+}

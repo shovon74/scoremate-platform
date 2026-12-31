@@ -158,7 +158,7 @@ def audit_writing(slug, d, P, where):
             if t.get('image_url'): P.append('Task 1: General Training letter has an image')
             if t.get('chart_type'): P.append('Task 1: General Training letter has a chart_type')
             if t.get('letter_type') not in LETTER_TYPES: P.append(f"Task 1: letter_type {t.get('letter_type')!r}")
-            if not re.search(r'\bletter\b', text, re.I): P.append('Task 1: prompt does not ask for a letter')
+            if not re.search(r'\b(?:letter|email)\b', text, re.I): P.append('Task 1: prompt does not ask for a letter or email')
         elif n == 1:
             if not re.search(r'^Summarise the information by selecting and reporting the main features', prompt[-1]):
                 P.append('Task 1: no standard "Summarise ..." line')

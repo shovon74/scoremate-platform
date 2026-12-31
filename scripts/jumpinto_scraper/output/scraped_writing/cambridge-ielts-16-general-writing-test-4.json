@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge IELTS 16 General Training Writing Test 4",
+  "slug": "cambridge-ielts-16-general-writing-test-4",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 16",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 16,
+  "test_number": 4,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Email to your friend",
+      "prompt": [
+        "Your friend has been offered a place on a course at the university where you studied. He/She would like your advice about finding a place to live.",
+        "Write an email to your friend. In your email:",
+        "• Describe where you lived when you were a student at the university",
+        "• Recommend the best way for him/her to look for accommodation",
+        "• Warn him/her of mistakes students make when choosing accommodation",
+        "Begin your email as follows:",
+        "Dear …,"
+      ],
+      "image_url": null,
+      "letter_type": "informal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-4/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Some people say that now is the best time in history to be living",
+      "prompt": [
+        "Some people say that now is the best time in history to be living.",
+        "What is your opinion about this?",
+        "What other time in history would be interesting to live in?"
+      ],
+      "image_url": null,
+      "essay_type": "two_part",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-4/"
+    }
+  ]
+}

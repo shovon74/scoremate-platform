@@ -1,0 +1,43 @@
+{
+  "title": "Cambridge IELTS 17 General Training Writing Test 3",
+  "slug": "cambridge-ielts-17-general-writing-test-3",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 17",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 17,
+  "test_number": 3,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the college administrator",
+      "prompt": [
+        "You recently booked a part-time course at a college. You now need to cancel your booking.",
+        "Write a letter to the college administrator. In your letter:",
+        "• Say which part-time course you booked",
+        "• Explain why you need to cancel your booking",
+        "• Ask about booking a different course",
+        "Begin your letter as follows:",
+        "Dear Sir or Madam,"
+      ],
+      "image_url": null,
+      "letter_type": "formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-3/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "It is better to buy just a few expensive clothes, rather than lots of cheaper clothes",
+      "prompt": [
+        "It is better to buy just a few expensive clothes, rather than lots of cheaper clothes.",
+        "Do you agree or disagree?"
+      ],
+      "image_url": null,
+      "essay_type": "opinion",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-17-general-training-writing-test-3/"
+    }
+  ]
+}

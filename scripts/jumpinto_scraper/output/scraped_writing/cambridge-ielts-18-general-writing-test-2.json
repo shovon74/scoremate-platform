@@ -1,0 +1,40 @@
+{
+  "title": "Cambridge IELTS 18 General Training Writing Test 2",
+  "slug": "cambridge-ielts-18-general-writing-test-2",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 18",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 18,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the manager of the organisation where you are going to do work experience",
+      "prompt": [
+        "You are soon going to spend three months doing work experience in an organisation.",
+        "Write a letter to the manager of the organisation where you are going to do work experience. In your letter:",
+        "• Thank the manager for the opportunity to do work experience",
+        "• Explain what you hope to learn from the work experience",
+        "• Ask some questions about the work experience you are going to do"
+      ],
+      "image_url": null,
+      "letter_type": "formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-18-general-training-writing-test-2/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "When we meet someone for the first time, we generally decide very quickly what kind of person we think they are and if…",
+      "prompt": [
+        "When we meet someone for the first time, we generally decide very quickly what kind of person we think they are and if we like them or not. Is this a good thing or a bad thing?"
+      ],
+      "image_url": null,
+      "essay_type": "positive_negative",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-18-general-training-writing-test-2/"
+    }
+  ]
+}

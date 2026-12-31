@@ -1,0 +1,43 @@
+{
+  "title": "Cambridge IELTS 16 General Training Writing Test 2",
+  "slug": "cambridge-ielts-16-general-writing-test-2",
+  "source": "engnovate",
+  "series": "Cambridge IELTS 16",
+  "provider": "cambridge",
+  "track": "general",
+  "book": 16,
+  "test_number": 2,
+  "tasks": [
+    {
+      "task": 1,
+      "minutes": 20,
+      "min_words": 150,
+      "title": "Letter to the editor of the newspaper",
+      "prompt": [
+        "You have just read an article in a national newspaper which claims that town centres in your country all look very similar to each other. You don't fully agree with this opinion.",
+        "Write a letter to the editor of the newspaper. In your letter:",
+        "• Say which points in the article you agree with",
+        "• Explain ways in which your town centre is different from most other town centres",
+        "• Offer to give a guided tour of your town to the writer of the article",
+        "Begin your letter as follows:",
+        "Dear Sir or Madam,"
+      ],
+      "image_url": null,
+      "letter_type": "formal",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-2/"
+    },
+    {
+      "task": 2,
+      "minutes": 40,
+      "min_words": 250,
+      "title": "Some people like to try new things, for example, places to visit and types of food",
+      "prompt": [
+        "Some people like to try new things, for example, places to visit and types of food. Other people prefer to keep doing things they are familiar with.",
+        "Discuss both these attitudes and give your own opinion."
+      ],
+      "image_url": null,
+      "essay_type": "discussion",
+      "source_url": "https://engnovate.com/ielts-writing-tests/cambridge-ielts-16-general-training-writing-test-2/"
+    }
+  ]
+}
