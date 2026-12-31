@@ -52,6 +52,15 @@ def letters_of(lst): return [str(o.get('letter','')).strip() for o in (lst or []
 
 def strip_tags(h): return re.sub(r'<[^>]+>', ' ', h or '')
 
+# Listening answers checked by hand: the audio says it another way, and the marker is right.
+# (slug, question) -> the marked words. Anything else that differs is still reported.
+CHECKED_MARKS = {
+    ('cambridge-ielts-18-academic-listening-test-1', 2): '24th of April',
+    ('cambridge-ielts-18-academic-listening-test-4', 9): 'One fifteen.',
+    ('cambridge-ielts-19-academic-listening-test-4', 1): "It's K A E D E N, in case you ever need to write it.",
+    ('cambridge-ielts-21-academic-listening-test-2', 6): "uh, Yes, it's on the 6th.",
+}
+
 for table in ('reading_test', 'listening_test'):
     skill = table.split('_')[0]
     for slug, tj, pub in db.execute(f"select slug, test_json, is_published from {table} order by slug"):
@@ -101,6 +110,8 @@ for table in ('reading_test', 'listening_test'):
                         if not re.fullmatch(r'[A-Z]', str(a).strip()): P.append(f'Q{n} map: answer {a!r}')
                     elif t in FILL:
                         vs = answer_variants(a, q.get('acceptable_answers'))
+                        if skill == 'listening' and marks.get(n) is not None and CHECKED_MARKS.get((slug, n)) == marks[n]:
+                            continue
                         if not any(v in nsrc or v.replace('-', ' ') in nsrc_nospace for v in vs):
                             P.append(f'Q{n} {t}: answer {a!r} not found in {"passage" if skill=="reading" else "transcript"}')
                         if skill == 'listening':

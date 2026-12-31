@@ -385,6 +385,16 @@ def convert_flowchart_list(block, answers, counter):
     }
 
 
+# Answer locations set by hand where the automatic search marks the wrong line
+# (the audio words differ from the answer, and Jumpinto tags a later line):
+# (book, test, question) -> the words to mark; the nearest line holding them is used.
+LOCATION_OVERRIDES = {
+    (18, 1, 2): "24th of April",   # tag is on the reply "Isn't it the 25th ..."
+    (20, 4, 1): "Kings Hotel",     # tag is on the distractor "It's actually on George Street."
+    (21, 4, 10): "cinema",         # tag is on the reply, three lines later
+}
+
+
 def _find_variant(text, variants):
     for v in variants:
         if not v:
@@ -396,7 +406,7 @@ def _find_variant(text, variants):
     return None
 
 
-def build_transcript(text_data, groups):
+def build_transcript(text_data, groups, overrides=None):
     """
     Returns (segments, transcript_with_markup, locations {N: span}).
     Each question N is located in a sentence Jumpinto tagged with N: the exact
@@ -426,7 +436,16 @@ def build_transcript(text_data, groups):
                 if not idxs:
                     continue
                 chosen, span = None, None
-                for i in idxs:
+                if overrides and n in overrides:
+                    near = sorted(range(len(segments)), key=lambda j: min(abs(j - i) for i in idxs))
+                    for j in near:
+                        hit = _find_variant(segments[j]["text"], [overrides[n]])
+                        if hit:
+                            chosen, span = j, hit
+                            break
+                    if chosen is None:
+                        raise SystemExit(f"Q{n}: location override {overrides[n]!r} not in the audioscript")
+                for i in ([] if chosen is not None else idxs):
                     hit = _find_variant(segments[i]["text"], variants)
                     if hit:
                         chosen, span = i, hit
@@ -485,7 +504,8 @@ def build_test(book, test):
             raise SystemExit(f"{slug} part {part}: unmapped Jumpinto types {sorted(unknown)}")
 
         groups = [convert_block(b, answers, counter) for b in blocks]
-        segments, transcript, locations = build_transcript(t_body, groups)
+        overrides = {n: w for (b, t, n), w in LOCATION_OVERRIDES.items() if (b, t) == (int(book), test)}
+        segments, transcript, locations = build_transcript(t_body, groups, overrides)
         for g in groups:
             for q in g["questions"]:
                 nums = q.get("numbers") or [q["number"]]

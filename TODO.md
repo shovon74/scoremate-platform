@@ -15,12 +15,10 @@
 - [ ] Check the "Tips" nav link: build the Tips page or hide the link until it exists.
 - [ ] Check that the Writing and Speaking results show the four criterion scores, 2-3 improvement suggestions and a comparison with the target band (from the old Notion ToDo, P2). Add what is missing.
 
-- [ ] Fix 3 Listening answer marks (Locate Answer / audioscript highlight after submit; scoring is not affected),
-  found by `scripts/audit_test_data.py` on 2026-12-30:
-  - Cambridge 20 Test 4 Q1: marks "It's actually on George Street." (a distractor); the answer is in the line
-    before, "stay at the Kings Hotel".
-  - Cambridge 18 Test 1 Q2: marks the reply "Isn't it the 25th ..."; the answer is in "It's the 24th of April".
-  - Cambridge 21 Test 4 Q10: marks the reply; "cinema" is in the line before.
+- [x] Fixed 3 Listening answer marks (2026-12-31): `LOCATION_OVERRIDES` in `5_scrape_listening.py` for C18 T1 Q2,
+  C20 T4 Q1 and C21 T4 Q10; the audit's `CHECKED_MARKS` accepts 4 checked cases (C18 T1 Q2, C18 T4 Q9,
+  C19 T4 Q1, C21 T2 Q6). Note: 21 stored Listening files still say "Academic Listening" in the title; the live
+  titles and the builder say "Listening". Rebuilding a test offline brings its file in line.
 
   Fix with an override table in `5_scrape_listening.py` (a JSON edit alone is undone by `--offline`), rebuild
   those tests with `--offline` and upload them again. Also let the audit accept 3 checked false alarms
